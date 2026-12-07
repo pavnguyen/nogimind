@@ -61,12 +61,12 @@
   },
   "locale": "vi",
   "description": "Biến các cuộc tranh giành từ sự hỗn loạn thành các cuộc đua ưu tiên: đầu, hông, vị trí trong và tiếp xúc phía sau. Tranh giành là một cuộc đua giành quyền kiểm soát vị trí trong đó người đầu tiên thiết lập được cấu trúc sẽ giành chiến thắng.",
-  "shortInstruction": "Giành chiến thắng trong cuộc đua đối đầu (trán tới hàm của họ), đánh bại họ ở vị trí trong, giữ hông của bạn ở dưới hông họ và không bao giờ lộ lưng. Người đầu tiên về cấu trúc sẽ thắng cuộc tranh giành.",
-  "summary": "Kiểm soát tranh giành biến các sàn giao dịch hỗn loạn thành một cuộc đua ưu tiên có hệ thống. Bốn mức độ ưu tiên theo thứ tự là: (1) vị trí đầu - đưa trán của bạn chạm vào quai hàm của họ, (2) chiều cao của hông - giữ hông của bạn ở dưới hoặc ngang bằng với họ, (3) vị trí trong - đánh tay, đầu gối và khuỷu tay của họ vào làn bên trong và (4) để lộ lưng - không bao giờ lộ lưng. Người cấu trúc đầu tiên buộc đối thủ phải phản ứng và giành được lợi thế về vị trí.",
+  "shortInstruction": "Giành chiến thắng trong cuộc đua đối đầu (trán tới hàm của họ), đánh bại họ ở vị trí trong, giữ hông bạn ở dưới hông họ và không bao giờ lộ lưng. Người đầu tiên về cấu trúc sẽ thắng cuộc tranh giành.",
+  "summary": "Kiểm soát tranh giành biến các sàn giao dịch hỗn loạn thành một cuộc đua ưu tiên có hệ thống. Bốn mức độ ưu tiên theo thứ tự là: (1) vị trí đầu - đưa trán bạn chạm vào quai hàm của họ, (2) chiều cao của hông - giữ hông bạn ở dưới hoặc ngang bằng với họ, (3) vị trí trong - đánh tay, đầu gối và khuỷu tay họ vào làn bên trong và (4) để lộ lưng - không bao giờ lộ lưng. Người cấu trúc đầu tiên buộc đối thủ phải phản ứng và giành được lợi thế về vị trí.",
   "whyItWorks": [
-    "Vị trí đầu xác định hướng của cuộc tranh giành - võ sĩ với khả năng điều khiển từ trán đến hàm sẽ quyết định hướng đầu của đối thủ đi và do đó cơ thể của họ sẽ di chuyển theo",
+    "Vị trí đầu xác định hướng của cuộc tranh giành - võ sĩ với khả năng điều khiển từ trán đến hàm sẽ quyết định hướng đầu đối thủ đi và do đó cơ thể của họ sẽ di chuyển theo",
     "Vị trí hông thấp hơn mang lại cho bạn lợi thế về mặt cơ học - bạn có thể nâng, đẩy và đặt chân từ bên dưới hiệu quả hơn từ bên trên",
-    "Vị trí trong (đầu gối của bạn bên trong đường đầu gối của họ, khuỷu tay của bạn bên trong đường khuỷu tay của họ) giúp bạn kiểm soát trục trung tâm của cơ thể họ",
+    "Vị trí trong (đầu gối bạn bên trong đường đầu gối họ, khuỷu tay bạn bên trong đường khuỷu tay họ) giúp bạn kiểm soát trục trung tâm của cơ thể họ",
     "Không bao giờ quay lưng lại sẽ ngăn đối thủ ghi được tiến bộ về vị trí có giá trị cao nhất (lộ lưng)"
   ],
   "commonMistakes": [
@@ -96,11 +96,11 @@
       },
       {
         "condition": "Ở Cuộc đua 2 (Hông)",
-        "action": "võ sĩ với vị trí hông thấp hơn có lợi thế về mặt cơ học. Nếu hông của bạn cao hơn hông của họ, họ có thể nâng cao và định hướng lại bạn. Nếu hông của bạn thấp hơn, bạn có thể đứng, lái và nâng hiệu quả hơn"
+        "action": "võ sĩ với vị trí hông thấp hơn có lợi thế về mặt cơ học. Nếu hông bạn cao hơn hông họ, họ có thể nâng cao và định hướng lại bạn. Nếu hông bạn thấp hơn, bạn có thể đứng, lái và nâng hiệu quả hơn"
       },
       {
         "condition": "Ở Cuộc đua 3 (Vị trí trong)",
-        "action": "Khi đầu và hông đã ổn định, hãy tranh giành vị trí trong. Đầu gối của bạn phải nằm trong đường đầu gối của họ, khuỷu tay của bạn phải nằm trong đường khuỷu tay của họ. Vị trí trong cho phép bạn điều khiển trục trung tâm"
+        "action": "Khi đầu và hông đã ổn định, hãy tranh giành vị trí trong. Đầu gối bạn phải nằm trong đường đầu gối họ, khuỷu tay bạn phải nằm trong đường khuỷu tay họ. Vị trí trong cho phép bạn điều khiển trục trung tâm"
       },
       {
         "condition": "Trong cuộc đua 4 (Phơi sáng phía sau)",

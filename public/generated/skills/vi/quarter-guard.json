@@ -1,0 +1,160 @@
+{
+  "id": "quarter-guard",
+  "domain": "guard_retention",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Quarter Guard",
+  "aliases": [
+    "quarter guard",
+    "quarter-half",
+    "quarter half guard"
+  ],
+  "tags": [
+    "family:guard",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:guard",
+    "retention"
+  ],
+  "keywords": [
+    "quarter guard",
+    "half guard",
+    "last layer",
+    "wrestle up",
+    "leg entry"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-to-guard-recovery",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "wrestling-up-from-guard",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "leg-weave-passing",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "quarter-guard",
+    "half-guard-bottom",
+    "mount-bottom",
+    "turtle-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape",
+    "half-guard-bottom-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ ép bạn bẹp: đưa khuỷu vào trong và dựng knee shield, đừng đẩy lên bằng cả hai tay",
+    "Họ gỡ được cổ chân: ngồi lên ngay, đứng dậy là đường ra nhanh nhất",
+    "Họ bước lùi: lấy lưng, cú bước của họ là cửa mở",
+    "Không đứng được: xoay gối để gỡ cổ chân thay vì kéo bàn chân"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Quarter Guard là lớp nằm dưới half guard. Gối họ đã qua hông bạn và bạn giữ một chân họ ở cổ chân hoặc cẳng chân dưới. Các cú thoát mount và turtle thường dừng ở đây. Người chơi hiện đại coi đây là điểm xuất phát cho wrestle-up và leg entry, không phải chỗ để sống sót tới hết hiệp.",
+  "shortInstruction": "Kẹp cổ chân họ giữa hai đầu gối, nối khuỷu với gối, giữ đầu khỏi thảm. Lên gối khi họ dồn trọng lượng lên chân bị kẹp, và dựng lại knee shield khi họ ép bạn bẹp.",
+  "summary": "Phần lớn người tập biết quarter guard là chỗ cú thoát dừng lại. Đúng, nhưng chưa đủ. Khi cổ chân đã bị kẹp, người trên phải xử lý nó trước khi ổn định, và đó là nhịp để bạn đứng lên, dựng lại hoặc lấy lưng khi họ bước ra. Phòng thủ thật, nhưng không thụ động.",
+  "whyItWorks": [
+    "Cổ chân kẹp giữa hai gối không kéo ra được nếu không bước, mà bước là lúc hông bạn di chuyển được",
+    "Chân bị giữ làm nền của người trên bị tách, nên họ không dồn trọng lượng đều được",
+    "Khuỷu nối gối chặn crossface ép bạn bẹp hẳn",
+    "Vị trí giữ bạn đủ gần để ngồi lên, và đó là lý do wrestle-up bắt đầu từ đây"
+  ],
+  "commonMistakes": [
+    "Giữ cổ chân bằng tay thay vì bằng gối, tay bận mà guard thì hở",
+    "Để khuỷu của người trên qua mặt trong khi vẫn đang tranh chân",
+    "Nằm bẹp dù còn chỗ để lên gối",
+    "Săn submission từ quarter guard thay vì dùng vị trí để đứng lên hoặc dựng lại"
+  ],
+  "coachingCues": [
+    "Cổ chân giữa hai gối",
+    "Khuỷu chạm gối",
+    "Đầu khỏi thảm",
+    "Họ bước là lấy khoảng trống"
+  ],
+  "safetySummary": [
+    "Rủi ro thấp. Không xoay, không khóa, nhưng cả hai cùng di chuyển quanh một cổ chân bị kẹp, nên đừng xoắn bàn chân hay gối để giữ",
+    "Partner ngồi lên trên chân bị kẹp thì thả cổ chân trước khi đầu gối họ đáp xuống bàn chân bạn",
+    "Giữ áp lực crossface đều. Không cần ấn vai mạnh vào hàm mới giữ được vị trí"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Quarter Guard: kẹp cổ chân giữa gối, nối khuỷu với gối, giữ đầu khỏi thảm, và dùng khoảng trống họ để lại để đứng lên, dựng lại hoặc lấy lưng.",
+    "decisionTree": [
+      {
+        "condition": "Họ dồn trọng lượng lên chân bị kẹp",
+        "action": "lên dogfight và vào single leg hoặc underhook"
+      },
+      {
+        "condition": "Họ crossface và ép bẹp",
+        "action": "đưa knee shield vào và dựng lại half guard"
+      },
+      {
+        "condition": "Họ bước để gỡ cổ chân",
+        "action": "đi theo cú bước và lấy lưng"
+      },
+      {
+        "condition": "Họ đứng lên cùng chân bạn",
+        "action": "tìm leg entry, hoặc technical stand up trước khi họ ổn định"
+      }
+    ],
+    "exitStrategies": [
+      "Không dựng lại được guard thì đứng lên, đừng giữ cú kẹp cổ chân đang thua",
+      "Họ pass thì đừng đuổi theo chân, xoay vào và dựng lại từ lớp tiếp theo"
+    ]
+  },
+  "moneyDetails": [
+    "Cổ chân nằm giữa hai đầu gối, không nằm trong tay. Tay để dựng frame",
+    "Khuỷu của người trên sẽ qua hàm bạn nếu bạn để. Chặn bằng cẳng tay gần, không bằng cổ",
+    "Động tác đầu tiên khi họ bước là động tác hông, không phải động tác tay"
+  ],
+  "fixItFast": [
+    "Cổ chân cứ tuột: siết gối và xoay gối, đừng chụp bằng tay",
+    "Crossface vào: khuỷu vào trong, knee shield vào, rồi dựng lại",
+    "Họ đứng lên cùng chân bạn: thả ra và đứng dậy, đừng bám",
+    "Bạn bị bẹp: bridge trước, rồi mới đưa gối vào"
+  ]
+}

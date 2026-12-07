@@ -4,7 +4,7 @@
   "name": "Snapdown đến Front Headlock",
   "description": "Phá vỡ tư thế của đối thủ thành Front Headlock để đe dọa Go Behind, Guillotine hoặc Back Take. Snapdown là entry takedown chính cho những người no-gi thích tấn công bằng thân trên hơn là bắn takedown.",
   "shortInstruction": "Từ collar tie hoặc overhook, snap đầu đối phương xuống và về phía đầu gối trước của họ. Khi đầu họ cúi xuống, cố định Front Headlock (tay vòng qua đầu, kiểm soát cánh tay xa hoặc hông). Chuỗi sang Go Behind, Guillotine hoặc Back Take.",
-  "summary": "Snapdown chuyển khả năng kiểm soát phần thân trên thành takedown bằng cách ép đầu đối phương xuống thảm, sau đó giữ nguyên vị trí Front Headlock. Snapdown hoạt động vì đầu điều khiển cơ thể, một lực hướng xuống mạnh trên cổ buộc đối phương phải đỡ trọng lượng của họ lên tay, phá vỡ tư thế của họ và tạo đường vào cho Front Headlock. Từ Front Headlock, bạn có ba nhánh: Go Behind, Guillotine hoặc Back Take.",
+  "summary": "Snapdown chuyển khả năng kiểm soát phần thân trên thành takedown bằng cách ép đầu đối phương xuống thảm, sau đó giữ nguyên vị trí Front Headlock. Snapdown hoạt động vì đầu điều khiển cơ thể, một lực hướng xuống mạnh trên cổ buộc đối phương phải đỡ trọng lượng họ lên tay, phá vỡ tư thế của họ và tạo đường vào cho Front Headlock. Từ Front Headlock, bạn có ba nhánh: Go Behind, Guillotine hoặc Back Take.",
   "whyItWorks": [
     "Collar tie hay overhook giúp bạn kiểm soát đầu đối phương, điểm kiểm soát quan trọng nhất khi vật ở tư thế đứng",
     "Một cú snapdown dứt khoát buộc đối thủ phải chống tay xuống thảm để đỡ trọng lượng, phá vỡ thế đứng của họ",
@@ -29,8 +29,8 @@
     "Nếu đối thủ đột ngột giảm cấp độ trong tích tắc, hãy bảo vệ vị trí đầu của chính bạn để tránh vô tình va chạm đầu"
   ],
   "keyCorrections": [
-    "Nếu họ chống lại snapdown: họ quá cao, hãy đặt tư thế đứng rộng hơn và giảm trọng lượng của bạn mạnh hơn",
-    "Nếu họ rút ra khỏi Front Headlock: cánh tay của bạn không đủ sâu, hãy đưa tay sâu hơn quanh đầu họ",
+    "Nếu họ chống lại snapdown: họ quá cao, hãy đặt tư thế đứng rộng hơn và giảm trọng lượng bạn mạnh hơn",
+    "Nếu họ rút ra khỏi Front Headlock: cánh tay bạn không đủ sâu, hãy đưa tay sâu hơn quanh đầu họ",
     "Nếu họ takedown bạn trong lúc bạn bắt đầu snap: stance của bạn quá hẹp - hãy mở rộng chân đế trước khi snap"
   ],
   "systemLogic": {
@@ -38,11 +38,11 @@
     "decisionTree": [
       {
         "condition": "Ở Giai đoạn 1 (Collar Tie)",
-        "action": "thiết lập collar tie hoặc overhook. Cẳng tay của bạn phải ở phía sau cổ của họ. Kiểm soát cánh tay hoặc khuỷu tay xa của họ để ngăn họ post"
+        "action": "thiết lập collar tie hoặc overhook. Cẳng tay bạn phải ở phía sau cổ họ. Kiểm soát cánh tay hoặc khuỷu tay xa của họ để ngăn họ post"
       },
       {
         "condition": "Trong Giai đoạn 2 (Snap)",
-        "action": "giảm mạnh trọng lượng của bạn và kéo đầu họ xuống về phía đầu gối của họ. Cú búng tay phải đến từ cơ thể bạn (hạ hông xuống), không phải cánh tay của bạn. Tay của họ phải chạm vào thảm"
+        "action": "giảm mạnh trọng lượng bạn và kéo đầu họ xuống về phía đầu gối họ. Cú búng tay phải đến từ cơ thể bạn (hạ hông xuống), không phải cánh tay bạn. Tay họ phải chạm vào thảm"
       },
       {
         "condition": "Ở Giai đoạn 3 (Front Headlock)",
@@ -52,7 +52,8 @@
         "condition": "Ứng dụng chung",
         "action": "Từ Front Headlock, chuỗi sang: Guillotine (cánh tay dưới cằm), Go Behind (vòng ra phía sau) hoặc Back Take (đi theo chuyển động của họ)"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Snapdown là entry takedown an toàn nhất trong BJJ, không phải bắn takedown, không đâm đầu vào trong, không có nguy cơ Guillotine",

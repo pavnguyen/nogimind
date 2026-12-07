@@ -4,10 +4,10 @@
   "name": "Choi Bar",
   "description": "Sử dụng kẹp vai và điều khiển cổ tay từ Guard để di chuyển vào đường Armbar, một đường kết hợp Armbar tấn công từ góc 45 độ thay vì theo hướng vuông góc truyền thống.",
   "shortInstruction": "Kẹp vai, điều khiển cổ tay, xoay theo đường Armbar, Choi Bar kết thúc từ một góc chứ không phải thẳng.",
-  "summary": "Choi Bar là một biến thể No-Gi Armbar tấn công từ góc 45 độ thay vì hoàn thiện vuông góc truyền thống. Bạn dùng kẹp vai (tương tự như Clamp Guard) để kẹp cánh tay và vai của họ, sau đó xoay hông để lộ khuỷu tay của họ. Tên này là sự kết hợp của 'the roll' và 'Armbar', nó có thể vào trực tiếp từ thiết lập the roll và chuỗi vào Armbar. Nó đặc biệt hiệu quả từ các vị trí Kimura trap và Clamp Guard.",
+  "summary": "Choi Bar là một biến thể No-Gi Armbar tấn công từ góc 45 độ thay vì hoàn thiện vuông góc truyền thống. Bạn dùng kẹp vai (tương tự như Clamp Guard) để kẹp cánh tay và vai họ, sau đó xoay hông để lộ khuỷu tay họ. Tên này là sự kết hợp của 'the roll' và 'Armbar', nó có thể vào trực tiếp từ thiết lập the roll và chuỗi vào Armbar. Nó đặc biệt hiệu quả từ các vị trí Kimura trap và Clamp Guard.",
   "whyItWorks": [
     "Góc tấn công 45 độ sẽ bắt được những đối thủ đã quen với cách phòng thủ 90 độ truyền thống Armbar.",
-    "Kẹp vai ngăn họ rút cánh tay ra - khuỷu tay của họ bị lộ ra khi xoay hông của bạn.",
+    "Kẹp vai ngăn họ rút cánh tay ra - khuỷu tay họ bị lộ ra khi xoay hông bạn.",
     "Nó có thể vào từ các vị trí phổ biến (Guard, Half Guard, Kimura trap) mà không cần thiết lập phức tạp.",
     "Nguyên tắc Danaher: tấn công bằng cùi chỏ từ góc mà họ không phòng thủ."
   ],
@@ -29,8 +29,8 @@
     "Không bao giờ tác dụng Armbar với lực đột ngột, chấn thương do duỗi quá mức xảy ra rất nhanh."
   ],
   "keyCorrections": [
-    "Nếu họ rút tay ra, kẹp vai của bạn bị lỏng - hãy siết chặt kẹp trước khi tấn công lại.",
-    "Nếu bạn không thể tìm thấy góc Armbar thì khả năng xoay hông của bạn là chưa đủ, hãy xoay hông ra xa hơn.",
+    "Nếu họ rút tay ra, kẹp vai bạn bị lỏng - hãy siết chặt kẹp trước khi tấn công lại.",
+    "Nếu bạn không thể tìm thấy góc Armbar thì khả năng xoay hông bạn là chưa đủ, hãy xoay hông ra xa hơn.",
     "Nếu họ stack bạn, hãy thả Choi Bar và đặt lại - đừng chống lại stack."
   ],
   "systemLogic": {
@@ -44,17 +44,18 @@
         "condition": "Ứng dụng chung",
         "action": "Sau Choi Bar, xâu chuỗi tới Kimura hoặc Omoplata nếu họ phòng thủ."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Kẹp vai là nền tảng của bạn: một tay quàng qua vai họ, tay kia điều khiển cổ tay của họ.",
+    "Kẹp vai là nền tảng của bạn: một tay quàng qua vai họ, tay kia điều khiển cổ tay họ.",
     "Xoay hông ra xa họ đồng thời kéo cổ tay họ về phía bạn - thao tác này để lộ khuỷu tay.",
     "Giữ lòng bàn tay hướng lên trên (ngửa) trong suốt - lòng bàn tay xoay có nghĩa là khuỷu tay được bảo vệ.",
-    "Kết thúc là một phần mở rộng tầm ngắn - bạn không cần phải mở rộng hoàn toàn; chỉ cần nâng hông của bạn và kéo cổ tay của họ."
+    "Kết thúc là một phần mở rộng tầm ngắn - bạn không cần phải mở rộng hoàn toàn; chỉ cần nâng hông bạn và kéo cổ tay họ."
   ],
   "nextStep": "Sau Choi Bar, tìm hiểu hệ thống Kimura và Clamp Guard.",
   "fixItFast": [
-    "Không thể xoay? Hông của bạn bị kẹt - hãy nhấc lên và xoay người, đừng chỉ kéo cánh tay.",
+    "Không thể xoay? Hông bạn bị kẹt - hãy nhấc lên và xoay người, đừng chỉ kéo cánh tay.",
     "Cánh tay tiếp tục duỗi thẳng? Lòng bàn tay phải hướng lên - xoay cổ tay để ngửa cánh tay.",
     "Họ stack bạn? Thả ra, đặt trên hông và đặt lại về Guard."
   ]

@@ -3,7 +3,7 @@
   "domain": "positional_awareness",
   "level": "intermediate",
   "status": "draft",
-  "name": "Guard Stratégie de traction",
+  "name": "Stratégie de Guard pull",
   "aliases": [],
   "tags": [
     "family:guard"
@@ -42,9 +42,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Si vous continuez à atterrir à plat sur le dos : vous n'êtes pas assis sur une seule hanche. Concentrez-vous sur votre hanche extérieure tout en gardant la jambe intérieure active.",
-    "Si l'adversaire passe immédiatement après que vous ayez tiré : votre distance était mauvaise ou vous avez perdu l'adhérence. Rapprochez-vous et maintenez la prise jusqu'à ce que vous établissiez Guard",
-    "Si l'adversaire fait un cercle avant que vous ne tiriez : vous n'avez pas créé suffisamment d'angle. Faites un cercle plus loin de la ligne médiane avant de vous asseoir"
+    "Si vous atterrissez toujours sur le dos : vous ne vous asseyez pas sur une hanche. Asseyez-vous sur la hanche extérieure en gardant la jambe intérieure active",
+    "S'il passe juste après votre pull : la distance était mauvaise ou vous avez perdu la prise. Asseyez-vous plus près et gardez la prise jusqu'à ce que le Guard soit en place",
+    "S'il tourne avant que vous ne vous asseyiez : l'angle était trop faible. Sortez plus loin de la ligne médiane avant de vous asseoir"
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.757Z",
@@ -58,66 +58,66 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Tirez la garde avec intention: prise et angle d'abord, puis une entrée assise, tibia contre tibia, K-Guard ou wrestle-up. Un Guard pull est une entrée offensive qui doit mener directement vers l'un de vos systèmes de garde les plus solides.",
-  "shortInstruction": "Établissez une prise (attache de col ou contrôle du poignet), créez un angle par rapport à la ligne médiane, asseyez-vous sur une hanche et entrez immédiatement le Guard de votre choix (assis, tibia à tibia, K-Guard). Tirer Guard sans plan, c'est concéder une position.",
-  "summary": "Guard tirer devrait être une transition offensive et non une retraite défensive. La séquence est la suivante : établir une prise dominante → créer un angle en effectuant des cercles ou des coups → contrôler la distance en maintenant la prise → s'asseoir avec contrôle → entrer directement dans votre meilleur système Guard. Un pull Guard bien exécuté arrive dans un Guard marquant (pas à plat sur le dos) avec des prises déjà établies et l'adversaire déséquilibré.",
+  "description": "Tirer en Guard avec intention : la prise et l'angle d'abord, puis une entrée assise, shin-to-shin ou K-Guard. Un Guard pull est une entrée offensive, pas une façon d'abandonner l'échange debout.",
+  "shortInstruction": "Prenez une prise (collar tie ou contrôle du poignet), créez un angle par rapport à la ligne médiane, asseyez-vous sur une hanche et entrez tout de suite dans le Guard choisi (seated, shin-to-shin, K-Guard). Tirer en Guard sans plan, c'est offrir la position.",
+  "summary": "Un bon Guard pull est une attaque, pas une retraite. L'ordre ne change pas : prendre la prise, créer l'angle, garder la distance avec cette même prise, s'asseoir avec contrôle, et atterrir dans le système que vous jouez vraiment. Bien fait, vous arrivez sur une hanche dans un Guard qui compte, prises en place et adversaire déjà déséquilibré.",
   "whyItWorks": [
-    "Établir une prise avant de tirer garantit que vous contrôlez la distance : l'adversaire ne peut pas reculer ou tourner jusqu'à Side Control.",
-    "Créer un angle (s'écarter de la ligne médiane) force l'adversaire à se réaligner, vous donnant ainsi l'opportunité de tirer sans être dépassé.",
-    "Tirer vers un système Guard spécifique (assis, tibia contre tibia, K-Guard) plutôt que vers un Closed Guard générique vous donne un plan offensif immédiat",
-    "Une traction contrôlée empêche l'adversaire de marquer immédiatement une passe ou un retrait lors de votre atterrissage."
+    "Avec une prise en main, c'est vous qui tenez la distance. Il ne peut ni reculer ni tourner vers le Side Control",
+    "Sortir de la ligne médiane l'oblige à se réaligner, et ce pivot est la fenêtre pour vous asseoir sans encaisser de passe",
+    "Entrer dans un Guard nommé, seated, shin-to-shin ou K-Guard, vous donne un plan dès l'atterrissage. Un Closed Guard générique ne vous laisse rien à attaquer",
+    "Une assise contrôlée ne lui laisse pas le temps de compter la passe ou la mise au sol au moment où vous touchez le tapis"
   ],
   "commonMistakes": [
-    "Tirer Guard sans aucune prise : l'adversaire peut immédiatement se désengager ou faire un cercle jusqu'à Side Control",
-    "Assis droit (les deux hanches vers le bas) au lieu de vous asseoir sur une hanche - cela vous fait atterrir à plat, leur donnant une opportunité de passe immédiate",
-    "Tirer Guard trop loin, s'il y a un écart de 3 pieds lorsque vous êtes assis, l'adversaire peut se désengager et se réinitialiser",
-    "Oublier de maintenir la poignée après avoir tiré - la poignée est ce qui les maintient dans votre Guard et les empêche de se lever et de passer"
+    "Tirer en Guard sans aucune prise. Il se dégage ou part vers le Side Control immédiatement",
+    "Vous asseoir à plat, les deux hanches au sol, au lieu d'une hanche. Vous atterrissez sur le dos et la passe arrive",
+    "Vous asseoir trop loin. S'il reste un mètre entre vous, il n'a qu'à reculer et remettre à zéro",
+    "Lâcher la prise après le pull. C'est elle qui le garde dans votre Guard et l'empêche de se lever pour passer"
   ],
   "coachingCues": [
-    "Saisissez d'abord, tirez ensuite",
-    "Inclinez-vous avant de vous asseoir",
-    "Atterrir sur une hanche, pas à plat",
-    "Tirez vers un Guard, pas vers le sol"
+    "Prise d'abord, pull ensuite",
+    "L'angle avant de vous asseoir",
+    "Sur une hanche, pas à plat",
+    "Tirer dans un Guard, pas par terre"
   ],
   "safetySummary": [
-    "Ne vous asseyez pas de manière explosive si votre pied est coincé entre les jambes de l'adversaire – cela peut provoquer des blessures à la cheville ou au genou.",
-    "Lorsque vous tirez Guard en compétition, soyez conscient des règles de slam : dans certains ensembles de règles, l'adversaire peut vous soulever et vous claquer si vous tirez Guard sans poignées.",
-    "Entraînez-vous à tirer Guard avec un partenaire résistant à une vitesse contrôlée avant de l'utiliser en direct : un mauvais tirage Guard peut vous faire atterrir immédiatement dans Side Control."
+    "Ne vous laissez pas tomber en arrière si votre pied est coincé entre ses jambes. La cheville et le genou prennent",
+    "En compétition, vérifiez les règles de slam : certains règlements autorisent à vous soulever et à vous plaquer quand vous tirez en Guard sans prise",
+    "Entraînez le Guard pull avec un partenaire qui résiste, à vitesse contrôlée, avant de le faire en live. Un pull raté vous met directement en Side Control"
   ],
   "systemLogic": {
-    "corePrinciple": "La traction Guard suit une séquence en quatre étapes : Prise → Angle → Assis → Entrée du système Guard",
+    "corePrinciple": "Le Guard pull suit quatre étapes : prise, angle, assise, entrée dans le système de Guard",
     "decisionTree": [
       {
-        "condition": "À l'étape 1 (Grip)",
-        "action": "établissez votre Guard prise la plus forte avant de tirer. Si tirage tibia à tibia : collier cravate + commande poignet. Si vous tirez jusqu'à K-Guard : cravate de col + poignée de manche. Si vous tirez vers une position assise Guard : commande au poignet ou collier à deux contre un"
+        "condition": "Étape 1, la prise",
+        "action": "Choisissez la prise la plus solide pour le Guard visé. Shin-to-shin : collar tie et contrôle du poignet. K-Guard : collar tie et prise de manche. Seated Guard : contrôle du poignet à deux mains ou collar tie"
       },
       {
-        "condition": "À l'étape 2 (angle)",
-        "action": "sortez de la ligne médiane à un angle de 30 à 45 degrés. Si vous tirez droit sur eux, ils peuvent avancer jusqu'à Side Control. Un angle les oblige à réaligner leurs hanches, créant ainsi la fenêtre d'entrée"
+        "condition": "Étape 2, l'angle",
+        "action": "Sortez de la ligne médiane de 30 à 45 degrés. Si vous tirez droit devant, il avance dans le Side Control. Avec un angle, il doit réaligner ses hanches, et la porte s'ouvre"
       },
       {
-        "condition": "À l'étape 3 (assis)",
-        "action": "abaissez vos hanches sur le tapis en vous asseyant sur votre hanche extérieure (pas les deux hanches à la fois). Gardez votre jambe intérieure active (pied posté ou connexion tibia à tibia) pour l'empêcher d'entrer dans la passe Guard"
+        "condition": "Étape 3, l'assise",
+        "action": "Descendez les hanches au sol en vous asseyant sur la hanche extérieure, pas les deux à la fois. Gardez la jambe intérieure active (pied posé ou connexion shin-to-shin) pour qu'il n'entre pas dans la passe"
       },
       {
-        "condition": "À l'étape 4 (entrez le système Guard)",
-        "action": "passez immédiatement à votre meilleur Guard depuis la position d'atterrissage. Si vous avez tiré tibia à tibia : entrez Single Leg X ou X-Guard. Si vous êtes assis : entrez K-Guard, DLR ou col-manche. Si vous avez tiré jusqu'à Closed Guard : rompez immédiatement leur posture."
+        "condition": "Étape 4, l'entrée",
+        "action": "Depuis l'atterrissage, entrez immédiatement dans votre meilleur Guard. Depuis shin-to-shin : Single Leg X ou X-Guard. Depuis seated : K-Guard, DLR ou collar-sleeve. Depuis Closed Guard : cassez sa posture tout de suite"
       },
       {
-        "condition": "Guard guide de sélection des tirages",
-        "action": "contre un passeur debout → assis Guard. Contre un passeur agenouillé → tibia à tibia. Contre passeur de pression → K-Guard ou papillon"
+        "condition": "Choisir où tirer",
+        "action": "Face à un passeur debout, allez en Seated Guard. Face à un passeur à genoux, shin-to-shin. Face à un passeur de pression, K-Guard ou butterfly"
       }
     ],
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Un bon tirage Guard est la base de tout votre jeu Guard : il détermine si vous démarrez la séquence Guard dans une position forte ou faible.",
-    "Compétition Guard tirer est une décision stratégique – tirer Guard pour entrer dans votre meilleur système d'attaque est souvent mieux que de lutter pour un retrait",
-    "Maîtriser le tirage Guard vous permet de dicter où commence le match : vous choisissez le système Guard, pas l'adversaire."
+    "Le Guard pull pose la base de tout votre jeu de Guard. Il décide si vous commencez la séquence en position forte ou faible",
+    "En compétition, tirer en Guard est un choix stratégique : entrer directement dans votre meilleur système d'attaque vaut souvent mieux que lutter pour une mise au sol",
+    "Un bon Guard pull vous laisse choisir où commence le match, et c'est vous qui choisissez le système de Guard, pas l'adversaire"
   ],
   "fixItFast": [
-    "Si l'adversaire vous précipite pendant que vous essayez de tirer : utilisez une cravate pour le poster sur sa tête et faites un cercle derrière lui avant de tirer.",
-    "Si vous continuez à vous faire dépasser pendant le pull : vous ne contrôlez pas leur jambe éloignée. Gardez votre pied sur la hanche la plus éloignée lorsque vous êtes assis pour éviter de vous couper le genou.",
-    "Si l'adversaire se désengage après que vous ayez tiré : utilisez une lutte pour vous relever et vous réengager plutôt que de vous asseoir et d'attendre."
+    "S'il fonce pendant que vous vous asseyez : collar tie sur sa tête, tournez derrière sa charge, puis tirez",
+    "Si vous vous faites passer à chaque pull : vous ne contrôlez pas sa jambe éloignée. Gardez le pied sur la hanche opposée pendant l'assise pour bloquer le Knee Cut",
+    "S'il se dégage après le pull : relevez-vous en wrestle-up pour le reprendre, au lieu de rester assis à attendre"
   ]
 }

@@ -57,7 +57,7 @@
   "locale": "fr",
   "description": "Gagnez le combat de mains pour contrôler les poignets, les liens intérieurs, les underhook et la position de la tête. Le combat à la main est la bataille pour le contrôle qui se déroule avant toute technique : celui qui remporte le combat à la main dicte l'engagement.",
   "shortInstruction": "Gagnez l'égalité intérieure, assurez le contrôle du poignet, combattez pour le underhook et établissez la position de la tête. Si vous perdez prise, revenez immédiatement à l’intérieur – ne vous battez pas depuis l’extérieur.",
-  "summary": "Le combat à la main est la bataille invisible de contrôle de la préhension, du poignet et du bras qui détermine qui initie le retrait, la passe Guard ou la traction Guard. Les principes clés sont : (1) inside control bat outside control – votre main entre le bras et le corps contrôle son centre, (2) deux contre un bat en tête-à-tête – utilisez les deux mains sur l'un de leurs bras pour créer des avantages, (3) frappez immédiatement lorsque vous perdez la position intérieure – ne saisissez pas de l'extérieur, (4) la position de la tête contrôle la position du corps – le underhook nécessite le contrôle de la tête pour être efficace.",
+  "summary": "Le hand fight est la bataille invisible du contrôle des prises, du poignet et du bras. C'est lui qui décide qui lance la mise au sol, la passe ou le Guard pull. Quatre principes : (1) l'inside control bat l'outside control, votre main entre son bras et son corps contrôle son centre ; (2) deux mains sur un bras battent le un contre un ; (3) pummelez tout de suite quand vous perdez la position intérieure, ne saisissez pas par l'extérieur ; (4) la Head Position contrôle la position du corps, et l'underhook a besoin d'elle pour fonctionner.",
   "whyItWorks": [
     "La position intérieure (votre main entre son bras et son corps) vous donne un avantage mécanique – vous contrôlez sa ligne médiane",
     "Le deux contre un (les deux mains sur un de leurs bras) crée un avantage de force local qui neutralise leur autre bras.",
@@ -65,15 +65,15 @@
     "La position de la tête (du front jusqu'à la mâchoire) l'empêche de se poster sur votre tête et brise sa posture"
   ],
   "commonMistakes": [
-    "Saisir depuis l'extérieur (en passant autour de leurs bras) - c'est plus faible que de frapper vers l'intérieur",
+    "Saisir depuis l'extérieur (en passant autour de leurs bras) - c'est plus faible que de pummeler vers l'intérieur",
     "Combattre au corps à corps (en tête-à-tête) contre un adversaire plus fort – utilisez-le en deux contre un pour annuler la force",
-    "Perdre le combat à mains nues puis essayer de forcer un retrait à partir d'une position compromise",
+    "Perdre le hand fight puis essayer de forcer une mise au sol depuis une position compromise",
     "Ignorer la position de la tête – la commande manuelle sans commande de la tête est incomplète"
   ],
   "coachingCues": [
     "L'intérieur bat l'extérieur, toujours",
     "Le deux contre un bat le un contre un",
-    "Frappez en arrière, ne tendez pas la main",
+    "Pummelez pour revenir, ne tendez pas la main",
     "Mains et tête ensemble"
   ],
   "safetySummary": [
@@ -106,7 +106,7 @@
       }
     ],
     "exitStrategies": [
-      "Si vous continuez à perdre le combat à main levée, percez des entrées de frappe – vous atteignez au lieu de frapper.",
+      "Si vous continuez à perdre le combat à main levée, cherchez des entrées de pummel : vous tendez la main au lieu de pummeler.",
       "Si l'adversaire est plus fort dans le combat à main, utilisez son bras principal en deux contre un pour neutraliser son avantage en force.",
       "Le contrôle manuel sans position de la tête est incomplet – associez toujours le combat avec les mains à la position de la tête du front à la mâchoire."
     ]

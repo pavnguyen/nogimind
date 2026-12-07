@@ -4,16 +4,16 @@
   "name": "Seated Guard Hand Fighting",
   "description": "Giành chiến thắng trong cuộc trao đổi đánh tay từ người Seated Guard bằng cách sử dụng collar tie, đánh vào vị trí trong, chặn grip và tạo góc trước khi passer áp sát ngực vào ngực.",
   "shortInstruction": "Vị trí trong thắng, pummel vào underhook thứ hai, chặn grip, tạo góc.",
-  "summary": "Seated Guard retention là tuyến phòng thủ đầu tiên trong Open Guard. Trước khi có thể giữ Guard hoặc sweep, bạn phải thắng hand fight. Điều này có nghĩa là kiểm soát bàn tay và cổ tay của đối phương để họ không thể nắm chặt chân hoặc quần của bạn. Các nguyên tắc chính là: ở trong cánh tay của họ (khuỷu tay sát cơ thể bạn, bàn tay ở giữa hai cánh tay của họ), loại bỏ bất kỳ lực bám nào tiếp đất và sử dụng vị trí đầu của bạn để chặn collar tie của họ.",
+  "summary": "Seated Guard retention là tuyến phòng thủ đầu tiên trong Open Guard. Trước khi có thể giữ Guard hoặc sweep, bạn phải thắng hand fight. Điều này có nghĩa là kiểm soát bàn tay và cổ tay đối phương để họ không thể nắm chặt chân hoặc quần của bạn. Các nguyên tắc chính là: ở trong cánh tay họ (khuỷu tay sát cơ thể bạn, bàn tay ở giữa hai cánh tay họ), loại bỏ bất kỳ lực bám nào tiếp đất và sử dụng vị trí đầu bạn để chặn collar tie của họ.",
   "whyItWorks": [
     "Thắng hand fight ngăn họ thiết lập các grip họ cần để pass (grip quần, collar tie, grip chân).",
-    "Vị trí trong (tay của bạn ở giữa hai cánh tay của họ) mang lại cho bạn lợi thế về mặt cơ học trong mọi cuộc hand fight.",
+    "Vị trí trong (tay bạn ở giữa hai cánh tay họ) mang lại cho bạn lợi thế về mặt cơ học trong mọi cuộc hand fight.",
     "Mỗi grip mà bạn tháo ra cho bạn một nhịp họ mất tập trung, đủ để bạn thiết lập Guard.",
     "Nguyên tắc Danaher: Guard bắt đầu bằng hand fight, nếu bạn thua hand fight, bạn sẽ thua Guard."
   ],
   "commonMistakes": [
-    "Để khuỷu tay của bạn xòe rộng - điều này sẽ mở ra vị trí trong cho bàn tay của họ.",
-    "Đuổi theo bàn tay của họ thay vì kiểm soát trung tâm - kiểm soát đường trung tâm và các tay sẽ theo sau.",
+    "Để khuỷu tay bạn xòe rộng - điều này sẽ mở ra vị trí trong cho bàn tay họ.",
+    "Đuổi theo bàn tay họ thay vì kiểm soát trung tâm - kiểm soát đường trung tâm và các tay sẽ theo sau.",
     "Thả tay xuống thảm - tay đặt trên thảm có nghĩa là họ điều khiển đầu bạn.",
     "Hand fight bằng cánh tay thẳng - cánh tay cong sẽ mạnh hơn và phản ứng nhanh hơn."
   ],
@@ -25,27 +25,27 @@
   ],
   "safetySummary": [
     "Giữ cằm và ngẩng cao đầu để ngăn chặn Guillotine trong hand fight.",
-    "Không mở rộng cánh tay của bạn hoàn toàn khi chiến đấu với các tay cầm, điều này khiến khuỷu tay của bạn lộ ra Kimuras.",
-    "Khi họ nắm collar tie của bạn, hãy gỡ grip bằng cách xoay cổ tay của bạn và đẩy ngón tay cái của họ ra."
+    "Không mở rộng cánh tay bạn hoàn toàn khi chiến đấu với các tay cầm, điều này khiến khuỷu tay bạn lộ ra Kimuras.",
+    "Khi họ nắm collar tie của bạn, hãy gỡ grip bằng cách xoay cổ tay bạn và đẩy ngón tay cái của họ ra."
   ],
   "systemLogic": {
     "corePrinciple": "Guard bắt đầu bằng hand fight, thắng hand fight từ Seated Guard là tuyến phòng thủ đầu tiên trước khi giữ Guard. Vị trí trong (tay đặt giữa hai cánh tay) mang lại lợi thế về mặt cơ học; mỗi grip bạn tháo ra là một nhịp bạn kiểm soát.",
     "decisionTree": [
       {
         "condition": "Đối thủ thiết lập thế kẹp quần",
-        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay của bạn vào trong và tước tay cầm bằng cách bẻ tay cầm C trước khi họ đảm bảo quyền kiểm soát chân."
+        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước tay cầm bằng cách bẻ tay cầm C trước khi họ đảm bảo quyền kiểm soát chân."
       },
       {
         "condition": "Collar tie của đối phương trói buộc bạn",
-        "action": "Đầu của bạn quá cao hoặc quá thấp - hãy dán đầu bạn vào ngực họ. Kẹp tay họ vào giữa đầu và vai của bạn, sau đó lột nó bằng cả hai tay."
+        "action": "Đầu bạn quá cao hoặc quá thấp - hãy dán đầu bạn vào ngực họ. Kẹp tay họ vào giữa đầu và vai bạn, sau đó lột nó bằng cả hai tay."
       },
       {
         "condition": "Đối thủ nhận được underhook",
-        "action": "Khuỷu tay của bạn loe ra - hãy ôm chặt cả hai khuỷu tay vào xương sườn. Thả khuỷu tay xuống thảm, quay sang bên đó và ấn đầu gối vào trong."
+        "action": "Khuỷu tay bạn loe ra - hãy ôm chặt cả hai khuỷu tay vào xương sườn. Thả khuỷu tay xuống thảm, quay sang bên đó và ấn đầu gối vào trong."
       },
       {
         "condition": "Đối thủ chạm vào chân bạn",
-        "action": "Bơi tay của bạn lên tay họ và ghim cổ tay họ vào tấm thảm. Giữ chặt khuỷu tay của bạn để ngăn cánh tay của họ trượt qua."
+        "action": "Bơi tay bạn lên tay họ và ghim cổ tay họ vào tấm thảm. Giữ chặt khuỷu tay bạn để ngăn cánh tay họ trượt qua."
       },
       {
         "condition": "Đối thủ chiếm ưu thế trong hand fight và nắm được nhiều grip",
@@ -53,21 +53,21 @@
       }
     ],
     "exitStrategies": [
-      "Nếu họ nắm chặt quần, bạn sẽ thua hand fight ở bên đó - ngay lập tức đưa tay của bạn vào trong và tước nó trước khi họ kiểm soát được chân.",
+      "Nếu họ nắm chặt quần, bạn sẽ thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước nó trước khi họ kiểm soát được chân.",
       "Nếu họ chiếm ưu thế trong hand fight, hãy thả người xuống Guard hoặc Turtle để thiết lập lại.",
-      "Sử dụng tay cầm hình chữ C trên cổ tay của họ để kiểm soát vị trí bàn tay và ngăn ngừa việc hình thành tay cầm."
+      "Sử dụng tay cầm hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn ngừa việc hình thành tay cầm."
     ]
   },
   "moneyDetails": [
-    "Luôn giữ khuỷu tay của bạn thật chặt với xương sườn - khuỷu tay loe ra giúp họ có thể tiếp cận bên trong.",
-    "Sử dụng tay cầm hình chữ C trên cổ tay của họ để kiểm soát vị trí bàn tay và ngăn chặn việc hình thành tay cầm.",
+    "Luôn giữ khuỷu tay bạn thật chặt với xương sườn - khuỷu tay loe ra giúp họ có thể tiếp cận bên trong.",
+    "Sử dụng tay cầm hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn chặn việc hình thành tay cầm.",
     "Khi họ với tới chân bạn, hãy bơi tay bạn qua tay họ và ghim cổ tay họ vào tấm thảm.",
-    "Đầu của bạn phải ở trong ngực họ chứ không phải trong tay họ - vị trí đầu sẽ kiểm soát các lựa chọn collar tie của họ."
+    "Đầu bạn phải ở trong ngực họ chứ không phải trong tay họ - vị trí đầu sẽ kiểm soát các lựa chọn collar tie của họ."
   ],
   "nextStep": "Sau khi hand fight từ tư thế ngồi, hãy học Seated Guard retention để kết hợp hand fight với khung bàn chân và khả năng di chuyển của chân.",
   "fixItFast": [
-    "Họ cứ túm lấy chân bạn à? Bơi tay của bạn vào bên trong khuỷu tay của họ và đẩy cánh tay của họ ra ngoài.",
-    "Họ trói cổ bạn à? Kẹp tay họ vào giữa đầu và vai của bạn, sau đó lột nó bằng cả hai tay.",
-    "Cánh tay của bạn đang mỏi dần? Bạn đang đẩy quá nhiều - hãy sử dụng khung và góc chứ không phải sức mạnh."
+    "Họ cứ túm lấy chân bạn à? Bơi tay bạn vào bên trong khuỷu tay họ và đẩy cánh tay họ ra ngoài.",
+    "Họ trói cổ bạn à? Kẹp tay họ vào giữa đầu và vai bạn, sau đó lột nó bằng cả hai tay.",
+    "Cánh tay bạn đang mỏi dần? Bạn đang đẩy quá nhiều - hãy sử dụng khung và góc chứ không phải sức mạnh."
   ]
 }

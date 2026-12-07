@@ -1,0 +1,154 @@
+{
+  "id": "slide-by",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Slide By",
+  "aliases": [
+    "slide by takedown",
+    "slideby",
+    "slide-by go behind"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "back-take"
+  ],
+  "keywords": [
+    "slide by",
+    "slideby",
+    "go behind",
+    "standing back take",
+    "collar tie",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "russian-tie",
+      "type": "chain"
+    },
+    {
+      "id": "arm-drag-system",
+      "type": "alternative"
+    },
+    {
+      "id": "fhl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "knee-pick",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "pummeling",
+    "head-position",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "hand-fighting",
+    "stance-movement-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ xoay lại vuông: cú kéo và cú bước bị tách rời. Làm cả hai cùng một nhịp",
+    "Họ ngồi xuống hoặc hạ hông: góc đã có, vào body lock thay vì đuổi theo lưng",
+    "Underhook của họ vào trước: đừng giằng. Giữ lại tie rồi vào lần nữa",
+    "Bạn ở bên hông mà không kiểm soát gì: giữ tie và tiếp tục vòng, đừng chụp vào hông họ"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Slide By là đòn vòng ra sau khi cả hai còn đứng, bắt đầu từ một tie bạn đã có sẵn. Bạn kéo tie ngang qua người và bước ra ngoài cùng lúc, nên đầu và hông họ đi về hai hướng khác nhau. Lúc họ quay lại thì bạn đã ở bên hông hoặc phía sau. Không hạ level, không lao vào chân, nên đòn này vẫn chạy khi partner phòng chân tốt.",
+  "shortInstruction": "Giữ collar tie hoặc cổ tay. Kéo tie ngang qua người và bước sang cùng bên đó, giữ tie khi đi qua vai họ, rồi kết nối ngực vào lưng và vòng ra sau.",
+  "summary": "Slide By lấp khoảng trống giữa Russian Tie, arm drag và go-behind từ front headlock. Cả ba đều kết ở một chỗ: bạn ở sau lưng một đối thủ đang đứng. Khác nhau ở thứ bạn giữ trên đường tới đó. Slide by dùng chính cái tie để lái, và khi hỏng thì tie vẫn còn trong tay, nên đây là cú thử rẻ. Cú thử rẻ nên học sớm, trước khi những đòn đắt tiền bắt đầu chạy.",
+  "whyItWorks": [
+    "Kéo tie ngang trong khi bước ngược lại làm vai họ xoay trước khi hông kịp theo, mà đối thủ đang đứng thì không chặn được cú lấy lưng khi vai đã xoay",
+    "Bạn không hạ level, nên cú vào không giống một cú lao vào chân và không có gì để sprawl",
+    "Tie nằm trong tay bạn suốt đường đi. Thử hỏng thì bạn vẫn đứng đúng chỗ cũ",
+    "Bước ra ngoài lấy mất góc họ cần để xoay lại, nên cú go-behind gần như xong trước khi họ nhận ra"
+  ],
+  "commonMistakes": [
+    "Kéo tie mà không bước. Cú kéo xoay đầu họ, hông vẫn vuông, và lưng vẫn đóng",
+    "Thả tie ngay lúc đi qua vai. Đó là lúc họ xoay thẳng lại vào bạn",
+    "Bước chắn trước mặt họ thay vì vòng qua, tức là đi thẳng vào cái underhook mình đang muốn tránh",
+    "Lao vào lưng bằng cả hai tay trước khi ngực chạm. Chỉ có tay thì không giữ được cú lấy lưng khi đứng"
+  ],
+  "coachingCues": [
+    "Kéo và bước cùng lúc",
+    "Đi ngang qua vai, đừng đi vào",
+    "Giữ tie tới khi ngực chạm",
+    "Xoay họ trước, rồi mới vòng"
+  ],
+  "safetySummary": [
+    "Rủi ro thấp. Không ai rời chân, không nhấc gì, nhưng hai người xoay nhanh, nên drill chậm đủ để không ai vấp chân người kia",
+    "Lái bằng tie, không lái bằng đầu. Kéo cổ xuống hay vặn cổ để ép cú xoay là cách duy nhất khiến bài này làm đau người tập",
+    "Partner xoay lại vào bạn giữa cú vòng thì dừng và giữ lại tie. Giành lấy lưng từ một góc xấu là cách gối và cổ chân bị cuốn"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Slide By: kéo tie ngang và bước ngược lại cùng một nhịp, đi qua vai mà tie vẫn trong tay, rồi kết nối ngực vào lưng và vòng ra sau.",
+    "decisionTree": [
+      {
+        "condition": "Họ cũng giữ collar tie chắc",
+        "action": "gỡ tie của họ trước, hoặc nắm cổ tay, rồi slide by ở bên vừa gỡ"
+      },
+      {
+        "condition": "Họ bước lùi khi bạn kéo",
+        "action": "góc đã có sẵn, đổi sang knee pick hoặc body lock thay vì đuổi"
+      },
+      {
+        "condition": "Họ xoay vào bạn với underhook",
+        "action": "giữ lại tie và bắt đầu lại, giằng underhook từ bên hông là thế thua"
+      },
+      {
+        "condition": "Họ đứng vuông và nặng",
+        "action": "snap đầu họ xuống trước cho vai di chuyển, rồi mới slide by"
+      }
+    ],
+    "exitStrategies": [
+      "Lấy lưng hỏng thì giữ tie và reset ở thế đứng, đừng bám bên hông họ",
+      "Nếu bạn ở dưới, technical stand up hoặc ngồi về seated guard rồi dựng lại"
+    ]
+  },
+  "moneyDetails": [
+    "Cú bước là kỹ thuật. Cú kéo chỉ xoay đầu, cú bước mới đặt ngực bạn ra sau vai họ",
+    "Tay giữ tie ở cổ hoặc cổ tay, tay còn lại tìm hông phía xa khi đã qua vai",
+    "Kết ở bên có tie. Bên xa thì tay tự do của họ với tới được bạn, bên tie thì không"
+  ],
+  "fixItFast": [
+    "Họ cứ quay mặt về phía bạn: đừng kéo nữa, bước vòng xa hơn",
+    "Tie cứ bị gỡ: đổi sang nắm cổ tay rồi vào từ đó",
+    "Bạn sang được bên hông mà không kiểm soát: tiếp tục vòng và tìm body lock",
+    "Họ ngồi xuống trong lúc bạn vòng: lấy front headlock hoặc body lock, đừng đưa tay theo họ xuống"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "crazy-dog-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Crazy Dog Passing",
+  "aliases": [
+    "crazy dog",
+    "crazy dog pass",
+    "crazy dog passing"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "crazy dog",
+    "crazy dog pass",
+    "cross body pass",
+    "hip control",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "alternative"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "bodylock-passing-position",
+    "side-control-top",
+    "turtle-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "pressure-direction",
+    "base-balance",
+    "angle-creation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "bodylock-pass",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ ngồi dậy: đầu bạn còn cao. Hạ xuống bên kia trước khi đưa hông qua",
+    "Họ vào underhook: nắm còn nông. Nắm hông xa sâu hơn và giữ khuỷu sát",
+    "Họ lấy lại gối: hông bạn đi quá sớm. Đặt đầu và nắm trước",
+    "Họ xoay ra: đi theo cú xoay và lấy lưng, đừng giữ một cú pass đã xong rồi"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Crazy Dog là cú pass cross-body xây quanh một cú nắm hông xa hoặc gối xa, đầu hạ thấp ở bên kia. Cú nắm giết underhook ngay từ đầu, còn cái đầu thấp lấy đi khoảng trống người dưới dùng để ngồi dậy. Đây là thế áp lực, không phải scramble.",
+  "shortInstruction": "Nắm hông xa hoặc gối xa, hạ đầu sang bên kia người họ, đưa hông xuyên qua khoảng trống và giữ nắm tới khi qua đường gối.",
+  "summary": "Đòn này phổ biến vì nó khóa hai thứ người chơi guard dựa vào nhiều nhất: underhook và cú ngồi dậy. Tất cả chỉ là một ý, kiểm soát cross-body, các phiên bản chỉ khác nhau ở chỗ vào. Vì vậy nó cũng dễ học sai: nắm mà không có vị trí đầu thì chỉ là cách chậm để bị sweep.",
+  "whyItWorks": [
+    "Nắm hông xa chặn underhook tại gốc, vì chính cánh tay định pummel vào là cánh tay bạn đang giữ",
+    "Đầu ở bên kia chặn cú ngồi dậy, lấy đi đường thoát trực tiếp nhất của người dưới",
+    "Hông bạn đi xuyên qua giữa, nên cú pass tiến được mà không cần đứng lên",
+    "Kiểm soát cross-body chạy được khi không có vải, nên mọi thứ giữ nguyên khi tay áo biến mất"
+  ],
+  "commonMistakes": [
+    "Nắm xong vẫn giữ đầu cao, để cú ngồi dậy mở",
+    "Với hông xa bằng tay thẳng, đó là một cú arm drag đang chờ",
+    "Đưa hông qua trước khi đầu xuống thấp và nắm đã chắc",
+    "Giữ nắm sau khi pass xong, trong khi thứ cần lo là cú pin"
+  ],
+  "coachingCues": [
+    "Nắm xa, đầu thấp",
+    "Hông xuyên qua khoảng trống",
+    "Đừng với, hãy bước",
+    "Pin trước rồi mới mừng"
+  ],
+  "safetySummary": [
+    "Rủi ro trung bình, vì đầu bạn ở thấp ngay cạnh hông họ. Giữ cổ thẳng hàng, đừng ấn đỉnh đầu vào người họ, và đừng để đầu chui xuống dưới họ trong scramble",
+    "Đừng đẩy đầu hay vai vào cổ họ để ép xoay. Pass mà cần tới mức đó là sai góc",
+    "Họ ngẩng lên trong khi đầu bạn còn thấp thì dừng cú pass và ngồi lên. Ở lại đó là mời front headlock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Crazy Dog Passing: nắm hông xa hoặc gối xa, đặt đầu sang bên kia, đưa hông xuyên qua và giữ nắm tới khi qua đường gối.",
+    "decisionTree": [
+      {
+        "condition": "Họ co khuỷu và giấu hông xa",
+        "action": "nắm gối xa thay vào, cùng thế cross-body vẫn chạy từ đó"
+      },
+      {
+        "condition": "Họ ngồi dậy khi bạn nắm",
+        "action": "hạ đầu sang bên kia và vòng, cú ngồi dậy đóng lại khi đầu xuống thấp"
+      },
+      {
+        "condition": "Họ xoay ra khỏi cú pass",
+        "action": "đi theo cú xoay và lấy lưng thay vì ép họ nằm sấp"
+      },
+      {
+        "condition": "Họ vào turtle",
+        "action": "giữ nắm và đổi sang turtle ride thay vì đuổi theo side control"
+      }
+    ],
+    "exitStrategies": [
+      "Cú đưa hông hỏng thì ngồi lên về headquarters và vào lại, đừng ngồi trong khoảng trống",
+      "Họ gỡ về guard thì thả nắm và reset về pass từ thế đứng"
+    ]
+  },
+  "moneyDetails": [
+    "Đầu đi sang bên kia cú nắm, không nằm cạnh nó. Cùng một bên thì không chặn được gì",
+    "Tay nắm giữ cong và sát. Càng duỗi xa, người dưới càng dễ arm drag",
+    "Cú đưa hông nhỏ thôi. Bước lớn cho họ chỗ dựng frame, bước ngắn giữ trọng lượng trên họ"
+  ],
+  "fixItFast": [
+    "Họ cứ ngồi dậy: hạ đầu xuống trước, rồi mới tới hông",
+    "Tay bị arm drag: thu ngắn nắm và giữ khuỷu sát",
+    "Pass xong họ gỡ lại: pin trước, qua đường gối chưa phải là xong",
+    "Thấy đầu bị kẹt: ngồi lên và reset, đừng vật từ dưới ngực họ"
+  ]
+}

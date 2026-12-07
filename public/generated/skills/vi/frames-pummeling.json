@@ -67,7 +67,7 @@
   "commonMistakes": [
     "Bench press bằng cánh tay thẳng - động tác này sử dụng cơ thay vì cấu trúc xương và nhanh chóng gây mệt mỏi",
     "Khung trên ngực thay vì hông - khung ngực dễ bị sập khi đối phương lao về phía trước",
-    "Để khuỷu tay nhô ra khỏi xương sườn, điều này sẽ mở ra không gian bên trong trong underhooks và crossfaces",
+    "Để khuỷu tay nhô ra khỏi xương sườn, điều này sẽ mở ra không gian bên trong cho underhook và crossface",
     "Chỉ Pummeling bằng cánh tay mà bỏ qua Pummeling ở đầu gối - vị trí trong yêu cầu cả phần trên và phần dưới cơ thể"
   ],
   "coachingCues": [
@@ -77,27 +77,27 @@
   ],
   "safetySummary": [
     "Không đứng với cánh tay duỗi thẳng hoàn toàn để chống lại trọng lượng - điều này có nguy cơ bị duỗi quá mức và chấn thương khuỷu tay",
-    "Giữ khuỷu tay của bạn hơi cong khi đóng khung để hấp thụ lực tác động thay vì khóa khớp",
-    "Bảo vệ cổ của bạn bằng cách giữ cằm bạn trong khung, crossface có thể khiến đầu bạn rơi vào vị trí không an toàn"
+    "Giữ khuỷu tay bạn hơi cong khi đóng khung để hấp thụ lực tác động thay vì khóa khớp",
+    "Bảo vệ cổ bạn bằng cách giữ cằm bạn trong khung, crossface có thể khiến đầu bạn rơi vào vị trí không an toàn"
   ],
   "systemLogic": {
     "corePrinciple": "Các khung và đập hoạt động theo một chu trình liên tục: thiết lập một khung để hấp thụ áp lực → tấn công của đối thủ → khung chuyển hướng lực → đập để giành lại vị trí trong → thiết lập lại khung. Mỗi chu kỳ mua thời gian để đọc đòn tấn công tiếp theo của đối thủ.",
     "decisionTree": [
       {
         "condition": "Đối thủ lao về phía trước với áp lực ở ngực",
-        "action": "Thiết lập khung cẳng tay ngang qua đường hông - không phải ngực của họ. Khung hông chuyển trọng lượng của họ ra khỏi thân mình bằng cấu trúc xương."
+        "action": "Thiết lập khung cẳng tay ngang qua đường hông - không phải ngực họ. Khung hông chuyển trọng lượng họ ra khỏi thân mình bằng cấu trúc xương."
       },
       {
-        "condition": "Đối thủ pummel cánh tay của họ vào trong khung của bạn",
-        "action": "Vòng khuỷu tay của bạn dưới khuỷu tay của họ để thiết lập lại vị trí trong. Pummel từ khuỷu tay chứ không phải từ bàn tay - khuỷu tay là đòn bẩy mạnh hơn."
+        "condition": "Đối thủ pummel cánh tay họ vào trong khung của bạn",
+        "action": "Vòng khuỷu tay bạn dưới khuỷu tay họ để thiết lập lại vị trí trong. Pummel từ khuỷu tay chứ không phải từ bàn tay - khuỷu tay là đòn bẩy mạnh hơn."
       },
       {
-        "condition": "Khung hình của bạn sụp đổ dưới áp lực",
-        "action": "Đừng cơ bắp nó. Chuyển sang lớp phòng thủ tiếp theo: Turtle, thoát hông hoặc Technical Stand-Up. Khuỷu tay của bạn quá xa hông - hãy đưa nó lại gần hơn."
+        "condition": "Khung của bạn sụp đổ dưới áp lực",
+        "action": "Đừng cơ bắp nó. Chuyển sang lớp phòng thủ tiếp theo: Turtle, thoát hông hoặc Technical Stand-Up. Khuỷu tay bạn quá xa hông - hãy đưa nó lại gần hơn."
       },
       {
         "condition": "Đối thủ crossface là bạn",
-        "action": "Đặt cẳng tay trên của bạn lên bắp tay của họ và quay đầu về phía thảm để bảo vệ cổ. Sau đó hông thoát ra để tạo khoảng trống."
+        "action": "Đặt cẳng tay trên của bạn lên bắp tay họ và quay đầu về phía thảm để bảo vệ cổ. Sau đó hông thoát ra để tạo khoảng trống."
       },
       {
         "condition": "Bạn thua pha pummel underhook",
@@ -116,8 +116,8 @@
     "Tốc độ và timing pummel giúp phân biệt đai trắng với các võ sĩ nâng cao, đó là kỹ năng được luyện tập nhiều nhất trong thi đấu BJJ"
   ],
   "fixItFast": [
-    "Nếu bạn bị ép ngực vào ngực: đặt cẳng tay của bạn ngang hông họ và hông thoát ra ngoài để tạo khoảng trống",
-    "Nếu họ đang đối mặt với bạn: đặt cẳng tay trên của bạn lên bắp tay của họ và quay đầu về phía thảm",
+    "Nếu bạn bị ép ngực vào ngực: đặt cẳng tay bạn ngang hông họ và hông thoát ra ngoài để tạo khoảng trống",
+    "Nếu họ đang đối mặt với bạn: đặt cẳng tay trên của bạn lên bắp tay họ và quay đầu về phía thảm",
     "Nếu bạn bị mất Pummeling underhook: hãy chuyển sang overhook và sử dụng nó để kiểm soát tư thế của họ trong khi bạn pummel lại bằng cánh tay kia"
   ]
 }

@@ -14,27 +14,27 @@
   "commonMistakes": [
     "Cố gắng sweep mà không thắng underhook trước, underhook là chìa khóa cho tất cả các cú sweep Half Guard.",
     "Đi tới Half Guard sâu khi họ đang ở tư thế đứng - Half Guard sâu hoạt động khi họ tiến về phía trước chứ không phải khi họ đứng.",
-    "Chỉ sử dụng cánh tay của bạn để sweep - sức mạnh đến từ chuyển động của hông và động tác chân của bạn.",
+    "Chỉ sử dụng cánh tay bạn để sweep - sức mạnh đến từ chuyển động của hông và động tác chân bạn.",
     "Ở trong Z-Guard quá lâu - Z-Guard là quyền kiểm soát; sweep là lối ra."
   ],
   "coachingCues": [
     "Giành chiến thắng underhook trước, rồi mới sweep.",
     "Hãy cảm nhận sức nặng của họ - phía trước là Half Guard sâu, phía sau là wrestle up.",
-    "Trượt hông của bạn dưới hông của họ chứ không phải bên cạnh họ.",
+    "Trượt hông bạn dưới hông họ chứ không phải bên cạnh họ.",
     "Z-Guard là phòng chờ - sweep là cửa thoát hiểm."
   ],
   "safetySummary": [
     "Đừng vặn cổ đối tác của bạn trong underhook trận chiến, hãy giữ đầu bạn vào ngực họ chứ không phải cổ họ.",
-    "Khi vào Half Guard sâu, hãy bảo vệ khuôn mặt của bạn khỏi cánh tay đối diện của họ.",
+    "Khi vào Half Guard sâu, hãy bảo vệ khuôn mặt bạn khỏi cánh tay đối diện của họ.",
     "Nếu họ stack bạn trong quá trình sweep, hãy nhả ra và đặt lại - đừng để họ đập đầu bạn vào thảm."
   ],
   "keyCorrections": [
     "Nếu bạn không thể trượt vào Half Guard sâu thì underhook của bạn chưa đủ sâu - hãy đẩy vai bạn sâu hơn vào dưới nách của họ.",
-    "Nếu cú waiter sweep không có tác dụng, trọng lượng của họ đã lùi quá xa - hãy chuyển sang wrestle up.",
+    "Nếu cú waiter sweep không có tác dụng, trọng lượng họ đã lùi quá xa - hãy chuyển sang wrestle up.",
     "Nếu họ san bằng bạn, bạn sẽ thua underhook, hãy Pummeling lại nó trước khi cố gắng sweep."
   ],
   "systemLogic": {
-    "corePrinciple": "Z-Guard (Knee Shield) → thắng underhook → đọc trọng lượng của họ → chọn sweep.",
+    "corePrinciple": "Z-Guard (Knee Shield) → thắng underhook → đọc trọng lượng họ → chọn sweep.",
     "decisionTree": [
       {
         "condition": "Phản ứng 1: Họ tiến về phía trước",
@@ -48,11 +48,12 @@
         "condition": "Phản ứng 3: Họ vươn tay qua",
         "action": "Kimura trap → sweep hoặc submission."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "underhook phải sâu, vai của bạn phải nằm dưới nách họ chứ không chỉ cánh tay bạn quàng qua lưng họ.",
-    "Để vào Half Guard sâu, hãy trượt đầu của bạn sang phía xa cơ thể họ trong khi vẫn giữ underhook.",
+    "underhook phải sâu, vai bạn phải nằm dưới nách họ chứ không chỉ cánh tay bạn quàng qua lưng họ.",
+    "Để vào Half Guard sâu, hãy trượt đầu bạn sang phía xa cơ thể họ trong khi vẫn giữ underhook.",
     "Waiter sweep hoạt động bằng cách dùng chân đẩy đầu gối xa của họ trong khi kéo chân gần của họ - chuyển động cắt kéo.",
     "Nếu họ chống lại cú sweep bằng cách lùi lại, hãy đi theo họ và tiến vào một chân X."
   ],

@@ -1,0 +1,73 @@
+{
+  "id": "leg-weave-passing",
+  "locale": "fr",
+  "name": "Leg Weave Passing",
+  "description": "Le leg weave épingle la cuisse du joueur du dessous avec votre genou et votre tibia, puis passe par-dessus. C'est la réponse à une half guard qui ne s'ouvre pas et à un knee shield qui revient sans cesse. Le weave n'a pas besoin de vitesse. Il a besoin que la cuisse reste épinglée assez longtemps pour que vos hanches fassent le tour.",
+  "shortInstruction": "Passez le genou et le tibia par-dessus leur cuisse, ramenez le genou vers votre coude, posez le poids sur la cuisse épinglée, puis faites marcher les hanches et stabilisez le side control avant de libérer la jambe.",
+  "summary": "La half guard devient difficile quand le joueur du dessous garde le genou sur le chemin. Le leg weave sort ce genou du débat en épinglant la cuisse sous votre tibia. À partir de là, les hanches peuvent voyager. L'erreur que presque tout le monde fait est de libérer la jambe trop tôt, ce qui revient à quitter la position avant que le passage soit fini.",
+  "whyItWorks": [
+    "Le tibia en travers de la cuisse transforme la jambe en coin, donc le joueur du dessous ne peut plus ramener le genou",
+    "Votre poids repose sur la cuisse épinglée, ce qui arrête la fuite de hanche avant qu'elle commence",
+    "Le weave est étroit, donc votre poitrine reste basse et ils ne peuvent pas créer de distance avec les frames",
+    "Ça marche en no-gi parce que le contrôle est structurel et non une prise"
+  ],
+  "commonMistakes": [
+    "Weaver le tibia par-dessus le genou au lieu de la cuisse, ce qui laisse le genou libre",
+    "Garder les hanches hautes, ce qui laisse le joueur du dessous se retourner sous vous",
+    "Retirer la jambe trop tôt, avant que le side control soit posé",
+    "Chercher avec les mains alors que le weave est lâche, c'est comme ça que la garde revient"
+  ],
+  "coachingCues": [
+    "Tibia sur la cuisse, genou vers le coude",
+    "Le poids sur la jambe épinglée",
+    "Faites marcher les hanches, ne précipitez pas la jambe",
+    "Libérez la jambe en dernier"
+  ],
+  "safetySummary": [
+    "Risque faible. Pas de rotation ni de clé, mais le tibia repose sur la cuisse et la ligne de genou est proche : gardez la pression régulière au lieu de tomber sur la jambe",
+    "Ne tordez pas la cuisse et ne vrillez pas le genou pour tenir le weave. Si la jambe n'est pas épinglée, changez d'angle",
+    "Laissez à votre partenaire la place de taper ou de vous dire que le genou prend la pression, et quittez la jambe immédiatement"
+  ],
+  "keyCorrections": [
+    "S'ils ramènent le genou : votre tibia est trop haut. Weaver sur la cuisse et refermez le genou",
+    "S'ils se retournent sous vous : votre poids est trop en avant. Posez la hanche sur la jambe épinglée",
+    "Si la garde revient sans cesse : vous avez libéré la jambe trop tôt. Tenez-la jusqu'au side control",
+    "S'ils partent en deep half : ne poursuivez pas, passez à l'over-under ou au body lock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Leg Weave Passing : weavez le tibia par-dessus la cuisse, ramenez le genou vers le coude, posez le poids sur la jambe épinglée, puis faites marcher les hanches et libérez la jambe en dernier.",
+    "decisionTree": [
+      {
+        "condition": "Ils gardent un knee shield",
+        "action": "weavez par-dessus la cuisse et refermez le genou avant que le shield vous repousse"
+      },
+      {
+        "condition": "Ils se retournent pour la deep half",
+        "action": "passez à l'over-under ou au body lock au lieu de courir après la jambe"
+      },
+      {
+        "condition": "Ils framment sur votre épaule",
+        "action": "gardez le weave et baissez la poitrine, les frames perdent leur force quand l'épaule descend"
+      },
+      {
+        "condition": "Ils récupèrent la quarter guard",
+        "action": "gardez la jambe épinglée et stabilisez, la quarter guard est la dernière couche avant la fin du passage"
+      }
+    ],
+    "exitStrategies": [
+      "Si le weave casse, remettez-vous en headquarters et rentrez à nouveau au lieu de tenir un tibia lâche",
+      "S'ils libèrent complètement la jambe, décrochez et passez debout au lieu de vous pencher"
+    ]
+  },
+  "moneyDetails": [
+    "Le weave passe sur la cuisse, et votre genou finit à côté de votre propre coude. Plus large, la cuisse glisse",
+    "Votre hanche est le poids. Les bras ne font que garder le tibia en place",
+    "Ne libérez la jambe qu'une fois la poitrine sur leurs côtes, jamais pendant que les hanches voyagent encore"
+  ],
+  "fixItFast": [
+    "La cuisse glisse : weavez plus profond et ramenez le genou vers le coude",
+    "Ils se retournent sans arrêt : baissez la hanche sur la cuisse épinglée",
+    "Vous passez puis vous perdez : tenez le weave jusqu'au side control",
+    "Ils partent en deep half : arrêtez le weave et changez, ne disputez pas la jambe"
+  ]
+}

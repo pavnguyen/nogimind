@@ -1,0 +1,51 @@
+{
+  "id": "reverse-closed-guard",
+  "locale": "fr",
+  "title": "Reverse Closed Guard",
+  "description": "La Reverse Closed Guard est une garde fermée jouée avec la tête tournée vers les jambes de l'adversaire. Les pieds se ferment derrière les deux genoux au lieu de se croiser à la taille, donc le contrôle porte sur les jambes et non sur la posture. En no-gi moderne, c'est une entrée de leg lock : elle mène au K-guard, au 50/50 et à l'outside sankaku. Ce n'est pas la même position que la reverse de la Riva, où les jambes crochètent une seule jambe au lieu de se fermer.",
+  "topPlayerGoals": [
+    "Garder la ligne de genou libre avant d'essayer d'ouvrir les pieds",
+    "Rester lourd sur leurs hanches pour que les jambes ne se ferment pas derrière vos genoux",
+    "Casser le contrôle de cheville et backstep au lieu de vous redresser"
+  ],
+  "bottomPlayerGoals": [
+    "Fermer les pieds derrière les deux genoux et garder les hanches dessous",
+    "Contrôler les genoux d'abord, puis envoyer le K-guard ou l'outside ashi",
+    "Cacher votre talon pendant l'entrée"
+  ],
+  "controlPoints": [
+    "Pieds fermés derrière leurs genoux, pas croisés aux chevilles autour de la taille",
+    "Hanches proches de leur base pour qu'ils ne puissent pas s'asseoir",
+    "Leur poids vers l'avant, les deux genoux pris dans le même cadre"
+  ],
+  "escapePriorities": [
+    "Garder la ligne de genou et ouvrir les pieds avant qu'ils ne se ferment",
+    "Backstep ou se relever seulement une fois les pieds ouverts",
+    "Ne pas rester assis dans les jambes fermées si leurs genoux sont déjà derrière les vôtres"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Envoyer le K-guard quand le joueur du dessus tente de backstep",
+      "nextPositionId": "k-guard-position",
+      "relatedSkillIds": [
+        "reverse-closed-guard",
+        "k-guard-entry"
+      ],
+      "why": "Le K-guard garde la ligne de genou connectée quand ils lèvent une jambe pour sortir"
+    },
+    {
+      "action": "Passer en outside ashi quand les pieds s'ouvrent",
+      "nextPositionId": "outside-ashi",
+      "relatedSkillIds": [
+        "reverse-closed-guard",
+        "false-reap-entry"
+      ],
+      "why": "L'angle extérieur est déjà là à l'ouverture, et l'exposition du talon suit"
+    }
+  ],
+  "dangerSignals": [
+    "Leurs pieds se ferment derrière vos genoux alors que votre poids est encore haut",
+    "Votre ligne de genou est piégée et votre talon est exposé",
+    "Leurs hanches passent sous vous, ce qui transforme la garde en entrée de leg lock"
+  ]
+}

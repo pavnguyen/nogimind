@@ -1,0 +1,160 @@
+{
+  "id": "quarter-guard",
+  "domain": "guard_retention",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Quarter Guard",
+  "aliases": [
+    "quarter guard",
+    "quarter-half",
+    "quarter half guard"
+  ],
+  "tags": [
+    "family:guard",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:guard",
+    "retention"
+  ],
+  "keywords": [
+    "quarter guard",
+    "half guard",
+    "last layer",
+    "wrestle up",
+    "leg entry"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-to-guard-recovery",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "wrestling-up-from-guard",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "leg-weave-passing",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "quarter-guard",
+    "half-guard-bottom",
+    "mount-bottom",
+    "turtle-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape",
+    "half-guard-bottom-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'ils vous aplatissent : rentrez le coude et reconstruisez le knee shield au lieu de pousser avec les deux bras",
+    "S'ils libèrent la cheville : montez tout de suite, se lever est la sortie la plus rapide",
+    "S'ils reculent : prenez le dos, leur pas est l'ouverture",
+    "Si vous ne pouvez pas vous lever : faites tourner le genou pour libérer la cheville au lieu de tirer le pied"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "La quarter guard est la couche sous la half guard. Leur genou a passé votre hanche et vous tenez une de leurs jambes à la cheville ou au bas du tibia. Les sorties de mount et de turtle atterrissent souvent ici. Les pratiquants modernes en partent pour wrestle-up et entrer sur les jambes, au lieu d'y survivre jusqu'à la fin du round.",
+  "shortInstruction": "Piégez leur cheville entre vos genoux, connectez coude et genou, gardez la tête hors du tapis. Montez au genou quand ils chargent la jambe piégée, et reconstruisez le knee shield quand ils vous aplatissent.",
+  "summary": "La plupart des gens apprennent la quarter guard comme l'endroit où s'arrête une sortie. C'est juste, et ce n'est pas toute l'histoire. Une fois la cheville piégée, le joueur du dessus doit s'en occuper avant de s'installer, et ça vous donne un temps pour vous lever, reconstruire ou prendre le dos quand ils reculent. Défensif, mais pas passif.",
+  "whyItWorks": [
+    "La cheville entre vos genoux ne sort pas sans un pas, et un pas, c'est le moment où vos hanches peuvent bouger",
+    "La jambe piégée sépare la base du joueur du dessus, qui ne peut plus répartir son poids",
+    "Coude et genou connectés empêchent le crossface de vous aplatir complètement",
+    "La position vous garde assez près pour monter, et c'est pourquoi les wrestle-ups partent d'ici"
+  ],
+  "commonMistakes": [
+    "Tenir la cheville avec les mains au lieu des genoux, ce qui occupe les bras et laisse la garde ouverte",
+    "Laisser le coude du dessus passer sur votre visage pendant que vous disputez la jambe",
+    "Rester à plat alors qu'il y a la place de monter au genou",
+    "Chercher une soumission depuis la quarter guard au lieu d'y gagner la position pour se lever ou reconstruire"
+  ],
+  "coachingCues": [
+    "Cheville entre les genoux",
+    "Coude au genou",
+    "Tête hors du tapis",
+    "Prenez l'espace quand ils reculent"
+  ],
+  "safetySummary": [
+    "Risque faible. Ni rotation ni clé, mais vous tournez tous les deux autour d'une cheville piégée : ne tordez pas le pied ou le genou pour garder le piège",
+    "Si votre partenaire monte sur la jambe piégée, lâchez la cheville avant que son genou atterrisse sur votre pied",
+    "Gardez la pression régulière sur le crossface. Une épaule dure dans la mâchoire n'est pas nécessaire pour tenir la position"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Quarter Guard : piégez la cheville entre les genoux, connectez coude et genou, gardez la tête hors du tapis et utilisez l'espace laissé pour vous lever, reconstruire ou prendre le dos.",
+    "decisionTree": [
+      {
+        "condition": "Ils chargent la jambe piégée",
+        "action": "montez en dogfight et prenez le single leg ou l'underhook"
+      },
+      {
+        "condition": "Ils crossfacent et vous aplatissent",
+        "action": "insérez le knee shield et reconstruisez la half guard"
+      },
+      {
+        "condition": "Ils reculent pour dégager la cheville",
+        "action": "suivez le pas et prenez le dos"
+      },
+      {
+        "condition": "Ils se relèvent avec vos jambes",
+        "action": "cherchez l'entrée de jambe, ou relevez-vous en technical stand up avant qu'ils s'installent"
+      }
+    ],
+    "exitStrategies": [
+      "Si la garde ne se reconstruit pas, levez-vous au lieu de tenir un piège de cheville perdu",
+      "S'ils passent, ne courez pas après la jambe, retournez-vous et reconstruisez depuis la couche suivante"
+    ]
+  },
+  "moneyDetails": [
+    "La cheville est entre vos genoux, pas entre vos mains. Les mains restent libres pour framer",
+    "Le coude du dessus passe sur votre mâchoire si vous le laissez. Bloquez-le avec l'avant-bras proche, pas avec le cou",
+    "Votre premier mouvement quand ils reculent est un mouvement de hanche, pas de main"
+  ],
+  "fixItFast": [
+    "La cheville glisse : serrez les genoux et faites-les tourner, ne saisissez pas avec les mains",
+    "Le crossface passe : coude à l'intérieur, knee shield, puis reconstruisez",
+    "Ils se relèvent avec vos jambes : lâchez et levez-vous, ne vous accrochez pas",
+    "Vous êtes bloqué à plat : pontez d'abord, insérez le genou ensuite"
+  ]
+}

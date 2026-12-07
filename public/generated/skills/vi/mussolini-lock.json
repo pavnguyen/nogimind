@@ -93,7 +93,7 @@
   "whyItWorks": [
     "Đòn cắt bắp chân vào cổ chân thay vì xoay gót, không cần lộ gót rõ ràng, nên dùng được trong thế giằng co chân bắt chéo ở 50/50 nơi Heel Hook thường bế tắc",
     "Cạnh xương cẳng tay tì tập trung lên phần dưới bắp chân và gân Achilles tạo lực cắt mà cổ chân không chịu nổi",
-    "Đòn chỉ cần cổ chân tì vào mạn sườn của bạn, khác với Woj Lock, bạn không phải trượt gót lên sườn, nên có sẵn sớm hơn và từ nhiều thế kẹp chân hơn",
+    "Đòn chỉ cần cổ chân tì vào mạn sườn bạn, khác với Woj Lock, bạn không phải trượt gót lên sườn, nên có sẵn sớm hơn và từ nhiều thế kẹp chân hơn",
     "Cách phòng thủ Straight Ankle Lock tiêu chuẩn là cứng bàn chân thành hình 'chiếc ủng' không phá được đòn, vì lực đè lên bắp chân chứ không lên bàn chân bị bẻ",
     "Khi họ phòng thủ đòn, phản ứng của họ để lộ gót hoặc lưng, nên Calf Slicer tiếp sức cho phần còn lại của hệ khóa chân"
   ],
@@ -101,7 +101,7 @@
     "Kết thúc như Straight Ankle Lock, bẻ bàn chân thay vì cắt bắp chân; nếu bạn đang với tới gót là bạn đã chọn sai đòn",
     "Đặt lực quá thấp trên bàn chân thay vì tì cạnh xương cao trên phần dưới bắp chân và gân Achilles",
     "Để họ rút bàn chân bắt chéo về trước khi bạn neo xong, đòn chỉ tồn tại khi bàn chân họ đang ở phía bên kia cơ thể bạn",
-    "Mất cross-ashi (đường gối của bạn sau đùi họ) nên họ xoay được gối ra và thoát kẹp chân",
+    "Mất cross-ashi (đường gối bạn sau đùi họ) nên họ xoay được gối ra và thoát kẹp chân",
     "Biến đòn thành cuộc đấu sức ì ạch thay vì dùng xoay hông và thân để khép góc"
   ],
   "coachingCues": [
@@ -138,7 +138,7 @@
       },
       {
         "condition": "grip tuột hoặc tay bạn không vào được",
-        "action": "đẩy đường gối của họ băng qua xa hơn rồi neo lại, đừng ép từ góc nông"
+        "action": "đẩy đường gối họ băng qua xa hơn rồi neo lại, đừng ép từ góc nông"
       }
     ],
     "exitStrategies": [
@@ -310,7 +310,7 @@
         "id": "mussolini-ready-knee-line",
         "title": "Đường gối được giữ",
         "question": "Gối đang kẹp của bạn còn ở sau đùi, ngăn họ xoay thoát tự do không?",
-        "successSignal": "Họ không thể rút gối nếu chưa gỡ được kiểm soát chân của bạn.",
+        "successSignal": "Họ không thể rút gối nếu chưa gỡ được kiểm soát chân bạn.",
         "failureSignal": "Họ đã qua đường gối hoặc đang mở góc để xoay ra.",
         "quickFix": "Thả lực kết thúc và khép lại đường gối trước khi vào lại.",
         "bodyParts": [

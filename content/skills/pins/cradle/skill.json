@@ -1,0 +1,80 @@
+{
+  "id": "cradle",
+  "domain": "pins_rides",
+  "level": "intermediate",
+  "name": "Cradle",
+  "aliases": [
+    "crossface cradle",
+    "near-side cradle",
+    "far-side cradle"
+  ],
+  "tags": [
+    "family:pin",
+    "family:wrestling",
+    "risk:medium",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "ride"
+  ],
+  "keywords": [
+    "cradle",
+    "near-side cradle",
+    "far-side cradle",
+    "pin",
+    "turtle turn",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-ride",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "supporting"
+    },
+    {
+      "id": "power-half-ride",
+      "type": "alternative"
+    },
+    {
+      "id": "north-south-control",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "side-control-pin",
+    "mat-return-basics"
+  ],
+  "relatedPositions": [
+    "side-control-top",
+    "turtle-top",
+    "north-south"
+  ],
+  "relatedConcepts": [
+    "ride-vs-pin-vs-submission",
+    "head-position",
+    "frames",
+    "pressure-direction"
+  ],
+  "archetypeIds": [
+    "pressure-passer",
+    "front-headlock-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

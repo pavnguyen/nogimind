@@ -1,0 +1,75 @@
+{
+  "id": "knee-pick",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "name": "Knee Pick",
+  "aliases": [
+    "knee pick takedown",
+    "knee tap",
+    "knee pick single"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "tie-up"
+  ],
+  "keywords": [
+    "knee pick",
+    "knee tap",
+    "low single",
+    "takedown",
+    "level change",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "ankle-pick-low-single",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "supporting"
+    },
+    {
+      "id": "hand-fighting",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "dogfight",
+    "seated-guard"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "knee-line",
+    "head-position"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

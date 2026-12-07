@@ -43,7 +43,7 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ tiếp tục ngồi đến Guard: áp lực hông của bạn quá nhẹ - hãy ấn ngực bạn vào lưng họ và kiểm soát cổ tay gần đó",
+    "Nếu họ tiếp tục ngồi đến Guard: áp lực hông bạn quá nhẹ - hãy ấn ngực bạn vào lưng họ và kiểm soát cổ tay gần đó",
     "Nếu họ đứng lên: chuyển sang Mat Return ngay lập tức, đừng cố Spiral Ride một đối thủ đang đứng",
     "Nếu họ lăn ra: đi theo và lấy lưng - duy trì liên lạc trong suốt lượt lăn"
   ],
@@ -82,16 +82,16 @@
     "Luôn kết nối, không bao giờ để họ ngồi dậy"
   ],
   "safetySummary": [
-    "Không tạo áp lực quá mức lên cột sống của đối phương khi Turtle Ride - hãy dùng lực của ngực lên lưng chứ không phải đốt sống",
-    "Nếu đối thủ bất ngờ lăn ra khỏi Turtle, hãy bảo vệ đầu và cổ của bạn",
-    "Hãy chú ý đến vị trí cổ của đối phương - nếu đầu của họ quay ở một góc khó xử, hãy tránh các kỹ thuật phá Turtle hung hãn"
+    "Không tạo áp lực quá mức lên cột sống đối phương khi Turtle Ride - hãy dùng lực của ngực lên lưng chứ không phải đốt sống",
+    "Nếu đối thủ bất ngờ lăn ra khỏi Turtle, hãy bảo vệ đầu và cổ bạn",
+    "Hãy chú ý đến vị trí cổ đối phương - nếu đầu họ quay ở một góc khó xử, hãy tránh các kỹ thuật phá Turtle hung hãn"
   ],
   "systemLogic": {
     "corePrinciple": "Turtle Ride là một hệ thống quyết định: kiểm soát cơ bản → đọc phản ứng → áp dụng hệ thống",
     "decisionTree": [
       {
         "condition": "Ứng dụng chung",
-        "action": "Kiểm soát đường cơ sở: từ phía sau Turtle, thiết lập áp lực hông (ngực ở lưng trên) và kiểm soát cổ tay gần. Đầu gối của bạn phải nằm trên thảm, hông nặng trên hông"
+        "action": "Kiểm soát đường cơ sở: từ phía sau Turtle, thiết lập áp lực hông (ngực ở lưng trên) và kiểm soát cổ tay gần. Đầu gối bạn phải nằm trên thảm, hông nặng trên hông"
       },
       {
         "condition": "Phản ứng 1",

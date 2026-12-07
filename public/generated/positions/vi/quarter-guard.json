@@ -1,0 +1,66 @@
+{
+  "id": "quarter-guard",
+  "category": "bottom_guard",
+  "status": "defensive",
+  "nextPositionId": "dogfight",
+  "relatedSkillIds": [
+    "quarter-guard",
+    "mount-escape",
+    "half-guard-bottom-escape",
+    "turtle-to-guard-recovery",
+    "wrestling-up-from-guard"
+  ],
+  "relatedConceptIds": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "locale": "vi",
+  "title": "Quarter Guard",
+  "description": "Quarter Guard là lớp cuối của half guard. Gối họ đã qua đường hông bạn và bạn kiểm soát một chân họ, thường ở cổ chân hoặc cẳng chân dưới. Bạn không còn ở guard mà cũng chưa bị mount. Đây là chỗ các cú thoát mount và turtle thực sự dừng lại, và cũng là chỗ wrestle-up cùng leg entry bắt đầu.",
+  "topPlayerGoals": [
+    "Giữ gối họ qua đường hông và vai họ bẹp xuống",
+    "Gỡ cổ chân bị kẹp trước khi nghĩ tới chuyện đi tiếp",
+    "Vào side control hoặc mount, đừng săn submission từ một thế pin còn lỏng"
+  ],
+  "bottomPlayerGoals": [
+    "Giữ cổ chân kẹp giữa hai đầu gối",
+    "Nối khuỷu với gối để không bị ép bẹp",
+    "Lên gối vào dogfight, hoặc bước vào leg entry nếu họ đứng dậy"
+  ],
+  "controlPoints": [
+    "Cổ chân bị kẹp nằm giữa hai đầu gối, không nằm trong tay",
+    "Gối phía trong luôn ở giữa bạn và hông họ",
+    "Đầu không nằm trên thảm, khuỷu trên ép sát sườn"
+  ],
+  "escapePriorities": [
+    "Gỡ cổ chân bằng cách xoay gối, không phải bằng cách kéo bàn chân",
+    "Đưa knee shield vào để dựng lại half guard nếu cổ chân không ra",
+    "Technical stand up khi họ bước lùi và nhường khoảng trống"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Lên dogfight khi họ dồn trọng lượng lên chân đang bị kẹp",
+      "nextPositionId": "dogfight",
+      "relatedSkillIds": [
+        "quarter-guard",
+        "half-guard-wrestle-up"
+      ],
+      "why": "Trọng lượng họ đang ở đúng cái chân bạn giữ, nên cả single leg lẫn underhook đều mở"
+    },
+    {
+      "action": "Đưa gối vào và dựng lại knee shield half guard",
+      "nextPositionId": "knee-shield-half-guard",
+      "relatedSkillIds": [
+        "half-guard-knee-shield"
+      ],
+      "why": "Knee shield là lớp chặn crossface và mua thời gian để dựng lại"
+    }
+  ],
+  "dangerSignals": [
+    "Gối họ trượt qua đường hông và ngực họ ép bẹp bạn",
+    "Họ gỡ được cổ chân và bắt đầu đi sang side control",
+    "Họ bước lùi và nhấc chân bạn lên, mở luôn cửa leg entry"
+  ]
+}

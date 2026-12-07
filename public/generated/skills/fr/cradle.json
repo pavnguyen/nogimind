@@ -1,0 +1,159 @@
+{
+  "id": "cradle",
+  "domain": "pins_rides",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Cradle",
+  "aliases": [
+    "crossface cradle",
+    "near-side cradle",
+    "far-side cradle"
+  ],
+  "tags": [
+    "family:pin",
+    "family:wrestling",
+    "risk:medium",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "ride"
+  ],
+  "keywords": [
+    "cradle",
+    "near-side cradle",
+    "far-side cradle",
+    "pin",
+    "turtle turn",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-ride",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "supporting"
+    },
+    {
+      "id": "power-half-ride",
+      "type": "alternative"
+    },
+    {
+      "id": "north-south-control",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-top",
+    "turtle-top",
+    "north-south"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "ride-vs-pin-vs-submission",
+    "head-position",
+    "frames",
+    "pressure-direction"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "front-headlock-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-pin",
+    "mat-return-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'il ponte : votre tête et votre genou ne sont pas encore joints. Serrez la boucle avant de marcher",
+    "S'il se redresse : vous avez cherché le retournement trop tôt. Remettez la poitrine sur les côtes et reprenez la prise",
+    "S'il libère le genou : passez au cradle côté proche ou descendez en north-south au lieu de courir après la jambe",
+    "Si le retournement bloque : faites marcher les hanches plus loin au lieu de tirer plus fort avec les bras"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Cradle emprisonne la tête de l'adversaire et un de ses genoux avec vos mains croisées. Côté proche, tête et genou proche. Côté éloigné, tête et genou opposé. La prise fait trois choses en même temps : elle plaque, elle retire les frames que le joueur du dessous utiliserait pour se retourner, et elle le tourne assez pour ouvrir le dos. Elle vient de la lutte et ne demande aucun tissu.",
+  "shortInstruction": "Depuis le side control ou le turtle top, passez l'avant-bras en crossface sous sa tête, l'autre bras sous le genou opposé, puis croisez les mains. Ramenez tête et genou l'un vers l'autre, gardez la poitrine sur les côtes et faites marcher les hanches en cercle pour le retourner.",
+  "summary": "La plupart des pratiquants rencontrent le cradle par le dessous d'abord. Tête et genou serrés, plus rien pour framer, plus de place pour tourner. Le travailler par le dessus est ce qui rend la version du dessous compréhensible. C'est un plaquage avant tout. Le retournement vers le dos et l'étranglement sont des branches qui s'ouvrent quand la prise est serrée. Chercher le retournement trop tôt et le joueur du dessous se redresse, ce qui est la façon la plus courante de perdre un cradle.",
+  "whyItWorks": [
+    "La tête et le genou sont les deux extrémités de sa colonne. Rapprochez-les et il ne peut plus ni ponter ni tourner sans lutter contre son propre corps",
+    "Vos mains croisées ferment une boucle qu'il ne peut pas peler, parce que vos deux bras deviennent une seule structure au lieu de deux prises séparées",
+    "Le crossface chasse sa tête loin de vous, donc ses épaules tournent avant que le bras proche puisse framer",
+    "Votre poitrine reste sur ses côtes pendant que les hanches marchent en cercle, et c'est ce qui transforme le plaquage en prise de dos plutôt qu'en pression",
+    "La prise ne dépend d'aucun grip de gi, ce qui la garde intacte en no-gi"
+  ],
+  "commonMistakes": [
+    "Serrer avec les bras au lieu de faire marcher les hanches. Un cradle est une position, pas un concours de force",
+    "Croiser les mains devant la tête au lieu de dessous, ce qui laisse le cou libre et la prise lâche",
+    "Laisser le crossface glisser sur la mâchoire ou la gorge. Il se place sur la joue et le côté de la tête",
+    "Chercher le retournement alors que la prise est encore lâche. Le joueur du dessous se redresse et vos bras ont travaillé pour rien"
+  ],
+  "coachingCues": [
+    "Tête et genou, une seule boucle",
+    "Poitrine sur les côtes, les hanches marchent",
+    "Crossface sur la joue",
+    "Plaquer d'abord, tourner ensuite"
+  ],
+  "safetySummary": [
+    "Risque moyen, parce que la pression arrive par la tête et le cou. Le crossface est une pression de position, jamais une torsion, et le cradle ne s'applique jamais par à-coups",
+    "Ne serrez pas le cou et n'attirez pas la tête contre votre poitrine pour forcer un retournement ou un tap. Si le cou de votre partenaire n'est pas dans l'axe, reprenez la prise",
+    "La branche étranglement du cradle est une finition de contrôle. Drillez-la à une vitesse où votre partenaire peut taper, et n'ajoutez jamais de vitesse pour gagner un hand fight",
+    "Lâchez si votre partenaire vous dit que la pression part dans le cou plutôt que dans la position. Aucune version de cette technique ne vaut un cou"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cradle : enfermez la tête et le genou opposé dans une seule prise, gardez la poitrine sur les côtes et retournez en faisant marcher les hanches, pas en serrant.",
+    "decisionTree": [
+      {
+        "condition": "Il garde les coudes serrés et frame",
+        "action": "crossface plus fort et avancez les hanches vers sa tête, les frames s'ouvrent quand les épaules tournent"
+      },
+      {
+        "condition": "Il ponte vers vous",
+        "action": "baissez la poitrine et resserrez la boucle avant de continuer, un cradle sur un pont n'est pas encore serré"
+      },
+      {
+        "condition": "Il libère le genou proche",
+        "action": "passez au cradle côté opposé ou glissez en north-south en gardant le contrôle de la tête"
+      },
+      {
+        "condition": "Il se retourne",
+        "action": "suivez le retournement avec les hanches et prenez le dos au lieu de tenir le plaquage"
+      }
+    ],
+    "exitStrategies": [
+      "Si le cradle se défait, gardez le contrôle de la tête et rentrez à nouveau depuis le side control",
+      "S'il récupère la garde, lâchez la prise et remettez-vous en position de passage plutôt que de courir après les mains"
+    ]
+  },
+  "moneyDetails": [
+    "La prise se place sous la tête et sous le genou, pas dessus. Mains dessous, coudes serrés contre vos propres côtes",
+    "Le crossface traverse la joue, donc la tête tourne et les épaules suivent",
+    "Vos hanches décrivent un cercle autour de ses côtes. Les bras tiennent la boucle, les hanches font le travail"
+  ],
+  "fixItFast": [
+    "La prise glisse : croisez plus profond sous la tête et le genou, pas par-dessus",
+    "Il se redresse : arrêtez de tourner et reposez la poitrine",
+    "Il libère une jambe : gardez la tête et prenez le north-south au lieu de disputer le genou",
+    "Vous sentez son cou plier : relâchez le crossface et prenez l'angle depuis la tête"
+  ]
+}

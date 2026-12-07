@@ -2,14 +2,14 @@
   "id": "guillotine-system",
   "locale": "fr",
   "name": "Guillotine Système",
-  "description": "Créez des menaces d'étranglement Guillotine à partir de Front Headlock, Guard et des brouillages – en donnant la priorité à l'angle, à la profondeur du poignet et à la sécurité du cou plutôt qu'à la force brute.",
-  "shortInstruction": "Poignet profond, coude serré, coupez l'angle, serrez - le Guillotine est une position, pas seulement une prise.",
-  "summary": "Le Guillotine est le starter Front Headlock le plus accessible et le premier starter que la plupart des praticiens BJJ apprennent. Le système comprend plusieurs variantes : le bras entrant standard Guillotine (à partir de Guard), le bras sortant Guillotine (à partir de Front Headlock), le poignet haut Guillotine (pour une pénétration plus profonde du cou) et la Marcelotine (variation No-Gi de Marcelo Garcia). Le principe clé de toutes les variantes est que le Guillotine est une position : vous devez contrôler leur posture et créer l'angle avant de serrer.",
+  "description": "Créez des menaces d'étranglement Guillotine à partir de Front Headlock, Guard et des scrambles – en donnant la priorité à l'angle, à la profondeur du poignet et à la sécurité du cou plutôt qu'à la force brute.",
+  "shortInstruction": "Poignet profond, coude serré, coupez l'angle, serrez - la Guillotine est une position, pas seulement une prise.",
+  "summary": "La Guillotine est le choke Front Headlock le plus accessible et le premier choke que la plupart des praticiens BJJ apprennent. Le système comprend plusieurs variantes : le bras entrant standard Guillotine (à partir de Guard), le bras sortant Guillotine (à partir de Front Headlock), le poignet haut Guillotine (pour une pénétration plus profonde du cou) et la Marcelotine (variation No-Gi de Marcelo Garcia). Le principe clé de toutes les variantes est que la Guillotine est une position : vous devez contrôler leur posture et créer l'angle avant de serrer.",
   "whyItWorks": [
-    "Le Guillotine attaque le cou par l'avant, là où la tête et la posture de la plupart des adversaires créent une entrée naturelle pour l'étranglement.",
-    "Il est disponible depuis presque toutes les positions : Front Headlock, Guard, brouillages et retraits ratés.",
-    "La variation d'armement (à partir de Guard) les empêche de se positionner et rend le starter plus serré.",
-    "Principe de Danaher : le Guillotine est un étranglement « position d'abord, soumission ensuite » : contrôlez leur posture, puis attaquez."
+    "La Guillotine attaque le cou par l'avant, là où la tête et la posture de la plupart des adversaires créent une entrée naturelle pour l'étranglement.",
+    "Il est disponible depuis presque toutes les positions : Front Headlock, Guard, scrambles et mises au sol ratées.",
+    "La variation d'armement (à partir de Guard) les empêche de se positionner et rend le choke plus serré.",
+    "Principe de Danaher : la Guillotine est un étranglement « position d'abord, soumission ensuite » : contrôlez leur posture, puis attaquez."
   ],
   "commonMistakes": [
     "Presser avant de contrôler sa posture – un adversaire en posture peut soulager la pression en se tenant debout.",
@@ -21,11 +21,11 @@
     "Poignet profond, coude serré, angle vif, pression.",
     "Si vous pouvez voir leur dos, votre angle est mauvais – coupez davantage l’angle.",
     "Armer c'est contrôler, armer c'est accélérer – choisissez judicieusement.",
-    "Le Guillotine est un combat pour la posture : gagner la posture, gagner l'étranglement."
+    "La Guillotine est un combat pour la posture : gagner la posture, gagner l'étranglement."
   ],
   "safetySummary": [
-    "Le Guillotine comprime le cou – appliquez progressivement et relâchez au robinet.",
-    "Ne lancez pas la tête de l'adversaire vers l'avant - un Guillotine propre est un étranglement sanguin, pas une manivelle du cou.",
+    "La Guillotine comprime le cou – appliquez progressivement et relâchez au tap.",
+    "Ne lancez pas la tête de l'adversaire vers l'avant - une Guillotine propre est un étranglement sanguin, pas une neck crank.",
     "Tapez tôt si vous ressentez une pression sur votre colonne cervicale : certaines variations de Guillotine peuvent provoquer des blessures au cou."
   ],
   "keyCorrections": [
@@ -37,7 +37,7 @@
     "corePrinciple": "Front Headlock ou Guard : sécuriser la prise de Guillotine (poignet profond, coude serré) → couper l'angle (pas sur le côté) → serrer avec la poitrine et les bras.",
     "decisionTree": [
       {
-        "condition": "À partir du Guard : activation du Guillotine",
+        "condition": "À partir du Guard : activation de la Guillotine",
         "action": "baissez la tête avec les jambes → coupez l'angle → terminez."
       },
       {
@@ -45,7 +45,7 @@
         "action": "cercle sur le côté → laisser tomber le poids → terminer."
       },
       {
-        "condition": "ils défendent le Guillotine",
+        "condition": "ils défendent la Guillotine",
         "action": "transition vers D'arce ou Anaconda, les trois forment une chaîne Front Headlock."
       }
     ]

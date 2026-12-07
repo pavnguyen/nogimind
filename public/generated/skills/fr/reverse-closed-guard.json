@@ -1,0 +1,167 @@
+{
+  "id": "reverse-closed-guard",
+  "domain": "guard_offense",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Reverse Closed Guard",
+  "aliases": [
+    "reverse closed guard",
+    "reverse-closed",
+    "reversed closed guard"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "reverse closed guard",
+    "leg lock entry",
+    "k-guard",
+    "outside ashi",
+    "no gi guard"
+  ],
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "supporting"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "chain"
+    },
+    {
+      "id": "half-butterfly-to-leg-entanglements",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-x-control",
+      "type": "supporting"
+    },
+    {
+      "id": "eighty-twenty",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-closed-guard",
+    "closed-guard",
+    "k-guard-position",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "inside-position",
+    "knee-line",
+    "guard-retention-layers"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'ils gardent leur ligne de genou : la garde n'est pas fermée assez loin derrière les genoux. Remettez-la",
+    "S'ils sortent les pieds : ne poursuivez pas, prenez le K-guard ou l'outside ashi que leur pas ouvre",
+    "S'ils crossfacent : la tête n'est pas assez vers les jambes et les hanches sont trop à plat",
+    "Si votre talon est exposé : arrêtez l'entrée et défendez. La garde se reconstruit depuis un angle plus sûr"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "La Reverse Closed Guard est une garde fermée jouée avec la tête tournée vers les jambes de l'adversaire. Les pieds se ferment derrière les deux genoux au lieu de se croiser à la taille, donc la garde contrôle les jambes et non la posture. En no-gi, elle sert d'entrée de leg lock : elle mène au K-guard, au 50/50 et à l'outside sankaku. C'est une position différente de la reverse de la Riva, où les jambes crochètent une jambe au lieu de se fermer.",
+  "shortInstruction": "Tournez la tête vers leurs jambes, fermez les pieds derrière les deux genoux, gardez les hanches sous leur base et contrôlez les genoux avant de chercher l'enchevêtrement.",
+  "summary": "La position est discutée. Certains y voient la couche suivante de la garde, d'autres une phase qui marche parce que les adversaires ne l'ont pas travaillée. Dans les deux cas, c'est une entrée de leg lock, donc elle hérite des règles de sécurité : votre talon compte autant que le leur. Apprenez-la avec ce cadre, ou ne l'apprenez pas.",
+  "whyItWorks": [
+    "Fermer derrière les genoux contrôle les jambes dont le joueur du dessus a besoin pour avancer, donc son passage habituel part d'une base moins stable",
+    "La tête vers les jambes éloigne votre cou de la distance de crossface, qui est le premier problème d'une closed guard",
+    "Les pieds donnent une connexion aux deux genoux en même temps, donc un seul pas ne les libère pas",
+    "La position est voisine du K-guard et de l'outside ashi, donc les entrées sont courtes une fois la garde fermée"
+  ],
+  "commonMistakes": [
+    "Fermer les pieds autour de la taille, ce qui n'est qu'une closed guard avec la tête au mauvais endroit",
+    "Laisser le joueur du dessus garder sa ligne de genou pendant que vous cherchez l'enchevêtrement",
+    "Tourner la tête vers les jambes en laissant les hanches à plat, donc sans angle derrière la garde",
+    "Entrer dans le leg lock sans cacher votre propre talon, ce qui échange une exposition contre une autre"
+  ],
+  "coachingCues": [
+    "Tête vers les jambes, pieds derrière les genoux",
+    "Hanches sous leur base",
+    "Genoux d'abord, enchevêtrement ensuite",
+    "Cachez votre talon pendant l'entrée"
+  ],
+  "safetySummary": [
+    "Risque élevé. C'est une entrée de leg lock, donc la hiérarchie de sécurité s'applique à tout ce qu'elle alimente. Connaissez la ligne de genou et le talon avant d'ajouter de la vitesse",
+    "Ne reapez pas pour faire fermer la garde, et ne forcez pas l'enchevêtrement quand votre propre ligne de genou est piégée",
+    "Les deux partenaires doivent connaître le tap. Drillez les entrées lentement, avec le même soin que pour n'importe quelle position de heel hook",
+    "Si la position devient une course au talon, arrêtez. C'est le moment où le drill cesse d'être sûr"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Reverse Closed Guard : tournez la tête vers les jambes, fermez les pieds derrière les deux genoux, gardez les hanches sous leur base, contrôlez les genoux et cachez le talon avant d'entrer.",
+    "decisionTree": [
+      {
+        "condition": "Ils se redressent pour ouvrir les pieds",
+        "action": "gardez les pieds fermés et suivez les hanches, ne laissez pas la garde devenir une poussée de jambe tendue"
+      },
+      {
+        "condition": "Ils reculent pour casser la fermeture",
+        "action": "prenez le K-guard ou l'outside ashi que leur pas ouvre"
+      },
+      {
+        "condition": "Ils passent sur le côté",
+        "action": "montez sur le sweep au lieu de poursuivre l'enchevêtrement"
+      },
+      {
+        "condition": "Ils cherchent votre talon",
+        "action": "défendez la ligne de genou et remettez la garde, n'échangez pas les jambes"
+      }
+    ],
+    "exitStrategies": [
+      "Si la garde s'ouvre, passez au K-guard au lieu de tenir des pieds déjà cassés",
+      "Si le joueur du dessus a passé votre ligne de genou, levez-vous ou revenez en seated guard au lieu d'entrer sur les jambes depuis un mauvais angle"
+    ]
+  },
+  "moneyDetails": [
+    "Les pieds se ferment derrière les genoux, pas croisés aux chevilles autour de la taille",
+    "La tête va vers leurs pieds, et les hanches restent dessous au lieu de s'aplatir",
+    "Les genoux sont le premier contrôle. Le leg lock est ce que le contrôle autorise, pas ce qui le remplace"
+  ],
+  "fixItFast": [
+    "Les pieds glissent : fermez plus haut, derrière les genoux, pas sur les mollets",
+    "Ils crossfacent : poussez la tête plus loin vers leurs jambes et levez les hanches",
+    "Ils sortent : prenez le K-guard que le pas vous donne",
+    "Votre talon tourne : arrêtez et défendez, l'entrée ne vaut pas un genou"
+  ]
+}

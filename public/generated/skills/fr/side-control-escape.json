@@ -86,7 +86,7 @@
     "decisionTree": [
       {
         "condition": "L'adversaire vous donne de l'espace pour insérer le underhook",
-        "action": "Évasion de la hanche → insérez le underhook → ramenez votre genou extérieur → conduisez en position de combat aérien ou sur un Single Leg. Cette branche redonne du potentiel de prise."
+        "action": "Évasion de la hanche → insérez le underhook → ramenez votre genou extérieur → conduisez en position de Dogfight ou sur un Single Leg. Cette branche redonne du potentiel de prise."
       },
       {
         "condition": "L'adversaire bloque le underhook et fait pression vers l'avant.",
@@ -98,7 +98,7 @@
       },
       {
         "condition": "L'adversaire vous empile en enfonçant vos épaules dans le tapis",
-        "action": "Frappez le bras le plus proche sous la jambe et prenez le dos. Leur élan vers l’avant vous donne l’entrée vers la prise arrière."
+        "action": "Faites passer le bras le plus proche sous la jambe et prenez le dos. Leur élan vers l’avant vous donne l’entrée vers la prise arrière."
       },
       {
         "condition": "Ni underhook ni genou-coude ne sont disponibles",
@@ -118,7 +118,7 @@
   ],
   "fixItFast": [
     "S'ils vous crossface dur : encadrez les deux avant-bras sur leurs biceps, tournez la tête vers le tapis et la hanche s'échappe immédiatement",
-    "S'ils vous empilent en enfonçant vos épaules dans le tapis : frappez le bras le plus proche sous leur jambe et prenez le dos.",
+    "S'ils vous empilent en enfonçant vos épaules dans le tapis : faites passer le bras le plus proche sous leur jambe et prenez le dos.",
     "Si vous ne parvenez pas à placer le underhook : frame sur la hanche, insérez votre genou le plus proche sur la ligne de la hanche et faites un roulis granby pour récupérer Guard."
   ]
 }

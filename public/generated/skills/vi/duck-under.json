@@ -84,7 +84,7 @@
   "locale": "vi",
   "description": "Duck Under là đòn lấy lưng khi cả hai còn đứng, xây trên một cú level change. Từ thế giữ cổ tay, bạn hạ hông xuống, luồn đầu qua dưới tay đối thủ trong khi vẫn giữ cổ tay đó, rồi vòng ra sau lưng họ vào body lock hoặc seatbelt. Đòn này thắng bằng vị trí chứ không bằng sức, nên vẫn chạy được trước đối thủ nặng hơn.",
   "shortInstruction": "Giữ cổ tay, khuỵu gối để hạ thấp người, luồn đầu qua dưới tay họ với khuỷu sát sườn, bước chân xuyên qua và vòng ra sau lưng, rồi kết nối ngực vào lưng họ trước khi đặt hông.",
-  "summary": "Duck Under là cách sạch nhất để ra sau lưng một đối thủ đang đứng mà không cần lao vào chân họ. Cả đòn chỉ là một lần trao đổi: bạn đổi khoảng trống phía trước lấy lưng của họ. Level change làm phần lớn công việc, kiểm soát cổ tay lái họ lệch đường, còn cú vòng chân kết thúc. Nó nối trực tiếp với Russian Tie, vì thế hai-tay-một vốn đã cho bạn cổ tay và vị trí khuỷu mà duck under cần, và đây là câu trả lời đúng khi đối thủ phòng chân tốt và không còn cửa để lao vào.",
+  "summary": "Duck Under là cách sạch nhất để ra sau lưng một đối thủ đang đứng mà không cần lao vào chân họ. Cả đòn chỉ là một lần trao đổi: bạn đổi khoảng trống phía trước lấy lưng họ. Level change làm phần lớn công việc, kiểm soát cổ tay lái họ lệch đường, còn cú vòng chân kết thúc. Nó nối trực tiếp với Russian Tie, vì thế hai-tay-một vốn đã cho bạn cổ tay và vị trí khuỷu mà duck under cần, và đây là câu trả lời đúng khi đối thủ phòng chân tốt và không còn cửa để lao vào.",
   "whyItWorks": [
     "Hạ người bằng gối thay vì bằng lưng giúp đầu bạn đi xuống dưới tay họ mà không nằm ngay trước ngực họ",
     "Giữ cổ tay trong suốt lúc luồn qua khiến họ không thể xoay theo bạn, họ phải đuổi theo chính bàn tay mình",
@@ -113,7 +113,7 @@
     "decisionTree": [
       {
         "condition": "Họ co tay và giữ khuỷu sát người",
-        "action": "vẫn vòng cổ tay và chờ bước chân của họ, tay sẽ mở ra khi họ di chuyển"
+        "action": "vẫn vòng cổ tay và chờ bước chân họ, tay sẽ mở ra khi họ di chuyển"
       },
       {
         "condition": "Họ xoay theo bạn trong lúc bạn luồn qua",

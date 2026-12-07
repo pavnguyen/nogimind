@@ -1,0 +1,150 @@
+{
+  "id": "cross-grip-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Cross Grip Passing",
+  "aliases": [
+    "cross grip pass",
+    "cross grip pressure pass",
+    "cross grip"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "cross grip",
+    "cross grip pass",
+    "pressure passing",
+    "outside passing",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "headquarters-top",
+    "knee-cut-position",
+    "bodylock-passing-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "pressure-direction",
+    "head-position",
+    "inside-position",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If they turn into you: the grip is too far toward the middle. Take it further across",
+    "If they replace the knee: your chest arrived after your hips. Settle the chest first",
+    "If the grip keeps getting stripped: change to the far shoulder and pass from there",
+    "If you cannot clear the leg: you are passing square. Step your hips to the outside and take the angle"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Cross grip passing is built on one grip: a hand goes across to the far side of their torso or their far leg, and it stays there while you pass. The grip does not move them. It keeps your weight over them, so the pressure holds when they try to turn in or replace the knee.",
+  "shortInstruction": "Reach across and take the far hip, far knee or far shoulder. Keep the elbow tight, put your weight through the grip, then step your hips past their knee line and settle before you let go.",
+  "summary": "Most passing fails because the hands and the hips are doing different things. The cross grip fixes that: the hand pins the far side of the body, the hips travel over it, and the pass follows. It is not a fast route. It is the route that keeps working when the guard player is comfortable and has an answer for every step around.",
+  "whyItWorks": [
+    "The grip sits on the far side, so they have to turn into your weight to face you, and turning in is what the guard player cannot afford",
+    "Your weight travels through the arm into their hip or shoulder, which means the pass does not depend on how fast you step",
+    "Pinning the far side takes away the hip escape they would use to rebuild the guard behind you",
+    "The grip stays legal and strong with no gi, where a lapel or sleeve grip is not available"
+  ],
+  "commonMistakes": [
+    "Reaching with a straight arm. The cross grip is an elbow-tight grip, not an extended reach",
+    "Letting the grip slip to the middle of their body, where it stops controlling either hip",
+    "Racing the pass with your feet while the grip stays passive, which gives them the space to turn in",
+    "Letting go as soon as you clear the knee, before the chest settles, which lets them replace the guard"
+  ],
+  "coachingCues": [
+    "Across, then down",
+    "Elbow tight, weight through the arm",
+    "Hips past the knee, chest follows",
+    "Settle before you release"
+  ],
+  "safetySummary": [
+    "Low risk. No rotation and no joint lock, but you are putting weight on their hip and knee, so keep the pressure gradual and do not drop onto a trapped knee",
+    "Give your partner room to tap or say stop when the crossface or hip pressure gets heavy, and take the weight off immediately",
+    "Do not crank the shoulder or knee to make the grip hold. If the grip is not staying, the angle is wrong, not the strength"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cross Grip Passing: take the far-side grip, keep the elbow tight, travel your hips over the pinned side and settle the chest before releasing.",
+    "decisionTree": [
+      {
+        "condition": "They frame with both hands on your shoulders",
+        "action": "take the far hip instead, the frames cannot reach a grip that low"
+      },
+      {
+        "condition": "They turn into the grip",
+        "action": "keep the grip and walk your hips the other way, their turn is what opens the pass"
+      },
+      {
+        "condition": "They get the knee back in",
+        "action": "back out one step, re-take the cross grip and settle before advancing again"
+      },
+      {
+        "condition": "They sit up and reach for an underhook",
+        "action": "switch to the body lock, the cross grip has already turned their shoulders"
+      }
+    ],
+    "exitStrategies": [
+      "If the pass stalls, keep the grip and reset to headquarters",
+      "If you lose the grip entirely, disengage and re-enter"
+    ]
+  },
+  "moneyDetails": [
+    "The grip goes across before your weight goes down. Hand first, chest second",
+    "Your elbow stays inside their frame. An extended arm gives them a lever and gives you nothing",
+    "The last thing to move is the chest. Hips pass, chest settles, then the grip can go"
+  ],
+  "fixItFast": [
+    "Grip gets peeled: take it deeper and closer to the far hip",
+    "They keep turning in: stop stepping and put more weight through the grip",
+    "You clear the knee and lose it: your chest is late, settle before moving on",
+    "The pass feels slow: that is the point, check that the weight is actually on the grip"
+  ]
+}

@@ -43,7 +43,7 @@
   "searchBoost": 1,
   "keyCorrections": [
     "Nếu họ stack bạn, bạn đã cam kết quá sớm hoặc sai góc - thả ra và dựng lại khung.",
-    "Nếu họ rút tay ra, nghĩa là quấn chân của bạn quá lỏng - quấn chặt hơn hoặc bỏ vòng quấn.",
+    "Nếu họ rút tay ra, nghĩa là quấn chân bạn quá lỏng - quấn chặt hơn hoặc bỏ vòng quấn.",
     "Nếu bạn không thể hoàn thành, hãy quay lại lối thoát Side Control thông thường (thoát hông, underhook)."
   ],
   "version": 1,
@@ -58,12 +58,12 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Đòn tấn công từ dưới Side Control, trong đó bạn quấn chân quanh cổ và cánh tay của đối phương. Đây là đòn có tỷ lệ thành công thấp, không nên thay thế các khung cơ bản và thoát hông.",
-  "shortInstruction": "Quấn chân quanh cổ và cánh tay của họ, siết chặt - Reverse Buggy Choke là một đòn tấn công tuyệt vọng từ dưới Side Control.",
-  "summary": "Reverse Buggy Choke là một biến thể của Buggy Choke từ dưới Side Control. Điểm khác biệt chính là vị trí đặt chân - ở reverse buggy, chân bạn quấn quanh cổ họ và một cánh tay ở phía đối diện. Giống như đòn Buggy Choke tiêu chuẩn, đây là một cuộc tấn công bất ngờ hơn là một chiến lược chính. Nó hoạt động hiệu quả nhất khi chống lại những đối thủ gây áp lực mạnh bằng crossface, để cổ của họ lộ ra ở phía bên kia.",
+  "description": "Đòn tấn công từ dưới Side Control, trong đó bạn quấn chân quanh cổ và cánh tay đối phương. Đây là đòn có tỷ lệ thành công thấp, không nên thay thế các khung cơ bản và thoát hông.",
+  "shortInstruction": "Quấn chân quanh cổ và cánh tay họ, siết chặt - Reverse Buggy Choke là một đòn tấn công tuyệt vọng từ dưới Side Control.",
+  "summary": "Reverse Buggy Choke là một biến thể của Buggy Choke từ dưới Side Control. Điểm khác biệt chính là vị trí đặt chân - ở reverse buggy, chân bạn quấn quanh cổ họ và một cánh tay ở phía đối diện. Giống như đòn Buggy Choke tiêu chuẩn, đây là một cuộc tấn công bất ngờ hơn là một chiến lược chính. Nó hoạt động hiệu quả nhất khi chống lại những đối thủ gây áp lực mạnh bằng crossface, để cổ họ lộ ra ở phía bên kia.",
   "whyItWorks": [
     "Yếu tố bất ngờ, đối thủ không mong đợi một cú bóp cổ từ phía dưới Side Control.",
-    "Có thể bắt được những đối thủ nặng về phía crossface, để lộ cổ của họ.",
+    "Có thể bắt được những đối thủ nặng về phía crossface, để lộ cổ họ.",
     "Tạo ra tình thế tiến thoái lưỡng nan nhất thời: phòng thủ choke hoặc giữ Side Control.",
     "Hữu ích như một đòn tấn công cuối cùng khi các lối thoát thông thường không thành công."
   ],
@@ -85,7 +85,7 @@
     "Tap sớm nếu bạn thấy áp lực đang đè lên cổ mình."
   ],
   "systemLogic": {
-    "corePrinciple": "Dưới Side Control: đối thủ nặng về phía crossface → quấn chân quanh cổ và cánh tay của họ → bóp → bóp cổ.",
+    "corePrinciple": "Dưới Side Control: đối thủ nặng về phía crossface → quấn chân quanh cổ và cánh tay họ → bóp → bóp cổ.",
     "decisionTree": [
       {
         "condition": "Ứng dụng chung",
@@ -99,7 +99,7 @@
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Việc quấn chân phải bao gồm cổ VÀ một cánh tay của họ - chỉ quấn cổ sẽ không giữ được cú choke.",
+    "Việc quấn chân phải bao gồm cổ VÀ một cánh tay họ - chỉ quấn cổ sẽ không giữ được cú choke.",
     "Giữ chân trên của bạn qua lưng để ngăn họ tuột ra khỏi lớp bọc.",
     "Cú choke đến từ việc ép hai đùi vào nhau - không phải do kéo bằng chân.",
     "Nếu họ đứng dậy, lực ép sẽ mất - quay lại khung và thoát hông ngay."
@@ -107,7 +107,7 @@
   "nextStep": "Sau khi hiểu rõ Reverse Buggy Choke, hãy tập trung vào các cách thoát Side Control chính: khung, thoát hông và phục hồi underhook.",
   "fixItFast": [
     "Họ stack bạn? Thả ra và dựng khung trên hông họ.",
-    "Chân trượt ra? Quấn chặt hơn quanh cánh tay của họ.",
+    "Chân trượt ra? Quấn chặt hơn quanh cánh tay họ.",
     "Không choke được? Quay lại khung và thoát hông."
   ]
 }

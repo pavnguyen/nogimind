@@ -2,19 +2,19 @@
   "id": "half-guard-bottom-escape",
   "locale": "en",
   "name": "Half Guard Bottom Escape",
-  "description": "Escape from bottom Half Guard by winning the underhook, creating a frame, and regaining Guard or standing up.",
+  "description": "Getting out of bottom Half Guard: win the underhook, build a frame, then come up into Dogfight, sweep, or stand.",
   "shortInstruction": "Win the underhook, bring the outside knee across the opponent's back, and drive to Dogfight or recover Butterfly Guard.",
-  "summary": "Half Guard Bottom Escape uses the underhook and outside knee position to create a Dogfight entry, from which you can wrestle up, sweep, or recover full Guard. The system rewards hip mobility and Head Position over upper-body strength.",
+  "summary": "Bottom Half Guard is a race for one underhook and one knee. Win both and you come up into Dogfight, where three exits open: single leg as a wrestle-up, knee tap as a sweep, re-Guard into butterfly. Hips and Head Position decide this position, upper-body strength does not.",
   "whyItWorks": [
-    "The underhook removes the opponent's crossface threat and gives you control of their upper body posture",
-    "The outside knee across the back creates a structural wedge that prevents them from flattening you back down",
-    "The Dogfight position gives you three branches: single leg (wrestle up), knee tap (sweep), or re-Guard (recover butterfly)",
-    "Winning the Head Position (forehead to their jaw) prevents them from crushing you with shoulder pressure"
+    "The underhook kills the crossface threat and puts their posture in your hands",
+    "The outside knee over their lower back is a wedge. It is the reason they cannot flatten you back down",
+    "Dogfight gives you three exits: single leg as a wrestle-up, knee tap as a sweep, or re-Guard into butterfly",
+    "Forehead to their jaw wins Head Position early, so shoulder pressure never gets a chance to land"
   ],
   "commonMistakes": [
-    "Fighting for the underhook from a flat back instead of turning to the side first",
-    "Letting the opponent crossface while reaching for the underhook, this exposes the neck",
-    "Pulling the underhook arm out instead of driving the elbow upward into their armpit",
+    "Fighting for the underhook from a flat back",
+    "Letting them crossface you while you reach for the underhook. The neck is open before the grip is in",
+    "Pulling the underhook arm out",
     "Staying in Dogfight too long without committing to a branch, the opponent will eventually flatten you"
   ],
   "coachingCues": [
@@ -32,20 +32,20 @@
     "corePrinciple": "The Half Guard Bottom Escape has three sequential steps: turn to side → win underhook → insert outside knee across back",
     "decisionTree": [
       {
-        "condition": "General application",
-        "action": "If Step 1, Turn to side: before reaching for anything, turn onto your side facing the opponent. This aligns your skeleton for frame and prevents them from flattening you"
+        "condition": "Step 1, turn to your side",
+        "action": "Before reaching for anything, turn onto your side facing them. That lines your skeleton up for the frame and keeps you from getting flattened"
       },
       {
-        "condition": "General application",
-        "action": "If Step 2, Win underhook: pummel your near arm deep into their armpit with the elbow driving up. Your head must be either inside (forehead to jaw) or outside (cheek to their shoulder)"
+        "condition": "Step 2, win the underhook",
+        "action": "Pummel your near arm deep into their armpit with the elbow driving up. Your head goes either inside (forehead to jaw) or outside (cheek to their shoulder)"
       },
       {
-        "condition": "Step 3, Outside knee: bring your outside knee across their lower back and post your foot. This creates the dog",
-        "action": "fight position"
+        "condition": "Step 3, bring the outside knee across",
+        "action": "Take your outside knee over their lower back and post the foot. That is the moment Half Guard becomes Dogfight"
       },
       {
-        "condition": "General application",
-        "action": "From Dogfight, you have three branches: single leg (they post far hand), knee tap (they post close), or re-Guard (they drive into you)"
+        "condition": "Choosing the exit from Dogfight",
+        "action": "They post far, take the single leg. They post close, tap the knee. They drive into you, re-Guard"
       }
     ]
   },
@@ -56,7 +56,7 @@
   ],
   "fixItFast": [
     "If they smash you flat before you get the underhook: go to Deep Half Guard and sweep them over the trapped leg",
-    "If they crossface you hard: hide your head, go to your side, and use your top arm to frame on their biceps instead of reaching for the underhook",
+    "If they crossface you hard: hide your head, go to your side, and use your top arm to frame on their biceps",
     "If they knee slide through your Half Guard: immediately turn into them, trap their passing leg between yours, and re-pummel for the underhook"
   ]
 }

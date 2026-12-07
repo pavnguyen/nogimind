@@ -1,0 +1,150 @@
+{
+  "id": "crazy-dog-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Crazy Dog Passing",
+  "aliases": [
+    "crazy dog",
+    "crazy dog pass",
+    "crazy dog passing"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "crazy dog",
+    "crazy dog pass",
+    "cross body pass",
+    "hip control",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "alternative"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "bodylock-passing-position",
+    "side-control-top",
+    "turtle-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "pressure-direction",
+    "base-balance",
+    "angle-creation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "bodylock-pass",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'ils se redressent : votre tête est trop haute. Posez-la du côté opposé avant de passer les hanches",
+    "S'ils prennent l'underhook : la prise est trop superficielle. Prenez la hanche opposée au plus près et gardez le coude serré",
+    "S'ils récupèrent le genou : vos hanches sont parties trop tôt. Posez la tête et la prise d'abord",
+    "S'ils se détournent : suivez le mouvement et prenez le dos au lieu de tenir un passage déjà fini"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le crazy dog est un passage en travers du corps construit sur une prise de hanche ou de genou opposé, la tête basse de l'autre côté. La prise tue l'underhook avant qu'il naisse, et la tête basse retire l'espace que le joueur de garde utiliserait pour se redresser. C'est une position de pression, pas un scramble.",
+  "shortInstruction": "Prenez la hanche ou le genou opposé, posez la tête du côté opposé de leur corps, passez les hanches dans l'espace et gardez la prise jusqu'à avoir franchi la ligne de genou.",
+  "summary": "Ce passage est populaire parce qu'il ferme les deux appuis du joueur de garde : l'underhook et le redressement. Tout tient en une idée, le contrôle en travers du corps, et les versions ne diffèrent que par l'entrée. D'où la facilité à mal l'apprendre : prendre la prise sans la position de tête, c'est juste une façon lente de se faire balayer.",
+  "whyItWorks": [
+    "La prise de hanche opposée bloque l'underhook à la source, puisque le bras qui voudrait pummel est celui que vous contrôlez",
+    "La tête du côté opposé ferme le redressement, qui est la sortie la plus directe du joueur de garde",
+    "Vos hanches passent par le milieu, donc le passage avance sans que vous ayez à vous relever",
+    "Le contrôle en travers fonctionne sans tissu, donc rien ne change quand les manches disparaissent"
+  ],
+  "commonMistakes": [
+    "Prendre la prise en gardant la tête haute, ce qui laisse le redressement ouvert",
+    "Chercher la hanche opposée bras tendu, ce qui est un arm drag qui attend son heure",
+    "Passer les hanches avant que la tête soit basse et la prise posée",
+    "Garder la prise après le passage, alors que c'est le plaquage qui demande l'attention"
+  ],
+  "coachingCues": [
+    "Prise au loin, tête basse",
+    "Les hanches dans l'espace",
+    "Ne cherchez pas loin, marchez",
+    "Plaquez avant de savourer"
+  ],
+  "safetySummary": [
+    "Risque moyen, parce que votre tête est basse à côté de leurs hanches. Gardez le cou dans l'axe au lieu d'enfoncer le sommet du crâne dans leur corps, et ne laissez pas votre tête finir sous eux dans un scramble",
+    "N'utilisez pas la tête ou l'épaule contre leur cou pour forcer un retournement. Si le passage en a besoin, l'angle est mauvais",
+    "S'ils se redressent pendant que votre tête est basse, arrêtez le passage et remontez. Rester là invite le front headlock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Crazy Dog Passing : prenez la hanche ou le genou opposé, posez la tête de l'autre côté, passez les hanches et gardez la prise jusqu'à la ligne de genou.",
+    "decisionTree": [
+      {
+        "condition": "Ils gardent les coudes serrés et cachent la hanche opposée",
+        "action": "prenez le genou opposé, la même position en travers fonctionne depuis là"
+      },
+      {
+        "condition": "Ils se redressent quand vous prenez la prise",
+        "action": "baissez la tête du côté opposé et tournez, le redressement se ferme quand la tête descend"
+      },
+      {
+        "condition": "Ils se détournent du passage",
+        "action": "suivez le mouvement et prenez le dos au lieu de les forcer à plat"
+      },
+      {
+        "condition": "Ils vont en turtle",
+        "action": "gardez la prise et passez à un turtle ride au lieu de courir après le side control"
+      }
+    ],
+    "exitStrategies": [
+      "Si le passage des hanches échoue, remontez en headquarters et rentrez à nouveau au lieu de rester dans l'espace",
+      "S'ils récupèrent la garde, lâchez la prise et remettez-vous en passage debout"
+    ]
+  },
+  "moneyDetails": [
+    "La tête va du côté opposé de la prise, pas à côté. Les deux du même côté et rien n'est fermé",
+    "Le bras qui tient reste fléchi et proche. Plus il s'allonge, plus le joueur de garde peut vous arm drag",
+    "Le passage de hanches est court. Un grand pas leur donne la place de framer, un petit garde le poids sur eux"
+  ],
+  "fixItFast": [
+    "Ils se redressent sans arrêt : tête plus basse, avant les hanches",
+    "Votre bras se fait arm drag : raccourcissez la prise et gardez le coude serré",
+    "Vous passez et ils récupèrent : plaquez d'abord, la ligne de genou n'est pas la fin",
+    "Votre tête se sent piégée : remontez et remettez-vous, ne luttez pas sous leur poitrine"
+  ]
+}

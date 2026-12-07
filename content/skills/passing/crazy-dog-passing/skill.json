@@ -1,0 +1,73 @@
+{
+  "id": "crazy-dog-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Crazy Dog Passing",
+  "aliases": [
+    "crazy dog",
+    "crazy dog pass",
+    "crazy dog passing"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "crazy dog",
+    "crazy dog pass",
+    "cross body pass",
+    "hip control",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "alternative"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "bodylock-pass",
+    "outside-passing"
+  ],
+  "relatedPositions": [
+    "bodylock-passing-position",
+    "side-control-top",
+    "turtle-top"
+  ],
+  "relatedConcepts": [
+    "head-position",
+    "pressure-direction",
+    "base-balance",
+    "angle-creation"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

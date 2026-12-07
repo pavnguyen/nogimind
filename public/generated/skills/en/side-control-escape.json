@@ -56,7 +56,7 @@
     "hasStateMachine": false
   },
   "locale": "en",
-  "description": "Turn frames into hip escape, underhook, or Turtle instead of exposing your back randomly.",
+  "description": "Turn frames into hip escape, underhook, or Turtle.",
   "shortInstruction": "Frame across the hips, insert the near knee, hip escape to create space, and recover Guard or take the back via underhook.",
   "summary": "Side Control Escape uses a rigid frame at the hips to create a wedge, then a hip escape to recover Inside Position. The system has two primary branches: the underhook recovery (Back Take or Guard) and the knee-elbow recovery (Guard).",
   "whyItWorks": [
@@ -66,8 +66,8 @@
     "The underhook branch gives you the highest reward (Back Take potential) but requires more space than the knee-elbow branch"
   ],
   "commonMistakes": [
-    "Framing on the chest instead of the hips, this lets the opponent flatten you because the frame is too high",
-    "Turning away from the opponent (exposing the back) instead of turning into them with the underhook",
+    "Framing on the chest, this lets the opponent flatten you because the frame is too high",
+    "Turning away from the opponent (exposing the back)",
     "Trying to shrimp without first framing, you just slide without creating space",
     "Giving up the underhook fight too early and accepting a flattened position"
   ],
@@ -79,7 +79,7 @@
   "safetySummary": [
     "Side Control is one of the most claustrophobic positions in BJJ, panic is normal but must be managed with breath control",
     "Exposing your back in a scramble can lead to rear-naked choke entries; keep the near arm across your belly",
-    "If you feel rib pain from pressure, frame immediately and hip escape rather than trying to bench press the opponent off"
+    "If you feel rib pain from pressure, frame immediately and hip escape"
   ],
   "systemLogic": {
     "corePrinciple": "Side Control Escape has two entry branches based on what the opponent gives you: the underhook branch (Back Take or granby) for higher reward, or the knee-elbow branch (Half Guard recovery) for higher safety.",
@@ -102,7 +102,7 @@
       },
       {
         "condition": "Neither underhook nor knee-elbow is available",
-        "action": "Accept the Turtle position and use the Turtle escape sequence rather than staying flat and absorbing damage. Turtle is a transition, not a resting position."
+        "action": "Accept the Turtle position and use the Turtle escape sequence. Turtle is a transition, not a resting position."
       }
     ],
     "exitStrategies": [
@@ -113,8 +113,8 @@
   },
   "moneyDetails": [
     "The Side Control Escape is the highest-frequency escape in BJJ, you will use it in every roll",
-    "Mastering the underhook branch opens Back Takes that score 4 points in competition",
-    "A good Side Control Escape sequence saves your energy so you can attack instead of surviving the whole round"
+    "The underhook branch opens Back Takes, and those score 4 points in competition",
+    "A good Side Control Escape sequence saves your energy so you can attack"
   ],
   "fixItFast": [
     "If they crossface you hard: frame both forearms on their biceps, turn your head toward the mat, and hip escape immediately",

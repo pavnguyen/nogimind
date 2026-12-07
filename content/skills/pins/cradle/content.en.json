@@ -1,0 +1,74 @@
+{
+  "id": "cradle",
+  "locale": "en",
+  "name": "Cradle",
+  "description": "The Cradle traps the opponent's head and one of their knees with your clasped hands. Near side means head and near knee, far side means head and far knee. It does three jobs at once: it pins, it takes away the frames the bottom player would use to turn in, and it turns them far enough to open the back. The grip comes from wrestling and needs no gi material.",
+  "shortInstruction": "From side control or turtle top, put your crossface forearm under their head and your other arm under the far knee, then clasp your hands. Pull head and knee together, keep your chest on their ribs and walk your hips around to turn them.",
+  "summary": "Most people meet the cradle from the bottom first. Head and knee squeezed together, nothing to frame with, no room to turn. Learning it from the top is what makes the bottom version make sense. It is a pin before it is anything else. The turn to the back and the choke are branches you take once the grip is tight. Chase the turn early and the bottom player sits up, which is how most cradles fall apart.",
+  "whyItWorks": [
+    "Head and knee are the two ends of their spine. Pull them together and the bottom player cannot bridge or turn without fighting their own body",
+    "Your clasped hands close a loop they cannot peel, because both arms become one structure",
+    "The crossface drives their head away from you, so their shoulders turn before the near arm can frame",
+    "Your chest stays on their ribs while your hips walk around, which is what turns the pin into a back take"
+  ],
+  "commonMistakes": [
+    "Squeezing with the arms. A cradle is a position, not a strength contest",
+    "Clasping in front of the head, which leaves the neck free and the grip loose",
+    "Letting the crossface slide down to the jaw or the throat. It belongs across the cheek and the side of the head",
+    "Chasing the turn while the grip is still loose. The bottom player sits up and you have spent your arms for nothing"
+  ],
+  "coachingCues": [
+    "Head and knee, one loop",
+    "Chest on ribs, hips walk",
+    "Crossface across the cheek",
+    "Pin first, turn second"
+  ],
+  "safetySummary": [
+    "Medium risk, because the pressure arrives through the head and neck. The crossface is positional pressure, never a crank, and the cradle is never applied with a jerk",
+    "Do not squeeze the neck or pull the head into your chest to force a turn or a tap. If your partner's neck is in a bad line, reset the grip",
+    "The choke branch from the cradle is a control finish. Drill it at a pace where your partner can tap, and never add speed to beat a hand fight",
+    "Let go if your partner says the neck is taking the pressure. No version of this skill is worth a neck"
+  ],
+  "keyCorrections": [
+    "If they bridge: your head and knee are not together yet. Tighten the loop before you walk",
+    "If they sit up: you chased the turn too early. Put the chest back on the ribs and re-clasp",
+    "If they free the knee: switch to the near-side cradle or drop to north-south",
+    "If the turn stalls: walk your hips further around"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cradle: trap the head and the far knee in one clasp, keep the chest on the ribs, and turn the bottom player by walking your hips.",
+    "decisionTree": [
+      {
+        "condition": "They keep their elbows tight and frame",
+        "action": "crossface harder and walk your hips toward their head, the frames open when the shoulders turn"
+      },
+      {
+        "condition": "They bridge into you",
+        "action": "lower your chest and tighten the loop before continuing, a cradle on a bridge is not tight yet"
+      },
+      {
+        "condition": "They free the near knee",
+        "action": "switch to the far-side cradle or slide to north-south and keep the head control"
+      },
+      {
+        "condition": "They turn away",
+        "action": "follow the turn with your hips and take the back"
+      }
+    ],
+    "exitStrategies": [
+      "If the cradle falls apart, keep head control and re-enter from side control",
+      "If they recover guard, drop the grip and reset to a passing position"
+    ]
+  },
+  "moneyDetails": [
+    "The clasp sits under the head and under the knee, not on top of them. Hands underneath, elbows tight to your own ribs",
+    "The crossface travels across the cheek, so the head turns away and the shoulders follow it",
+    "Your hips move in a circle around their ribs. The arms hold the loop, the hips do the turning"
+  ],
+  "fixItFast": [
+    "Grip keeps slipping: clasp deeper under the head and knee, not across the top",
+    "They sit up: stop turning and put your chest back down",
+    "They free a leg: keep the head and take north-south",
+    "You feel their neck bend: loosen the crossface and take the angle from the head instead"
+  ]
+}

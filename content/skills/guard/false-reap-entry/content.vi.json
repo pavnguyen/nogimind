@@ -4,7 +4,7 @@
   "name": "False Reap Entry",
   "description": "Dùng False Reap (móc chân bên ngoài) để tạo góc phía sau trên chân đối phương, vẫn giữ an toàn Knee Line và để ý luật thi đấu về Knee Reaping.",
   "shortInstruction": "Móc chân bên ngoài, an toàn Knee Line, xoay sang góc phía sau - False Reap là cửa ngõ vào Saddle và các đòn chân.",
-  "summary": "False Reap là một entry Guard no-gi: bạn móc chân gần của đối phương từ bên ngoài bằng chân mình thay vì từ bên trong. Cách này tạo góc phía sau trên đường chân của họ, mở đường vào Saddle (Inside Sankaku), cross ashi và Back Take. Khác với Knee Reaping thông thường, False Reap không vượt qua Knee Line của đối phương theo cách nguy hiểm, nên hợp lệ ở hầu hết luật IBJJF mà vẫn cho bạn quyền vào vướng chân.",
+  "summary": "False Reap là một entry Guard no-gi: bạn móc chân gần của đối phương từ bên ngoài bằng chân mình thay vì từ bên trong. Cách này tạo góc phía sau trên đường chân họ, mở đường vào Saddle (Inside Sankaku), cross ashi và Back Take. Khác với Knee Reaping thông thường, False Reap không vượt qua Knee Line của đối phương theo cách nguy hiểm, nên hợp lệ ở hầu hết luật IBJJF mà vẫn cho bạn quyền vào vướng chân.",
   "whyItWorks": [
     "Móc từ bên ngoài vào chân họ kiểm soát hướng xoay hông và chặn họ bước ra khỏi Guard của bạn.",
     "Góc phía sau cắt phần trụ của họ ở bên đó - họ không thể chỉ lùi lại để thoát.",
@@ -44,12 +44,13 @@
         "condition": "Dùng lựa chọn 3",
         "action": "Họ chống tay → tấn công Kimura hoặc vào Leg Drag."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Chân móc nên vòng quanh đùi họ chứ không phải bắp chân - kiểm soát đùi cho bạn đòn bẩy lên hông họ.",
     "Dùng tay kiểm soát hông xa của họ - điều này chặn họ xoay thoát khỏi False Reap.",
-    "Xoay hông lên trần khi móc - cách này chỉnh cột sống của bạn để có đòn bẩy tối đa.",
+    "Xoay hông lên trần khi móc - cách này chỉnh cột sống bạn để có đòn bẩy tối đa.",
     "Khi họ chống chân còn lại, đó là lúc vào Saddle - trụ của họ bị chia đôi và dễ tổn thương."
   ],
   "nextStep": "Sau khi nắm False Reap Entry, học False Reap to Saddle Bridge để hoàn thiện chuỗi vướng chân.",

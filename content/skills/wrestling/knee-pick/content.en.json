@@ -1,0 +1,74 @@
+{
+  "id": "knee-pick",
+  "locale": "en",
+  "name": "Knee Pick",
+  "description": "A Knee Pick is a takedown that goes after the leg below the knee. You tie up, break their posture, drop your level and pull the knee toward your hip. The base on that side goes with it. Nothing gets lifted off the mat, no leg is twisted, and the finish ends in a pin or a single leg.",
+  "shortInstruction": "Win the tie and break their posture. Drop your level with your knees, take the near knee with both hands, pull it toward your hip, then step around to the outside and keep your chest up.",
+  "summary": "The Knee Pick sits between the ankle pick and the single leg. It needs the same tie and the same level change as its neighbours, but you take the leg higher up, which makes it easier to get against a partner who keeps their feet back. From standing it is a beginner takedown. From seated guard or a dogfight it is one of the cheapest ways to turn a scramble into top position. This is not a leg lock. Once they are down, you let go of the leg and move to a pin.",
+  "whyItWorks": [
+    "Pulling the knee toward your hip takes the base out of that side, so their weight starts moving before they have decided how to defend",
+    "You drop with your knees, not with your waist. Your head stays up and your hips stay under you, which keeps you out of front headlock range",
+    "Both hands stay on the leg under the knee. To free it they have to step, and that step is when you circle",
+    "You finish to the outside, so their weight keeps travelling the way you already pulled it. The takedown ends in control"
+  ],
+  "commonMistakes": [
+    "Bending at the waist and reaching with straight arms. Your head ends up under their chest and the takedown becomes a guillotine attempt for them",
+    "Grabbing the thigh. From there they can sit back and post, and you are left holding a leg that will not move",
+    "Lifting the leg. A lift needs a lot of strength and leaves them standing on one foot with a hand free",
+    "Staying square in front of them after the pull. The takedown looks finished but there is no angle behind it"
+  ],
+  "coachingCues": [
+    "Tie first, leg second",
+    "Knees down, head up",
+    "Pull the knee to your hip",
+    "Step outside, not into them"
+  ],
+  "safetySummary": [
+    "Low risk by design. Nothing rotates and nothing is lifted, but the two of you are moving your legs at the same time, so drill it slowly before you add speed",
+    "Pull the knee straight toward your hip. Do not drag it sideways or twist the leg, and let go if your partner posts a hand on the mat",
+    "If your partner is falling, guide them down. A partner who reaches back with an arm is asking to land on it",
+    "The leg is a handle here, not a submission. Release it once they are down and move up to a pin"
+  ],
+  "keyCorrections": [
+    "If they step the leg back: you pulled after they reset. Take the knee as their weight shifts, not once they are balanced again",
+    "If they post a hand: circle toward the posting side. Their weight is on that hand now, not on the leg you are holding",
+    "If they sit back or sprawl: come up into a single leg or a body lock. Do not stay on your knees in front of them",
+    "If you end up underneath: technical stand up or work back to seated guard. Fighting from your knees is the slow way out"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Knee Pick: win the tie, break posture, drop your level, pull the near knee toward your hip, circle to the outside and finish on top.",
+    "decisionTree": [
+      {
+        "condition": "They stand tall and keep their lead leg close",
+        "action": "snap the head or pull the tie to bring their posture down first, the leg follows the head"
+      },
+      {
+        "condition": "They step the leg back as you reach",
+        "action": "take the ankle pick instead, the same tie gives you the foot"
+      },
+      {
+        "condition": "They post a hand on the mat",
+        "action": "circle toward the posting arm and finish there"
+      },
+      {
+        "condition": "They sit back or sprawl on your head",
+        "action": "come up into a single leg or a body lock, and keep your head off the mat"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg comes free, reset the tie and look for the ankle pick or a snapdown",
+      "If you are stuck underneath after a failed attempt, stand up or work to seated guard"
+    ]
+  },
+  "moneyDetails": [
+    "The pull is short. One hand at the knee, one at the shin or ankle, and the leg comes toward your hip, not up in the air",
+    "The level change comes before your hands reach. If you have to bend to touch the knee, your head is already in the wrong place",
+    "Your outside foot leads the circle. That foot is what turns their fall into a pin"
+  ],
+  "fixItFast": [
+    "Lose the tie and the knee pick is gone. Re-tie first",
+    "Knee feels stuck: check your level. Standing tall while you pull will not move the leg",
+    "Partner stays standing: switch to the ankle pick or the single leg",
+    "On top with no control: let go of the leg and take side control or north-south"
+  ]
+}

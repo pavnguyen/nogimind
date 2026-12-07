@@ -102,12 +102,12 @@
       },
       {
         "condition": "Ils tournent pour sortir",
-        "action": "vous avez perdu le contrôle de la hanche, rétablissez la guarde ou l'enchevêtrement"
+        "action": "vous avez perdu le contrôle de la hanche, rétablissez la garde ou l'enchevêtrement"
       }
     ],
     "exitStrategies": [
       "Si le Calf Slicer échoue, passez à un Heel Hook ou Ankle Lock",
-      "Si vous perdez l'enchevêtrement, récupérez immédiatement la guarde"
+      "Si vous perdez l'enchevêtrement, récupérez immédiatement la garde"
     ]
   },
   "moneyDetails": [
@@ -117,7 +117,7 @@
   ],
   "fixItFast": [
     "S'ils tendent la jambe : relâchez immédiatement et rentrez à nouveau dans l'enchevêtrement",
-    "S'ils tournent pour sortir : rétablissez la guarde et essayez une autre entrée",
+    "S'ils tournent pour sortir : rétablissez la garde et essayez une autre entrée",
     "Si la compression n'est pas assez serrée : rapprochez vos talons l'un de l'autre"
   ]
 }

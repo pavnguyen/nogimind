@@ -1,0 +1,77 @@
+{
+  "id": "slide-by",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "name": "Slide By",
+  "aliases": [
+    "slide by takedown",
+    "slideby",
+    "slide-by go behind"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "back-take"
+  ],
+  "keywords": [
+    "slide by",
+    "slideby",
+    "go behind",
+    "standing back take",
+    "collar tie",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "russian-tie",
+      "type": "chain"
+    },
+    {
+      "id": "arm-drag-system",
+      "type": "alternative"
+    },
+    {
+      "id": "fhl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "knee-pick",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "hand-fighting",
+    "stance-movement-basics"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedConcepts": [
+    "pummeling",
+    "head-position",
+    "base-balance"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "reverse-closed-guard",
+  "locale": "vi",
+  "title": "Reverse Closed Guard",
+  "description": "Reverse Closed Guard là closed guard chơi với đầu quay về phía chân đối thủ. Hai bàn chân khép ra sau cả hai đầu gối thay vì vòng quanh hông, nên kiểm soát nằm trên chân chứ không trên tư thế. Trong no-gi hiện đại, đây là cửa vào leg lock: nó dẫn tới K-guard, 50/50 và outside sankaku. Không phải cùng vị trí với reverse de la Riva, nơi chân móc vào một chân thay vì khép vòng.",
+  "topPlayerGoals": [
+    "Giữ đường gối thông trước khi tìm cách mở hai bàn chân",
+    "Đè nặng lên hông họ để chân không khép được ra sau gối bạn",
+    "Gỡ khóa cổ chân và backstep ra, đừng đứng thẳng dậy"
+  ],
+  "bottomPlayerGoals": [
+    "Khép hai bàn chân ra sau cả hai gối và giữ hông ở dưới",
+    "Kiểm soát đầu gối trước, rồi đưa vào K-guard hoặc outside ashi",
+    "Giấu gót của mình trong lúc vào thế khóa"
+  ],
+  "controlPoints": [
+    "Bàn chân khép sau gối họ, không bắt chéo cổ chân quanh hông",
+    "Hông sát nền của họ để họ không ngồi lại được",
+    "Trọng lượng họ dồn về trước, cả hai gối bị giữ trong cùng một khung"
+  ],
+  "escapePriorities": [
+    "Giữ đường gối và mở bàn chân trước khi họ khép",
+    "Chỉ backstep hoặc đứng dậy khi bàn chân đã mở",
+    "Đừng ngồi trong vòng chân đã khép nếu gối họ đã ở sau gối bạn"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Đưa vào K-guard khi người trên cố backstep",
+      "nextPositionId": "k-guard-position",
+      "relatedSkillIds": [
+        "reverse-closed-guard",
+        "k-guard-entry"
+      ],
+      "why": "K-guard giữ đường gối nối liền khi họ nhấc chân để bước ra"
+    },
+    {
+      "action": "Chuyển sang outside ashi khi hai bàn chân mở",
+      "nextPositionId": "outside-ashi",
+      "relatedSkillIds": [
+        "reverse-closed-guard",
+        "false-reap-entry"
+      ],
+      "why": "Góc ngoài đã có sẵn khi guard mở, và gót lộ ra theo"
+    }
+  ],
+  "dangerSignals": [
+    "Bàn chân họ khép ra sau gối bạn trong khi trọng lượng bạn còn cao",
+    "Đường gối bạn bị khóa và gót bị hở",
+    "Hông họ chui xuống dưới bạn, biến guard thành cửa vào leg lock"
+  ]
+}

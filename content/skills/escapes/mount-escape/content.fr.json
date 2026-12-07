@@ -3,7 +3,7 @@
   "locale": "fr",
   "name": "Mount Évasion",
   "description": "Combinez le pont, l'évasion du coude et la récupération genou-coude pour échapper à Mount avec la structure.",
-  "shortInstruction": "Pont pour déséquilibrer, tournez-vous sur le côté, frappez le coude à l'intérieur et récupérez Guard à l'aide de la connexion genou-coude.",
+  "shortInstruction": "Pont pour déséquilibrer, tournez-vous sur le côté, envoyez le coude à l'intérieur et récupérez Guard à l'aide de la connexion genou-coude.",
   "summary": "L'évasion Mount utilise un pont séquencé pour créer de l'espace, le placement du coude pour bloquer le crossface et l'évasion de la hanche pour récupérer Guard ou une position de protection du genou. Le système récompense le timing plutôt que l’explosivité.",
   "whyItWorks": [
     "Un pont au bon moment charge le poids de l'adversaire sur ses mains, créant ainsi une fenêtre pour insérer le coude.",
@@ -32,7 +32,7 @@
     "decisionTree": [
       {
         "condition": "L'adversaire est mounted avec les deux genoux sur le tapis",
-        "action": "Placez les deux avant-bras sur leurs hanches, faites un pont pour les déséquilibrer vers l'avant, puis tournez-vous immédiatement sur le côté et frappez votre coude le plus proche vers l'intérieur."
+        "action": "Placez les deux avant-bras sur leurs hanches, faites un pont pour les déséquilibrer vers l'avant, puis tournez-vous immédiatement sur le côté et envoyez votre coude le plus proche vers l'intérieur."
       },
       {
         "condition": "L'adversaire poste large pour contrer votre pont",

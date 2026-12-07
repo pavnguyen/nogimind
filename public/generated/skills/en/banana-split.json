@@ -1,0 +1,159 @@
+{
+  "id": "banana-split",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Banana Split",
+  "aliases": [
+    "suloev stretch",
+    "suloev",
+    "banana split submission"
+  ],
+  "tags": [
+    "family:compression",
+    "family:leg-lock",
+    "risk:high",
+    "tier:safety-critical",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:leg_lock",
+    "stretch"
+  ],
+  "keywords": [
+    "banana split",
+    "suloev stretch",
+    "legs apart",
+    "compression",
+    "truck",
+    "no gi submission"
+  ],
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "crab-ride",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-safety-basics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "back-attack-system",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "crab-ride-position",
+    "back-control-position",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "safe-unsafe-rotation",
+    "control-before-submission",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "truck-twister",
+    "calf-compression-locks"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If they turn out: the truck is not locked. Rebuild the hook before opening the legs",
+    "If they bring the legs together: you opened too early. The trapped leg has to be controlled first",
+    "If the pressure is landing on the knee: the line is wrong, open along the hip instead",
+    "If your partner goes quiet: stop and check, silence is not a tap"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Banana Split pulls the legs apart from the truck or from a backside control. One leg is trapped inside your own, the other is stretched the other way, so the load lands on the groin and the hamstring. It is a stretch, not a crank, and it is not a neck or spine attack. The position has to be there before any pressure is added.",
+  "shortInstruction": "From the truck or crab ride, trap one leg in your own, take the other leg across your hips and open the legs apart slowly. Stop when the position holds on its own.",
+  "summary": "This is one of the few submissions where the position matters more than the finish. If the truck is properly built, the split is available and the bottom player has a clear tap. If the truck is sloppy, the move turns into a race to see how far the legs will go, and that is how the groin and the hamstring get hurt. The skill is the control, not the stretch.",
+  "whyItWorks": [
+    "The trapped leg keeps one side of the hips still, so the stretch lands on one line",
+    "Opening the legs along the line of the hip loads the groin, which is why the position stops the defender before they can turn",
+    "The truck keeps the shoulders and the hips separated, so the bottom player cannot bridge into the pressure",
+    "The control stays positional, which means the pressure can be eased off the moment your partner taps"
+  ],
+  "commonMistakes": [
+    "Opening the legs before the truck is built, which turns a submission into a wrestling scramble",
+    "Pulling the legs apart fast to beat a hand fight, which is where most training injuries happen",
+    "Trying to finish from the side",
+    "Holding the split after the tap, even for a second"
+  ],
+  "coachingCues": [
+    "Truck first, split second",
+    "Legs open along the hip line",
+    "Slow until the tap",
+    "No jerk, no bounce"
+  ],
+  "safetySummary": [
+    "High risk. The load goes through the groin and the hamstring, and those do not warn you the way a joint does. Apply slowly and stop at the first tap",
+    "This is a stretch, never a crank, and never a neck or spine attack. If the pressure feels like it is going anywhere other than the inner thigh, the position is wrong",
+    "Teach your partner the tap before you drill it, and agree on a slow pace. Never use this to win a round",
+    "If the bottom player cannot tap with a hand, use a verbal tap and honour it immediately"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Banana Split: build the truck first, trap one leg inside your own, open the legs along the hip line slowly, and stop at the first tap.",
+    "decisionTree": [
+      {
+        "condition": "They defend the truck",
+        "action": "stay in the crab ride and look for the back"
+      },
+      {
+        "condition": "They turn into you",
+        "action": "keep the trapped leg and re-tighten before opening again"
+      },
+      {
+        "condition": "They kick the free leg",
+        "action": "take the leg across your hips and restart the opening slowly"
+      },
+      {
+        "condition": "They tap",
+        "action": "release the split and the truck, and reset from a neutral position"
+      }
+    ],
+    "exitStrategies": [
+      "If the split is not available, take the back from the truck",
+      "If they escape the truck, reset to the crab ride"
+    ]
+  },
+  "moneyDetails": [
+    "The trapped leg is inside your own legs, not under your arm. That is what makes the split a position",
+    "The free leg crosses your hips and opens along the hip line, not toward the ceiling",
+    "The pressure comes from your hips moving, not from your hands pulling"
+  ],
+  "fixItFast": [
+    "Legs will not open: the truck is not set, fix that first",
+    "They keep turning: your hips are too high, lower them and re-trap the leg",
+    "It feels like a knee crank: the line is wrong, open along the hip",
+    "They tap: let go of everything, do not ease off and hold"
+  ]
+}

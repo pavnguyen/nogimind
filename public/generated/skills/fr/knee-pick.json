@@ -1,0 +1,153 @@
+{
+  "id": "knee-pick",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Knee Pick",
+  "aliases": [
+    "knee pick takedown",
+    "knee tap",
+    "knee pick single"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "tie-up"
+  ],
+  "keywords": [
+    "knee pick",
+    "knee tap",
+    "low single",
+    "takedown",
+    "level change",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "ankle-pick-low-single",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "supporting"
+    },
+    {
+      "id": "hand-fighting",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "dogfight",
+    "seated-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "knee-line",
+    "head-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Ils reculent la jambe : vous avez tiré trop tard. Prenez le genou pendant que le poids se déplace, pas après qu'ils se sont rééquilibrés",
+    "Ils posent une main : contournez du côté de cette main. Leur poids est dessus, plus sur la jambe que vous tenez",
+    "Ils s'assoient ou sprawlent : remontez en single leg ou en body lock. Ne restez pas à genoux devant eux",
+    "Vous finissez dessous : relevez-vous ou revenez en seated guard. Lutter depuis les genoux est la sortie la plus lente"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Knee Pick attaque la jambe sous le genou. Vous prenez un tie, cassez la posture, descendez votre niveau et tirez le genou vers votre hanche. La base de ce côté part avec le genou. Rien ne se soulève, la jambe n'est pas tordue, et la technique finit en pin ou en single leg plutôt qu'en scramble.",
+  "shortInstruction": "Gagnez le tie et cassez leur posture. Descendez avec les genoux, prenez le genou le plus proche à deux mains, tirez-le vers votre hanche, puis contournez vers l'extérieur en gardant la poitrine haute.",
+  "summary": "Le Knee Pick se place entre l'ankle pick et le single leg. Il demande le même tie et le même level change que ses voisins, mais la jambe est prise plus haut, ce qui aide quand le partenaire garde les pieds en arrière. Debout, c'est une technique de débutant. Depuis la seated guard ou un dogfight, c'est une des façons les moins coûteuses de transformer un scramble en position haute. Ce n'est pas un leg lock : une fois au sol, vous lâchez la jambe et vous montez en pin.",
+  "whyItWorks": [
+    "Tirer le genou vers votre hanche enlève la base de ce côté, donc leur poids bouge avant qu'ils aient choisi comment défendre",
+    "Vous descendez avec les genoux, pas avec la taille. La tête reste haute et les hanches sous vous, ce qui vous garde hors de portée du front headlock",
+    "Les deux mains restent sur la jambe sous le genou. Pour la libérer, ils doivent faire un pas, et ce pas est le moment où vous contournez",
+    "Vous finissez vers l'extérieur, donc leur poids continue dans la direction où vous l'avez déjà tiré. La technique finit en contrôle, pas en scramble"
+  ],
+  "commonMistakes": [
+    "Se plier à la taille et tendre les bras. Votre tête passe sous leur poitrine et la technique devient une invitation à la guillotine",
+    "Attraper la cuisse. De là, ils s'assoient et posent une main, et vous tenez une jambe qui ne bouge plus",
+    "Soulever la jambe au lieu de la tirer vers votre hanche. Soulever demande de la force et les laisse debout sur un pied, une main libre",
+    "Rester face à eux après la traction. La technique a l'air finie, mais il n'y a aucun angle derrière"
+  ],
+  "coachingCues": [
+    "Le tie d'abord, la jambe ensuite",
+    "Genoux bas, tête haute",
+    "Tirez le genou vers votre hanche",
+    "Contournez à l'extérieur, pas vers eux"
+  ],
+  "safetySummary": [
+    "Risque faible par construction. Rien ne tourne et rien ne se soulève, mais vous bougez tous les deux les jambes en même temps : drillez lentement avant d'ajouter de la vitesse",
+    "Tirez le genou droit vers votre hanche. Ne le tirez pas sur le côté et ne tordez pas la jambe. Lâchez si votre partenaire pose une main au sol",
+    "S'il tombe, accompagnez-le au lieu de le laisser choir. Un partenaire qui jette un bras en arrière risque d'atterrir dessus",
+    "La jambe est une poignée ici, pas une soumission. Lâchez-la une fois au sol et montez en pin"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Knee Pick : gagnez le tie, cassez la posture, descendez le niveau, tirez le genou proche vers votre hanche, contournez à l'extérieur et finissez au-dessus.",
+    "decisionTree": [
+      {
+        "condition": "Ils restent hauts et gardent la jambe avant près d'eux",
+        "action": "snappez la tête ou tirez le tie pour baisser leur posture d'abord, la jambe suit la tête"
+      },
+      {
+        "condition": "Ils reculent la jambe quand vous atteignez",
+        "action": "passez à l'ankle pick, le même tie vous donne le pied"
+      },
+      {
+        "condition": "Ils posent une main au sol",
+        "action": "contournez vers le bras d'appui et finissez de ce côté"
+      },
+      {
+        "condition": "Ils s'assoient ou sprawlent sur votre tête",
+        "action": "remontez en single leg ou en body lock, et gardez la tête hors du tapis"
+      }
+    ],
+    "exitStrategies": [
+      "La jambe se libère : reprenez le tie et cherchez l'ankle pick ou un snapdown",
+      "Coincé dessous après une tentative ratée : relevez-vous ou revenez en seated guard au lieu de tenir la jambe"
+    ]
+  },
+  "moneyDetails": [
+    "La traction est courte. Une main au genou, une au tibia ou à la cheville, et la jambe vient vers votre hanche, pas en l'air",
+    "Descendez avant que les mains arrivent. Si vous devez vous plier pour toucher le genou, votre tête est déjà au mauvais endroit",
+    "Le pied extérieur mène le contournement. C'est lui qui transforme la chute en pin au lieu d'une remise à zéro"
+  ],
+  "fixItFast": [
+    "Vous perdez le tie, le knee pick s'en va. Reprenez le tie d'abord",
+    "Le genou ne bouge pas : vérifiez le niveau. Tirer en restant haut ne déplace aucune jambe",
+    "Le partenaire reste debout : passez à l'ankle pick ou au single leg au lieu de tirer plus fort",
+    "En haut sans contrôle : lâchez la jambe et prenez le side control ou le north-south"
+  ]
+}

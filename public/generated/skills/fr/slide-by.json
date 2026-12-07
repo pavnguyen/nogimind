@@ -1,0 +1,154 @@
+{
+  "id": "slide-by",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Slide By",
+  "aliases": [
+    "slide by takedown",
+    "slideby",
+    "slide-by go behind"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "back-take"
+  ],
+  "keywords": [
+    "slide by",
+    "slideby",
+    "go behind",
+    "standing back take",
+    "collar tie",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "russian-tie",
+      "type": "chain"
+    },
+    {
+      "id": "arm-drag-system",
+      "type": "alternative"
+    },
+    {
+      "id": "fhl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "knee-pick",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "pummeling",
+    "head-position",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "hand-fighting",
+    "stance-movement-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Ils se replacent face à vous : votre traction et votre pas étaient séparés. Faites les deux sur le même temps",
+    "Ils s'assoient ou baissent les hanches : l'angle est là, prenez le body lock au lieu de poursuivre le dos",
+    "Leur underhook arrive en premier : ne luttez pas. Reprenez le tie et rentrez à nouveau",
+    "Vous êtes sur leur côté sans contrôle : gardez le tie et continuez à contourner, ne saisissez pas la taille"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Slide By est un passage dans le dos debout, construit sur un tie que vous avez déjà. Vous tirez le tie en travers et vous avancez vers l'extérieur en même temps, donc leur tête et leurs hanches partent dans deux directions. Quand ils se retournent, vous êtes sur leur côté ou derrière eux. Pas de level change, pas d'attaque de jambes, ce qui le rend utile face à un partenaire qui défend bien ses jambes.",
+  "shortInstruction": "Prenez un collar tie ou un poignet. Tirez-le en travers de votre corps en avançant du même côté, gardez le tie en passant leur épaule, puis connectez la poitrine au dos et contournez.",
+  "summary": "Le Slide By comble l'écart entre le Russian Tie, l'arm drag et le go-behind du front headlock. Les trois finissent au même endroit : vous derrière un adversaire debout. Ce qui change, c'est ce que vous tenez en chemin. Le slide by utilise le tie comme volant, et quand il échoue le tie est toujours là, ce qui en fait une tentative bon marché. Une tentative bon marché se travaille tôt, avant les techniques coûteuses.",
+  "whyItWorks": [
+    "Tirer le tie en travers pendant que vous avancez de l'autre côté tourne leurs épaules avant que les hanches suivent, et un adversaire debout ne peut plus défendre une prise de dos une fois les épaules tournées",
+    "Vous ne changez jamais de niveau, donc l'entrée ne ressemble pas à une attaque de jambes et il n'y a rien sur quoi sprawler",
+    "Le tie reste dans vos mains tout du long. Une tentative ratée vous laisse debout là où vous avez commencé",
+    "Avancer à l'extérieur leur retire l'angle nécessaire pour se replacer, donc le go-behind est presque fini avant qu'ils le voient"
+  ],
+  "commonMistakes": [
+    "Tirer le tie sans avancer. La traction tourne la tête, les hanches restent face à vous et le dos reste fermé",
+    "Lâcher le tie au moment de passer l'épaule. C'est l'instant où ils peuvent revenir droit sur vous",
+    "Avancer devant eux au lieu de passer à côté, ce qui vous mène dans l'underhook que vous vouliez éviter",
+    "Plonger sur le dos avec les deux bras avant que la poitrine arrive. Les mains seules ne tiennent pas une prise de dos debout"
+  ],
+  "coachingCues": [
+    "Tirez et avancez ensemble",
+    "Passez l'épaule, pas devant eux",
+    "Gardez le tie jusqu'au contact de poitrine",
+    "Tournez-les d'abord, contournez ensuite"
+  ],
+  "safetySummary": [
+    "Risque faible. Personne ne décolle les pieds et rien ne se soulève, mais vous tournez vite tous les deux : drillez assez lentement pour que personne ne trébuche sur les pieds de l'autre",
+    "Dirigez avec le tie, pas avec la tête. Tirer le cou vers le bas ou le tordre pour forcer la rotation est la seule façon de blesser quelqu'un ici",
+    "Si votre partenaire se retourne au milieu du contournement, arrêtez et reprenez le tie. Disputer le dos depuis un mauvais angle, c'est comme ça qu'on se roule sur les genoux et les chevilles"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Slide By : tirez le tie en travers et avancez de l'autre côté sur le même temps, passez l'épaule tie en main, puis connectez la poitrine au dos et contournez.",
+    "decisionTree": [
+      {
+        "condition": "Ils tiennent eux-mêmes un collar tie solide",
+        "action": "cassez-le d'abord, ou prenez le poignet, puis slide by du côté libéré"
+      },
+      {
+        "condition": "Ils reculent quand vous tirez",
+        "action": "l'angle est déjà ouvert, passez au knee pick ou au body lock au lieu de poursuivre"
+      },
+      {
+        "condition": "Ils se retournent avec un underhook",
+        "action": "reprenez le tie et recommencez, lutter contre un underhook depuis le côté est un échange perdu"
+      },
+      {
+        "condition": "Ils restent face à vous et lourds",
+        "action": "snappez-les d'abord pour faire bouger les épaules, puis passez"
+      }
+    ],
+    "exitStrategies": [
+      "Si la prise de dos échoue, gardez le tie et remettez-vous debout plutôt que de rester sur leur côté",
+      "Si vous finissez dessous, relevez-vous ou asseyez-vous en seated guard et repartez de là"
+    ]
+  },
+  "moneyDetails": [
+    "Le pas fait la technique. La traction ne tourne que la tête; le pas place votre poitrine derrière leur épaule",
+    "Gardez la main de tie au cou ou au poignet, puis amenez la main libre sur leur hanche opposée une fois l'épaule passée",
+    "Finissez du côté du tie. De l'autre côté, leur bras libre vous atteint; du côté du tie, non"
+  ],
+  "fixItFast": [
+    "Ils vous font toujours face : arrêtez de tirer et avancez plus loin",
+    "Votre tie se fait arracher : passez au poignet, puis entrez depuis là",
+    "Vous arrivez sur leur côté sans contrôle : continuez à contourner et cherchez le body lock",
+    "Ils s'assoient pendant votre contournement : prenez le front headlock ou le body lock, ne les suivez pas au sol avec les bras"
+  ]
+}

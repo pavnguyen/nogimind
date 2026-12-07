@@ -70,17 +70,17 @@
   },
   "locale": "vi",
   "description": "Headquarters (HQ) và Split Squat passing: quản lý khoảng cách bằng một đầu gối nâng lên và một đầu gối hạ xuống, chặn khung ống chân và chọn Knee Cut, Bodylock hoặc Toreando dựa trên phản ứng của người chơi Guard.",
-  "shortInstruction": "Từ Split Squat (một đầu gối nâng lên, một đầu gối hạ xuống), chặn khung ống chân của họ bằng đầu gối trụ của bạn, kiểm soát hông xa của họ và đọc phản ứng để chọn Knee Cut, Bodylock hoặc Toreando.",
-  "summary": "Split Squat (còn gọi là headquarters) là vị trí pass nền tảng của BJJ hiện đại. Nó tạo ra một đế hình tam giác chặn khung ống chân của đối phương trong khi vẫn giữ cho hông của bạn di động. Từ Split Squat, bạn đọc góc hông và khoảng cách của đối phương để chọn pass thích hợp: Knee Cut (khoảng cách ngắn), Bodylock (khoảng cách trung bình) hoặc Toreando (khoảng cách dài).",
+  "shortInstruction": "Từ Split Squat (một đầu gối nâng lên, một đầu gối hạ xuống), chặn khung ống chân họ bằng đầu gối trụ của bạn, kiểm soát hông xa của họ và đọc phản ứng để chọn Knee Cut, Bodylock hoặc Toreando.",
+  "summary": "Split Squat (còn gọi là headquarters) là vị trí pass nền tảng của BJJ hiện đại. Nó tạo ra một đế hình tam giác chặn khung ống chân đối phương trong khi vẫn giữ cho hông bạn di động. Từ Split Squat, bạn đọc góc hông và khoảng cách của đối phương để chọn pass thích hợp: Knee Cut (khoảng cách ngắn), Bodylock (khoảng cách trung bình) hoặc Toreando (khoảng cách dài).",
   "whyItWorks": [
     "Split Squat (một đầu gối nâng lên, một đầu gối hạ xuống) tạo ra một base ổn định có thể điều chỉnh theo bất kỳ phản ứng nào của người chơi Guard",
     "Đầu gối trụ chặn công cụ giữ Guard phổ biến nhất, đó là khung ống chân",
-    "Động tác Split Squat giữ trọng lượng của bạn hướng về phía trước, ngăn đối thủ thoát hông hoặc tạo khoảng cách",
+    "Động tác Split Squat giữ trọng lượng bạn hướng về phía trước, ngăn đối thủ thoát hông hoặc tạo khoảng cách",
     "Ba lựa chọn pass từ một vị trí nghĩa là bạn luôn có phản hồi dựa trên việc đọc phản ứng"
   ],
   "commonMistakes": [
     "Đặt bàn chân phẳng trên đầu gối, bàn chân phải ở trên mũi bàn chân chứ không phẳng, để còn di chuyển",
-    "Mất kết nối hông xa, tay của bạn phải giữ tiếp xúc với hông xa của họ",
+    "Mất kết nối hông xa, tay bạn phải giữ tiếp xúc với hông xa của họ",
     "Cam kết pass trước khi đọc phản ứng của họ, việc đọc phải đến trước lựa chọn pass",
     "Nâng hông lên quá cao, điều này cho đối thủ không gian để chơi lại Guard hoặc tấn công"
   ],
@@ -91,15 +91,15 @@
     "Knee Cut, Bodylock hoặc Toreando"
   ],
   "safetySummary": [
-    "Đừng để bàn chân chống lên đầu gối của bạn trượt quá xa về phía trước, điều này có thể làm duỗi quá mức hông của bạn",
-    "Cẩn thận Ankle Lock khi thực hiện động tác Split Squat, hãy luôn chủ động và để ý đến đôi chân của bạn",
-    "Nếu đối thủ lăn dưới pass của bạn, hãy bảo vệ đầu gối của bạn khỏi va đập và không để lộ gót chân"
+    "Đừng để bàn chân chống lên đầu gối bạn trượt quá xa về phía trước, điều này có thể làm duỗi quá mức hông bạn",
+    "Cẩn thận Ankle Lock khi thực hiện động tác Split Squat, hãy luôn chủ động và để ý đến đôi chân bạn",
+    "Nếu đối thủ lăn dưới pass của bạn, hãy bảo vệ đầu gối bạn khỏi va đập và không để lộ gót chân"
   ],
   "systemLogic": {
     "corePrinciple": "Hệ thống pass từ Split Squat có ba nhánh: Knee Cut → Bodylock → Toreando",
     "decisionTree": [
       {
-        "condition": "Nhánh 1, Knee Cut: khi đối thủ ấn ống chân của họ vào đầu gối trụ của bạn. Thả đầu gối trụ xuống thảm, trượt qua ống chân của họ và cắt ngang tới Side Control.",
+        "condition": "Nhánh 1, Knee Cut: khi đối thủ ấn ống chân họ vào đầu gối trụ của bạn. Thả đầu gối trụ xuống thảm, trượt qua ống chân họ và cắt ngang tới Side Control.",
         "action": "Sử dụng crossface để ghim đầu"
       },
       {

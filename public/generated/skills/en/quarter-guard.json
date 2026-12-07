@@ -1,0 +1,160 @@
+{
+  "id": "quarter-guard",
+  "domain": "guard_retention",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Quarter Guard",
+  "aliases": [
+    "quarter guard",
+    "quarter-half",
+    "quarter half guard"
+  ],
+  "tags": [
+    "family:guard",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:guard",
+    "retention"
+  ],
+  "keywords": [
+    "quarter guard",
+    "half guard",
+    "last layer",
+    "wrestle up",
+    "leg entry"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-to-guard-recovery",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "wrestling-up-from-guard",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "leg-weave-passing",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "quarter-guard",
+    "half-guard-bottom",
+    "mount-bottom",
+    "turtle-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape",
+    "half-guard-bottom-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If they flatten you: get the elbow inside and rebuild the knee shield",
+    "If they clear the ankle: come up immediately, standing is the fastest way out",
+    "If they step back: take the back, their step is the opening",
+    "If you cannot stand: circle the knee to free the ankle"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Quarter guard is the layer under half guard. Their knee has passed your hip and you hold one of their legs at the ankle or lower shin. Escapes from mount and turtle often land here. Modern players treat it as a starting point for wrestle-ups and leg entries.",
+  "shortInstruction": "Trap their ankle between your knees, connect elbow and knee, keep your head off the mat. Come to a knee when they load the trapped leg, and rebuild the knee shield when they flatten you.",
+  "summary": "Most people learn the quarter guard as the spot where an escape stops. That is right, and it is not the whole story. Once the ankle is trapped, the top player has to deal with it before they can settle, and that gives you a beat to stand, rebuild or take the back as they step out. Defensive, but not passive.",
+  "whyItWorks": [
+    "The ankle between your knees cannot be pulled free without a step, and a step is when your hips can move",
+    "The trapped leg keeps the top player's base split, so they cannot settle their weight evenly",
+    "Elbow and knee connected stops the crossface from flattening you all the way",
+    "The position keeps you close enough to come up, which is why wrestle-ups start here"
+  ],
+  "commonMistakes": [
+    "Holding the ankle with your hands, which leaves your arms busy and your guard open",
+    "Letting the top elbow get across your face while you fight for the leg",
+    "Staying flat when there is space to come up on a knee",
+    "Chasing a submission from quarter guard"
+  ],
+  "coachingCues": [
+    "Ankle between the knees",
+    "Elbow to knee",
+    "Head off the mat",
+    "Take the space when they step"
+  ],
+  "safetySummary": [
+    "Low risk. No rotation and no lock, but you are both moving around a trapped ankle, so do not twist the foot or knee to keep the trap",
+    "If your partner comes up on the trapped leg, let the ankle go before their knee lands on your foot",
+    "Keep the pressure steady on the crossface. A hard shoulder to the jaw is not required to hold the position"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Quarter Guard: trap the ankle between the knees, connect elbow to knee, keep the head off the mat, and use the space they leave to stand, rebuild or take the back.",
+    "decisionTree": [
+      {
+        "condition": "They load weight on the trapped leg",
+        "action": "come up to dogfight and take the single leg or the underhook"
+      },
+      {
+        "condition": "They crossface and flatten you",
+        "action": "insert the knee shield and rebuild half guard"
+      },
+      {
+        "condition": "They step to clear the ankle",
+        "action": "follow the step and take the back"
+      },
+      {
+        "condition": "They stand up with your legs",
+        "action": "look for the leg entry, or technical stand up before they settle"
+      }
+    ],
+    "exitStrategies": [
+      "If the guard cannot be rebuilt, stand up",
+      "If they pass, do not chase the leg, turn in and rebuild from the next layer"
+    ]
+  },
+  "moneyDetails": [
+    "The ankle sits between your knees, not between your hands. Hands stay free to frame",
+    "The top elbow goes across your jaw if you let it. Keep it out with the near forearm, not with the neck",
+    "Your first movement when they step is a hip movement, not a hand movement"
+  ],
+  "fixItFast": [
+    "Ankle keeps slipping: squeeze your knees and circle them, do not grab with the hands",
+    "Crossface lands: elbow inside, knee shield in, then rebuild",
+    "They stand with your legs: let go and stand up, do not hang on",
+    "You are stuck flat: bridge first, then insert the knee"
+  ]
+}

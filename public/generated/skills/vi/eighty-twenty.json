@@ -1,0 +1,163 @@
+{
+  "id": "eighty-twenty",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "80/20",
+  "aliases": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "80 20 guard"
+  ],
+  "tags": [
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "leg entanglement",
+    "50/50",
+    "saddle"
+  ],
+  "relatedSkills": [
+    {
+      "id": "saddle-inside-sankaku-control",
+      "type": "chain"
+    },
+    {
+      "id": "backside-50-50-control",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "supporting"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "reverse-closed-guard",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "eighty-twenty",
+    "backside-50-50",
+    "saddle-inside-sankaku",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "backside-50-50-control",
+    "fifty-fifty-to-heel-exposure"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ gỡ được đường gối: chân trong chưa vào đủ sâu. Reset và vào lại, đừng đuổi",
+    "Chân còn lại chống xuống: chặn bằng hông trước mọi thứ khác",
+    "Họ xoay vào bạn: hông họ tự do, lùi về 50/50 và bắt đầu lại",
+    "Gót bạn bị hở: dừng việc nâng vị trí và phòng thủ. Vị trí không đáng để đánh đổi"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "80/20 là vị trí nằm giữa 50/50 và saddle. Chân trong của bạn luồn qua đường gối, hông bạn gần gối họ hơn hông họ với gối bạn, nên phần lớn kiểm soát nằm trong tay bạn. Đây là cửa vào, không phải đòn kết thúc. Gót lộ ra chỉ có nghĩa khi đường gối đã bị khóa.",
+  "shortInstruction": "Luồn chân trong qua đường gối, ghim bàn chân họ vào hông mình, chặn chân còn lại và giấu gót của mình trước khi nhìn tới cổ chân.",
+  "summary": "Cái tên nói về tỷ lệ kiểm soát, không phải một quy tắc tính điểm. Trong 50/50 cả hai đều tấn công được. Trong 80/20 một người có góc, người kia ở thế sau. Vì vậy nên học nó như một bước riêng thay vì nhảy từ 50/50 thẳng lên saddle. Cũng vì vậy mà vị trí này đi kèm nghĩa vụ: người đang ở thế sau phải giữ đường gối, không phải với lấy bàn chân.",
+  "whyItWorks": [
+    "Chân trong qua đường gối làm hông họ xoay đi, nên hông phía xa không xoay vào cú thoát được",
+    "Ghim bàn chân họ vào hông giữ chân đúng chỗ thay vì để nó trượt lên sườn bạn",
+    "Chặn chân còn lại là bỏ đi cú thoát duy nhất thật sự hiệu quả, cú dựng chân tự do để đẩy bạn ra",
+    "Giấu gót của mình trong lúc nâng vị trí giữ cú phản đòn của họ ra ngoài cuộc chơi"
+  ],
+  "commonMistakes": [
+    "Săn gót khi đường gối chưa chắc, tức là đổi một đòn mình không có lấy một cái gót mình đang hở",
+    "Để chân còn lại tự do trong khi tập trung vào chân bị khóa",
+    "Để chân trong nằm ngang đùi thay vì xuyên qua đường gối, thế là lại thành 50/50",
+    "Quay đi khỏi chân tự do của họ để tận hưởng vị trí, và đó là lúc nó vỡ"
+  ],
+  "coachingCues": [
+    "Đường gối trước",
+    "Bàn chân lên hông",
+    "Chặn chân thứ hai",
+    "Giấu gót rồi mới kết"
+  ],
+  "safetySummary": [
+    "Rủi ro cao. Đây là thế khóa chân, nên thứ tự an toàn áp dụng cho cả hai: biết gót đang ở đâu và gối xoay theo hướng nào trước khi bất kỳ ai thêm đòn kết thúc",
+    "Đừng reap hay vặn để giữ vị trí. Kiểm soát nằm ở đường gối và hông, không ở cổ chân",
+    "Drill với partner biết khi nào tap, và không tăng tốc để thắng hand fight. Các quy tắc của heel hook áp dụng ở đây",
+    "Không phân biệt được đường gối đã khóa chưa thì dừng và reset. Đoán mò là cách gối bị chấn thương"
+  ],
+  "systemLogic": {
+    "corePrinciple": "80/20: luồn chân trong qua đường gối, ghim bàn chân lên hông, chặn chân còn lại, giấu gót, rồi mới tìm đòn kết thúc.",
+    "decisionTree": [
+      {
+        "condition": "Họ chặn chân reap",
+        "action": "đổi sang outside sankaku thay vì ép chân trong xuyên qua"
+      },
+      {
+        "condition": "Họ giữ đường gối tự do",
+        "action": "lùi về backside 50/50 và vào lại với góc tốt hơn"
+      },
+      {
+        "condition": "Chân còn lại chống lên hông bạn",
+        "action": "gỡ nó bằng hông trước khi nâng vị trí, chân tự do mới là cú thoát thật"
+      },
+      {
+        "condition": "Họ với gót bạn",
+        "action": "giấu gót và giữ đường gối, đừng đổi đòn"
+      }
+    ],
+    "exitStrategies": [
+      "Thế khóa chưa sạch thì tách ra và vào lại từ 50/50 thay vì giữ nửa vị trí",
+      "Đường gối họ thoát ra thì thả và đứng dậy, đừng đuổi theo bàn chân"
+    ]
+  },
+  "moneyDetails": [
+    "Chân trong đi qua đường gối, không nằm trên đùi",
+    "Bàn chân họ ở trên hông bạn. Trượt lên sườn là mất điểm kiểm soát",
+    "Hông bạn là bức tường chặn họ xoay vào, nên hông phải thấp và kết nối"
+  ],
+  "fixItFast": [
+    "Đường gối cứ thoát: chân trong chưa đủ sâu, luồn lại",
+    "Họ xoay vào: hông bạn chưa đè lên đùi, hạ xuống",
+    "Chân tự do của họ chống xuống: chặn trước, dừng việc nâng vị trí",
+    "Thấy gót mình bị xoay: dừng lại phòng thủ, vị trí dựng lại được"
+  ]
+}

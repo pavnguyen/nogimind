@@ -3,7 +3,7 @@
   "domain": "escapes",
   "level": "intermediate",
   "status": "draft",
-  "name": "Half Guard Thoát đáy",
+  "name": "Thoát Half Guard phía dưới",
   "aliases": [
     "bottom half escape",
     "Half Guard recovery",
@@ -68,61 +68,61 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Thoát khỏi đáy Half Guard bằng cách thắng underhook, tạo khung và giành lại Guard hoặc đứng lên.",
-  "shortInstruction": "Giành chiến thắng underhook, đưa đầu gối bên ngoài qua lưng đối phương và lao vào Dogfight hoặc thu hồi Butterfly Guard.",
-  "summary": "Half Guard lối thoát phía dưới sử dụng underhook và vị trí đầu gối bên ngoài để tạo entry Dogfight, từ đó bạn có thể wrestle up, sweep hoặc phục hồi toàn bộ Guard. Hệ thống khen thưởng khả năng di chuyển của hông và vị trí đầu hơn sức mạnh của phần trên cơ thể.",
+  "description": "Thoát khỏi thế dưới Half Guard: giành underhook, dựng frame, rồi bật vào Dogfight, sweep hoặc đứng dậy.",
+  "shortInstruction": "Giành underhook, đưa đầu gối ngoài qua lưng họ, rồi bật vào Dogfight hoặc hồi Butterfly Guard.",
+  "summary": "Half Guard phía dưới là cuộc đua giành một underhook và một đầu gối. Có cả hai thì bạn bật vào Dogfight, nơi ba cửa mở ra: single leg để wrestle-up, knee tap để sweep, re-Guard về butterfly. Vị trí này thắng bằng hông và Head Position, không bằng sức tay.",
   "whyItWorks": [
-    "underhook loại bỏ mối đe dọa crossface của đối thủ và cho phép bạn kiểm soát tư thế phần thân trên của họ",
-    "Đầu gối bên ngoài ngang qua lưng tạo ra một wedge có cấu trúc ngăn không cho họ đè bẹp bạn xuống",
-    "Tư thế Dogfight mang lại cho bạn ba nhánh: single leg (wrestle up), knee tap (sweep) hoặc re-Guard (hồi phục bướm)",
-    "Việc giành được vị trí đầu (trán đến hàm của họ) sẽ ngăn họ đè bẹp bạn bằng áp lực từ vai"
+    "Underhook vô hiệu hóa mối đe dọa crossface và đặt tư thế của họ vào tay bạn",
+    "Đầu gối ngoài đặt qua lưng dưới của họ là một cái wedge. Có nó thì họ không đè bẹp bạn xuống được",
+    "Dogfight cho bạn ba cửa: single leg, knee tap, hoặc re-Guard về butterfly",
+    "Trán chạm hàm họ giành Head Position từ sớm, nên áp lực vai không bao giờ đáp xuống được"
   ],
   "commonMistakes": [
-    "Chiến đấu giành underhook từ tư thế nằm ngửa thay vì quay sang một bên trước",
-    "Để đối thủ crossface trong khi với lấy underhook, điều này làm lộ cổ",
-    "Kéo cánh tay underhook ra thay vì đẩy khuỷu tay lên trên nách",
-    "Ở trong Dogfight quá lâu mà không chọn nhánh - đối thủ cuối cùng sẽ đè bẹp bạn"
+    "Với underhook khi lưng còn bẹp xuống thay vì quay nghiêng người trước",
+    "Để họ crossface trong lúc bạn với underhook. Cổ lộ ra trước khi có underhook",
+    "Kéo cánh tay underhook ra ngoài thay vì đẩy khuỷu lên vào nách họ",
+    "Nằm mãi trong Dogfight mà không chọn cửa. Họ sẽ đè bẹp bạn"
   ],
   "coachingCues": [
-    "underhook hoặc chết",
-    "Đầu gối bên ngoài qua lưng",
-    "Trán đến hàm của họ"
+    "Underhook hoặc chết",
+    "Đầu gối ngoài qua lưng",
+    "Trán chạm hàm họ"
   ],
   "safetySummary": [
-    "Half Guard là nơi thường xuyên bị thương ở ngón tay và ngón chân, giữ các ngón tay an toàn khi kẹp quần hoặc nhét móc vào",
-    "Nếu đối thủ có crossface mạnh, hãy bảo vệ cổ của bạn bằng cách quay đầu về phía thảm trước khi với tới underhook",
-    "Đừng ép Dogfight nếu đầu gối của bạn bị kẹt - điều này có thể gây căng thẳng cho MCL"
+    "Half Guard là chỗ dễ đau ngón tay, ngón chân nhất. Cẩn thận khi nắm quần hoặc luồn hook",
+    "Nếu họ crossface mạnh, quay đầu về phía thảm trước khi với underhook để giữ cổ",
+    "Đừng ép Dogfight khi đầu gối còn kẹt. MCL dễ bị căng"
   ],
   "systemLogic": {
-    "corePrinciple": "Lối thoát phía dưới Half Guard có ba bước tuần tự: quay sang bên → thắng underhook → đưa đầu gối bên ngoài qua lưng",
+    "corePrinciple": "Thoát Half Guard phía dưới đi ba bước: quay nghiêng, giành underhook, đưa đầu gối ngoài qua lưng",
     "decisionTree": [
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu Bước 1, Quay sang một bên: trước khi với lấy bất cứ thứ gì, hãy quay nghiêng về phía đối thủ. Điều này căn chỉnh bộ xương của bạn cho phù hợp với khung và ngăn họ làm phẳng bạn"
+        "condition": "Bước 1, quay nghiêng",
+        "action": "Trước khi với bất cứ thứ gì, quay nghiêng người về phía họ. Như vậy khung xương bạn đã đúng hướng và họ không đè bẹp được"
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu Bước 2, Thắng underhook: đập cánh tay gần của bạn sâu vào nách họ với khuỷu tay hướng lên trên. Đầu của bạn phải ở bên trong (trán đến hàm) hoặc bên ngoài (má đến vai)"
+        "condition": "Bước 2, giành underhook",
+        "action": "Luồn cánh tay gần vào sâu nách họ, khuỷu hướng lên. Đầu bạn ở trong (trán chạm hàm) hoặc ở ngoài (má chạm vai họ)"
       },
       {
-        "condition": "Bước 3, Đầu gối bên ngoài: đưa đầu gối bên ngoài của bạn ngang qua lưng dưới của họ và đặt bàn chân của bạn lên. Điều này tạo ra thế Dogfight",
-        "action": "thế Dogfight"
+        "condition": "Bước 3, đưa đầu gối ngoài qua",
+        "action": "Đưa đầu gối ngoài qua lưng dưới của họ và đặt bàn chân. Đó là lúc Half Guard thành Dogfight"
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Từ Dogfight, bạn có ba nhánh: single leg (họ post tay xa), knee tap (họ post gần) hoặc re-Guard (họ lao vào bạn)"
+        "condition": "Chọn cửa từ Dogfight",
+        "action": "Họ post tay xa thì vào single leg. Họ post gần thì knee tap. Họ lao vào bạn thì re-Guard"
       }
     ],
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Half Guard phía dưới là một trong những vị trí phổ biến nhất trong BJJ, một lối thoát đáng tin cậy ở đây cải thiện đáng kể trò chơi tổng thể của bạn",
-    "Việc thoát Half Guard thành công sẽ dẫn trực tiếp đến vị trí hàng đầu thống trị (Side Control hoặc Mount qua pass)",
-    "Thoát khỏi Half Guard để vật sẽ ghi điểm trong cuộc thi (2 điểm) và thiết lập quyền kiểm soát hàng đầu"
+    "Half Guard phía dưới là một trong những thế gặp nhiều nhất trong BJJ. Thoát được ở đây cải thiện gần như cả game của bạn",
+    "Thoát Half Guard tốt thường đưa thẳng lên thế trên, Side Control hoặc Mount sau cú pass",
+    "Wrestle-up từ Half Guard ăn điểm takedown trong thi đấu và giữ luôn thế trên"
   ],
   "fixItFast": [
-    "Nếu họ đè bẹp bạn trước khi bạn nhận được underhook: hãy vào Deep Half Guard và sweep họ qua chân bị mắc kẹt",
-    "Nếu họ crossface bạn cứng: giấu đầu đi, đi về phía bạn và dùng cánh tay trên của bạn để ôm vào bắp tay của họ thay vì với tới underhook",
-    "Nếu đầu gối của họ trượt qua Half Guard của bạn: ngay lập tức lao vào họ, kẹp chân đang pass của họ vào giữa chân của bạn và đánh lại underhook"
+    "Nếu họ đè bẹp bạn trước khi có underhook: vào Deep Half Guard và sweep họ qua chân bị kẹt",
+    "Nếu họ crossface mạnh: giấu đầu, quay nghiêng, và dùng tay trên frame lên bắp tay họ thay vì với underhook",
+    "Nếu họ knee slide qua Half Guard: quay vào họ ngay, kẹp chân đang pass giữa hai chân bạn và đánh lại underhook"
   ]
 }

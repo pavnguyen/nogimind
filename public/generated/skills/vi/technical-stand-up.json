@@ -89,7 +89,7 @@
       },
       {
         "condition": "Đối thủ đẩy bạn xuống khi bạn bắt đầu đứng dậy",
-        "action": "Lái xe mạnh hơn qua chân trụ - không rơi trở lại thảm. Sức mạnh đến từ cơ mông và cơ tứ đầu, không phải từ cánh tay của bạn."
+        "action": "Lái xe mạnh hơn qua chân trụ - không rơi trở lại thảm. Sức mạnh đến từ cơ mông và cơ tứ đầu, không phải từ cánh tay bạn."
       },
       {
         "condition": "Đối thủ cố gắng vượt qua khi bạn đứng",
@@ -101,11 +101,11 @@
       },
       {
         "condition": "Bạn liên tục ngã về phía sau trong khi đứng lên",
-        "action": "Bàn chân của bạn quá xa bàn tay của bạn - hãy đưa nó lại gần hơn (trong vòng 2 inch tính từ bàn tay đã đặt). Đế ba chân yêu cầu chân và tay phải gần nhau."
+        "action": "Bàn chân bạn quá xa bàn tay bạn - hãy đưa nó lại gần hơn (trong vòng 2 inch tính từ bàn tay đã đặt). Đế ba chân yêu cầu chân và tay phải gần nhau."
       }
     ],
     "exitStrategies": [
-      "Nếu bạn không thể đứng dậy, nghĩa là trụ tay của bạn quá xa cơ thể - hãy đưa nó lại gần hông hơn.",
+      "Nếu bạn không thể đứng dậy, nghĩa là trụ tay bạn quá xa cơ thể - hãy đưa nó lại gần hông hơn.",
       "Nếu họ lấy lưng khi bạn đứng, nghĩa là bạn đã quay lưng lại với họ - hãy đối mặt với họ trong suốt quá trình đứng lên.",
       "Nếu không thể Technical Stand-Up (đối thủ đã ghim chân bạn), hãy dùng combat base hoặc granby roll thay thế."
     ]

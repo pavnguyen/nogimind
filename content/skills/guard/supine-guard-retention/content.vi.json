@@ -4,28 +4,28 @@
   "name": "Supine Guard Retention",
   "description": "Sử dụng khả năng di chuyển của hông, Knee Shields và khung chân để giữ chân bạn giữa bạn và passer khi lưng bạn chạm thảm.",
   "shortInstruction": "Hông rời khỏi thảm, đầu gối ở giữa bạn và họ, chân đặt trên hông - giữ tư thế nằm ngửa là kiểm soát thiệt hại có mục đích.",
-  "summary": "Khả năng giữ ngửa Guard là phương pháp bạn sử dụng khi nằm ngửa. Không giống như tư thế nằm ngửa Guard (nơi bạn hoạt động và di động), tư thế nằm ngửa có nghĩa là phục hồi cấu trúc từ một vị trí bị tổn hại. Công cụ của bạn là: nâng hông (shrimping), Knee Shields (chèn đầu gối của bạn vào giữa bạn và họ) và khung chân (đặt chân bạn lên hông hoặc bắp tay của họ). Mục tiêu luôn là quay lại phía bạn và thiết lập lại Guard đang hoạt động.",
+  "summary": "Khả năng giữ ngửa Guard là phương pháp bạn sử dụng khi nằm ngửa. Không giống như tư thế nằm ngửa Guard (nơi bạn hoạt động và di động), tư thế nằm ngửa có nghĩa là phục hồi cấu trúc từ một vị trí bị tổn hại. Công cụ của bạn là: nâng hông (shrimping), Knee Shields (chèn đầu gối bạn vào giữa bạn và họ) và khung chân (đặt chân bạn lên hông hoặc bắp tay họ). Mục tiêu luôn là quay lại phía bạn và thiết lập lại Guard đang hoạt động.",
   "whyItWorks": [
-    "Giữ hông của bạn khỏi thảm sẽ giúp họ không làm bạn bị bẹp hoàn toàn, lưng phẳng là Guard đã bị pass.",
+    "Giữ hông bạn khỏi thảm sẽ giúp họ không làm bạn bị bẹp hoàn toàn, lưng phẳng là Guard đã bị pass.",
     "Knee Shield tạo khoảng cách ngay cả khi bạn nằm ngửa - đầu gối là tuyến phòng thủ đầu tiên của bạn.",
-    "Khung chân ở hông hoặc bắp tay của họ sử dụng đòn bẩy dài nhất của bạn để đẩy họ ra xa.",
+    "Khung chân ở hông hoặc bắp tay họ sử dụng đòn bẩy dài nhất của bạn để đẩy họ ra xa.",
     "Nguyên tắc của Danaher: Việc giữ Guard là một chuỗi các lần khôi phục, mỗi lần khôi phục sẽ giúp bạn có thêm thời gian cho lần khôi phục tiếp theo."
   ],
   "commonMistakes": [
     "Nằm ngửa - tư thế nằm ngửa chỉ là tạm thời, không phải là tư thế nghỉ ngơi.",
-    "Đẩy bằng cánh tay thẳng khi họ lái xe về phía trước - điều này khiến khuỷu tay của bạn dễ bị Armbar.",
-    "Thả đầu gối của bạn xuống thảm sau shrimping - luôn giữ đầu gối của bạn ở giữa bạn và họ.",
-    "Để họ nắm lấy mắt cá chân của bạn và tách Guard của bạn, giữ cho chân bạn di chuyển và không chạm vào thảm."
+    "Đẩy bằng cánh tay thẳng khi họ lái xe về phía trước - điều này khiến khuỷu tay bạn dễ bị Armbar.",
+    "Thả đầu gối bạn xuống thảm sau shrimping - luôn giữ đầu gối bạn ở giữa bạn và họ.",
+    "Để họ nắm lấy mắt cá chân bạn và tách Guard của bạn, giữ cho chân bạn di chuyển và không chạm vào thảm."
   ],
   "coachingCues": [
     "Hông lên, đầu gối vào trong, bàn chân đặt trên hông.",
     "shrimp đầu tiên, khung thứ hai, chuyển động của hông tạo ra không gian.",
-    "Đầu gối của bạn là Guard của bạn, đừng để họ chạm vào thảm.",
+    "Đầu gối bạn là Guard của bạn, đừng để họ chạm vào thảm.",
     "Phục hồi về phía bạn - căn hộ đã chết."
   ],
   "safetySummary": [
-    "Đừng để họ ấn đầu bạn vào thảm khi họ ép về phía trước - dùng cánh tay của bạn đặt trên hông họ.",
-    "Bảo vệ xương sườn của bạn khỏi áp lực đầu gối bằng cách giữ khuỷu tay của bạn gần với cơ thể.",
+    "Đừng để họ ấn đầu bạn vào thảm khi họ ép về phía trước - dùng cánh tay bạn đặt trên hông họ.",
+    "Bảo vệ xương sườn bạn khỏi áp lực đầu gối bằng cách giữ khuỷu tay bạn gần với cơ thể.",
     "Khi shrimping, không vặn mạnh lưng dưới của bạn - chuyển động hông có kiểm soát sẽ ngăn ngừa chấn thương."
   ],
   "systemLogic": {
@@ -40,12 +40,12 @@
         "action": "Bạn chưa tạo đủ khoảng cách, shrimp ngày càng khó hơn. Một cú thoát hông lớn sẽ tốt hơn ba cú thoát hông nhỏ. Đưa đầu gối gần vào của bạn khi bạn shrimp."
       },
       {
-        "condition": "Đối thủ nắm lấy mắt cá chân của bạn và cố gắng tách Guard của bạn",
-        "action": "Đá chân của bạn ra và đưa nó trở lại hông của họ ngay lập tức. Giữ chân bạn di động và không chạm vào thảm - bàn chân đã đặt có thể bị ghim và tách ra."
+        "condition": "Đối thủ nắm lấy mắt cá chân bạn và cố gắng tách Guard của bạn",
+        "action": "Đá chân bạn ra và đưa nó trở lại hông họ ngay lập tức. Giữ chân bạn di động và không chạm vào thảm - bàn chân đã đặt có thể bị ghim và tách ra."
       },
       {
         "condition": "Knee Shield của bạn đã vào vị trí nhưng đối thủ vẫn vượt qua",
-        "action": "Góc hông của bạn không đúng - hãy xoay nhiều hơn về phía bạn khi bạn đưa đầu gối vào. Knee Shield phải có đường chéo, không phẳng."
+        "action": "Góc hông bạn không đúng - hãy xoay nhiều hơn về phía bạn khi bạn đưa đầu gối vào. Knee Shield phải có đường chéo, không phẳng."
       },
       {
         "condition": "Đối thủ vượt qua Knee Shield",
@@ -61,13 +61,13 @@
   "moneyDetails": [
     "Động tác đầu tiên của bạn phải luôn là shrimp, quay sang một bên và đẩy hông ra xa họ.",
     "Khi bạn shrimp, hãy chèn đầu gối gần vào giữa cơ thể bạn, đây là Knee Shield của bạn.",
-    "Đặt bàn chân trên của bạn lên hông họ và bàn chân dưới của bạn lên đầu gối của họ - hai điểm kiểm soát khoảng cách.",
+    "Đặt bàn chân trên của bạn lên hông họ và bàn chân dưới của bạn lên đầu gối họ - hai điểm kiểm soát khoảng cách.",
     "Khi bạn đã giữ được khoảng cách, hãy ngả người về phía mình (Knee Shield) hoặc Seated Guard, không bao giờ nằm ngửa."
   ],
   "nextStep": "Sau khi giữ nằm ngửa, hãy tìm hiểu hệ thống Knee Shield và giữ Guard ngồi để xây dựng chuỗi giữ Guard hoàn chỉnh.",
   "fixItFast": [
     "Họ tiếp tục lái xe qua? shrimp khó hơn và xa hơn, một cú thoát hông lớn sẽ tốt hơn ba cú thoát hông nhỏ.",
-    "Knee Shield sẽ không ở lại? Xoay nhiều hơn về phía bạn và kẹp đầu gối của bạn vào khuỷu tay.",
+    "Knee Shield sẽ không ở lại? Xoay nhiều hơn về phía bạn và kẹp đầu gối bạn vào khuỷu tay.",
     "Không thể quay lại chỗ ngồi? Thay vào đó, hãy sử dụng Technical Stand-Up cho wrestle up."
   ]
 }

@@ -38,7 +38,7 @@
     "decisionTree": [
       {
         "condition": "Trong Giai đoạn 1 (Bước ngoài)",
-        "action": "từ headquarters, bước chân dẫn đầu của bạn ra bên ngoài chân gần của họ. Điều này tạo ra góc cho cú kéo"
+        "action": "từ headquarters, bước chân dẫn đầu bạn ra bên ngoài chân gần của họ. Điều này tạo ra góc cho cú kéo"
       },
       {
         "condition": "Ở Giai đoạn 2 (Nắm chân)",
@@ -46,17 +46,18 @@
       },
       {
         "condition": "Ở Giai đoạn 3 (Kéo)",
-        "action": "kéo chân của họ ngang qua cơ thể bạn về phía hông xa của bạn. Điều này làm hông họ rời xa bạn. Khi hông xoay, họ phải chống cả hai tay để giữ thăng bằng"
+        "action": "kéo chân họ ngang qua cơ thể bạn về phía hông xa của bạn. Điều này làm hông họ rời xa bạn. Khi hông xoay, họ phải chống cả hai tay để giữ thăng bằng"
       },
       {
         "condition": "Ở Giai đoạn 4 (Ghim)",
-        "action": "Khi hông của họ đã xoay và tay đã chống, hãy ghim chân họ xuống thảm và vòng sang phía đối diện. Vào Side Control hoặc Back Control"
+        "action": "Khi hông họ đã xoay và tay đã chống, hãy ghim chân họ xuống thảm và vòng sang phía đối diện. Vào Side Control hoặc Back Control"
       },
       {
         "condition": "Leg Drag không thành công (họ chơi lại Guard)",
         "action": "reset về headquarters và thử một đường pass khác (Knee Cut hoặc Backstep)"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Leg Drag là vị trí pass ưu thế nhất trong BJJ, không đường pass nào khác cho bạn quyền kiểm soát hoàn toàn như vậy",

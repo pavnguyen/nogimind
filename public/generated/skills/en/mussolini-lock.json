@@ -89,20 +89,20 @@
   "locale": "en",
   "description": "The Mussolini Lock is a Cross-Achilles Shin Lock from the 50/50 leg entanglement. Instead of cranking the foot to expose the heel, you bring the opponent's foot across your centerline, cross your legs over their Achilles and seat the bony edge of your forearm on the lower shin, anchor their ankle against your body, and rotate your torso to shear the shin against the ankle. It is available any time the opponent's foot crosses your body, most often from 50/50 or 90/10, and it still finishes when they defend a conventional Ankle Lock by stiffening the foot into a 'boot' shape.",
   "shortInstruction": "From 50/50, bring their foot across your centerline, cross your legs over their Achilles and seat the bony edge of your forearm on the lower shin, anchor the ankle to your body, then rotate your torso to shear the shin against the ankle.",
-  "summary": "The Mussolini Lock is a Cross-Achilles Shin Lock from the 50/50 leg entanglement. It attacks the shin and ankle instead of the heel, so it works in the crossed-feet stalemate and survives the boot defense. It chains directly into Heel Hooks, Back Takes and Kneebars.",
+  "summary": "From 50/50, the Mussolini Lock attacks the Achilles with the shin: a Cross-Achilles Shin Lock. It attacks the shin and ankle, so it works in the crossed-feet stalemate and survives the boot defense. It chains directly into Heel Hooks, Back Takes and Kneebars.",
   "whyItWorks": [
-    "It shears the shin and ankle rather than rotating the heel, no clean heel exposure is required, so it is available inside the crossed-feet 50/50 stalemate where Heel Hooks stall",
+    "It shears the shin and ankle, no clean heel exposure is required, so it is available inside the crossed-feet 50/50 stalemate where Heel Hooks stall",
     "Concentrating the bony edge of the forearm across the lower shin and Achilles creates a shearing pressure the ankle cannot tolerate",
     "It only needs the ankle to sit against the side of your body, unlike the Woj Lock you do not have to slide the heel up onto the ribs, so it is available earlier and from more entanglements",
     "The standard ankle-lock defense of stiffening the foot into a 'boot' does not defeat it, because the pressure is on the shin, not on a levered foot",
     "When they defend the lock their reaction exposes the heel or the back, so the shin lock feeds the rest of the leg-locking system"
   ],
   "commonMistakes": [
-    "Finishing it like an Ankle Lock, cranking the foot instead of shearing the shin; if you are reaching for the heel, you are trying the wrong technique",
-    "Seating the pressure too low on the foot instead of placing the bony edge high on the lower shin and Achilles",
+    "Finishing it like an Ankle Lock, cranking the foot; if you are reaching for the heel, you are trying the wrong technique",
+    "Seating the pressure too low on the foot",
     "Letting them retract the crossed foot before your anchor is set, the lock only exists while their foot is across your body",
     "Losing the cross-ashi (your Knee Line behind their thigh) so they can rotate their knee out and clear the entanglement",
-    "Turning it into a slow strength battle instead of using hip and torso rotation to close the angle"
+    "Turning it into a slow strength battle"
   ],
   "coachingCues": [
     "Bone on the shin, not the heel",
@@ -122,7 +122,7 @@
     "decisionTree": [
       {
         "condition": "You are in 50/50 with crossed feet and no heel exposure",
-        "action": "attack the Cross-Achilles Shin Lock instead of fighting for the heel"
+        "action": "attack the Cross-Achilles Shin Lock"
       },
       {
         "condition": "They stiffen the foot into a boot to defend",
@@ -199,7 +199,7 @@
         "commonMistake": "Focusing on the foot while your Knee Line opens.",
         "correctionCue": "Re-close your knee behind their thigh before re-gripping.",
         "liveCue": "Knee Line stays shut.",
-        "safetyNote": "If the Knee Line clears, release the finish and reset rather than twisting against the escape."
+        "safetyNote": "If the Knee Line clears, release the finish and reset."
       },
       {
         "id": "mussolini-forearm-on-lower-shin",
@@ -253,7 +253,7 @@
           "ankles"
         ],
         "whenToUse": "Only after the foot, Knee Line, forearm contact, and ankle anchor are secure.",
-        "whyItWorks": "Whole-body rotation produces a controlled shear through the captured shin rather than relying on a sudden foot crank.",
+        "whyItWorks": "Whole-body rotation produces a controlled shear through the captured shin.",
         "commonMistake": "Pulling hard with the arms or twisting explosively before control is set.",
         "correctionCue": "Remove slack, check the Knee Line, then rotate in a small progressive arc.",
         "liveCue": "Control first; slow torso turn.",
@@ -263,7 +263,7 @@
     "troubleshootingTips": [
       {
         "problem": "The boot defense stalls the finish.",
-        "quickFix": "Check that your forearm contact is on the lower shin rather than low on the foot.",
+        "quickFix": "Check that your forearm contact is on the lower shin.",
         "cue": "Bone on shin."
       },
       {
@@ -273,7 +273,7 @@
       },
       {
         "problem": "You feel forced to use arm strength.",
-        "quickFix": "Rebuild the body anchor and use a small torso rotation instead of pulling the foot.",
+        "quickFix": "Rebuild the body anchor and use a small torso rotation.",
         "cue": "Anchor, then rotate."
       }
     ],
@@ -325,7 +325,7 @@
       {
         "id": "mussolini-ready-shin-contact",
         "title": "Shin contact is correct",
-        "question": "Is the forearm's bony edge on the lower shin/Achilles rather than cranking the foot?",
+        "question": "Is the forearm's bony edge on the lower shin/Achilles",
         "successSignal": "Contact is visibly on the lower shin with the ankle supported.",
         "failureSignal": "Your grip is low on the foot or dependent on bending the toes.",
         "quickFix": "Re-seat the forearm on the shin and remove slack before applying force.",

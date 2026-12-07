@@ -1,0 +1,163 @@
+{
+  "id": "eighty-twenty",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "80/20",
+  "aliases": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "80 20 guard"
+  ],
+  "tags": [
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "leg entanglement",
+    "50/50",
+    "saddle"
+  ],
+  "relatedSkills": [
+    {
+      "id": "saddle-inside-sankaku-control",
+      "type": "chain"
+    },
+    {
+      "id": "backside-50-50-control",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "supporting"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "reverse-closed-guard",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "eighty-twenty",
+    "backside-50-50",
+    "saddle-inside-sankaku",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "backside-50-50-control",
+    "fifty-fifty-to-heel-exposure"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If they clear the knee line: the inside leg is not through far enough. Reset and re-enter",
+    "If the secondary leg posts: block it with your hip before you do anything else",
+    "If they turn into you: their hip is free, so back out to the 50/50 and start again",
+    "If your heel is exposed: stop improving and defend. The position is not worth the risk"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The 80/20 is the position between the 50/50 and the saddle. Your inside leg threads through their knee line and your hip sits closer to their knee than theirs sits to yours, so most of the control is yours. It is an entry, not a finish. Heel exposure only means something once the knee line is trapped.",
+  "shortInstruction": "Thread the inside leg through the knee line, pin their foot to your hip, block the secondary leg and hide your own heel before you look at the ankle.",
+  "summary": "The name describes the share of control, not a rule about points. In the 50/50 both players can attack. In the 80/20 one has the angle and the other is behind. That is why it is worth learning as its own step, and it is also why the position comes with an obligation: the player who is behind should be defending the knee line, not reaching for a foot.",
+  "whyItWorks": [
+    "The inside leg through the knee line turns their hip away, so the far hip cannot rotate into the escape",
+    "Pinning their foot to your hip keeps the leg where you can control it",
+    "Blocking the secondary leg removes the one escape that actually works, the free leg framing you away",
+    "Hiding your own heel while you improve the position keeps their counterattack off the table"
+  ],
+  "commonMistakes": [
+    "Hunting the heel before the knee line is secure, which trades a finish you do not have for a heel you do",
+    "Leaving the secondary leg free while you focus on the trapped one",
+    "Letting the inside leg sit across the thigh, which is the 50/50 again",
+    "Turning away from their free leg to enjoy the position, which is when it comes apart"
+  ],
+  "coachingCues": [
+    "Knee line first",
+    "Foot on the hip",
+    "Block the second leg",
+    "Hide the heel, then finish"
+  ],
+  "safetySummary": [
+    "High risk. This is a leg entanglement, so the safety hierarchy applies to both players: know where the heel is and which way the knee can rotate before anyone adds a finish",
+    "Do not reap or crank to hold the position. The control is the knee line and the hip, not the ankle",
+    "Drill with a partner who knows when to tap, and never add speed to beat a hand fight. The rules that apply to heel hooks apply here",
+    "If you cannot tell whether the knee line is trapped, stop and reset. Guessing is how knees get hurt"
+  ],
+  "systemLogic": {
+    "corePrinciple": "80/20: thread the inside leg through the knee line, pin the foot to the hip, block the secondary leg, hide the heel, and only then look for the finish.",
+    "decisionTree": [
+      {
+        "condition": "They block the reaping leg",
+        "action": "switch to the outside sankaku"
+      },
+      {
+        "condition": "They keep the knee line free",
+        "action": "back out to the backside 50/50 and re-enter with a better angle"
+      },
+      {
+        "condition": "The secondary leg posts on your hip",
+        "action": "clear it with your hip before improving, the free leg is the real escape"
+      },
+      {
+        "condition": "They reach for your heel",
+        "action": "hide the heel and defend the knee line, do not trade finishes"
+      }
+    ],
+    "exitStrategies": [
+      "If the entanglement is not clean, disengage and re-enter from the 50/50",
+      "If their knee line comes free, let go and stand up"
+    ]
+  },
+  "moneyDetails": [
+    "The inside leg goes through the knee line, not over the thigh",
+    "Their foot stays on your hip. If it slides to your ribs, the control point is gone",
+    "Your hips are the wall that stops them turning in, so they stay low and connected"
+  ],
+  "fixItFast": [
+    "Knee line keeps coming free: the inside leg is not deep enough, re-thread it",
+    "They turn in: your hip is not pressuring the thigh, drop it back down",
+    "Their free leg posts: block it first and stop improving",
+    "You feel your own heel turn: stop and defend, the position can be rebuilt"
+  ]
+}

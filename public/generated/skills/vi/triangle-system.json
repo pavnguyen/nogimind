@@ -45,9 +45,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu cảm thấy cú choke bị lỏng, góc của bạn chưa đủ sắc nét - hãy đưa hông của bạn ra xa họ hơn.",
+    "Nếu cảm thấy cú choke bị lỏng, góc của bạn chưa đủ sắc nét - hãy đưa hông bạn ra xa họ hơn.",
     "Nếu họ stack bạn, hãy thả Triangle và thoát hông, đừng chống lại stack.",
-    "Nếu họ kéo cánh tay bị mắc kẹt ra thì vị trí chân của bạn đã sai - hãy giữ lại cánh tay bằng chân của bạn."
+    "Nếu họ kéo cánh tay bị mắc kẹt ra thì vị trí chân bạn đã sai - hãy giữ lại cánh tay bằng chân bạn."
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.744Z",
@@ -62,11 +62,11 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Khóa một vai vào và một vai ra ngoài, bẻ tư thế của đối phương, cắt góc và siết chặt - Triangle là choke bằng chân, dùng chính vai của đối phương để đóng cú choke.",
+  "description": "Khóa một vai vào và một vai ra ngoài, bẻ tư thế của đối phương, cắt góc và siết chặt - Triangle là choke bằng chân, dùng chính vai đối phương để đóng cú choke.",
   "shortInstruction": "Một tay vào, một tay đưa ra, tư thế bẻ cong, cắt góc, siết chặt - Triangle là lực điều khiển cuối cùng của Guard.",
-  "summary": "Triangle choke là tỷ lệ submission cao nhất từ Closed Guard. Nó hoạt động bằng cách nhốt một trong hai cánh tay của họ vào trong chân bạn trong khi cánh tay còn lại ở bên ngoài, tạo ra 'Triangle' chân của bạn quanh cổ và cánh tay của họ. Khi bạn cắt một góc (đưa hông của bạn ra xa họ), vai của họ sẽ ấn vào một bên động mạch cảnh của họ trong khi chân của bạn sẽ ép vào bên kia. Vai của đối phương trở thành một phần của cú choke - đây là lý do tại sao Triangle lại hiệu quả đến vậy.",
+  "summary": "Triangle choke là tỷ lệ submission cao nhất từ Closed Guard. Nó hoạt động bằng cách nhốt một trong hai cánh tay họ vào trong chân bạn trong khi cánh tay còn lại ở bên ngoài, tạo ra 'Triangle' chân bạn quanh cổ và cánh tay họ. Khi bạn cắt một góc (đưa hông bạn ra xa họ), vai họ sẽ ấn vào một bên động mạch cảnh của họ trong khi chân bạn sẽ ép vào bên kia. Vai đối phương trở thành một phần của cú choke - đây là lý do tại sao Triangle lại hiệu quả đến vậy.",
   "whyItWorks": [
-    "Vai của đối phương thực hiện đòn siết cổ - cơ thể của họ được sử dụng để chống lại họ.",
+    "Vai đối phương thực hiện đòn siết cổ - cơ thể của họ được sử dụng để chống lại họ.",
     "Cắt góc (đưa hông ra xa) sẽ siết chặt cú choke mà không cần bóp mạnh hơn.",
     "Triangle bẫy một cánh tay, ngăn không cho họ đăng hoặc căn cứ để thoát.",
     "Nguyên tắc Danaher: Triangle là choke hiệu quả nhất về mặt cơ học trong BJJ, khi góc đúng thì gần như không cần lực ép."
@@ -80,8 +80,8 @@
   "coachingCues": [
     "Một tay vào, một tay ra, đó là Triangle.",
     "Phá tư thế, cắt góc, khóa, bóp.",
-    "Đưa hông của bạn ra xa - góc tạo ra cú choke.",
-    "Vai của họ là đối tác của bạn - hãy để nó giúp bạn."
+    "Đưa hông bạn ra xa - góc tạo ra cú choke.",
+    "Vai họ là đối tác của bạn - hãy để nó giúp bạn."
   ],
   "safetySummary": [
     "Triangle nén động mạch cổ và động mạch cảnh, áp dụng dần dần và thả ra khi họ tap.",
@@ -89,7 +89,7 @@
     "Thả ngay khi tap - Triangle choke có thể khiến đối thủ bất tỉnh nhanh chóng."
   ],
   "systemLogic": {
-    "corePrinciple": "Guard: kẹp cánh tay của họ qua cơ thể bạn → một tay vào, một tay ra → phá vỡ tư thế của họ → khóa Triangle (ống chân ngang phía sau đầu gối của bạn) → cắt góc → siết chặt.",
+    "corePrinciple": "Guard: kẹp cánh tay họ qua cơ thể bạn → một tay vào, một tay ra → phá vỡ tư thế của họ → khóa Triangle (ống chân ngang phía sau đầu gối bạn) → cắt góc → siết chặt.",
     "decisionTree": [
       {
         "condition": "Chuỗi Triangle với Armbar",
@@ -103,14 +103,14 @@
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Cánh tay bị mắc kẹt của họ phải nằm ngang qua đường giữa của bạn - hãy ghim cánh tay của họ vào ngực bạn bằng bàn tay cùng phía của bạn.",
+    "Cánh tay bị mắc kẹt của họ phải nằm ngang qua đường giữa của bạn - hãy ghim cánh tay họ vào ngực bạn bằng bàn tay cùng phía của bạn.",
     "Khóa Triangle của bạn bằng cách đặt ống chân của chân trên qua phía sau đầu gối của chân dưới.",
-    "Cắt góc bằng cách đưa hông của bạn ra xa họ - bạn càng đi xa thì vòng cổ càng chặt.",
+    "Cắt góc bằng cách đưa hông bạn ra xa họ - bạn càng đi xa thì vòng cổ càng chặt.",
     "Cú siết thắt lại khi bạn ép hai đầu gối vào nhau và kéo đầu họ xuống."
   ],
   "nextStep": "Sau Triangle System, học Armbar từ Triangle và các chuyển tiếp sang sweep.",
   "fixItFast": [
-    "Choke cảm thấy lỏng lẻo? Đưa hông của bạn ra xa hơn - góc là chìa khóa.",
+    "Choke cảm thấy lỏng lẻo? Đưa hông bạn ra xa hơn - góc là chìa khóa.",
     "Họ stack bạn? Thoát khỏi hông và tấn công lại - đừng chống lại stack.",
     "Họ posture? Tấn công Armbar trên cánh tay còn lại."
   ]

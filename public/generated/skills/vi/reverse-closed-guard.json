@@ -1,0 +1,167 @@
+{
+  "id": "reverse-closed-guard",
+  "domain": "guard_offense",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Reverse Closed Guard",
+  "aliases": [
+    "reverse closed guard",
+    "reverse-closed",
+    "reversed closed guard"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "reverse closed guard",
+    "leg lock entry",
+    "k-guard",
+    "outside ashi",
+    "no gi guard"
+  ],
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "supporting"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "chain"
+    },
+    {
+      "id": "half-butterfly-to-leg-entanglements",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-x-control",
+      "type": "supporting"
+    },
+    {
+      "id": "eighty-twenty",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-closed-guard",
+    "closed-guard",
+    "k-guard-position",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "inside-position",
+    "knee-line",
+    "guard-retention-layers"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ giữ đường gối: guard chưa khép đủ ra sau gối. Reset và khép lại",
+    "Họ bước ra khỏi vòng chân: đừng đuổi, lấy K-guard hoặc outside ashi mà cú bước mở ra",
+    "Họ crossface: đầu chưa đủ về phía chân, hông còn bẹp",
+    "Gót bạn hở: dừng việc vào và phòng thủ. Guard dựng lại được từ góc an toàn hơn"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Reverse Closed Guard là closed guard chơi với đầu quay về phía chân đối thủ. Hai bàn chân khép ra sau cả hai đầu gối thay vì vòng quanh hông, nên guard kiểm soát chân chứ không kiểm soát tư thế. Trong no-gi, đây là cửa vào leg lock: nó dẫn tới K-guard, 50/50 và outside sankaku. Khác với reverse de la Riva, nơi chân móc vào một chân thay vì khép vòng.",
+  "shortInstruction": "Xoay đầu về phía chân họ, khép hai bàn chân ra sau cả hai gối, giữ hông dưới nền của họ và kiểm soát đầu gối trước khi tìm thế khóa.",
+  "summary": "Vị trí này còn tranh cãi. Người xem nó là lớp tiếp theo của guard, người xem nó là một giai đoạn chỉ chạy vì đối thủ chưa tập chống. Kiểu gì thì nó vẫn là cửa vào thế khóa chân, nên nó thừa hưởng luôn quy tắc an toàn của leg lock: gót bạn quan trọng ngang gót họ. Học kèm phần an toàn, hoặc đừng học.",
+  "whyItWorks": [
+    "Khép ra sau đầu gối kiểm soát đúng cái chân người trên cần để bước, nên cú pass quen thuộc của họ bắt đầu từ nền xấu hơn",
+    "Đầu quay về phía chân đưa cổ bạn ra khỏi tầm crossface, đúng thứ closed guard thường phải giải quyết trước",
+    "Hai bàn chân nối với cả hai đầu gối cùng lúc, nên một cú bước không gỡ được",
+    "Vị trí nằm sát K-guard và outside ashi, nên khi guard đã khép thì đường vào rất ngắn"
+  ],
+  "commonMistakes": [
+    "Khép bàn chân quanh hông, tức là closed guard với cái đầu ở chỗ tệ hơn",
+    "Để người trên giữ đường gối trong khi bạn với vào thế khóa",
+    "Xoay đầu về phía chân nhưng để hông bẹp, nên không có góc phía sau guard",
+    "Vào leg lock mà không giấu gót mình, tức là đổi một chỗ hở lấy một chỗ hở khác"
+  ],
+  "coachingCues": [
+    "Đầu về phía chân, bàn chân sau gối",
+    "Hông dưới nền của họ",
+    "Gối trước, thế khóa sau",
+    "Giấu gót trong lúc vào"
+  ],
+  "safetySummary": [
+    "Rủi ro cao. Đây là cửa vào leg lock, nên thứ tự an toàn áp dụng cho mọi thứ nó dẫn tới. Biết đường gối và gót trước khi tăng tốc",
+    "Đừng reap để ép guard khép, và đừng ép thế khóa khi đường gối của mình đang bị giữ",
+    "Cả hai phải biết tap. Drill phần vào chậm, cẩn thận như với mọi thế heel hook",
+    "Nếu thấy vị trí thành cuộc đua tới gót thì dừng. Đó là lúc bài drill hết an toàn"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Reverse Closed Guard: xoay đầu về phía chân, khép bàn chân ra sau cả hai gối, giữ hông dưới nền, kiểm soát gối và giấu gót trước khi vào.",
+    "decisionTree": [
+      {
+        "condition": "Họ ngẩng lên để mở bàn chân",
+        "action": "giữ bàn chân khép và đi theo hông, đừng để guard thành cú đẩy chân thẳng"
+      },
+      {
+        "condition": "Họ bước lùi để phá khóa",
+        "action": "lấy K-guard hoặc outside ashi mà cú bước mở ra"
+      },
+      {
+        "condition": "Họ pass sang bên",
+        "action": "ngồi lên vào sweep thay vì đuổi theo thế khóa"
+      },
+      {
+        "condition": "Họ với gót bạn",
+        "action": "giữ đường gối và reset guard, đừng đổi chân"
+      }
+    ],
+    "exitStrategies": [
+      "Guard mở thì chuyển sang K-guard thay vì giữ bàn chân đã bị bẻ",
+      "Người trên đã qua đường gối thì đứng lên hoặc về seated guard, đừng vào chân từ góc xấu"
+    ]
+  },
+  "moneyDetails": [
+    "Bàn chân khép ra sau gối, không bắt chéo ở cổ chân quanh hông",
+    "Đầu quay về phía chân họ, hông ở dưới chứ không bẹp",
+    "Đầu gối là kiểm soát đầu tiên. Leg lock là thứ kiểm soát đó cho phép, không phải thứ thay thế nó"
+  ],
+  "fixItFast": [
+    "Bàn chân cứ tuột: khép cao hơn, ra sau gối, không phải ở cẳng chân",
+    "Họ crossface: đưa đầu xa hơn về phía chân họ và nhấc hông lên",
+    "Họ bước ra: lấy K-guard mà cú bước cho bạn",
+    "Gót bạn bị xoay: dừng và phòng thủ, cửa vào không đáng đánh đổi bằng cái gối"
+  ]
+}

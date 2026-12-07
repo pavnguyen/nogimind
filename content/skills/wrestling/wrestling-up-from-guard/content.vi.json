@@ -8,7 +8,7 @@
   "whyItWorks": [
     "Wrestle-up trừng phạt đối thủ vì đã đứng trong Guard của bạn - nếu họ đứng, bạn sẽ đứng lên theo",
     "underhook và 2-on-1 giúp bạn kiểm soát phần thân trên để ngăn họ sprawl hoặc crossface",
-    "Mục tiêu Shin-to-shin ngăn đối thủ lùi lại khi bạn đứng - ống chân của bạn chặn chân họ",
+    "Mục tiêu Shin-to-shin ngăn đối thủ lùi lại khi bạn đứng - ống chân bạn chặn chân họ",
     "Wrestle-up tạo ra một tình thế tiến thoái lưỡng nan cho người pass: họ phải giao tranh (và có nguy cơ bị sweep) hoặc rút lui (và bỏ nỗ lực pass)"
   ],
   "commonMistakes": [
@@ -42,7 +42,7 @@
       },
       {
         "condition": "Sử dụng Entry 2 (Shin-to-Shin)",
-        "action": "nhập shin-to-shin Guard bằng cách đặt ống chân của bạn ngang qua ống chân gần của họ. Khi bạn đứng, ống chân sẽ chặn chân họ lùi lại. Đứng lên vào Single Leg ở cùng một phía"
+        "action": "nhập shin-to-shin Guard bằng cách đặt ống chân bạn ngang qua ống chân gần của họ. Khi bạn đứng, ống chân sẽ chặn chân họ lùi lại. Đứng lên vào Single Leg ở cùng một phía"
       },
       {
         "condition": "Sử dụng Entry 3 (2-on-1)",
@@ -52,7 +52,8 @@
         "condition": "Ứng dụng chung",
         "action": "mỗi entry đều dẫn đến kết quả giống nhau: Single Leg, Body Lock, Front Headlock hoặc Back Take"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Wrestle-up là kỹ năng tấn công quan trọng nhất trong no-gi Guard hiện đại, nếu không có nó, Guard của bạn chỉ mang tính phòng thủ",

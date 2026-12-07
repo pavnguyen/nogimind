@@ -1,9 +1,38 @@
 {
-  "generatedAt": "2026-10-11T08:17:24.407Z",
-  "totalVideos": 578,
-  "okVideos": 578,
-  "brokenCount": 0,
-  "metadataMismatchCount": 0,
-  "broken": [],
-  "mismatches": []
+  "generatedAt": "2026-12-07T04:35:57.721Z",
+  "totalVideos": 617,
+  "okVideos": 616,
+  "brokenCount": 1,
+  "metadataMismatchCount": 3,
+  "broken": [
+    {
+      "skillId": "wiltse-knee-slice",
+      "youtubeId": "4VT-CyXLeQY",
+      "title": "Andrew Wiltse Knee Slice Entry",
+      "reason": "error"
+    }
+  ],
+  "mismatches": [
+    {
+      "skillId": "choi-bar",
+      "youtubeId": "htFa8H5lbT8",
+      "field": "channel",
+      "stored": "Cobrinha Brazilian Jiu-Jitsu & Fitness",
+      "source": "Cobrinha Online"
+    },
+    {
+      "skillId": "arm-drag-system",
+      "youtubeId": "dnIqh4cMfz8",
+      "field": "title",
+      "stored": "Armdrag TAKEDOWNS | Grappling BJJ",
+      "source": "Arm drag TAKEDOWNS | Grappling BJJ"
+    },
+    {
+      "skillId": "stance-movement-basics",
+      "youtubeId": "navVO2rtovY",
+      "field": "title",
+      "stored": "BJJ Stance and Posture for Beginners | Jiu Jitsu Tutorial – Coach Nic Gregoriades",
+      "source": "BJJ Stance and Posture for Beginners | Jiu Jitsu Fundamentals"
+    }
+  ]
 }

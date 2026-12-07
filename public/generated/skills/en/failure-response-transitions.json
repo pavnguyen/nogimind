@@ -58,14 +58,14 @@
     "hasStateMachine": false
   },
   "locale": "en",
-  "description": "The plan for when a technique fails: change angle, change grip, change position, or retreat safely. Every technique fails eventually, the grappler with a pre-planned Failure Response wins more matches than the one who freezes.",
+  "description": "A plan for the moment a technique fails. Instead of freezing, you adjust the angle, the grip or the position, and retreat only when the first three have been tried.",
   "shortInstruction": "When a technique fails, follow the sequence: change the angle first, change the grip second, change the position third, and retreat safely only as a last resort.",
-  "summary": "Failure Response is a structured decision tree for when Technique A does not work. The system has four escalating responses: (1) angle adjustment, shift your body 10-30 degrees without changing the technique, (2) grip adjustment, change where or how you hold the opponent, (3) position change, move to a different position while maintaining the same attack theme, (4) safe retreat, disengage and reset to neutral. The key principle is to exhaust options 1-3 before accepting option 4.",
+  "summary": "A failed attack has four possible responses, and each one costs more than the last. First shift your body 10-30 degrees without changing the technique. Then change where or how you hold the opponent. Then move to a different position while keeping the same attack theme. Safe retreat is the last step, not the first, because backing out gives the opponent time to reset.",
   "whyItWorks": [
-    "Most technique failures are caused by a minor misalignment of angles or grips, adjusting 10-30 degrees often makes the same technique work without changing it",
-    "Changing the grip (e.g., pocket grip to Kimura grip, collar tie to overhook) alters the mechanical leverage without requiring a new position entry",
-    "Having a pre-planned Failure Response eliminates hesitation, the grappler who knows what to do when technique A fails is always one step ahead",
-    "Retreat safely should be the last resort because retreating gives the opponent time to reset their own defense and attack"
+    "Most failed techniques are a few degrees off or one grip away from working, so the first fix is smaller than a new technique",
+    "A grip change alters the leverage without needing a new entry. Pocket grip to Kimura grip is the same position with a different job",
+    "Having the four steps ready removes hesitation, and hesitation is what turns a failed attack into a bad position",
+    "Retreating costs you the initiative, which is why it sits at the end of the list"
   ],
   "commonMistakes": [
     "Freezing when a technique fails, hesitation gives the opponent time to counter-attack or escape entirely",
@@ -82,7 +82,7 @@
   "safetySummary": [
     "Do not force a failed technique, repeating a submission attempt that is well-defended increases injury risk for both partners",
     "When retreating from a failed attack, protect your neck and limbs, the opponent will counter-attack as you disengage",
-    "If you feel joint pressure during a failed submission attempt, release immediately and reset rather than fighting the wrong angle"
+    "If you feel joint pressure during a failed submission attempt, release immediately and reset"
   ],
   "systemLogic": {
     "corePrinciple": "The Failure Response system has four levels: Angle → Grip → Position → Retreat. Each level must be exhausted before moving to the next",
@@ -112,7 +112,7 @@
   },
   "moneyDetails": [
     "A structured Failure Response system separates advanced grapplers from intermediates, the best in the world never 'fail', they just transition to the next attack",
-    "The ability to chain failures into new attacks is more valuable than any single technique because it guarantees you are always threatening something",
+    "Chaining failures into new attacks matters more than any single technique, because you are always threatening something",
     "Gordon Ryan's most dangerous quality is not his finishing percentage, it is that he never stops attacking even when the first technique fails"
   ],
   "fixItFast": [

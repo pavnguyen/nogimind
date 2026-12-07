@@ -1,0 +1,72 @@
+{
+  "id": "leg-weave-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Leg Weave Passing",
+  "aliases": [
+    "weave pass",
+    "leg weave",
+    "weave passing"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "leg weave",
+    "weave pass",
+    "half guard pass",
+    "knee shield",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "deep-half-guard",
+      "type": "chain"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "quarter-guard",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "half-guard-knee-shield",
+    "knee-cut-passing"
+  ],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "knee-shield-half-guard",
+    "headquarters-top"
+  ],
+  "relatedConcepts": [
+    "pressure-direction",
+    "wedges",
+    "hip-line-shoulder-line"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

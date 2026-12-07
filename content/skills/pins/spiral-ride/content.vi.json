@@ -14,13 +14,13 @@
   "commonMistakes": [
     "Đẩy đùi cùng hướng với kéo vai - họ phải ngược chiều nhau",
     "Giải phóng áp lực sau khi xoắn ốc bắt đầu - duy trì cả hai điểm tiếp xúc cho đến khi sụp đổ",
-    "Ở quá cao - ngực của bạn phải được nối với lưng của họ trong suốt",
+    "Ở quá cao - ngực bạn phải được nối với lưng họ trong suốt",
     "Không tiến tới Back Control đủ nhanh sau khi sụp đổ"
   ],
   "coachingCues": [
     "Đẩy đùi, kéo vai",
     "Hướng đối diện, tạo hình xoắn ốc",
-    "Giữ kết nối vượt qua sự sụp đổ",
+    "Giữ kết nối qua cú sụp",
     "Spiral rồi Back Take"
   ],
   "safetySummary": [
@@ -38,7 +38,7 @@
     "decisionTree": [
       {
         "condition": "Trong Giai đoạn 1 (Thiết lập liên hệ)",
-        "action": "đặt mình bên cạnh Turtle (vuông góc). Đặt bàn tay gần của bạn lên đùi xa của họ (lòng bàn tay phẳng, các ngón tay hướng về phía hông của họ). Đặt bàn tay xa của bạn lên vai gần của họ (lòng bàn tay trên bả vai của họ)"
+        "action": "đặt mình bên cạnh Turtle (vuông góc). Đặt bàn tay gần của bạn lên đùi xa của họ (lòng bàn tay phẳng, các ngón tay hướng về phía hông họ). Đặt bàn tay xa của bạn lên vai gần của họ (lòng bàn tay trên bả vai họ)"
       },
       {
         "condition": "Trong Giai đoạn 2 (Áp dụng Xoay vòng)",
@@ -46,13 +46,14 @@
       },
       {
         "condition": "Ở Giai đoạn 3 (Back Take)",
-        "action": "khi họ ngã sang một bên hoặc hông, hãy thả tay nắm xoắn ốc ra và thay thế bằng seatbelt. Trượt đầu gối gần của bạn vào đường hông của họ và cố định Back Control"
+        "action": "khi họ ngã sang một bên hoặc hông, hãy thả tay nắm xoắn ốc ra và thay thế bằng seatbelt. Trượt đầu gối gần của bạn vào đường hông họ và cố định Back Control"
       },
       {
         "condition": "vòng xoắn ốc thất bại (họ giữ thăng bằng)",
         "action": "chuyển sang Power Half Ride - Power Half Ride hoạt động khi Spiral Ride không hiệu quả"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Spiral Ride là thành phần thứ hai của hệ thống đấu vật phá Turtle (kết hợp với Power Half Ride) - cả hai đều cung cấp cho bạn một bộ công cụ hoàn chỉnh",

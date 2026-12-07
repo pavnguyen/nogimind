@@ -65,7 +65,7 @@
   "locale": "vi",
   "description": "Hip Heist là một wrestle-up bùng nổ từ Guard dưới lên để đứng dậy hoặc lấy lưng. Đó là cách nhanh nhất để đi từ Guard lên tư thế đứng chiếm ưu thế.",
   "shortInstruction": "Từ Open Guard, thắng underhook, vung chân ngoài ra sau, chống tay xuống thảm rồi lái lên đầu gối hoặc đứng dậy. Nếu họ đi theo, hãy vòng ra phía sau để Back Take.",
-  "summary": "Hip Heist dùng động tác xoay hông và vung chân để chuyển đột ngột từ Guard dưới lên tư thế quỳ hoặc đứng. Đây là wrestle-up nhanh nhất vì nó chuyển trực tiếp động lượng thoát hông của bạn thành tư thế đứng. Hip Heist đặc biệt hiệu quả trước những đối thủ nghiêng người về phía trước với áp lực nặng - động lượng về phía trước của họ trở thành năng lượng để bạn đứng lên.",
+  "summary": "Hip Heist dùng động tác xoay hông và vung chân để chuyển đột ngột từ Guard dưới lên tư thế quỳ hoặc đứng. Đây là wrestle-up nhanh nhất vì nó chuyển trực tiếp động lượng thoát hông bạn thành tư thế đứng. Hip Heist đặc biệt hiệu quả trước những đối thủ nghiêng người về phía trước với áp lực nặng - động lượng về phía trước của họ trở thành năng lượng để bạn đứng lên.",
   "whyItWorks": [
     "Động tác xoay hông tạo ra động lượng đưa bạn đến đầu gối mà không có sức mạnh của phần thân trên",
     "Áp lực về phía trước của đối phương (thường gặp khi pass Open Guard) cung cấp lực phản công mà bạn cần để nâng cao",
@@ -86,7 +86,7 @@
   ],
   "safetySummary": [
     "Hip Heist đòi hỏi hông dẻo - đừng cố vung chân nếu bạn cảm thấy căng cơ hông",
-    "Nếu Hip Heist thất bại và bạn nằm bẹt xuống, hãy bảo vệ đầu của bạn ngay lập tức và thiết lập lại Guard",
+    "Nếu Hip Heist thất bại và bạn nằm bẹt xuống, hãy bảo vệ đầu bạn ngay lập tức và thiết lập lại Guard",
     "Cẩn thận bị căng đầu gối khi lái từ Hip Heist lên đầu gối - khởi động đúng cách trước khi wrestle-up bùng nổ"
   ],
   "systemLogic": {
@@ -94,7 +94,7 @@
     "decisionTree": [
       {
         "condition": "Trong Giai đoạn 1 (underhook)",
-        "action": "từ Open Guard, thắng underhook ở bên bạn sẽ heist. Đầu của bạn phải tựa vào ngực họ"
+        "action": "từ Open Guard, thắng underhook ở bên bạn sẽ heist. Đầu bạn phải tựa vào ngực họ"
       },
       {
         "condition": "Ở Giai đoạn 2 (Xoay hông)",

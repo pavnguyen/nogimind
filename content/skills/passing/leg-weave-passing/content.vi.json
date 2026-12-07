@@ -1,0 +1,73 @@
+{
+  "id": "leg-weave-passing",
+  "locale": "vi",
+  "name": "Leg Weave Passing",
+  "description": "Leg Weave ghim đùi của người dưới bằng đầu gối và cẳng chân, rồi pass qua trên đó. Đây là câu trả lời cho một half guard không chịu mở và một knee shield cứ đưa vào lại. Cú weave không cần tốc độ. Nó cần đùi bị ghim đủ lâu để hông bạn bước vòng qua.",
+  "shortInstruction": "Luồn đầu gối và cẳng chân qua trên đùi họ, khép gối về phía khuỷu mình, dồn trọng lượng lên đùi đã ghim, rồi bước hông vòng quanh và ổn định side control trước khi gỡ chân.",
+  "summary": "Half guard khó khi người dưới giữ được đầu gối chắn ngang đường. Leg weave đưa đầu gối đó ra khỏi câu chuyện bằng cách ghim đùi dưới cẳng chân. Từ đó hông mới đi được. Lỗi gần như ai cũng mắc là gỡ chân đang weave quá sớm, tức là rời vị trí trước khi cú pass xong.",
+  "whyItWorks": [
+    "Cẳng chân ngang qua đùi biến chân đó thành một cái wedge, nên người dưới không đưa gối xuyên lại được",
+    "Trọng lượng bạn nằm trên đùi bị ghim, chặn cú hip escape trước khi nó bắt đầu",
+    "Cú weave hẹp, nên ngực bạn ở thấp và họ không tạo được khoảng cách bằng frame",
+    "Đòn này chạy trong no-gi vì kiểm soát đến từ cấu trúc, không từ một cú nắm"
+  ],
+  "commonMistakes": [
+    "Weave cẳng chân qua đầu gối thay vì qua đùi, để đầu gối vẫn tự do",
+    "Giữ hông cao, nên người dưới vẫn xoay xuống dưới bạn được",
+    "Gỡ chân ra sớm, trước khi side control ổn định",
+    "Với tay trong khi cú weave còn lỏng, và thế là guard được đưa vào lại"
+  ],
+  "coachingCues": [
+    "Cẳng chân qua đùi, gối về khuỷu",
+    "Trọng lượng lên chân đã ghim",
+    "Bước hông, đừng vội gỡ chân",
+    "Gỡ chân sau cùng"
+  ],
+  "safetySummary": [
+    "Rủi ro thấp. Không xoay, không khóa, nhưng cẳng chân nằm trên đùi và đường gối ở rất gần, nên giữ áp lực đều thay vì thả người xuống chân",
+    "Đừng vặn đùi hay xoắn gối để giữ cú weave. Chân không được ghim là do sai góc",
+    "Để partner có chỗ tap hoặc nói gối đang chịu lực, và nhấc người ra khỏi chân ngay"
+  ],
+  "keyCorrections": [
+    "Họ đưa gối vào lại: cẳng chân bạn quá cao. Weave qua đùi và khép gối",
+    "Họ xoay xuống dưới: trọng lượng bạn dồn về trước quá nhiều. Hạ hông lên chân đã ghim",
+    "Guard cứ quay lại: bạn gỡ chân quá sớm. Giữ tới khi side control ổn định",
+    "Họ vào deep half: đừng đuổi, đổi sang over-under hoặc body lock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Leg Weave Passing: weave cẳng chân qua đùi, khép gối về khuỷu, dồn trọng lượng lên chân đã ghim, rồi bước hông quanh và gỡ chân sau cùng.",
+    "decisionTree": [
+      {
+        "condition": "Họ giữ knee shield",
+        "action": "weave qua đùi và khép gối trước khi shield đẩy được bạn ra"
+      },
+      {
+        "condition": "Họ xoay xuống vào deep half",
+        "action": "đổi sang over-under hoặc body lock thay vì đuổi theo chân"
+      },
+      {
+        "condition": "Họ dựng frame lên vai bạn",
+        "action": "giữ weave và hạ ngực xuống, frame mất lực khi vai xuống"
+      },
+      {
+        "condition": "Họ gỡ về quarter guard",
+        "action": "giữ chân đã ghim và ổn định, quarter guard là lớp cuối trước khi pass xong"
+      }
+    ],
+    "exitStrategies": [
+      "Cú weave bị phá thì reset về headquarters và vào lại, đừng giữ cẳng chân lỏng",
+      "Họ thoát chân hẳn thì tách ra và pass từ thế đứng, đừng chồm vào"
+    ]
+  },
+  "moneyDetails": [
+    "Cú weave đi qua đùi, và đầu gối bạn dừng ngay cạnh khuỷu mình. Rộng hơn là đùi tuột",
+    "Hông là trọng lượng. Tay chỉ giữ cẳng chân đúng chỗ",
+    "Chỉ gỡ chân sau khi ngực đã nằm trên sườn họ, không bao giờ khi hông còn đang đi"
+  ],
+  "fixItFast": [
+    "Đùi trượt ra: weave sâu hơn và khép gối về khuỷu",
+    "Họ cứ xoay xuống: hạ hông lên đùi đã ghim",
+    "Pass xong rồi mất: giữ weave tới khi side control ổn định",
+    "Họ vào deep half: dừng weave và đổi đòn, đừng tranh chân"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "knee-pick",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Knee Pick",
+  "aliases": [
+    "knee pick takedown",
+    "knee tap",
+    "knee pick single"
+  ],
+  "tags": [
+    "family:wrestling",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "takedown",
+    "tie-up"
+  ],
+  "keywords": [
+    "knee pick",
+    "knee tap",
+    "low single",
+    "takedown",
+    "level change",
+    "wrestling for BJJ"
+  ],
+  "relatedSkills": [
+    {
+      "id": "ankle-pick-low-single",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "supporting"
+    },
+    {
+      "id": "hand-fighting",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "dogfight",
+    "seated-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "knee-line",
+    "head-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ bước chân lại sau: bạn kéo muộn. Nắm gối lúc trọng lượng đang đổi, không phải lúc họ đã cân lại",
+    "Họ chống tay: vòng về phía cánh tay đang chống. Trọng lượng họ dồn lên tay đó, không còn trên chân bạn đang giữ",
+    "Họ ngồi lại hoặc sprawl: đứng lên vào single leg hoặc body lock. Đừng quỳ trước mặt họ",
+    "Bạn ở dưới: technical stand up hoặc lùi về seated guard. Vật từ tư thế quỳ là đường ra chậm nhất"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Knee Pick là đòn vật nhắm vào chân dưới đầu gối. Bạn giành tie, bẻ tư thế đối thủ, hạ level rồi kéo gối về phía hông mình. Nền của bên chân đó đi theo cú kéo. Cả đòn không nhấc chân lên khỏi thảm, không xoắn chân, và kết thúc bằng pin hoặc single leg thay vì một pha scramble.",
+  "shortInstruction": "Giành tie và bẻ tư thế họ. Khuỵu gối hạ level, nắm gối phía gần bằng hai tay, kéo về hông mình, rồi bước vòng ra ngoài và giữ ngực thẳng.",
+  "summary": "Knee Pick nằm giữa ankle pick và single leg. Nó cần đúng cái tie và cú level change như hai đòn kia, nhưng bạn nắm chân cao hơn, nên dễ vào hơn khi partner giữ chân sau. Đứng thì đây là đòn vật nhập môn. Từ seated guard hay dogfight, nó là một trong những cách rẻ nhất để biến scramble thành thế trên. Đây không phải leg lock. Họ ngã rồi thì thả chân ra và lên pin.",
+  "whyItWorks": [
+    "Kéo gối về hông mình làm mất nền bên chân đó, nên trọng lượng họ nhúc nhích trước cả khi họ chọn cách phòng",
+    "Bạn hạ bằng gối, không hạ bằng lưng. Đầu vẫn cao, hông vẫn dưới người, và cổ không nằm trong tầm front headlock",
+    "Hai tay bám chân dưới đầu gối. Muốn gỡ, họ phải bước, và cú bước đó là lúc bạn vòng ra ngoài",
+    "Bạn kết ở phía ngoài, nên trọng lượng họ tiếp tục đi đúng hướng bạn đã kéo. Đòn kết ở thế kiểm soát, không kết ở scramble"
+  ],
+  "commonMistakes": [
+    "Gập lưng và với tay thẳng. Đầu bạn xuống dưới ngực họ, và đòn này thành mồi guillotine cho họ",
+    "Nắm đùi. Từ đó họ ngồi lại và chống tay được, còn bạn thì giữ một cái chân không nhúc nhích",
+    "Nhấc chân lên thay vì kéo về hông. Nhấc thì cần sức, mà họ vẫn đứng được trên một chân với một tay tự do",
+    "Kéo xong vẫn đứng đối diện. Đòn nhìn như xong nhưng không có góc nào phía sau"
+  ],
+  "coachingCues": [
+    "Tie trước, chân sau",
+    "Gối xuống, đầu lên",
+    "Kéo gối về hông",
+    "Bước ra ngoài, đừng bước vào"
+  ],
+  "safetySummary": [
+    "Rủi ro thấp, thiết kế là vậy. Không xoay, không nhấc, nhưng hai người cùng di chuyển chân một lúc, nên drill chậm trước khi tăng tốc",
+    "Kéo gối thẳng về hông mình. Đừng giật ngang hay xoắn chân, và thả ra nếu partner chống tay xuống thảm",
+    "Partner đang ngã thì dẫn họ xuống, đừng thả rơi. Người chống tay ra sau là người dễ đáp xuống bằng cánh tay",
+    "Ở đây chân là tay nắm, không phải đòn kết thúc. Họ xuống rồi thì thả chân và lên pin"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Knee Pick: giành tie, bẻ tư thế, hạ level, kéo gối phía gần về hông mình, vòng ra ngoài và kết ở thế trên.",
+    "decisionTree": [
+      {
+        "condition": "Họ đứng cao và giữ chân trước sát người",
+        "action": "snap đầu hoặc kéo tie để hạ tư thế họ trước, chân đi theo đầu"
+      },
+      {
+        "condition": "Họ rút chân lại khi bạn với",
+        "action": "đổi sang ankle pick, cũng cái tie đó cho bạn bàn chân"
+      },
+      {
+        "condition": "Họ chống tay xuống thảm",
+        "action": "vòng về phía tay đang chống và kết ở đó"
+      },
+      {
+        "condition": "Họ ngồi lại hoặc sprawl lên đầu bạn",
+        "action": "đứng lên vào single leg hoặc body lock, giữ đầu khỏi thảm"
+      }
+    ],
+    "exitStrategies": [
+      "Chân tuột ra thì giành lại tie và tìm ankle pick hoặc snapdown",
+      "Thử hỏng mà bị kẹt ở dưới thì đứng dậy hoặc lùi về seated guard, đừng ôm chân"
+    ]
+  },
+  "moneyDetails": [
+    "Cú kéo ngắn. Một tay ở gối, một tay ở cẳng chân hoặc cổ chân, chân đi về hông bạn chứ không đi lên trời",
+    "Hạ level trước khi tay với tới. Nếu phải gập người mới chạm được gối thì đầu bạn đã sai chỗ rồi",
+    "Chân ngoài dẫn cú vòng. Chính bàn chân đó biến cú ngã thành pin thay vì một lần reset"
+  ],
+  "fixItFast": [
+    "Mất tie là mất knee pick. Giành lại tie trước",
+    "Thấy gối không nhúc nhích: xem lại level. Đứng cao mà kéo thì chân không đi",
+    "Partner vẫn đứng: đổi sang ankle pick hoặc single leg, đừng kéo mạnh hơn",
+    "Lên được thế trên mà không kiểm soát: thả chân, vào side control hoặc north-south"
+  ]
+}

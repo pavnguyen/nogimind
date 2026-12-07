@@ -2,11 +2,11 @@
   "id": "duck-under",
   "locale": "en",
   "name": "Duck Under",
-  "description": "The Duck Under is a standing back take built on a level change. From a wrist tie you drop your hips, pass your head under the opponent's arm while keeping hold of that wrist, and circle behind them into a body lock or seatbelt. It beats the opponent with positioning rather than with strength, which is why it works against a heavier partner.",
+  "description": "The Duck Under is a standing back take built on a level change. From a wrist tie you drop your hips, pass your head under the opponent's arm while keeping hold of that wrist, and circle behind them into a body lock or seatbelt. It beats the opponent with positioning, which is why it works against a heavier partner.",
   "shortInstruction": "Control the wrist, bend your knees to drop your level, pass your head under their arm with your elbow tight to your ribs, step through and circle behind them, then connect chest to back before you settle your hips.",
-  "summary": "The Duck Under is the cleanest way to arrive behind a standing opponent without shooting at their legs. The whole technique is one exchange: you trade the space in front of them for their back. The level change does the work, the wrist control steers them off line, and the circle finishes it. It pairs directly with the Russian Tie, because the two-on-one already gives you the wrist and the elbow position the duck under needs, and it is the right answer when the opponent is defending their legs well and a shot is not available.",
+  "summary": "You can get behind a standing opponent without ever shooting at the legs, and the Duck Under is the cleanest route. The whole technique is one exchange: you trade the space in front of them for their back. The level change does the work, the wrist control steers them off line, and the circle finishes it. It pairs directly with the Russian Tie, because the two-on-one already gives you the wrist and the elbow position the duck under needs, and it is the right answer when the opponent is defending their legs well and a shot is not available.",
   "whyItWorks": [
-    "Dropping your level with the knees instead of the waist moves your head under their arm without putting it in front of their chest",
+    "Dropping your level with the knees",
     "Keeping the wrist tied while you pass under means they cannot turn with you, they have to chase their own hand",
     "Circling behind on the side of the controlled arm takes the angle away from their whizzer and their counter shot",
     "Chest to back before the hips settle is what converts the pass into control, which is why the finish is not a grab but a connection"
@@ -26,11 +26,11 @@
   "safetySummary": [
     "This is a standing exchange, so drill it at controlled speed with a partner who knows the movement. Two people changing levels into each other is the common way to get a knee or a head clash",
     "Do not drive your partner's head down or sit on their neck, and never duck under a partner who is not expecting the level change",
-    "Standing back takes load the neck when the defender panics. If your partner's head is trapped, stop and reset instead of finishing the turn"
+    "Standing back takes load the neck when the defender panics. If your partner's head is trapped, stop and reset"
   ],
   "keyCorrections": [
     "If they square up and face you again: your wrist control was too loose, re-establish the tie before you duck",
-    "If they whizzer over your shoulder: keep your chest on their back and step your hips behind theirs instead of fighting the whizzer with your arms",
+    "If they whizzer over your shoulder: keep your chest on their back and step your hips behind theirs",
     "If they sprawl or drop their weight: come up to a body lock or switch to a single leg, do not stay on your knees underneath them"
   ],
   "systemLogic": {
@@ -46,16 +46,16 @@
       },
       {
         "condition": "They whizzer over your shoulder",
-        "action": "keep chest contact and walk your hips behind theirs instead of arm fighting"
+        "action": "keep chest contact and walk your hips behind theirs"
       },
       {
         "condition": "They sprawl or drop their hips on you",
-        "action": "come up into the body lock or switch to the single leg instead of staying under them"
+        "action": "come up into the body lock or switch to the single leg"
       }
     ],
     "exitStrategies": [
-      "If the back is not available, keep the wrist tie and re-enter from a standing position rather than hanging on the side",
-      "If you end up underneath after a failed duck under, come up to your feet or sit to guard instead of fighting for the back from a bad angle"
+      "If the back is not available, keep the wrist tie and re-enter from a standing position",
+      "If you end up underneath after a failed duck under, come up to your feet or sit to guard"
     ]
   },
   "moneyDetails": [
@@ -64,8 +64,8 @@
     "The step through with the lead foot is what creates the angle, circling on the spot leaves you flat behind them and easy to whizzer"
   ],
   "fixItFast": [
-    "If they re-square, re-tie the wrist and duck again instead of forcing the turn",
-    "If you feel their whizzer land, drop your hips and step behind them rather than lifting your chest",
+    "If they re-square, re-tie the wrist and duck again",
+    "If you feel their whizzer land, drop your hips and step behind them",
     "If you lose the back entirely, do not stay in the pocket, reset the tie and start the exchange again"
   ]
 }

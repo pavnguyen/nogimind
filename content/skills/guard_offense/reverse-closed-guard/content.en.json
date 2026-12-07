@@ -1,0 +1,74 @@
+{
+  "id": "reverse-closed-guard",
+  "locale": "en",
+  "name": "Reverse Closed Guard",
+  "description": "Reverse closed guard is closed guard played with the head turned toward the opponent's legs. The feet close behind both knees, so the guard controls the legs. In no-gi it works as a leg-lock entry: it feeds K-guard, the 50/50 and the outside sankaku. It is a different position from reverse de la Riva, where the legs hook one leg.",
+  "shortInstruction": "Turn your head toward their legs, close your feet behind both knees, keep your hips under their base and control the knees before you look for the entanglement.",
+  "summary": "The position is contested. Some see it as the next layer of guard, others as a phase that works because opponents have not trained against it. Either way it is a leg entanglement entry, so it inherits the leg-lock safety rules: your own heel matters as much as theirs. Learn it with that framing or do not learn it.",
+  "whyItWorks": [
+    "Closing behind the knees controls the legs the top player needs to step, so their usual pass starts from a worse base",
+    "The head toward the legs takes your neck away from crossface distance, which is the first thing a closed guard normally has to solve",
+    "The feet give you a connection to both knees at once, so one step does not free them",
+    "The position sits next to K-guard and the outside ashi, so the entries are short once the guard is closed"
+  ],
+  "commonMistakes": [
+    "Closing the feet around the waist, which is just closed guard with the head in a worse place",
+    "Letting the top player keep their knee line while you reach for an entanglement",
+    "Turning the head toward the legs but leaving the hips flat, so there is no angle behind the guard",
+    "Entering the leg lock without hiding your own heel, which trades one exposure for another"
+  ],
+  "coachingCues": [
+    "Head to the legs, feet behind the knees",
+    "Hips under their base",
+    "Knees first, entanglement second",
+    "Hide your heel while you enter"
+  ],
+  "safetySummary": [
+    "High risk. This is a leg-lock entry, so the leg-lock safety hierarchy applies to everything it feeds. Know the knee line and the heel before you add speed",
+    "Do not reap to make the guard close, and do not force the entanglement when your own knee line is trapped",
+    "Both players need to know the tap. Drill the entries slowly, with the same care you would use for any heel hook position",
+    "If the position feels like a race to the heel, stop. That is the moment the drill stops being safe"
+  ],
+  "keyCorrections": [
+    "If they keep their knee line: the guard is not closed far enough behind the knees. Reset and close again",
+    "If they step out of the feet: do not chase, take the K-guard or the outside ashi that the step opens",
+    "If they crossface you: the head is not far enough toward the legs, and the hips are too flat",
+    "If your heel is exposed: stop entering and defend. The guard can be rebuilt from a safer angle"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Reverse Closed Guard: turn the head toward the legs, close the feet behind both knees, keep the hips under their base, control the knees and hide the heel before entering.",
+    "decisionTree": [
+      {
+        "condition": "They posture up to open the feet",
+        "action": "keep the feet closed and follow the hips, do not let the guard turn into a straight leg push"
+      },
+      {
+        "condition": "They step back to break the lock",
+        "action": "take the K-guard or the outside ashi the step opens"
+      },
+      {
+        "condition": "They pass to the side",
+        "action": "come up to the sweep"
+      },
+      {
+        "condition": "They reach for your heel",
+        "action": "defend the knee line and reset the guard, do not trade legs"
+      }
+    ],
+    "exitStrategies": [
+      "If the guard opens, transition to K-guard",
+      "If the top player is past your knee line, stand up or recover to seated guard"
+    ]
+  },
+  "moneyDetails": [
+    "The feet close behind the knees, not at the ankles around the waist",
+    "The head goes toward their feet, and the hips stay underneath",
+    "The knees are the first control. The leg lock is what the control allows, not what replaces it"
+  ],
+  "fixItFast": [
+    "Feet keep slipping: close them higher, behind the knees, not at the calves",
+    "They crossface: move the head further toward their legs and lift the hips",
+    "They step out: take the K-guard the step gives you",
+    "Your heel turns: stop and defend, the entry is not worth a knee"
+  ]
+}

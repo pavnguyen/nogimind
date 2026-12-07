@@ -132,7 +132,7 @@ export const en = {
     badge: 'Start here',
     heading: 'Learning Path',
     subtitle: 'Positions → concepts → skills → details → escapes → your own game.',
-    whatFor: 'This page helps you choose the right next step instead of wandering through modules at random.',
+    whatFor: 'Pick your next step here instead of wandering through the modules at random.',
     primaryAction: 'Start with the Skill Map',
     badges: {
       startHere: 'Start here',
@@ -143,10 +143,10 @@ export const en = {
     tracks: {
       beginner: {
         title: 'If you are just starting',
-        description: 'Build survival first, then Guard Retention, and safety essentials.',
+        description: 'Build survival first, then Guard Retention, then the safety basics.',
         steps: {
           0: { title: 'Understand basic positions', body: 'Know where you are before trying to learn attacks.', },
-          1: { title: 'Study survival and escapes', body: 'Before attacking, learn how not to lose immediately.' },
+          1: { title: 'Study survival and escapes', body: 'Before attacking, learn how not to lose in the first thirty seconds.' },
           2: { title: 'Learn Guard Retention', body: 'Keep Inside Position and stop easy passes.' },
           5: { title: 'Respect Leg Lock safety', body: 'Recognize danger early and train safely.' },
         },
@@ -162,7 +162,7 @@ export const en = {
       },
       defense: {
         title: 'If you are stuck or the technique does not work',
-        description: 'Recognize the danger first, then fix the detail and prevent recurrence.',
+        description: 'Spot the danger first, fix the detail, then drill it so it does not come back.',
         steps: {
           1: { title: 'Open Defense / Safety', body: 'Recognize the danger layer and the safe response.' },
           2: { title: 'Review micro-details', body: 'Fix the hand, elbow, hip, or angle that is failing.' },
@@ -175,7 +175,7 @@ export const en = {
         steps: {
           1: { title: 'Choose an archetype', body: 'Use a game style as a template, not as a cage.' },
           2: { title: 'Build the Game Tree', body: 'Connect entries, control, finishes, and escapes.' },
-          5: { title: 'Use concepts to explain the game', body: 'Understand why the system works, not just what to do.' },
+          5: { title: 'Use concepts to explain the game', body: 'Understand why the system works, so each step has a reason.' },
         },
       },
     },
@@ -1034,7 +1034,7 @@ export const en = {
 
   archetypes: {
     heading: 'Archetypes',
-    subtitle: 'Personal game templates that connect concepts, skills, defensive requirements, and if-then strategy.',
+    subtitle: 'Game templates that tie concepts, skills, defensive needs and if-then choices together.',
     whatFor: 'Pick a style template for your game.',
     whenToUse: 'Pick this when choosing a specialty or what to build next.',
     nextStep: 'Open the matching skills for that archetype.',
@@ -1108,7 +1108,7 @@ export const en = {
   },
   sharedKnowledge: {
     heading: 'Related principles',
-    subtitle: 'Reusable principles, cues, common errors, mechanics, and safety notes that multiple skills reference.',
+    subtitle: 'Principles, cues, common errors, mechanics and safety notes shared by several skills.',
     groups: {
       principles: 'Principles',
       cues: 'Cues',
@@ -1149,7 +1149,7 @@ export const en = {
       fairfightBlurb: 'Nonprofit using jiu-jitsu to change lives and raise money for charitable causes.',
       dashboard: 'Sincere thanks to Guardian HCMC and Coach Jon TRAN for their guidance and support.',
       mobileBarLead: 'Thanks to',
-      mobileBarNames: 'Guardian HCMC & Jon TRAN',
+      mobileBarNames: 'Guardian HCMC & Coach Jon TRAN',
       more: 'Read more',
     },
   },

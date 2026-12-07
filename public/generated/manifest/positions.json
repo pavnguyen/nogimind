@@ -21,11 +21,25 @@
     "description": "The Guard player locks legs around the passer hips to control posture and set up submissions or sweeps."
   },
   {
+    "id": "reverse-closed-guard",
+    "title": "Reverse Closed Guard",
+    "category": "bottom_guard",
+    "status": "advantage",
+    "description": "Reverse closed guard is a closed guard played with the head turned toward the opponent's legs. The feet close behind both knees instead of around the waist, so the control is on the legs rather than on posture. In modern no-gi it is a leg-lock entry: it feeds K-guard, the 50/50 and the outside sankaku. It is not the same position as reverse de la Riva, where the legs hook one leg instead of closing."
+  },
+  {
     "id": "half-guard-bottom",
     "title": "Half Guard Bottom",
     "category": "bottom_guard",
     "status": "defensive",
     "description": "The bottom player controls one of the top player’s legs but needs frames or an underhook to avoid being flattened."
+  },
+  {
+    "id": "quarter-guard",
+    "title": "Quarter Guard",
+    "category": "bottom_guard",
+    "status": "defensive",
+    "description": "Quarter guard is the last layer of half guard. Their knee has passed your hip line and you control one of their legs, usually at the ankle or the lower shin. You are no longer in guard and not mounted either. It is where mount and turtle escapes actually land, and where wrestle-ups and leg entries start."
   },
   {
     "id": "knee-shield-half-guard",
@@ -229,6 +243,13 @@
     "category": "leg_entanglement",
     "status": "dangerous",
     "description": "A leg entanglement from behind where the attacker controls both the hip line and Knee Line, creating dangerous heel exposure from the rear."
+  },
+  {
+    "id": "eighty-twenty",
+    "title": "80/20",
+    "category": "leg_entanglement",
+    "status": "dangerous",
+    "description": "The 80/20 sits between the 50/50 and the saddle. Your inside leg threads through the knee line and your hip ends up closer to their knee than theirs is to yours, so you own most of the entanglement. It is an entry and control position. Finishes come after the knee line is secured, never before."
   },
   {
     "id": "dogfight",

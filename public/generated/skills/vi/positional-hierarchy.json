@@ -46,14 +46,14 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Bản đồ ưu tiên để biết khi nào nên sống sót, thoát, sweep, vượt qua, ghim hoặc kết liễu. Hệ thống phân cấp vị trí là khung ra quyết định giúp tách biệt sự vật hỗn loạn khỏi BJJ có hệ thống.",
+  "description": "Bản đồ ưu tiên cho grappling. Nó nói bạn nên làm gì ở từng vị trí: sống sót, thoát, sweep, pass, pin hay kết thúc. Người dùng được nó thôi coi một hiệp là chuỗi scramble rời rạc.",
   "shortInstruction": "Xếp hạng từ tệ nhất đến tốt nhất: chụp lưng → mounted → Side Control → đầu gối lên bụng → Guard dưới → Half Guard trên cùng → Side Control trên cùng → Mount → Back Control (bạn ở trên cùng). Luôn biết bạn đang ở đâu trên hệ thống phân cấp và mục tiêu của bạn là gì.",
-  "summary": "Hệ thống phân cấp vị trí xếp hạng các vị trí vật từ dễ bị tổn thương nhất đến chiếm ưu thế nhất. Hệ thống đưa ra mục tiêu chiến thuật của bạn ở mọi vị trí: nếu bạn ở vị trí cuối bảng (tệ hơn), mục tiêu của bạn là thoát. Nếu bạn đang ở vị trí hàng đầu (tốt hơn), mục tiêu của bạn là tiến lên hoặc submission. Mọi quyết định bạn đưa ra phải được lọc qua hệ thống phân cấp này - đừng cố gắng submission từ vị trí mà trước tiên bạn không có ưu thế về vị trí.",
+  "summary": "Positional Hierarchy xếp các vị trí từ dễ bị tổn thương nhất đến áp đảo nhất, và gán cho mỗi vị trí một nhiệm vụ. Ở dưới thì thoát trước. Ở trên thì tiến hoặc kết thúc. Quy tắc dễ nói mà khó theo: đừng săn submission từ vị trí mình chưa kiểm soát. Một bộ lọc đó đã bỏ khỏi hiệp phần lớn những đòn có tỷ lệ thấp.",
   "whyItWorks": [
-    "Hệ thống phân cấp cung cấp cho bạn mục tiêu rõ ràng tại mọi thời điểm - không có sự nhầm lẫn về việc cần làm tiếp theo",
-    "Việc cố gắng submission từ các vị trí kém hơn trước các đối thủ có kỹ năng sẽ thất bại với tỷ lệ cao - hệ thống phân cấp cho bạn biết khi nào việc submission là khả thi và khi nào nên ưu tiên thoát",
-    "Hiểu được hệ thống phân cấp sẽ giúp bạn không lãng phí năng lượng vào các kỹ thuật có tỷ lệ phần trăm thấp từ các vị trí xấu",
-    "Hệ thống phân cấp phổ biến trong tất cả các môn thể thao vật (BJJ, đấu vật, judo, MMA), đó là ngôn ngữ chung của kiểm soát vị trí"
+    "Lúc nào cũng có một mục tiêu kế tiếp, nên không phải vừa chống pass vừa nghĩ nên làm gì",
+    "Submission từ vị trí xấu thường hỏng trước đối thủ đã tập. Hierarchy cho bạn biết lúc nào kết thúc là thật, lúc nào phải thoát trước",
+    "Nó giữ lại phần sức lẽ ra đổ vào những đòn mà từ vị trí đó vốn không vào được",
+    "Cùng một thứ tự đó đúng trong BJJ, wrestling, judo và MMA, nên nó dùng được qua nhiều luật thi đấu"
   ],
   "commonMistakes": [
     "Cố gắng kết liễu từ Guard dưới cùng khi bạn nên sweep hoặc thoát trước",

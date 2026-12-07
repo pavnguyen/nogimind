@@ -2,9 +2,9 @@
   "id": "cross-wrist-ride",
   "locale": "vi",
   "name": "Cross-Wrist Ride",
-  "description": "Cross-Wrist Ride ghim hai cổ tay của đối phương bắt chéo trên lưng, dùng áp lực ngực và kết nối hông để khống chế Turtle và để lộ lưng. Động tác bắt chéo cổ tay khiến cả hai tay không thể cử động được để loại bỏ khả năng đứng vững hoặc đứng dậy của đối phương.",
-  "shortInstruction": "Từ Turtle, nắm lấy cả hai cổ tay, bắt chéo họ ở lưng dưới và ghim họ bằng ngực của bạn. Đẩy trọng lượng của bạn về phía trước để làm phẳng họ và đưa lưng về phía sau.",
-  "summary": "Cross-Wrist Ride là một hệ thống phá Turtle cấp cao giúp cố định tay của đối phương bằng cách bắt chéo cổ tay của họ ở lưng dưới và ghim họ bằng trọng lượng ngực của bạn. Khi được điều khiển bằng cả hai tay, đối thủ không thể trụ, trụ hoặc đứng lên - họ hoàn toàn phụ thuộc vào chuyển động của hông để thoát, điều này gần như không thể xảy ra khi áp lực của ngực lên cột sống của họ.",
+  "description": "Cross-Wrist Ride ghim hai cổ tay đối phương bắt chéo trên lưng, dùng áp lực ngực và kết nối hông để khống chế Turtle và để lộ lưng. Động tác bắt chéo cổ tay khiến cả hai tay không thể cử động được để loại bỏ khả năng đứng vững hoặc đứng dậy của đối phương.",
+  "shortInstruction": "Từ Turtle, nắm lấy cả hai cổ tay, bắt chéo họ ở lưng dưới và ghim họ bằng ngực bạn. Đẩy trọng lượng bạn về phía trước để làm phẳng họ và đưa lưng về phía sau.",
+  "summary": "Cross-Wrist Ride là một hệ thống phá Turtle cấp cao giúp cố định tay đối phương bằng cách bắt chéo cổ tay họ ở lưng dưới và ghim họ bằng trọng lượng ngực bạn. Khi được điều khiển bằng cả hai tay, đối thủ không thể trụ, trụ hoặc đứng lên - họ hoàn toàn phụ thuộc vào chuyển động của hông để thoát, điều này gần như không thể xảy ra khi áp lực của ngực lên cột sống họ.",
   "whyItWorks": [
     "Bắt chéo cổ tay trên lưng sẽ loại bỏ khả năng post của họ - nếu không có tay, họ không thể tự đẩy mình lên hoặc đứng ra",
     "Áp lực của ngực lên cổ tay bắt chéo sẽ ghim họ một cách an toàn - đối phương không thể tách tay họ ra khỏi trọng lượng toàn cơ thể của bạn",
@@ -30,7 +30,7 @@
   ],
   "keyCorrections": [
     "Nếu họ lăn ra khỏi Cross-Wrist Ride: thả cổ tay ra và lấy lưng khi họ lăn - không giữ cổ tay",
-    "Nếu họ tách tay ra: áp lực ở ngực của bạn quá nhẹ - hãy ấn mạnh ngực của bạn vào lưng họ",
+    "Nếu họ tách tay ra: áp lực ở ngực bạn quá nhẹ - hãy ấn mạnh ngực bạn vào lưng họ",
     "Nếu không thể với tới cả hai cổ tay: điều khiển một cổ tay và dùng tay kia để điều khiển khuỷu tay hoặc vai xa"
   ],
   "systemLogic": {
@@ -42,17 +42,18 @@
       },
       {
         "condition": "Ở Giai đoạn 2 (Thu gọn Turtle)",
-        "action": "đẩy ngực vào cổ tay bắt chéo và đẩy về phía trước. Trọng lượng của bạn sẽ đẩy tay họ vào lưng dưới trong khi áp lực từ ngực của bạn khiến họ bị xẹp xuống. Đưa đầu gối về phía trước để duy trì áp lực"
+        "action": "đẩy ngực vào cổ tay bắt chéo và đẩy về phía trước. Trọng lượng bạn sẽ đẩy tay họ vào lưng dưới trong khi áp lực từ ngực bạn khiến họ bị xẹp xuống. Đưa đầu gối về phía trước để duy trì áp lực"
       },
       {
         "condition": "Trong Giai đoạn 3 (Chuyển sang Back Control)",
-        "action": "khi họ đã phẳng, hãy nhả bộ điều khiển ở cổ tay (mỗi lần một tay) và thay thế bằng tay cầm seatbelt. Trượt đầu gối của bạn vào hông họ và cố định Back Control"
+        "action": "khi họ đã phẳng, hãy nhả bộ điều khiển ở cổ tay (mỗi lần một tay) và thay thế bằng tay cầm seatbelt. Trượt đầu gối bạn vào hông họ và cố định Back Control"
       },
       {
         "condition": "họ chống cự bằng cách căng cứng lưng",
-        "action": "xen kẽ giữa việc tạo áp lực lên ngực và dùng đầu gối kéo hông của họ để phá vỡ sự căng thẳng"
+        "action": "xen kẽ giữa việc tạo áp lực lên ngực và dùng đầu gối kéo hông họ để phá vỡ sự căng thẳng"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Cross-Wrist Ride là một trong những hệ thống phá Turtle chiếm ưu thế nhất - nó loại bỏ các công cụ thoát hiểm chính (tay) của đối phương",

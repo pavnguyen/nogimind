@@ -1,0 +1,45 @@
+{
+  "id": "reverse-closed-guard",
+  "locale": "en",
+  "title": "Reverse Closed Guard",
+  "description": "Reverse closed guard is a closed guard played with the head turned toward the opponent's legs. The feet close behind both knees instead of around the waist, so the control is on the legs rather than on posture. In modern no-gi it is a leg-lock entry: it feeds K-guard, the 50/50 and the outside sankaku. It is not the same position as reverse de la Riva, where the legs hook one leg instead of closing.",
+  "topPlayerGoals": [
+    "Keep your knee line clear before you try to open the feet",
+    "Stay heavy on their hips so the legs cannot close behind your knees",
+    "Break the ankle lock and backstep out instead of standing straight up"
+  ],
+  "bottomPlayerGoals": [
+    "Close the feet behind both knees and keep the hips underneath",
+    "Control the knees first, then feed the K-guard or outside ashi",
+    "Hide your own heel while you enter the entanglement"
+  ],
+  "controlPoints": [
+    "Feet closed behind their knees, not crossed at the ankles around the waist",
+    "Hips close to their base so they cannot sit back",
+    "Their weight forward, with both knees trapped in the same frame"
+  ],
+  "escapePriorities": [
+    "Keep the knee line and open the feet before they close",
+    "Backstep or stand only once the feet are open",
+    "Do not sit inside the closed legs if their knees are already behind yours"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Feed the K-guard as the top player tries to backstep",
+      "nextPositionId": "k-guard-position",
+      "relatedSkillIds": ["reverse-closed-guard", "k-guard-entry"],
+      "why": "The K-guard keeps the knee line connected when they lift a leg to step out"
+    },
+    {
+      "action": "Transition to outside ashi when the feet open",
+      "nextPositionId": "outside-ashi",
+      "relatedSkillIds": ["reverse-closed-guard", "false-reap-entry"],
+      "why": "The outside angle is already there once the guard opens, and the heel exposure follows"
+    }
+  ],
+  "dangerSignals": [
+    "Their feet close behind your knees while your weight is still high",
+    "Your knee line is trapped and your heel is exposed",
+    "Their hips come under you, which turns the guard into a leg-lock entry"
+  ]
+}

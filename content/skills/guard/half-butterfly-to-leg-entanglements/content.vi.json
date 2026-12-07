@@ -24,9 +24,9 @@
     "Nếu họ đứng vững, hãy đi K-Guard. Nếu họ quỳ, hãy đi Bear Trap."
   ],
   "safetySummary": [
-    "Giữ đầu của bạn khỏi thảm khi mất thăng bằng, bảo vệ cổ của bạn khỏi Guillotine.",
-    "Không duỗi thẳng hoàn toàn chân của bạn vào tình trạng vướng chân mà không kiểm soát được hông của họ - họ có thể đá tự do và phản đòn.",
-    "Khi chuyển sang Saddle, hãy giữ chân bạn ở bên ngoài chân của họ để tránh bị phạt."
+    "Giữ đầu bạn khỏi thảm khi mất thăng bằng, bảo vệ cổ bạn khỏi Guillotine.",
+    "Không duỗi thẳng hoàn toàn chân bạn vào tình trạng vướng chân mà không kiểm soát được hông họ - họ có thể đá tự do và phản đòn.",
+    "Khi chuyển sang Saddle, hãy giữ chân bạn ở bên ngoài chân họ để tránh bị phạt."
   ],
   "keyCorrections": [
     "Nếu họ làm phẳng móc bướm của bạn, nghĩa là bạn đang nằm ngửa quá - hãy ngồi bằng khuỷu tay xa của bạn.",
@@ -48,17 +48,18 @@
         "condition": "Sử dụng phản ứng 3",
         "action": "Họ lùi lại → vào Saddle → Heel Hook."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Móc Half Butterfly của bạn phải sâu - móc chân vào phía sau đùi của họ, không chỉ phía sau đầu gối.",
+    "Móc Half Butterfly của bạn phải sâu - móc chân vào phía sau đùi họ, không chỉ phía sau đầu gối.",
     "Sử dụng chân còn lại của bạn để tạo khung ở hông xa chứ không phải hông gần - điều này sẽ điều khiển chuyển động xoay của họ.",
-    "Làm mất thăng bằng họ bằng cách kéo móc về phía ngực của bạn trong khi đẩy bằng khung chân tự do.",
+    "Làm mất thăng bằng họ bằng cách kéo móc về phía ngực bạn trong khi đẩy bằng khung chân tự do.",
     "Việc chuyển sang K-Guard chỉ là một động tác duy nhất: duỗi móc bướm và xoay hông 90 độ."
   ],
-  "nextStep": "Sau khi thiết lập Half Butterfly, hãy tìm hiểu K-Guard và hệ thống Bear Trap để xâu chuỗi các đòn tấn công vướng chân của bạn.",
+  "nextStep": "Sau khi thiết lập Half Butterfly, hãy tìm hiểu K-Guard và hệ thống Bear Trap để xâu chuỗi các đòn tấn công vướng chân bạn.",
   "fixItFast": [
-    "Móc phẳng? Ngồi trên khuỷu tay của bạn và đập móc trở lại.",
+    "Móc phẳng? Ngồi trên khuỷu tay bạn và đập móc trở lại.",
     "Họ tiếp tục lùi lại? Dừng theo đuổi, nhập K-Guard ngay lập tức.",
     "Họ lái xe qua bạn? Chấp nhận áp lực và rơi vào Bear Trap – dùng đà của họ để chống lại họ."
   ]

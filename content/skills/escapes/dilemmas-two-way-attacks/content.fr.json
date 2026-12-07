@@ -2,19 +2,19 @@
   "id": "dilemmas-two-way-attacks",
   "locale": "fr",
   "name": "Dilemmes et attaques bidirectionnelles",
-  "description": "Créez deux menaces pour que l'adversaire doive défendre une ligne et exposer l'autre. Un dilemme oblige l’adversaire à choisir entre deux mauvaises options : votre travail consiste à présenter le choix et à capitaliser sur l’une ou l’autre réponse.",
+  "description": "Deux menaces qui ne peuvent pas être défendues ensemble. Une attaque force une réaction, et cette réaction ouvre la seconde.",
   "shortInstruction": "Reliez deux attaques complémentaires pour que défendre l’une ouvre l’autre. S'ils bloquent le balayage, acceptez la soumission. S'ils bloquent la soumission, terminez le balayage.",
-  "summary": "Un dilemme est une position dans laquelle la réponse défensive de l'adversaire à une attaque ouvre une seconde attaque tout aussi dangereuse. Les dilemmes les plus puissants lient un balayage et une soumission (par exemple, un balayage en ciseaux → Kimura à partir de Closed Guard) ou une passe et une reprise (par exemple, passer sur le côté expose le dos). Le système vous apprend à enchaîner les attaques plutôt que de lancer des techniques uniques et de redémarrer en cas d'échec.",
+  "summary": "Un dilemme est une position où la réponse à la première attaque place l'adversaire dans la seconde. Les paires classiques sont un balayage et une soumission, ou un passage et une prise de dos. Le but n'est pas d'envoyer plus de techniques. Il est de faire payer chaque défense. Bien construits, les choix laissent l'adversaire dans une position pire, quel qu'il soit.",
   "whyItWorks": [
-    "Le cerveau humain est limité à traiter une menace majeure à la fois : un véritable dilemme divise son attention et garantit un délai de réaction.",
-    "Enchaîner les attaques crée une pression croissante : même s’ils défendent parfaitement la première attaque, ils arrivent dans une pire position que là où ils ont commencé.",
-    "Les attaques bidirectionnelles exploitent les instincts défensifs de l'adversaire : sa réaction entraînée à une menace devient l'ouverture pour la seconde.",
-    "Les grapplers de plus haut niveau (Danaher, Gordon Ryan) construisent tout leur jeu autour de dilemmes plutôt que de techniques individuelles."
+    "Un défenseur ne résout qu'un problème à la fois, donc deux menaces réelles en retardent forcément une",
+    "Enchaîner les attaques cumule la pression : même une défense correcte le laisse plus mal qu'avant",
+    "Les réactions entraînées sont prévisibles. La réponse qu'il a drillée devient l'ouverture de la seconde attaque",
+    "Les jeux de haut niveau se construisent ainsi. Danaher et Gordon Ryan enchaînent au lieu de collectionner des techniques isolées"
   ],
   "commonMistakes": [
     "S'engager à 100 % dans une attaque et n'avoir aucun plan B en cas d'échec",
     "Enchaîner des attaques sans rapport – la deuxième attaque doit être une conséquence naturelle de la défense de la première",
-    "Se déplacer trop rapidement dans la séquence : chaque attaque doit être une véritable menace, pas seulement un mouvement de transition.",
+    "Se déplacer trop rapidement dans la séquence : chaque attaque doit être une menace réelle, pas seulement un mouvement de transition.",
     "Ne pas reconnaître le moment où l'adversaire a neutralisé les deux menaces : c'est le moment de réinitialiser, et non de forcer une troisième attaque à faible probabilité."
   ],
   "coachingCues": [
@@ -42,7 +42,7 @@
       },
       {
         "condition": "Composant 1 : Paire connectée",
-        "action": "les deux attaques doivent cibler des parties différentes du corps de l'adversaire ou des réponses défensives différentes. Exemples : balayage + soumission, starter + Armbar, passe + reprise"
+        "action": "les deux attaques doivent cibler des parties différentes du corps de l'adversaire ou des réponses défensives différentes. Exemples : balayage + soumission, choke + Armbar, passe + reprise"
       },
       {
         "condition": "Composante 2 : Mécanique partagée",
@@ -67,6 +67,6 @@
   "fixItFast": [
     "Si votre dilemme ne fonctionne pas : vérifiez que les deux attaques partagent la même position structurelle. Si vous devez vous déplacer considérablement entre eux, ce n’est pas un dilemme",
     "Si l'adversaire défend les deux attaques : ajoutez une troisième couche. Une chaîne de trois attaques depuis une position est presque impossible à défendre",
-    "Si vous continuez à perdre de la position pendant la transition : ralentissez. Le dilemme exige que chaque attaque soit une véritable menace – la précipitation ne rend aucune des attaques dangereuses."
+    "Si vous continuez à perdre de la position pendant la transition : ralentissez. Le dilemme exige que chaque attaque soit une menace crédible – la précipitation ne rend aucune des attaques dangereuses."
   ]
 }

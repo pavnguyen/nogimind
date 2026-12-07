@@ -1,0 +1,150 @@
+{
+  "id": "cross-grip-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Cross Grip Passing",
+  "aliases": [
+    "cross grip pass",
+    "cross grip pressure pass",
+    "cross grip"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "cross grip",
+    "cross grip pass",
+    "pressure passing",
+    "outside passing",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "headquarters-top",
+    "knee-cut-position",
+    "bodylock-passing-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "pressure-direction",
+    "head-position",
+    "inside-position",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ xoay vào bạn: cú nắm còn quá gần giữa người. Nắm xa hơn sang bên kia",
+    "Họ đưa gối vào lại: ngực bạn tới sau hông. Ổn định ngực trước",
+    "Cú nắm cứ bị gỡ: đổi sang vai xa và pass từ đó",
+    "Không gỡ được chân: bạn đang pass vuông góc. Bước hông ra ngoài và lấy góc"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Cross Grip Passing dựa trên một cú nắm: tay vươn ngang sang phía bên kia thân hoặc bên kia chân họ, và giữ nguyên đó trong lúc pass. Cú nắm không đẩy họ đi. Nó giữ trọng lượng bạn đè lên họ, nên áp lực vẫn còn khi họ xoay vào hoặc đưa gối vào lại.",
+  "shortInstruction": "Với ngang và nắm hông xa, gối xa hoặc vai xa. Giữ khuỷu sát, dồn trọng lượng qua cú nắm, rồi bước hông qua đường gối họ và ổn định trước khi thả tay.",
+  "summary": "Phần lớn cú pass hỏng vì tay và hông làm hai việc khác nhau. Cross grip sửa đúng chỗ đó: tay ghim phía bên kia, hông đi qua trên cú ghim, và cú pass đi theo. Đây không phải đường nhanh. Đây là đường vẫn chạy khi người dưới đang thoải mái và có câu trả lời cho từng bước bạn đi.",
+  "whyItWorks": [
+    "Cú nắm nằm ở phía bên kia, nên muốn đối mặt với bạn họ phải xoay vào đúng chỗ trọng lượng bạn đè, mà xoay vào là thứ người chơi guard không dám làm",
+    "Trọng lượng đi qua cánh tay xuống hông hoặc vai họ, nên cú pass không phụ thuộc vào việc bạn bước nhanh hay chậm",
+    "Ghim phía bên kia là lấy mất cú hip escape họ dùng để dựng lại guard phía sau bạn",
+    "Cú nắm vẫn chắc và vẫn hợp lệ trong no-gi, nơi không có lapel hay tay áo để bám"
+  ],
+  "commonMistakes": [
+    "Với bằng tay thẳng. Cross grip là cú nắm có khuỷu sát, không phải cú với xa",
+    "Để cú nắm trượt vào giữa người, chỗ đó không còn kiểm soát bên hông nào nữa",
+    "Đua cú pass bằng chân trong khi cú nắm nằm im, và thế là họ có chỗ xoay vào",
+    "Thả tay ngay khi qua được gối, trước khi ngực ổn định, và họ đưa guard vào lại"
+  ],
+  "coachingCues": [
+    "Ngang trước, rồi xuống",
+    "Khuỷu sát, trọng lượng qua tay",
+    "Hông qua gối, ngực theo sau",
+    "Ổn định rồi mới thả"
+  ],
+  "safetySummary": [
+    "Rủi ro thấp. Không xoay, không khóa khớp, nhưng bạn đang đè lên hông và gối họ, nên tăng áp lực từ từ và đừng thả người xuống một đầu gối đang bị kẹp",
+    "Để partner có chỗ tap hoặc nói dừng khi crossface hay áp lực hông nặng, và nhấc trọng lượng ra ngay",
+    "Đừng vặn vai hay gối để giữ cú nắm. Nắm không giữ được là do góc sai, không phải do thiếu sức"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cross Grip Passing: nắm phía bên kia, giữ khuỷu sát, đưa hông đi qua bên đã ghim và ổn định ngực trước khi thả.",
+    "decisionTree": [
+      {
+        "condition": "Họ dựng frame hai tay lên vai bạn",
+        "action": "nắm hông xa thay vào, frame không với tới một cú nắm thấp như vậy"
+      },
+      {
+        "condition": "Họ xoay vào cú nắm",
+        "action": "giữ nắm và bước hông ngược lại, chính cú xoay mở ra cú pass"
+      },
+      {
+        "condition": "Họ đưa được gối vào",
+        "action": "lùi một bước, nắm lại cross grip và ổn định trước khi đi tiếp"
+      },
+      {
+        "condition": "Họ ngồi dậy và với underhook",
+        "action": "đổi sang body lock, cross grip đã xoay vai họ rồi"
+      }
+    ],
+    "exitStrategies": [
+      "Cú pass khựng thì giữ nắm và reset về headquarters, đừng ép cú bước",
+      "Mất hẳn cú nắm thì tách ra vào lại, đừng giữ nửa vị trí"
+    ]
+  },
+  "moneyDetails": [
+    "Nắm ngang trước khi dồn trọng lượng. Tay trước, ngực sau",
+    "Khuỷu ở trong frame của họ. Cánh tay duỗi cho họ đòn bẩy và cho bạn không gì cả",
+    "Thứ di chuyển cuối là ngực. Hông pass, ngực ổn định, rồi mới thả nắm"
+  ],
+  "fixItFast": [
+    "Nắm bị gỡ: nắm sâu hơn và sát hông xa hơn",
+    "Họ cứ xoay vào: ngừng bước và dồn thêm trọng lượng qua cú nắm",
+    "Qua gối rồi mất: ngực tới muộn, ổn định trước khi đi tiếp",
+    "Thấy pass chậm: đúng là vậy, kiểm tra xem trọng lượng có thật sự nằm trên cú nắm không"
+  ]
+}

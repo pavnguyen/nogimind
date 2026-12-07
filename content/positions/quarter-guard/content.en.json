@@ -1,0 +1,45 @@
+{
+  "id": "quarter-guard",
+  "locale": "en",
+  "title": "Quarter Guard",
+  "description": "Quarter guard is the last layer of half guard. Their knee has passed your hip line and you control one of their legs, usually at the ankle or the lower shin. You are no longer in guard and not mounted either. It is where mount and turtle escapes actually land, and where wrestle-ups and leg entries start.",
+  "topPlayerGoals": [
+    "Keep their knee past your hip line and their shoulders flat",
+    "Clear the trapped ankle before you try to advance",
+    "Settle side control or mount instead of chasing a submission from a loose pin"
+  ],
+  "bottomPlayerGoals": [
+    "Keep the ankle trapped between your knees",
+    "Get your elbow and knee connected so you are not flattened",
+    "Come to a knee into dogfight, or step into a leg entry if they stand"
+  ],
+  "controlPoints": [
+    "The trapped ankle sits between your knees, not in your hands",
+    "Your inside knee stays between you and their hips",
+    "Your head stays off the mat, with the top elbow tight to your ribs"
+  ],
+  "escapePriorities": [
+    "Free the ankle by circling your knee, not by pulling the foot",
+    "Insert the knee shield to rebuild half guard if the ankle will not come",
+    "Technical stand up when they step back and give you space"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Come up into dogfight when they post their weight on the trapped leg",
+      "nextPositionId": "dogfight",
+      "relatedSkillIds": ["quarter-guard", "half-guard-wrestle-up"],
+      "why": "Their weight is on the leg you control, so the single leg and the underhook are both available"
+    },
+    {
+      "action": "Insert the knee and rebuild knee shield half guard",
+      "nextPositionId": "knee-shield-half-guard",
+      "relatedSkillIds": ["half-guard-knee-shield"],
+      "why": "The knee shield is the layer that stops the crossface and buys time to rebuild"
+    }
+  ],
+  "dangerSignals": [
+    "Their knee slides past your hip line and their chest flattens you",
+    "They clear the trapped ankle and start walking to side control",
+    "They step back and lift your legs, which opens the leg entries"
+  ]
+}

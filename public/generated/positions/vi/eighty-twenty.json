@@ -1,0 +1,66 @@
+{
+  "id": "eighty-twenty",
+  "category": "leg_entanglement",
+  "status": "dangerous",
+  "nextPositionId": "saddle-inside-sankaku",
+  "relatedSkillIds": [
+    "eighty-twenty",
+    "backside-50-50-control",
+    "saddle-inside-sankaku-control",
+    "fifty-fifty-to-heel-exposure",
+    "leg-lock-defense"
+  ],
+  "relatedConceptIds": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "locale": "vi",
+  "title": "80/20",
+  "description": "80/20 nằm giữa 50/50 và saddle. Chân trong của bạn luồn qua đường gối, hông bạn lại gần gối họ hơn hông họ với gối bạn, nên phần lớn thế khóa nằm trong tay bạn. Đây là vị trí vào và kiểm soát. Đòn kết thúc đến sau khi đường gối đã khóa, không bao giờ đến trước.",
+  "topPlayerGoals": [
+    "Giữ đường gối họ bị khóa bằng chân trong",
+    "Giấu gót của mình trong lúc siết vị trí",
+    "Dồn kiểm soát về phía saddle trước khi nhìn tới cổ chân hay gót"
+  ],
+  "bottomPlayerGoals": [
+    "Gỡ đường gối trước mọi thứ khác",
+    "Gỡ chân còn lại thay vì kéo thẳng bàn chân về",
+    "Thoát hoặc tap sớm nếu gót bị xoay trong khi gối vẫn bị khóa"
+  ],
+  "controlPoints": [
+    "Chân trong của bạn đi qua đường gối, không nằm ngang đùi",
+    "Áp lực hông lên đùi bị khóa để họ không xoay ra được",
+    "Bàn chân họ bị ghim vào hông bạn, chân còn lại bị chặn"
+  ],
+  "escapePriorities": [
+    "Đường gối trước, bàn chân sau",
+    "Xoay chân ra thành vòng thay vì giật",
+    "Đứng dậy khi khóa lỏng, và tap sớm với lực xoay"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Nâng lên saddle inside sankaku",
+      "nextPositionId": "saddle-inside-sankaku",
+      "relatedSkillIds": [
+        "eighty-twenty",
+        "saddle-inside-sankaku-control"
+      ],
+      "why": "Saddle khóa đường gối từ phía bên kia và loại bỏ cửa straight ankle lock"
+    },
+    {
+      "action": "Lùi về backside 50/50",
+      "nextPositionId": "backside-50-50",
+      "relatedSkillIds": [
+        "backside-50-50-control"
+      ],
+      "why": "Chân trong bị chặn thì góc backside giữ được kiểm soát thay vì mất luôn vị trí"
+    }
+  ],
+  "dangerSignals": [
+    "Gót bạn hở trong khi đường gối vẫn bị khóa",
+    "Họ bắt đầu xoay bàn chân bạn và hông bạn không theo kịp",
+    "Chân còn lại của họ thoát ra và chống xuống, lấy mất kiểm soát của bạn"
+  ]
+}

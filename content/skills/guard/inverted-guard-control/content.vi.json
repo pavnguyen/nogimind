@@ -2,9 +2,9 @@
   "id": "inverted-guard-control",
   "locale": "vi",
   "name": "Inverted Guard & Transitions",
-  "description": "Sử dụng các góc đảo ngược để đặt chân của bạn lên đường hông hoặc đường vai của đối phương, sau đó chuyển sang các mục K-Guard, Matrix hoặc vướng chân.",
+  "description": "Sử dụng các góc đảo ngược để đặt chân bạn lên đường hông hoặc đường vai đối phương, sau đó chuyển sang các mục K-Guard, Matrix hoặc vướng chân.",
   "shortInstruction": "Đảo ngược, đặt chân lên hông hoặc vai, tạo góc - đảo ngược là mục tiêu của toàn bộ hệ thống tấn công phần thân dưới.",
-  "summary": "Đảo ngược Guard không phải là tư thế bạn giữ nguyên - nó là một công cụ chuyển tiếp để đưa phần thân dưới của bạn vượt qua phần thân trên của họ. Bằng cách đảo ngược (đặt vai lên thảm và nâng cao hông), bạn có thể đặt chân lên hông, vai hoặc xương sườn của họ. Từ đó, bạn có thể tạo các góc cho K-Guard (chân trên hông), Matrix (chân trên vai) hoặc các mục nhập chân. Việc đảo ngược phải nhanh chóng và có chủ đích - việc đảo ngược quá lâu sẽ khiến lưng bạn dễ bị tấn công.",
+  "summary": "Đảo ngược Guard không phải là tư thế bạn giữ nguyên - nó là một công cụ chuyển tiếp để đưa phần thân dưới của bạn vượt qua phần thân trên của họ. Bằng cách đảo ngược (đặt vai lên thảm và nâng cao hông), bạn có thể đặt chân lên hông, vai hoặc xương sườn họ. Từ đó, bạn có thể tạo các góc cho K-Guard (chân trên hông), Matrix (chân trên vai) hoặc các mục nhập chân. Việc đảo ngược phải nhanh chóng và có chủ đích - việc đảo ngược quá lâu sẽ khiến lưng bạn dễ bị tấn công.",
   "whyItWorks": [
     "Đảo ngược đặt đòn bẩy (chân) mạnh nhất của bạn lên trên trọng tâm của họ - bạn điều khiển phần thân trên của họ bằng phần thân dưới của mình.",
     "Nó giải quyết vấn đề về khoảng cách: khi họ đứng để vượt qua, động tác đảo ngược sẽ thu hẹp khoảng cách và đặt chân bạn lên người họ.",
@@ -14,7 +14,7 @@
   "commonMistakes": [
     "Nằm ngửa quá lâu, Inverted Guard là tư thế chuyển tiếp, không phải là tư thế nghỉ ngơi.",
     "Đảo ngược mà không kiểm soát cánh tay gần của họ - họ sẽ quay hoặc giật lưng bạn.",
-    "Không bảo vệ cổ của bạn trong quá trình lộn ngược - hãy giữ chặt cằm.",
+    "Không bảo vệ cổ bạn trong quá trình lộn ngược - hãy giữ chặt cằm.",
     "Đảo ngược bằng chân thẳng - đầu gối cong giúp bạn có sức mạnh và khả năng di chuyển để điều chỉnh."
   ],
   "coachingCues": [
@@ -24,13 +24,13 @@
     "K-Guard hoặc Matrix, hãy quyết định trước khi đảo ngược."
   ],
   "safetySummary": [
-    "Gập cằm vào ngực trong quá trình lộn ngược để bảo vệ cổ của bạn.",
+    "Gập cằm vào ngực trong quá trình lộn ngược để bảo vệ cổ bạn.",
     "Không lộn ngược với tư thế quay lưng trực tiếp vào đối thủ - hãy quay sang một bên trong khi đảo ngược.",
     "Nếu họ sprawl khi bạn đảo ngược, hãy thoát ra ngay lập tức - đừng để họ gây áp lực lên lưng dưới của bạn.",
     "Hãy chú ý đến cột sống của chính bạn - nếu tư thế lộn ngược gây đau, đừng ép buộc."
   ],
   "keyCorrections": [
-    "Nếu họ lùi lại trong khi đảo ngược, bạn đã không kiểm soát được cánh tay gần của họ - luôn giữ một tay trên tay áo hoặc cổ tay của họ.",
+    "Nếu họ lùi lại trong khi đảo ngược, bạn đã không kiểm soát được cánh tay gần của họ - luôn giữ một tay trên tay áo hoặc cổ tay họ.",
     "Nếu bạn không thể đặt chân lên hông họ thì góc của bạn đã sai - hãy xoay hông nhiều hơn trước khi duỗi ra.",
     "Nếu họ sprawl và san bằng bạn, hãy bảo lãnh cho Guard đang ngồi ngay lập tức."
   ],
@@ -49,17 +49,18 @@
         "condition": "Ứng dụng chung",
         "action": "Sự đảo ngược là điểm đi qua - bạn không bao giờ ở lại; bạn luôn luôn đi đâu đó."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Đảo ngược bằng cách xoay hông và vai sang một bên - tư thế lộn ngược thẳng để lộ cột sống và lưng của bạn.",
-    "Đặt bàn chân trước của bạn lên hông họ và bàn chân thứ hai của bạn lên bắp tay hoặc vai của họ - hai điểm tiếp xúc.",
-    "Luôn giữ một tay trên tay áo hoặc cổ tay của họ - điều này giúp họ không quay về phía sau bạn.",
+    "Đảo ngược bằng cách xoay hông và vai sang một bên - tư thế lộn ngược thẳng để lộ cột sống và lưng bạn.",
+    "Đặt bàn chân trước của bạn lên hông họ và bàn chân thứ hai của bạn lên bắp tay hoặc vai họ - hai điểm tiếp xúc.",
+    "Luôn giữ một tay trên tay áo hoặc cổ tay họ - điều này giúp họ không quay về phía sau bạn.",
     "Thoát khỏi nghịch đảo là phần quan trọng nhất: mở rộng thành K-Guard hoặc thu gọn thành Matrix."
   ],
   "nextStep": "Sau khi nắm vững các mục nhập đảo ngược, hãy tìm hiểu K-Guard và hệ thống Matrix để xây dựng Open Guard hoàn chỉnh của bạn.",
   "fixItFast": [
-    "Họ có post không? Bạn đã không điều khiển cánh tay của họ - hãy nắm lại trước khi đảo ngược lần tiếp theo.",
+    "Họ có post không? Bạn đã không điều khiển cánh tay họ - hãy nắm lại trước khi đảo ngược lần tiếp theo.",
     "Không thể nối chân? Bạn đã lộn ngược quá xa - hãy nhích lại gần hơn trước khi vượt qua.",
     "Đau cột sống? Xoay người sang một bên trong khi lộn ngược - không nằm ngửa."
   ]

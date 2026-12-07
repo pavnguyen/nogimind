@@ -47,22 +47,22 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['wrestle-up-philosophy', 'inside-position', 'head-position', 'base-balance', 'failure-response'],
     coreSkillIds: ['seated-guard-retention', 'shin-to-shin-entry', 'half-guard-wrestle-up', 'single-leg-bjj', 'bodylock-pass', 'back-control'],
-    supportSkillIds: ['technical-stand-up', 'butterfly-guard-off-balance', 'hand-fighting', 'mat-return-basics', 'scramble-control', 'bjj-foot-sweeps', 'double-leg-bjj', 'russian-tie', 'duck-under'],
+    supportSkillIds: ['technical-stand-up', 'butterfly-guard-off-balance', 'hand-fighting', 'mat-return-basics', 'scramble-control', 'bjj-foot-sweeps', 'double-leg-bjj', 'russian-tie', 'duck-under', 'knee-pick', 'slide-by', 'quarter-guard'],
     requiredDefensiveSkillIds: ['front-headlock-defense', 'sprawl-go-behind', 'side-control-escape', 'back-escape'],
     commonWeaknesses: la(
       ['Bị Guillotine vì cúi đầu thấp.', 'Lên gối nhưng không khóa được đường hông.', 'Vẫn tấn công Single Leg khi đã mất kết nối khuỷu-gối.', 'Scramble quá lâu dù đã lên được thế trên.'],
       ['Guillotined when the head drops.', 'Coming to a knee without controlling the hip line.', 'Attacking single legs after Elbow-Knee Connection is lost.', 'Scrambling too long after top position is available.'],
-      ['Guillotine quand la tête tombe.', 'Monter au genou sans contrôler hip line.', 'Attaquer single leg après perte coude-genou.', 'Scrambler trop longtemps quand top est disponible.'],
+      ['Guillotine quand la tête tombe.', 'Monter au genou sans contrôler la ligne des hanches.', 'Attaquer le single leg après avoir perdu la connexion coude-genou.', 'Scrambler trop longtemps alors que la position du dessus est disponible.'],
     ),
     trainingPriorities: la(
       ['Drill phòng thủ Front Headlock trước mỗi block Wrestle-Up.', 'Tập giữ Seated Guard với mục tiêu lên gối.', 'Chạy round pass-or-wrestle-up 3 phút.', 'Xem lại xem mình kẹt ở vị trí đầu hay đường hông.'],
       ['Drill Front Headlock Defense before every wrestle-up block.', 'Train Seated Guard Retention with the goal of coming to a knee.', 'Run three-minute pass-or-wrestle-up rounds.', 'Review whether failures came from Head Position or hip line.'],
-      ['Driller Front Headlock Defense avant chaque bloc wrestle-up.', 'Travailler Seated Guard Retention avec objectif monter au genou.', 'Faire rounds pass-or-wrestle-up de 3 minutes.', 'Revoir si l’échec vient tête ou hip line.'],
+      ['Driller Front Headlock Defense avant chaque bloc wrestle-up.', 'Travailler Seated Guard Retention dans le but de monter au genou.', 'Faire des rounds de 3 minutes pass-or-wrestle-up.', 'Revoir si l’échec vient de la tête ou de la ligne des hanches.'],
     ),
   }),
   archetype({
     id: 'pressure-passer',
-    title: lt('Pressure Passer', 'Pressure Passer', 'Passeur pression'),
+    title: lt('Pressure Passer', 'Pressure Passer', 'Passeur de pression'),
     shortDescription: lt(
       'Ưu tiên Bodylock, Headquarters và Knee Cut để khóa đường hông trước khi vượt chân.',
       'Prioritizes Bodylock, headquarters, and Knee Cut Passing to lock the hip line before clearing legs.',
@@ -76,7 +76,7 @@ export const archetypes: GrapplingArchetype[] = [
     bestFor: la(
       ['Người thích kiểm soát thế trên với nhịp chậm mà chắc.', 'Người muốn sau mỗi pass là vào ngay Side Control hoặc Mount.', 'Người giữ được áp lực mà không lao người quá đà.'],
       ['Players who like top control and steady tempo.', 'Players who want passes to connect directly to pins.', 'Players who can pressure without overcommitting.'],
-      ['Ceux qui aiment top control et tempo solide.', 'Ceux qui veulent connecter pass et pin.', 'Ceux qui peuvent presser sans trop s’engager.'],
+      ['Ceux qui aiment top control et tempo solide.', 'Ceux qui veulent relier la passe au pin.', 'Ceux qui peuvent presser sans trop s’engager.'],
     ),
     notIdealFor: la(
       ['Người chưa nắm an toàn Leg Lock khi áp sát.', 'Người hay để đầu vào giữa hai tay đối thủ.', 'Người chỉ thích di chuyển nhanh ở vòng ngoài.'],
@@ -85,7 +85,7 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['connection-before-control', 'pressure-direction', 'inside-position', 'wedges', 'positional-hierarchy'],
     coreSkillIds: ['bodylock-pass', 'headquarters-passing', 'knee-cut-passing', 'side-control-pin', 'mount-control', 'arm-triangle-mount', 'wiltse-knee-slice'],
-    supportSkillIds: ['hand-fighting', 'leg-drag-basics', 'outside-passing', 'mat-return-basics', 'back-control', 'toreando-passing', 'tripod-folding-pass', 'over-under-pass'],
+    supportSkillIds: ['hand-fighting', 'leg-drag-basics', 'outside-passing', 'mat-return-basics', 'back-control', 'toreando-passing', 'tripod-folding-pass', 'over-under-pass', 'cradle', 'cross-grip-passing', 'leg-weave-passing', 'crazy-dog-passing'],
     requiredDefensiveSkillIds: ['leg-lock-safety-basics', 'heel-hook-safety', 'front-headlock-defense', 'scramble-control'],
     commonWeaknesses: la(
       ['Bị Butterfly nâng lên vì trọng lượng dồn quá cao.', 'Bị Shoulder Crunch vì để đầu vào giữa.', 'Vượt được đường gối rồi thả kiểm soát quá sớm.', 'Đè thẳng xuống thay vì đè chéo.'],
@@ -123,7 +123,7 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['head-position', 'dilemma-attacks', 'control-before-submission', 'early-vs-late-defense', 'failure-response'],
     coreSkillIds: ['hand-fighting', 'snapdown-front-headlock', 'guillotine-system', 'sprawl-go-behind', 'back-control', 'rear-naked-choke-system'],
-    supportSkillIds: ['single-leg-bjj', 'turtle-ride', 'mat-return-basics', 'scramble-control', 'chin-strap-control'],
+    supportSkillIds: ['single-leg-bjj', 'turtle-ride', 'mat-return-basics', 'scramble-control', 'chin-strap-control', 'cradle'],
     requiredDefensiveSkillIds: ['front-headlock-defense', 'back-survival', 'leg-lock-safety-basics'],
     commonWeaknesses: la(
       ['Chin Strap còn nông nhưng vẫn siết.', 'Vẫn đuổi Guillotine khi đối thủ đã qua sang bên an toàn.', 'Không chuyển sang go-behind khi đầu đối thủ thoát ra.', 'Dùng lực cổ thay vì góc hông và kiểm soát khuỷu.'],
@@ -133,7 +133,7 @@ export const archetypes: GrapplingArchetype[] = [
     trainingPriorities: la(
       ['Chạy round Front Headlock, chuyển qua lại giữa go-behind và Guillotine.', 'Tập phòng thủ để biết khi nào lực siết cổ trở nên nguy hiểm.', 'Drill snapdown kèm động tác lấy lại tư thế an toàn.', 'Không finish đòn cổ ở tốc độ live khi chưa kiểm soát được.'],
       ['Run Front Headlock rounds switching between go-behind and Guillotine.', 'Train defense to understand when neck pressure becomes dangerous.', 'Drill snapdowns with safe posture reset.', 'Do not finish neck attacks at live speed without control.'],
-      ['Faire rounds Front Headlock entre go-behind et Guillotine.', 'Travailler défense pour lire danger cou.', 'Driller snapdown avec reset posture sûr.', 'Ne pas finir attaque du cou vite sans contrôle.'],
+      ['Faire des rounds de Front Headlock entre go-behind et Guillotine.', 'Travailler défense pour lire danger cou.', 'Driller le snapdown avec un reset de posture sûr.', 'Ne pas finir une attaque du cou vite et sans contrôle.'],
     ),
   }),
   archetype({
@@ -199,7 +199,7 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['leg-lock-safety-hierarchy', 'knee-line', 'early-vs-late-defense', 'inside-position', 'deliberate-practice'],
     coreSkillIds: ['leg-lock-safety-basics', 'straight-ankle-lock-safety', 'heel-hook-safety', 'single-leg-x-basics', 'k-guard-entry', 'backside-50-50-cross-ashi'],
-    supportSkillIds: ['guard-pulling-strategy', 'supine-guard-retention', 'technical-stand-up', 'heel-hook-finishing-system', 'calf-compression-locks', 'toe-hold-estima-lock', 'imanari-roll'],
+    supportSkillIds: ['guard-pulling-strategy', 'supine-guard-retention', 'technical-stand-up', 'heel-hook-finishing-system', 'calf-compression-locks', 'toe-hold-estima-lock', 'imanari-roll', 'eighty-twenty', 'reverse-closed-guard', 'banana-split'],
     requiredDefensiveSkillIds: ['leg-lock-safety-basics', 'heel-hook-safety', 'straight-ankle-lock-safety'],
     commonWeaknesses: la(
       ['Xoay người khi gót đang hở và đường gối còn bị kẹt.', 'Không gỡ được chân còn lại.', 'Tấn công chân khi chưa hiểu ruleset.', 'Coi đau là tín hiệu duy nhất thay vì đọc vị trí từ sớm.'],
@@ -351,7 +351,7 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['control-before-submission', 'dilemma-attacks', 'levers', 'angle-creation', 'connection-before-control'],
     coreSkillIds: ['guillotine-system', 'kimura-system', 'arm-triangle-mount', 'rear-naked-choke-system', 'back-control', 'pistol-grip-armbar'],
-    supportSkillIds: ['mount-control', 'side-control-pin', 'snapdown-front-headlock', 'turtle-ride', 'rubber-guard', 'heel-hook-finishing-system', 'calf-compression-locks', 'toe-hold-estima-lock', 'mounted-triangle-armbar', 'wrist-lock-system', 'north-south-choke'],
+    supportSkillIds: ['mount-control', 'side-control-pin', 'snapdown-front-headlock', 'turtle-ride', 'rubber-guard', 'heel-hook-finishing-system', 'calf-compression-locks', 'toe-hold-estima-lock', 'mounted-triangle-armbar', 'wrist-lock-system', 'north-south-choke', 'banana-split'],
     requiredDefensiveSkillIds: ['front-headlock-defense', 'back-survival', 'leg-lock-safety-basics'],
     commonWeaknesses: la(
       ['Siết trước khi tách được tay đối thủ.', 'Nhảy vào submission rồi mất luôn pin.', 'Không biết nhánh tiếp theo khi đối thủ giấu khuỷu.', 'Tăng lực thay vì đổi góc.'],
@@ -389,7 +389,7 @@ export const archetypes: GrapplingArchetype[] = [
     ),
     coreConceptIds: ['early-vs-late-defense', 'failure-response', 'frames', 'positional-hierarchy', 'deliberate-practice'],
     coreSkillIds: ['side-control-survival', 'mount-survival', 'back-survival', 'side-control-escape', 'mount-escape', 'back-escape', 'priit-turtle-escapes'],
-    supportSkillIds: ['front-headlock-defense', 'leg-lock-safety-basics', 'technical-stand-up', 'scramble-control'],
+    supportSkillIds: ['front-headlock-defense', 'leg-lock-safety-basics', 'technical-stand-up', 'scramble-control', 'quarter-guard', 'reverse-closed-guard'],
     requiredDefensiveSkillIds: ['leg-lock-safety-basics', 'front-headlock-defense', 'back-survival', 'mount-survival'],
     commonWeaknesses: la(
       ['Thoát quá muộn, khi pin đã ổn định.', 'Frame bằng sức tay thay vì bằng cấu trúc.', 'Gỡ lại Guard nhưng không giữ lớp tiếp theo.', 'Không phản đòn khi đối thủ lao quá đà.'],

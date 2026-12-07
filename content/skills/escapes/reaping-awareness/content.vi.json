@@ -34,7 +34,7 @@
     "corePrinciple": "Knee Reaping xảy ra khi bàn chân tấn công vượt qua đường giữa của đối phương và gót chân hướng về hông họ, tạo ra lực xoay nguy hiểm lên đầu gối. Mốc an toàn quan trọng là đường giữa - nếu bàn chân tấn công của bạn ở phía đối diện cơ thể họ, bạn đang Knee Reaping.",
     "decisionTree": [
       {
-        "condition": "Bàn chân của bạn vượt qua đường giữa của đối phương trong lúc vướng chân",
+        "condition": "Bàn chân bạn vượt qua đường giữa của đối phương trong lúc vướng chân",
         "action": "Bạn đang Knee Reaping - trượt chân tấn công về cùng phía cơ thể họ và chuyển sang Outside Ashi ngay. Chưa siết gì cho đến khi đã chỉnh xong."
       },
       {
@@ -51,7 +51,7 @@
       },
       {
         "condition": "Bạn tập tap vì áp lực Knee Reaping trong lúc tập",
-        "action": "Kiểm tra vị trí bàn chân của bạn - có thể bạn đã vượt đường giữa xa hơn bạn nghĩ. Nhả ra ngay và chỉnh về Outside Ashi trước khi tiếp tục."
+        "action": "Kiểm tra vị trí bàn chân bạn - có thể bạn đã vượt đường giữa xa hơn bạn nghĩ. Nhả ra ngay và chỉnh về Outside Ashi trước khi tiếp tục."
       }
     ],
     "exitStrategies": [

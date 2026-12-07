@@ -1,63 +1,64 @@
 {
   "id": "guillotine-defense-escape",
   "locale": "vi",
-  "name": "Guillotine Defense and Escape",
-  "description": "Bảo vệ và thoát khỏi choke Guillotine bằng cách bảo vệ cổ, giải phóng cánh tay đang choke và khôi phục về vị trí trung lập hoặc chiếm ưu thế.",
-  "shortInstruction": "Hóp cằm, dùng tay chống lại cánh tay đang bị nghẹn, dồn trọng lượng của bạn lên họ và kéo cánh tay qua người để thoát ra ngoài.",
-  "summary": "Guillotine phòng thủ sử dụng động tác gập cằm, đánh tay và tư thế cơ thể để giảm áp lực ở cổ, sau đó thực hiện một trình tự có hệ thống để loại bỏ cánh tay bị nghẹn và phục hồi Guard hoặc vị trí trên cùng. Hệ thống ưu tiên kiểm soát tư thế và cánh tay hơn là giật mạnh.",
+  "name": "Phòng thủ và thoát Guillotine",
+  "description": "Sống sót qua Guillotine và thoát ra: giữ cổ, gỡ cánh tay đang siết, trở về Guard hoặc lên thế trên.",
+  "shortInstruction": "Hóp cằm, đánh tay vào cánh tay đang siết, dồn trọng lượng lên họ rồi bóc cánh tay ngang qua người để thoát.",
+  "summary": "Ba thứ đổi lấy được đường thoát: cằm hóp, hai tay trên cánh tay siết, và hướng dồn trọng lượng. Làm đúng ba thứ đó thì áp lực lên cổ giảm trước cả khi bạn gỡ được cánh tay. Thế này thắng bằng tư thế và kiểm soát tay, không bằng giật mạnh.",
   "whyItWorks": [
-    "Gập cằm sẽ thu hẹp khoảng trống giữa cổ và vai, khiến cánh tay bị nghẹn khó chìm sâu hơn",
-    "Kiểm soát cánh tay bị nghẹn ở khuỷu tay (không phải bàn tay) mang lại cho bạn lợi thế về mặt cơ học - khuỷu tay là điểm tựa của choke",
-    "Dồn trọng lượng của bạn về phía trước lên đối thủ sẽ tạo áp lực lên lưng trên của họ và buộc họ phải gánh trọng lượng cơ thể của bạn, khiến họ bỏ nỗ lực siết cổ",
-    "Việc tách cánh tay dọc theo cơ thể sẽ sử dụng toàn bộ động tác xoay thân mình chứ không chỉ sức mạnh của cánh tay để phá vỡ khả năng cầm nắm"
+    "Hóp cằm làm hẹp khoảng giữa cổ và vai, cánh tay siết khó chui vào sâu",
+    "Kiểm soát ở khuỷu tay chứ không phải bàn tay cho bạn đòn bẩy cơ học. Khuỷu là điểm tựa của cú siết",
+    "Dồn trọng lượng về trước đè lên lưng trên của họ, buộc họ chịu sức nặng cơ thể bạn và bỏ cú siết",
+    "Bóc cánh tay ngang qua người dùng cả thân xoay chứ không chỉ sức tay, nên cái nắm mới bung ra được"
   ],
   "commonMistakes": [
-    "Nhìn lên (duỗi cổ) khi bạn cảm thấy bị nghẹn, điều này làm mở cổ họng và làm sâu hơn Guillotine",
-    "Nắm lấy bàn tay thay vì cánh tay - một tay cầm có thể bị bong ra nhưng phần điều khiển trên cánh tay sẽ ngăn họ chìm trở lại",
-    "Cố gắng bench press hoặc duỗi cánh tay ra khỏi cơ thể - điều này làm tăng tư thế của bạn và làm cho choke sâu hơn",
-    "Nằm sấp khi Guillotine bị khóa, điều này mang lại cho họ tất cả đòn bẩy và không có lối thoát"
+    "Ngửa mặt lên và duỗi cổ khi thấy bị siết. Cổ họng mở ra và Guillotine vào sâu hơn",
+    "Nắm bàn tay thay vì cánh tay. Bàn tay bị bóc được, còn kiểm soát cánh tay thì họ không chui lại được",
+    "Bench press hoặc đẩy cánh tay ra xa người. Bạn ngồi cao lên và cú siết càng sâu",
+    "Nằm sấp khi Guillotine đã khóa. Như vậy là trao hết đòn bẩy và tự bịt đường thoát"
   ],
   "coachingCues": [
-    "Cằm sát ngực luôn",
+    "Cằm chạm ngực, luôn luôn",
     "Kiểm soát khuỷu tay, không phải bàn tay",
-    "Xếp và bóc, đừng kéo"
+    "Đè rồi bóc, đừng giật"
   ],
   "safetySummary": [
-    "Guillotine có thể gây bất tỉnh trong vài giây nếu động mạch cảnh bị nén, tap sớm nếu choke đã sâu",
-    "Một số biến thể Guillotine nhắm vào khí quản thay vì động mạch cảnh - điều này nguy hiểm hơn và cần được tap ngay lập tức",
-    "Đừng đánh sâu Guillotine - tốt hơn là bạn nên nhấn, đặt lại và thử phòng thủ sớm hơn trong lần giao chiến tiếp theo",
-    "Neck Crank ngụy trang thành Guillotine (áp lực lên cằm thay vì cổ họng) cần tap ngay lập tức để bảo vệ cột sống cổ"
+    "Guillotine siết động mạch cảnh có thể khiến bạn bất tỉnh trong vài giây. Cú siết đã sâu thì tap sớm",
+    "Một số biến thể Guillotine đè lên khí quản chứ không phải động mạch cảnh. Loại này nguy hiểm hơn, tap ngay",
+    "Đừng chống với một cú Guillotine đã sâu. Tap, đặt lại thế, và phòng thủ sớm hơn ở lần vào sau",
+    "Neck Crank núp dưới dạng Guillotine, tức là áp lực lên cằm thay vì lên cổ họng, phải tap ngay để giữ cột sống cổ"
   ],
   "keyCorrections": [],
   "systemLogic": {
-    "corePrinciple": "Việc phòng thủ Guillotine tuân theo trình tự ba giai đoạn: phòng ngừa → phòng thủ → thoát",
+    "corePrinciple": "Phòng thủ Guillotine đi theo ba giai đoạn: phòng ngừa, phòng thủ, thoát",
     "decisionTree": [
       {
-        "condition": "Ở Giai đoạn 1 (Phòng ngừa)",
-        "action": "khi bạn bước vào cuộc gỡ xuống hoặc Front Headlock, hãy giữ cằm và hơi nghiêng đầu sang một bên. Đừng đưa trán thẳng vào ngực họ"
+        "condition": "Giai đoạn 1, phòng ngừa",
+        "action": "Khi vào takedown hoặc Front Headlock, giữ cằm hóp và đầu hơi lệch một bên. Đừng đưa trán thẳng vào ngực họ"
       },
       {
-        "condition": "Ở Giai đoạn 2 (Phòng thủ)",
-        "action": "nếu họ khóa Guillotine, ngay lập tức đứng yên và hóp cằm. Cả hai tay đặt lên cánh tay đang bị nghẹn ở khuỷu tay. Đừng bắc cầu hoặc spaz - tư thế đầu tiên"
+        "condition": "Giai đoạn 2, phòng thủ",
+        "action": "Nếu họ khóa Guillotine, dừng lại ngay và hóp cằm. Hai tay lên cánh tay siết ở khuỷu. Đừng bridge, đừng vùng. Tư thế trước"
       },
       {
-        "condition": "Ở Giai đoạn 3 (Thoát)",
-        "action": "dồn trọng lượng của bạn về phía trước bằng cách đưa đầu gối của bạn về phía đầu của họ. Khi lưng của họ chạm vào thảm, hãy kéo cánh tay đang bị nghẹn ra khắp cơ thể bằng cách xoay cẳng tay"
+        "condition": "Giai đoạn 3, thoát",
+        "action": "Dồn trọng lượng về trước bằng cách bước đầu gối về phía đầu họ. Khi lưng họ chạm thảm, xoay cẳng tay để bóc cánh tay siết ngang qua người"
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nhánh thoát hiểm: nếu họ lăn tới Guard trong khi thoát, hãy kiểm soát tay áo của họ và đăng lên Guard của họ. Nếu họ đứng lên, hãy thả tay cầm và quay vòng về vị trí trung lập"
+        "condition": "Nhánh mở rộng",
+        "action": "Nếu họ lăn về Guard trong lúc bạn thoát, giữ tay áo họ và post lên để vào Guard của họ. Nếu họ đứng lên, thả nắm và vòng về thế trung tính"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Guillotine là submission phổ biến nhất từ các lần gỡ xuống không thành công và Front Headlock, khả năng phòng thủ đáng tin cậy là điều cần thiết đối với mọi người vật",
-    "Thành thạo cách phòng thủ Guillotine cho phép bạn thực hiện các takedown mà không sợ bị vướng vào đòn phản đòn thông thường nhất",
-    "Một việc thoát Guillotine suôn sẻ thường dẫn trực tiếp đến vị trí hàng đầu thống trị (vượt qua Open Guard của họ khi họ đăng lên)"
+    "Guillotine là đòn kết thúc phổ biến nhất sau một cú takedown hỏng và từ Front Headlock. Ai tập cũng cần phòng thủ được nó",
+    "Phòng thủ Guillotine tốt cho phép bạn vào takedown mà không sợ đòn phản phổ biến nhất",
+    "Thoát Guillotine gọn thường đưa thẳng lên thế trên, pass Open Guard của họ đúng lúc họ post lên"
   ],
   "fixItFast": [
-    "Nếu họ có cổ tay cao Guillotine (dây đeo cằm sâu): đừng cố bóc báng cầm, thay vào đó, hãy đặt tay bạn lên hông họ, đưa đầu bạn ra phía ngoài và vòng ra ngoài",
-    "Nếu họ tụt xuống Guard với Guillotine: giữ tư thế thẳng, đặt tay lên hông họ (không phải cánh tay đang choke họ) và ấn vai bị mắc kẹt của bạn vào đùi họ",
-    "Nếu họ chuyển sang Anaconda hoặc D'arce: đặt cánh tay còn lại của bạn lên đầu họ và ấn vai bạn vào ngực họ trước khi họ có thể khóa hình số bốn"
+    "Nếu họ siết High-Wrist Guillotine với Chin Strap sâu: đừng cố bóc cái nắm. Đặt tay lên hông họ, đưa đầu ra ngoài rồi vòng ra",
+    "Nếu họ ngồi xuống Guard cùng cú Guillotine: giữ lưng thẳng, đặt tay lên hông họ chứ không lên cánh tay siết, và ấn vai bị kẹt vào đùi họ",
+    "Nếu họ chuyển sang Anaconda hoặc D'arce: frame lên đầu họ và ấn vai vào ngực họ trước khi họ khóa được figure-four"
   ]
 }

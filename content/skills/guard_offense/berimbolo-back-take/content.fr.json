@@ -4,7 +4,7 @@
   "name": "Berimbolo / Prise de dos par inversion",
   "description": "Le Berimbolo utilise une inversion pour passer de sous l'adversaire à derrière lui. De la garde DLR ou RDLR, vous roulez sous lui quand il avance, accrochez sa hanche éloignée et revenez derrière.",
   "whyItWorks": [
-    "L'inversion sous eux quand ils avancent inverse la relation intérieur/extérieur, vous passez de l'intérieur de leur guarde à l'extérieur de leur dos",
+    "L'inversion sous eux quand ils avancent inverse la relation intérieur/extérieur, vous passez de l'intérieur de leur garde à l'extérieur de leur dos",
     "L'accrochage de la hanche éloignée les empêche de vous suivre à travers l'inversion",
     "Leur pas en avant est le déclencheur, s'ils avancent, le Berimbolo est disponible",
     "L'inversion utilise leur élan contre eux, aucune force requise"
@@ -31,11 +31,11 @@
   "keyCorrections": [
     "S'ils n'avancent pas : le Berimbolo n'est pas disponible, restez en DLR/RDLR et sweep plutôt",
     "S'ils reculent pour éviter l'inversion : lâchez l'accroche DLR et entrez en K-Guard",
-    "S'ils vous suivent à travers l'inversion : ils défendent correctement, rentrez en guarde et réessayez"
+    "S'ils vous suivent à travers l'inversion : ils défendent correctement, rentrez en garde et réessayez"
   ],
   "moneyDetails": [
-    "Le Berimbolo a révolutionné le jeu de guarde BJJ moderne en introduisant les prises de dos par inversion",
-    "Maîtriser le Berimbolo vous donne une entrée fiable en Back Control depuis la guarde sans force",
+    "Le Berimbolo a révolutionné le jeu de garde BJJ moderne en introduisant les prises de dos par inversion",
+    "Maîtriser le Berimbolo vous donne une entrée fiable en Back Control depuis la garde sans force",
     "Le Berimbolo est particulièrement efficace contre les adversaires qui appuient vers l'avant avec leur poids"
   ],
   "fixItFast": [
@@ -44,7 +44,7 @@
     "Si vous calez au milieu de la roulade : tirez leur hanche plus fort, la traction manuelle est le moteur de l'inversion"
   ],
   "systemLogic": {
-    "corePrinciple": "Berimbolo Back Take : guarde DLR ou RDLR → l'adversaire avance (déclencheur) → inversez par-dessus l'épaule éloignée → tirez leur hanche éloignée à travers la roulade → retombez derrière eux → remplacez l'accroche par le Back Control.",
+    "corePrinciple": "Berimbolo Back Take : garde DLR ou RDLR → l'adversaire avance (déclencheur) → inversez par-dessus l'épaule éloignée → tirez leur hanche éloignée à travers la roulade → retombez derrière eux → remplacez l'accroche par le Back Control.",
     "decisionTree": [
       {
         "condition": "Ils n'avancent pas",
@@ -56,12 +56,12 @@
       },
       {
         "condition": "Ils vous suivent à travers l'inversion",
-        "action": "ils défendent correctement, rentrez en guarde et réessayez"
+        "action": "ils défendent correctement, rentrez en garde et réessayez"
       }
     ],
     "exitStrategies": [
-      "Si vous ne pouvez pas finir la prise de dos, rentrez en guarde et reset",
-      "S'ils vous aplatisent pendant la roulade, protégez votre cou et récupérez la guarde"
+      "Si vous ne pouvez pas finir la prise de dos, rentrez en garde et reset",
+      "S'ils vous aplatisent pendant la roulade, protégez votre cou et récupérez la garde"
     ]
   }
 }

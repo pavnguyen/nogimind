@@ -50,7 +50,7 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu đối phương giải phóng cánh tay bị mắc kẹt: xoay hông của bạn về giữa và vào lại s-Mount với tư thế đầu gối sâu hơn",
+    "Nếu đối phương giải phóng cánh tay bị mắc kẹt: xoay hông bạn về giữa và vào lại s-Mount với tư thế đầu gối sâu hơn",
     "Nếu bạn không thể nâng đầu gối s-Mount đủ cao: bạn đang ngồi quá xa, hãy nhích lại gần đầu họ trước khi trượt đầu gối lên",
     "Nếu đối thủ chặn bạn trong s-Mount nhập cuộc: hãy dang rộng chân còn lại của bạn và thiết lập lại mức thấp Mount trước khi thử lại"
   ],
@@ -67,13 +67,13 @@
   },
   "locale": "vi",
   "description": "s-Mount cô lập đường vai đối với các mối đe dọa Armbar, Back Take hoặc Triangle. Đó là vị trí Mount mang tính tấn công nhất, từ đây, đối thủ phải phòng thủ đồng thời nhiều mối đe dọa submission.",
-  "shortInstruction": "Từ Mount, trượt một đầu gối lên nách họ và xoay hông về phía đầu họ. Giữ cánh tay gần giữa đùi của bạn và đầu của họ. Tấn công Armbar, Triangle hoặc Back Take.",
-  "summary": "s-Mount được tạo ra bằng cách trượt một đầu gối vào nách đối phương đồng thời xoay nhẹ ngực của bạn về phía đầu họ. Điều này đặt hông của bạn ngang qua đường vai của họ, cô lập một cánh tay và tạo ra tình huống khó xử giữa Armbar, Triangle và Back Take. S-Mount là pin giá trị cao nhất vì nó đe dọa trực tiếp đến submission mà không yêu cầu chuyển đổi bổ sung.",
+  "shortInstruction": "Từ Mount, trượt một đầu gối lên nách họ và xoay hông về phía đầu họ. Giữ cánh tay gần giữa đùi bạn và đầu họ. Tấn công Armbar, Triangle hoặc Back Take.",
+  "summary": "s-Mount được tạo ra bằng cách trượt một đầu gối vào nách đối phương đồng thời xoay nhẹ ngực bạn về phía đầu họ. Điều này đặt hông bạn ngang qua đường vai họ, cô lập một cánh tay và tạo ra tình huống khó xử giữa Armbar, Triangle và Back Take. S-Mount là pin giá trị cao nhất vì nó đe dọa trực tiếp đến submission mà không yêu cầu chuyển đổi bổ sung.",
   "whyItWorks": [
     "Vị trí đầu gối s-Mount (một đầu gối ở nách, một đầu gối ở hông) tạo ra một cấu trúc wedge cô lập vai gần",
-    "Xoay hông của bạn về phía đầu họ sẽ giữ cánh tay gần của họ ở giữa đùi bạn và đầu họ - đây là vị trí vào Armbar",
+    "Xoay hông bạn về phía đầu họ sẽ giữ cánh tay gần của họ ở giữa đùi bạn và đầu họ - đây là vị trí vào Armbar",
     "Từ s-Mount, bạn đe dọa Armbar, Triangle (dùng chân còn lại của bạn qua đầu họ) và Back Take, tạo ra tình huống khó xử ba bên",
-    "Đối thủ không thể vượt qua hoặc thoát một cách hiệu quả vì trọng lượng của bạn được phân bổ qua đường vai của họ chứ không phải hông của họ"
+    "Đối thủ không thể vượt qua hoặc thoát một cách hiệu quả vì trọng lượng bạn được phân bổ qua đường vai họ chứ không phải hông họ"
   ],
   "commonMistakes": [
     "Không xoay hông đủ, xoay một phần để lại khoảng trống cho đối phương thoát khỏi Armbar",
@@ -97,7 +97,7 @@
     "decisionTree": [
       {
         "condition": "Sử dụng mối đe dọa 1 (Armbar)",
-        "action": "từ s-Mount, đùi của bạn sẽ giữ chặt cánh tay gần của họ. Để tấn công Armbar, hãy nhấc hông lên một chút và thả người về phía sau, đưa cánh tay của họ ngang qua cơ thể bạn. Giữ ngón tay cái của họ hướng lên"
+        "action": "từ s-Mount, đùi bạn sẽ giữ chặt cánh tay gần của họ. Để tấn công Armbar, hãy nhấc hông lên một chút và thả người về phía sau, đưa cánh tay họ ngang qua cơ thể bạn. Giữ ngón tay cái của họ hướng lên"
       },
       {
         "condition": "Sử dụng mối đe dọa 2 (Triangle)",
@@ -109,7 +109,7 @@
       },
       {
         "condition": "Kỹ thuật vào lệnh",
-        "action": "từ thấp Mount, trượt tay thuận của bạn xuống dưới đầu họ. Nâng đầu gối gần của bạn và trượt nó vào nách của họ. Xoay hông của bạn 45 độ về phía đầu của họ. Ống chân của bạn phải ngang ngực họ"
+        "action": "từ thấp Mount, trượt tay thuận của bạn xuống dưới đầu họ. Nâng đầu gối gần của bạn và trượt nó vào nách của họ. Xoay hông bạn 45 độ về phía đầu họ. Ống chân bạn phải ngang ngực họ"
       },
       {
         "condition": "s-Mount thất bại (họ thoát)",

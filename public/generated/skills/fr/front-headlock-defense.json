@@ -45,7 +45,7 @@
   "keyCorrections": [
     "Si vous sentez l'étranglement se resserrer malgré le repli du menton : votre menton n'est pas assez bas – appuyez-le activement contre votre poitrine.",
     "S'ils passent à un D'arce ou Anaconda : placez-vous sur leur tête avec votre bras libre et enfoncez votre épaule dans leur poitrine avant de pouvoir verrouiller le chiffre quatre.",
-    "S'ils descendent à Guard avec le Guillotine : gardez votre posture haute, placez une main sur leur hanche et enfoncez votre épaule coincée dans leur cuisse."
+    "S'ils descendent à Guard avec la Guillotine : gardez votre posture haute, placez une main sur leur hanche et enfoncez votre épaule coincée dans leur cuisse."
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.751Z",
@@ -60,22 +60,22 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Protégez le cou, la posture et l'angle des hanches lorsque vous êtes pris dans une menace snapdown ou Guillotine. Le Front Headlock est la position défensive la plus courante en cas d'échec des retraits, des sprawl et des échanges brouillés.",
+  "description": "Cou, posture et angle de hanches après un snapdown ou pendant qu'une guillotine se met en place. Le front headlock apparaît après les takedowns ratés, les sprawls et les scrambles plus qu'ailleurs en no-gi.",
   "shortInstruction": "Menton contre poitrine, contrôlez le poignet qui s'étouffe avec les deux mains, gardez les genoux sous les hanches et tournez vers le côté qui ne s'étouffe pas pour vous échapper.",
-  "summary": "La défense Front Headlock est une réponse systématique à l’une des positions les plus dangereuses du grappling No-Gi. La priorité est d'abord la protection du cou, puis le contrôle du poignet, puis la récupération de la base et enfin la fuite. Le système récompense le timing et la prise de décision calme en cas de mouvement explosif.",
+  "summary": "La défense suit un ordre fixe parce que la position punit l'improvisation. Le cou d'abord, puis le poignet, puis la base, puis la sortie. Chaque étape achète la suivante. Celui qui se précipite vers la sortie avant que le cou soit sûr offre souvent la finition.",
   "whyItWorks": [
-    "Rentrer le menton ferme l'accès à l'artère carotide et empêche le Guillotine ou le Anaconda de s'enfoncer profondément",
-    "Contrôler le poignet qui s'étouffe avec les deux mains permet d'acheter des secondes critiques et d'éviter le verrouillage de la poignée de finition.",
-    "Garder vos genoux sous vos hanches crée une base stable qui empêche l'adversaire de vous pousser vers le tapis ou de vous reprendre le dos.",
-    "Circuler vers le côté qui ne s'étouffe pas attaque la partie la plus faible du Front Headlock - le bras qui n'a pas la prise",
-    "La position Front Headlock est intrinsèquement instable : l'adversaire doit choisir entre l'étranglement et le retrait, créant un dilemme que vous pouvez exploiter."
+    "Le menton rentré ferme la ligne des artères, donc la guillotine ou l'anaconda ne se pose pas sous la mâchoire",
+    "Deux mains sur le poignet qui étrangle achètent les secondes nécessaires pour empêcher la prise de se fermer",
+    "Les genoux sous les hanches donnent une base. Sans elle, ils peuvent vous plaquer ou passer dans votre dos",
+    "Tourner du côté qui n'étrangle pas attaque le bras sans prise, la moitié faible de la position",
+    "La position est instable aussi pour l'attaquant. Il doit choisir entre l'étranglement et le go-behind, et ce choix est votre ouverture"
   ],
   "commonMistakes": [
-    "Regarder vers le haut ou étendre le cou pendant que l'étrangleur est réglé - cela ouvre les artères carotides et approfondit le Guillotine",
+    "Regarder vers le haut ou étendre le cou pendant que l'étrangleur est réglé - cela ouvre les artères carotides et approfondit la Guillotine",
     "Essayer d'éloigner l'adversaire sur le banc - cela étend votre posture et resserre l'étranglement",
     "Faire le tour du bras qui s'étouffe au lieu de s'en éloigner - cela leur donne votre cou sur un plateau d'argent",
     "Rester à plat sur le ventre – cela supprime toutes les issues de secours et leur donne un effet de levier complet",
-    "Attendre trop longtemps pour régler la poignée : plus le Guillotine est réglé longtemps, plus il s'enfonce profondément"
+    "Attendre trop longtemps pour régler la poignée : plus la Guillotine est réglé longtemps, plus il s'enfonce profondément"
   ],
   "coachingCues": [
     "Du menton à la poitrine, toujours",
@@ -94,10 +94,10 @@
     ]
   },
   "safetySummary": [
-    "Le Guillotine peut provoquer une perte de conscience en quelques secondes : si l'étranglement est profond, appuyez et réinitialisez plutôt que de risquer des lésions cérébrales.",
+    "La Guillotine peut provoquer une perte de conscience en quelques secondes : si l'étranglement est profond, tapez et réinitialisez plutôt que de risquer des lésions cérébrales.",
     "Certaines variantes de Front Headlock attaquent la trachée au lieu de la carotide ; cela est plus dangereux et nécessite une tape immédiate.",
-    "N'essayez pas de « endurcir » un Guillotine : les dommages au cou et à la gorge peuvent persister pendant des semaines.",
-    "Les manivelles déguisées en étrangleurs nécessitent un tapotement immédiat pour protéger la colonne cervicale",
+    "N'essayez pas de « endurcir » une Guillotine : les dommages au cou et à la gorge peuvent persister pendant des semaines.",
+    "Les neck cranks déguisés en étrangleurs nécessitent un tap immédiat pour protéger la colonne cervicale",
     "Entraînez la défense Front Headlock avec une résistance progressive, et non avec une intensité réelle"
   ],
   "systemLogic": {
@@ -132,15 +132,15 @@
   },
   "moneyDetails": [
     "Le Front Headlock est le contre le plus courant aux takedowns et aux Guard pulls, une défense fiable est essentielle pour chaque grappler",
-    "Une évasion réussie de Front Headlock mène souvent directement à une opportunité de retrait (un Single Leg ou un verrouillage corporel)",
+    "Une évasion réussie de Front Headlock mène souvent directement à une opportunité de mise au sol (un Single Leg ou un Body Lock)",
     "Maîtriser cette défense élimine la peur des tirs au sol – la compétence offensive la plus importante du grappling.",
     "La séquence de défense Front Headlock est le même système utilisé par les champions ADCC, elle est testée au plus haut niveau"
   ],
   "nextStep": "Après avoir échappé au Front Headlock, cherchez à établir votre propre Front Headlock, faites un cercle vers l'arrière ou entrez une séquence de passes.",
   "fixItFast": [
-    "Si l'étranglement est profond et que votre mentonnière ne vous aide pas : appuyez immédiatement et réinitialisez - la défense doit avoir lieu plus tôt",
+    "Si l'étranglement est profond et que votre mentonnière ne vous aide pas : tapez immédiatement et réinitialisez - la défense doit avoir lieu plus tôt",
     "S'ils vous sprawl à plat : ne restez pas sur le ventre : tournez-vous sur le côté, encadrez-vous sur leur hanche et créez de l'espace.",
-    "S'ils passent à un Front Headlock Guillotine après un retrait : gardez votre menton rentré pendant que vous atterrissez, ne laissez pas votre tête ressortir.",
+    "S'ils passent à un Front Headlock Guillotine après une mise au sol : gardez votre menton rentré pendant que vous atterrissez, ne laissez pas votre tête ressortir.",
     "S'ils ont un poignet haut Guillotine (mentonnière profonde) : n'essayez pas de le décoller - placez votre main sur sa hanche et entourez votre tête vers l'extérieur."
   ]
 }

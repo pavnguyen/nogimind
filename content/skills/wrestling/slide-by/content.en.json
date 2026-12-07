@@ -1,0 +1,73 @@
+{
+  "id": "slide-by",
+  "locale": "en",
+  "name": "Slide By",
+  "description": "The Slide By is a standing go-behind that starts from a tie you already own. You pull the tie across and step to the outside at the same time, so their head and their hips travel in different directions. By the time they turn back, you are on their side or behind them. No level change, no shot, which is why it works on a partner who is defending their legs well.",
+  "shortInstruction": "Take a collar tie or a wrist. Pull it across your body while you step to the same side, keep the tie as you pass their shoulder, then connect chest to back and circle behind.",
+  "summary": "Slide By fills the gap between the Russian Tie, the arm drag and the go-behind from the front headlock. All three end in the same place: you behind a standing opponent. What changes is what you hold on the way there. The slide by uses the tie as the steering wheel, and when it fails you still have the tie, which makes it a cheap attempt. Cheap attempts are worth having early, before the expensive ones work.",
+  "whyItWorks": [
+    "Pulling the tie across while you step the other way turns their shoulders before their hips can follow, and a standing opponent cannot stop a back take once the shoulders are turned",
+    "You never change level, so the entry does not look like a shot and there is nothing to sprawl on",
+    "The tie stays in your hands the whole way. A failed attempt leaves you standing where you started",
+    "Stepping to the outside takes away the angle they need to square back up, so the go-behind is mostly finished before they notice it"
+  ],
+  "commonMistakes": [
+    "Pulling the tie without stepping. The pull turns their head, their hips stay square, and the back stays closed",
+    "Letting go of the tie as you pass the shoulder. That is the moment they can turn straight back into you",
+    "Stepping in front of them, which walks you into the underhook you were trying to avoid",
+    "Diving at the back with both arms before your chest lands. Hands alone cannot hold a standing back take"
+  ],
+  "coachingCues": [
+    "Pull and step together",
+    "Walk past the shoulder, not into it",
+    "Keep the tie until your chest lands",
+    "Turn them first, then go around"
+  ],
+  "safetySummary": [
+    "Low risk. Nobody leaves their feet and nothing gets lifted, but the two of you are turning quickly, so keep the drill slow enough that neither of you trips over the other's feet",
+    "Steer with the tie, not with the head. Pulling the neck down or cranking it to force the turn is the one way this drill hurts somebody",
+    "If your partner turns back into you mid-circle, stop the turn and reset the tie. Fighting for the back from a bad angle is how knees and ankles get rolled"
+  ],
+  "keyCorrections": [
+    "If they square back up: your pull and your step were separated. Do both on the same beat",
+    "If they sit or drop their hips: you have the angle, take the body lock",
+    "If their underhook lands first: do not fight it. Re-tie and enter again",
+    "If you end up on their side with nothing: keep the tie and keep circling, do not grab at the waist"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Slide By: pull the tie across and step the other way on the same beat, pass the shoulder with the tie still in hand, then connect chest to back and circle.",
+    "decisionTree": [
+      {
+        "condition": "They hold a strong collar tie of their own",
+        "action": "strip it first, or take the wrist instead, then slide by on the side you cleared"
+      },
+      {
+        "condition": "They step away as you pull",
+        "action": "the angle is already there, switch to a knee pick or a body lock"
+      },
+      {
+        "condition": "They turn into you with an underhook",
+        "action": "re-tie and start again, fighting an underhook from the side is a losing exchange"
+      },
+      {
+        "condition": "They stay square and heavy",
+        "action": "snap them down first so the shoulders move, then slide by"
+      }
+    ],
+    "exitStrategies": [
+      "If the back take fails, keep the tie and reset standing",
+      "If you end up underneath, technical stand up or sit to seated guard and build from there"
+    ]
+  },
+  "moneyDetails": [
+    "The step is the technique. The pull only turns the head, the step is what puts your chest behind their shoulder",
+    "Keep the tie hand at their neck or wrist, then bring the free hand to their far hip once you are past the shoulder",
+    "Finish on the tie side. On the far side their free arm can reach you, on the tie side it cannot"
+  ],
+  "fixItFast": [
+    "They keep facing you: stop pulling and step further around instead",
+    "Your tie keeps getting stripped: change grips to the wrist, then enter from there",
+    "You land on their side with no control: keep circling and look for the body lock",
+    "They sit down during your circle: take the front headlock or the body lock, do not follow them down with your arms"
+  ]
+}

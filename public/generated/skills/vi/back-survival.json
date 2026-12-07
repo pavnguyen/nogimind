@@ -56,14 +56,14 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Ưu tiên bảo vệ cổ và đánh tay khi đối thủ có seatbelt hoặc móc. Mục tiêu là sống sót đủ lâu để tạo khoảng trống cho một cuộc chạy trốn hoàn toàn.",
+  "description": "Việc cần làm khi seatbelt đã vào và hook đã cắm. Che cổ, giữ tay đang hand fight, và thở. Chưa phải lúc thoát. Mục tiêu là an toàn đủ lâu để mở ra cửa thoát.",
   "shortInstruction": "Cằm gập vào, hai tay đặt trên cánh tay bị nghẹt, bảo vệ cổ trước khi dọn móc và không bao giờ quay lưng lại với đối thủ.",
-  "summary": "Sống sót ở phía sau là một hành động giữ: bảo vệ cổ, ngăn chặn cánh tay đang siết chìm xuống và kiểm soát hơi thở của bạn trong khi thiết lập trình tự thoát hiểm. Ưu tiên luôn là tay đang siết, sau đó là Body Triangle, sau đó là móc.",
+  "summary": "Back Survival là thế giữ, mà giữ thì cần thứ tự. Tay siết trước, rồi Body Triangle, rồi hook. Rear Naked Choke kết thúc nhiều hiệp từ lưng hơn bất kỳ đòn nào khác, nên bàn tay có thể khóa nó phải được xử lý trước. Khi cú siết không còn vào sâu, cú thoát mới có thời gian.",
   "whyItWorks": [
-    "Rear Naked Choke là tỷ lệ submission cao nhất từ Back Control, ngăn không cho nó bị khóa là ưu tiên sinh tồn đầu tiên của bạn",
-    "Giữ cằm thu gọn sẽ thu hẹp khoảng trống giữa hàm và vai, khiến cánh tay bị nghẹn khó tiếp cận động mạch cảnh hơn",
-    "Cả hai tay đặt trên cánh tay đang choke sẽ giúp bạn có thêm thời gian, ngay cả khi họ có seatbelt, bạn vẫn có thể ngăn chặn cú dứt điểm bằng cách kiểm soát grip của họ",
-    "Body Triangle khó chịu nhưng vẫn có thể sống sót - đừng lãng phí năng lượng để chiến đấu với nó cho đến khi mối đe dọa choke được vô hiệu hóa"
+    "Rear Naked Choke là đòn kết thúc tỷ lệ cao nhất từ lưng, nên chặn nó khóa là việc đầu tiên",
+    "Cằm thu vào làm hẹp khoảng giữa hàm và vai, khiến cánh tay khó chạm tới động mạch hơn",
+    "Hai tay trên cánh tay đang siết mua thời gian. Seatbelt có thể còn, đòn kết thúc thì không",
+    "Body Triangle gây khó chịu nhưng vẫn sống được. Đánh vào nó trước khi xử lý cú siết là sai thứ tự"
   ],
   "commonMistakes": [
     "Quay đầu ra khỏi cánh tay bị nghẹn (để lộ phần cổ bên kia) thay vì giữ cằm sát ngực",
@@ -95,15 +95,15 @@
       },
       {
         "condition": "Đối thủ chuyển sang thử Armbar",
-        "action": "Giữ khuỷu tay cố định vào xương sườn và không để họ duỗi thẳng cánh tay. Đẩy khuỷu tay của bạn trở lại cơ thể nếu họ cô lập nó."
+        "action": "Giữ khuỷu tay cố định vào xương sườn và không để họ duỗi thẳng cánh tay. Đẩy khuỷu tay bạn trở lại cơ thể nếu họ cô lập nó."
       },
       {
         "condition": "Đối thủ lăn bạn úp bụng từ phía sau",
-        "action": "Bảo vệ cổ của bạn ngay lập tức bằng cả hai tay, dang rộng phần đế và chuẩn bị cho tư thế đấu vật."
+        "action": "Bảo vệ cổ bạn ngay lập tức bằng cả hai tay, dang rộng phần đế và chuẩn bị cho tư thế đấu vật."
       }
     ],
     "exitStrategies": [
-      "Nếu bạn cảm thấy đường quai hàm mở ra (cánh tay nghẹn ngào trượt dưới cằm), hãy phân bổ 100% khả năng phòng thủ cho trận đấu tay - nắm lấy cẳng tay của họ bằng cả hai tay và kéo nó về phía ngực của bạn.",
+      "Nếu bạn cảm thấy đường quai hàm mở ra (cánh tay nghẹn ngào trượt dưới cằm), hãy phân bổ 100% khả năng phòng thủ cho trận đấu tay - nắm lấy cẳng tay họ bằng cả hai tay và kéo nó về phía ngực bạn.",
       "Nếu choke đã bị khóa ở một bên, hãy tap ngay lập tức - đừng chờ đợi vị trí phòng thủ tốt hơn.",
       "Sau khi vô hiệu hóa mối đe dọa choke, hãy bắt đầu trình tự thoát ra phía sau: đánh tay → móc câu → quay vào → phục hồi Guard."
     ]
@@ -115,7 +115,7 @@
   ],
   "fixItFast": [
     "Nếu họ đã khóa choke ở một bên: tap ngay lập tức - đừng chờ đợi vị trí phòng thủ tốt hơn",
-    "Nếu họ đang làm việc đến seatbelt nhưng vẫn chưa khóa choke: hãy giữ cằm của bạn và đập cánh tay gần của bạn qua ngực để chặn lực nắm của họ",
+    "Nếu họ đang làm việc đến seatbelt nhưng vẫn chưa khóa choke: hãy giữ cằm bạn và đập cánh tay gần của bạn qua ngực để chặn lực nắm của họ",
     "Nếu họ lật bạn từ phía sau xuống: hãy bảo vệ cổ bạn ngay lập tức bằng cả hai tay, dang rộng chân và chuẩn bị cho tư thế đấu vật đứng lên"
   ]
 }

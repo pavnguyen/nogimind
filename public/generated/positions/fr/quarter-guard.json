@@ -1,0 +1,66 @@
+{
+  "id": "quarter-guard",
+  "category": "bottom_guard",
+  "status": "defensive",
+  "nextPositionId": "dogfight",
+  "relatedSkillIds": [
+    "quarter-guard",
+    "mount-escape",
+    "half-guard-bottom-escape",
+    "turtle-to-guard-recovery",
+    "wrestling-up-from-guard"
+  ],
+  "relatedConceptIds": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "locale": "fr",
+  "title": "Quarter Guard",
+  "description": "La Quarter Guard est la dernière couche de la half guard. Leur genou a passé votre ligne de hanche et vous contrôlez une de leurs jambes, en général à la cheville ou au bas du tibia. Vous n'êtes plus en garde et vous n'êtes pas monté non plus. C'est là que finissent réellement les sorties de mount et de turtle, et c'est de là que partent les wrestle-ups et les entrées de jambes.",
+  "topPlayerGoals": [
+    "Garder leur genou au-delà de votre ligne de hanche et leurs épaules au sol",
+    "Libérer la cheville piégée avant de vouloir avancer",
+    "Installer le side control ou le mount au lieu de chercher une soumission depuis un plaquage lâche"
+  ],
+  "bottomPlayerGoals": [
+    "Garder la cheville piégée entre vos genoux",
+    "Connecter coude et genou pour ne pas être aplati",
+    "Monter au genou en dogfight, ou entrer sur les jambes s'ils se relèvent"
+  ],
+  "controlPoints": [
+    "La cheville piégée reste entre vos genoux, pas dans vos mains",
+    "Votre genou intérieur reste entre vous et leurs hanches",
+    "Votre tête reste hors du tapis, le coude du dessus serré contre vos côtes"
+  ],
+  "escapePriorities": [
+    "Libérer la cheville en faisant tourner le genou, pas en tirant le pied",
+    "Insérer le knee shield pour reconstruire la half guard si la cheville ne sort pas",
+    "Se relever en technical stand up quand ils reculent et vous laissent de l'espace"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Monter en dogfight quand ils posent leur poids sur la jambe piégée",
+      "nextPositionId": "dogfight",
+      "relatedSkillIds": [
+        "quarter-guard",
+        "half-guard-wrestle-up"
+      ],
+      "why": "Leur poids est sur la jambe que vous tenez, donc le single leg et l'underhook sont tous les deux ouverts"
+    },
+    {
+      "action": "Insérer le genou et reconstruire la half guard avec knee shield",
+      "nextPositionId": "knee-shield-half-guard",
+      "relatedSkillIds": [
+        "half-guard-knee-shield"
+      ],
+      "why": "Le knee shield est la couche qui arrête le crossface et achète le temps de reconstruire"
+    }
+  ],
+  "dangerSignals": [
+    "Leur genou glisse au-delà de votre ligne de hanche et leur poitrine vous aplatit",
+    "Ils libèrent la cheville piégée et commencent à marcher vers le side control",
+    "Ils reculent et lèvent vos jambes, ce qui ouvre les entrées de jambes"
+  ]
+}

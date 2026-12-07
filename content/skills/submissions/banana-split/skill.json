@@ -1,0 +1,81 @@
+{
+  "id": "banana-split",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "name": "Banana Split",
+  "aliases": [
+    "suloev stretch",
+    "suloev",
+    "banana split submission"
+  ],
+  "tags": [
+    "family:compression",
+    "family:leg-lock",
+    "risk:high",
+    "tier:safety-critical",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:leg_lock",
+    "stretch"
+  ],
+  "keywords": [
+    "banana split",
+    "suloev stretch",
+    "legs apart",
+    "compression",
+    "truck",
+    "no gi submission"
+  ],
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "crab-ride",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-safety-basics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "back-attack-system",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "truck-twister",
+    "calf-compression-locks"
+  ],
+  "relatedPositions": [
+    "crab-ride-position",
+    "back-control-position",
+    "saddle-inside-sankaku"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "safe-unsafe-rotation",
+    "control-before-submission",
+    "exposure-before-finish"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "submission-chain-hunter"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

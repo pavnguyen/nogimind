@@ -50,9 +50,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ rút chân ra, bẫy của bạn quá nông - hãy đưa bẫy vào sâu hơn ở hố đầu gối của bạn.",
-    "Nếu bạn không thể hoàn thành, góc ống chân của bạn sai - hãy xoay ống chân của bạn để mép xương ép vào bắp chân của họ.",
-    "Nếu họ quay ra, bạn sẽ mất kiểm soát phần thân trên - hãy thiết lập lại khả năng bám của bạn vào collar tie hoặc cánh tay của họ."
+    "Nếu họ rút chân ra, bẫy của bạn quá nông - hãy đưa bẫy vào sâu hơn ở hố đầu gối bạn.",
+    "Nếu bạn không thể hoàn thành, góc ống chân bạn sai - hãy xoay ống chân bạn để mép xương ép vào bắp chân họ.",
+    "Nếu họ quay ra, bạn sẽ mất kiểm soát phần thân trên - hãy thiết lập lại khả năng bám của bạn vào collar tie hoặc cánh tay họ."
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.762Z",
@@ -67,8 +67,8 @@
   },
   "locale": "vi",
   "description": "Sử dụng Bear Trap (còn gọi là Ham Sandwich) để tạo compression lock - Calf Slicer - từ half butterfly hoặc Half Guard, buộc đối thủ phải tap, lộ lưng hoặc từ bỏ sweep.",
-  "shortInstruction": "Nhốt chân họ vào hố đầu gối của bạn, ấn ống chân của bạn vào bắp chân của họ, nén, Bear Trap là một Calf Slicer được giấu trong Half Guard.",
-  "summary": "Bear Trap (Ham Sandwich) là một compression lock submission (Calf Slicer) sử dụng xương ống chân của bạn để chống vào cơ bắp chân của họ, với chân của họ bị mắc kẹt trong khúc cua đầu gối của bạn. Nó thường được thực hiện từ half butterfly hoặc Half Guard khi đối thủ tiến về phía trước. Áp lực đè lên bắp chân buộc họ phải tap, lăn ngửa (cho bạn sweep) hoặc để lộ lưng cho Back Take.",
+  "shortInstruction": "Nhốt chân họ vào hố đầu gối bạn, ấn ống chân bạn vào bắp chân họ, nén, Bear Trap là một Calf Slicer được giấu trong Half Guard.",
+  "summary": "Bear Trap (Ham Sandwich) là một compression lock submission (Calf Slicer) sử dụng xương ống chân bạn để chống vào cơ bắp chân họ, với chân họ bị mắc kẹt trong khúc cua đầu gối bạn. Nó thường được thực hiện từ half butterfly hoặc Half Guard khi đối thủ tiến về phía trước. Áp lực đè lên bắp chân buộc họ phải tap, lăn ngửa (cho bạn sweep) hoặc để lộ lưng cho Back Take.",
   "whyItWorks": [
     "Sự nén của xương ống chân vào cơ bắp chân tạo ra cơn đau dữ dội và áp lực ở khớp - hầu hết các đối thủ sẽ tap hoặc lăn.",
     "Nó hoạt động như một dilemma: tap với Calf Slicer hoặc từ bỏ sweep/Back Take.",
@@ -76,8 +76,8 @@
     "Nguyên tắc Danaher: compression lock có tỷ lệ thành công cao vì chúng tác động lên một khớp duy nhất (đầu gối) với giải phẫu có thể đoán trước được."
   ],
   "commonMistakes": [
-    "Để chân của họ trượt ra khỏi hố đầu gối của bạn - một cái bẫy nông sẽ làm mất lực nén.",
-    "Dùng tay để kéo chân của họ thay vì kéo hố đầu gối của bạn - bẫy chân phải passive.",
+    "Để chân họ trượt ra khỏi hố đầu gối bạn - một cái bẫy nông sẽ làm mất lực nén.",
+    "Dùng tay để kéo chân họ thay vì kéo hố đầu gối bạn - bẫy chân phải passive.",
     "Quên kiểm soát phần thân trên của mình - họ sẽ thoát ra khỏi Bear Trap.",
     "Áp dụng Calf Slicer quá mạnh - chấn thương do nén có thể xảy ra nhanh chóng."
   ],
@@ -93,7 +93,7 @@
     "Không nên dùng cho người mới bắt đầu - compression lock cần có kinh nghiệm để áp dụng an toàn."
   ],
   "systemLogic": {
-    "corePrinciple": "half butterfly hoặc Half Guard: đối thủ tiến về phía trước → nhốt chân họ vào hố đầu gối của bạn (Bear Trap) → nén bằng ống chân → kết thúc hoặc sweep.",
+    "corePrinciple": "half butterfly hoặc Half Guard: đối thủ tiến về phía trước → nhốt chân họ vào hố đầu gối bạn (Bear Trap) → nén bằng ống chân → kết thúc hoặc sweep.",
     "decisionTree": [
       {
         "condition": "Sử dụng phản ứng 1",
@@ -107,15 +107,15 @@
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Bẫy chân họ càng sâu càng tốt trong hố đầu gối của bạn - hố đầu gối phải ở hoặc phía sau khớp gối của họ.",
-    "Đưa xương ống chân của bạn (cạnh nhọn) vào cơ bắp chân của họ - việc nén xương lên cơ là kết thúc.",
+    "Bẫy chân họ càng sâu càng tốt trong hố đầu gối bạn - hố đầu gối phải ở hoặc phía sau khớp gối họ.",
+    "Đưa xương ống chân bạn (cạnh nhọn) vào cơ bắp chân họ - việc nén xương lên cơ là kết thúc.",
     "Kiểm soát phần thân trên của họ bằng underhook hoặc collar tie để ngăn họ quay đi.",
     "Nếu họ cố gắng lăn ra khỏi Calf Slicer, hãy nhả lực nén và đi theo cú lăn của họ, lấy Back Take hoặc sweep."
   ],
   "nextStep": "Sau Bear Trap, hãy học chuyển động từ half butterfly sang leg entanglement.",
   "fixItFast": [
-    "Chân cứ trượt ra ngoài? Giữ nó sâu hơn trong hố đầu gối của bạn - gần hông của bạn hơn.",
-    "Nén không hoạt động? Điều chỉnh góc ống chân của bạn - mép xương chứ không phải mặt phẳng của ống chân.",
+    "Chân cứ trượt ra ngoài? Giữ nó sâu hơn trong hố đầu gối bạn - gần hông bạn hơn.",
+    "Nén không hoạt động? Điều chỉnh góc ống chân bạn - mép xương chứ không phải mặt phẳng của ống chân.",
     "Họ lăn đi? Thả bẫy, đi theo hông họ, Back Take."
   ]
 }

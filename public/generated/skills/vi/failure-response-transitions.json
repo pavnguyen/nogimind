@@ -58,14 +58,14 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Kế hoạch khi một kỹ thuật thất bại: thay đổi góc, thay đổi cách cầm, thay đổi vị trí hoặc rút lui an toàn. Mọi kỹ thuật cuối cùng đều thất bại - người vật với phản ứng thất bại được lên kế hoạch trước sẽ thắng nhiều trận hơn người bị đóng băng.",
+  "description": "Kế hoạch cho lúc một đòn hỏng. Thay vì đứng lại, bạn chỉnh góc, chỉnh nắm hoặc đổi vị trí, và chỉ lùi ra khi ba bước đầu đã thử.",
   "shortInstruction": "Khi một kỹ thuật thất bại, hãy làm theo trình tự: thay đổi góc đầu tiên, thay đổi cách cầm thứ hai, thay đổi vị trí thứ ba và chỉ rút lui an toàn như là phương sách cuối cùng.",
-  "summary": "Phản hồi lỗi là một cây quyết định có cấu trúc khi Kỹ thuật A không hoạt động. Hệ thống có bốn phản ứng leo thang: (1) điều chỉnh góc, dịch chuyển cơ thể của bạn 10-30 độ mà không thay đổi kỹ thuật, (2) điều chỉnh cách cầm, thay đổi vị trí hoặc cách bạn giữ đối thủ, (3) thay đổi vị trí, di chuyển đến một vị trí khác trong khi vẫn duy trì cùng một chủ đề tấn công, (4) rút lui an toàn, thảnh thơi và đặt lại về trạng thái trung lập. Nguyên tắc chính là loại bỏ hết các phương án 1-3 trước khi chấp nhận phương án 4.",
+  "summary": "Failure Response là một cây quyết định bốn bước, càng xuống càng tốn. Đầu tiên xoay người 10-30 độ mà không đổi đòn. Sau đó đổi chỗ hoặc cách nắm đối thủ. Tiếp theo đổi vị trí nhưng giữ cùng chủ đề tấn công. Lùi an toàn là bước cuối, không phải bước đầu, vì lùi cho họ thời gian dựng lại phòng thủ.",
   "whyItWorks": [
-    "Hầu hết các lỗi kỹ thuật đều do sai lệch nhỏ về góc hoặc tay cầm - việc điều chỉnh 10-30 độ thường khiến kỹ thuật tương tự hoạt động mà không cần thay đổi nó",
-    "Việc thay đổi báng cầm (ví dụ: báng cầm túi thành tay nắm Kimura, dây buộc cổ thành overhook) sẽ thay đổi đòn bẩy cơ học mà không yêu cầu nhập vị trí mới",
-    "Việc có một phản ứng thất bại được lên kế hoạch trước sẽ loại bỏ sự do dự - người biết phải làm gì khi kỹ thuật A thất bại luôn đi trước một bước",
-    "Rút lui an toàn nên là biện pháp cuối cùng vì việc rút lui giúp đối thủ có thời gian để thiết lập lại khả năng phòng thủ và tấn công của mình."
+    "Phần lớn đòn hỏng chỉ lệch vài độ hoặc thiếu một cú nắm, nên cách sửa đầu tiên nhỏ hơn một đòn mới",
+    "Đổi nắm là đổi đòn bẩy mà không cần vào lại từ đầu. Pocket grip sang Kimura grip vẫn là vị trí đó, khác nhiệm vụ",
+    "Có sẵn bốn bước thì không khựng lại, mà khựng lại là thứ biến cú tấn công hỏng thành vị trí xấu",
+    "Lùi ra là mất thế chủ động, nên nó nằm cuối danh sách"
   ],
   "commonMistakes": [
     "Đóng băng khi kỹ thuật thất bại - do dự giúp đối thủ có thời gian phản công hoặc chạy trốn hoàn toàn",
@@ -81,7 +81,7 @@
   ],
   "safetySummary": [
     "Đừng ép buộc một kỹ thuật thất bại - lặp lại nỗ lực submission được bảo vệ tốt sẽ làm tăng nguy cơ chấn thương cho cả hai đối tác",
-    "Khi rút lui sau một đòn tấn công thất bại, hãy bảo vệ cổ và tay chân của bạn - đối thủ sẽ phản công khi bạn rút lui",
+    "Khi rút lui sau một đòn tấn công thất bại, hãy bảo vệ cổ và tay chân bạn - đối thủ sẽ phản công khi bạn rút lui",
     "Nếu bạn cảm thấy áp lực ở khớp khi thực hiện thất bại, hãy thả ra ngay lập tức và đặt lại thay vì chiến đấu sai góc độ"
   ],
   "systemLogic": {
@@ -101,7 +101,7 @@
       },
       {
         "condition": "Ở cấp độ 4 (Rút lui)",
-        "action": "rút lui bằng một cuộc rút lui có kiểm soát. Áp sát đối thủ, bảo vệ đầu và tay chân của bạn, đồng thời phục hồi về vị trí trung lập hoặc phòng thủ. Không bao giờ rút lui mà không có khung hoặc Guard"
+        "action": "rút lui bằng một cuộc rút lui có kiểm soát. Áp sát đối thủ, bảo vệ đầu và tay chân bạn, đồng thời phục hồi về vị trí trung lập hoặc phòng thủ. Không bao giờ rút lui mà không có khung hoặc Guard"
       },
       {
         "condition": "Sau khi rút lui",

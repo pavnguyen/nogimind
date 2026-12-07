@@ -1,0 +1,83 @@
+{
+  "id": "quarter-guard",
+  "domain": "guard_retention",
+  "level": "intermediate",
+  "name": "Quarter Guard",
+  "aliases": [
+    "quarter guard",
+    "quarter-half",
+    "quarter half guard"
+  ],
+  "tags": [
+    "family:guard",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:guard",
+    "retention"
+  ],
+  "keywords": [
+    "quarter guard",
+    "half guard",
+    "last layer",
+    "wrestle up",
+    "leg entry"
+  ],
+  "relatedSkills": [
+    {
+      "id": "turtle-to-guard-recovery",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "wrestling-up-from-guard",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "leg-weave-passing",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "mount-escape",
+    "half-guard-bottom-escape"
+  ],
+  "relatedPositions": [
+    "quarter-guard",
+    "half-guard-bottom",
+    "mount-bottom",
+    "turtle-bottom"
+  ],
+  "relatedConcepts": [
+    "guard-retention-layers",
+    "frames",
+    "inside-position",
+    "wrestle-up-philosophy"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

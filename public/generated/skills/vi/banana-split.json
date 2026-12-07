@@ -1,0 +1,159 @@
+{
+  "id": "banana-split",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Banana Split",
+  "aliases": [
+    "suloev stretch",
+    "suloev",
+    "banana split submission"
+  ],
+  "tags": [
+    "family:compression",
+    "family:leg-lock",
+    "risk:high",
+    "tier:safety-critical",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:leg_lock",
+    "stretch"
+  ],
+  "keywords": [
+    "banana split",
+    "suloev stretch",
+    "legs apart",
+    "compression",
+    "truck",
+    "no gi submission"
+  ],
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "crab-ride",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-safety-basics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "back-attack-system",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "crab-ride-position",
+    "back-control-position",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "safe-unsafe-rotation",
+    "control-before-submission",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "truck-twister",
+    "calf-compression-locks"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Họ xoay ra: truck chưa khóa. Dựng lại hook trước khi mở chân",
+    "Họ khép được hai chân: bạn mở quá sớm. Phải kiểm soát chân bị kẹp trước",
+    "Lực dồn vào gối: sai đường, mở theo hông thay vì theo gối",
+    "Partner im lặng: dừng và hỏi, im lặng không phải là tap"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Banana Split kéo hai chân tách ra từ truck hoặc từ thế kiểm soát phía sau. Một chân bị kẹp trong chân bạn, chân kia bị kéo ngược lại, nên lực dồn vào háng và gân kheo. Đây là một cú kéo giãn, không phải cú vặn, và không phải đòn vào cổ hay cột sống. Vị trí phải có trước khi thêm bất kỳ lực nào.",
+  "shortInstruction": "Từ truck hoặc crab ride, kẹp một chân họ trong chân mình, đưa chân kia ngang qua hông và mở hai chân ra chậm. Dừng khi vị trí đã tự giữ.",
+  "summary": "Đây là một trong số ít đòn mà vị trí quan trọng hơn cú kết thúc. Truck dựng đúng thì cú tách có sẵn và người dưới có chỗ tap rõ ràng. Truck lỏng thì đòn biến thành cuộc đua xem chân mở được tới đâu, và đó là cách háng với gân kheo bị chấn thương. Kỹ năng nằm ở kiểm soát, không nằm ở độ giãn.",
+  "whyItWorks": [
+    "Chân bị kẹp giữ một bên hông đứng yên, nên lực giãn dồn vào một đường thay vì cả hai",
+    "Mở chân theo đường hông dồn lực vào háng, và đó là lý do vị trí chặn được người dưới trước khi họ xoay",
+    "Truck tách vai khỏi hông, nên người dưới không bridge vào lực được",
+    "Kiểm soát là vị trí, nên lực có thể nhả ngay khi partner tap"
+  ],
+  "commonMistakes": [
+    "Mở chân trước khi truck dựng xong, biến đòn kết thúc thành một pha vật",
+    "Kéo chân tách nhanh để thắng hand fight, và đó là chỗ phần lớn chấn thương tập luyện xảy ra",
+    "Kết đòn từ bên hông thay vì theo đường hông",
+    "Giữ cú tách sau khi partner tap, dù chỉ một giây"
+  ],
+  "coachingCues": [
+    "Truck trước, tách sau",
+    "Mở chân theo đường hông",
+    "Chậm cho tới khi tap",
+    "Không giật, không nảy"
+  ],
+  "safetySummary": [
+    "Rủi ro cao. Lực đi qua háng và gân kheo, hai chỗ không báo trước như khớp. Vào thật chậm và dừng ngay ở cú tap đầu tiên",
+    "Đây là cú kéo giãn, không bao giờ là cú vặn, và không bao giờ là đòn vào cổ hay cột sống. Lực có cảm giác đi vào chỗ khác ngoài mặt trong đùi là vị trí sai",
+    "Dạy partner cú tap trước khi drill, và thống nhất nhịp chậm. Không bao giờ dùng đòn này để thắng hiệp",
+    "Người dưới không tap được bằng tay thì tap bằng lời, và phải thả ngay"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Banana Split: dựng truck trước, kẹp một chân trong chân mình, mở hai chân theo đường hông thật chậm, và dừng ở cú tap đầu tiên.",
+    "decisionTree": [
+      {
+        "condition": "Họ chống lại truck",
+        "action": "giữ ở crab ride và tìm lưng thay vì ép cú tách"
+      },
+      {
+        "condition": "Họ xoay vào bạn",
+        "action": "giữ chân bị kẹp và siết lại trước khi mở tiếp"
+      },
+      {
+        "condition": "Họ đá chân tự do",
+        "action": "đưa chân đó ngang qua hông và bắt đầu mở lại chậm"
+      },
+      {
+        "condition": "Họ tap",
+        "action": "thả cả cú tách lẫn truck, và reset từ vị trí trung lập"
+      }
+    ],
+    "exitStrategies": [
+      "Cú tách không có thì lấy lưng từ truck thay vì ép chân",
+      "Họ thoát truck thì reset về crab ride thay vì đuổi theo chân"
+    ]
+  },
+  "moneyDetails": [
+    "Chân bị kẹp nằm trong hai chân bạn, không nằm dưới nách. Đó là thứ biến cú tách thành một vị trí",
+    "Chân tự do đi ngang qua hông và mở theo đường hông, không mở lên trần",
+    "Lực đến từ hông bạn di chuyển, không từ tay kéo"
+  ],
+  "fixItFast": [
+    "Chân không mở: truck chưa dựng, sửa cái đó trước",
+    "Họ cứ xoay: hông bạn quá cao, hạ xuống và kẹp lại chân",
+    "Cảm giác như vặn gối: sai đường, mở theo hông",
+    "Họ tap: thả hết, không nới ra rồi giữ"
+  ]
+}

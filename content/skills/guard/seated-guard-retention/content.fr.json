@@ -62,7 +62,7 @@
       },
       {
         "condition": "Le passeur force un underhook",
-        "action": "Laissez tomber votre coude sur le tapis, tournez-vous de ce côté et frappez votre genou vers l'intérieur pour retrouver la position intérieure."
+        "action": "Laissez tomber votre coude sur le tapis, tournez-vous de ce côté et envoyez votre genou vers l'intérieur pour retrouver la position intérieure."
       },
       {
         "condition": "Le passeur s'engage avec élan",
@@ -71,7 +71,7 @@
     ],
     "exitStrategies": [
       "S'ils dépassent une jambe, récupérez Half Guard et redémarrez le cycle de rétention.",
-      "S'ils vous aplatissent complètement, tournez-vous sur le côté, frappez le genou le plus proche et rétablissez votre position assise Guard.",
+      "S'ils vous aplatissent complètement, tournez-vous sur le côté, envoyez le genou le plus proche et rétablissez votre position assise en Guard.",
       "Si la rétention échoue à plusieurs reprises, passez à Guard en décubitus dorsal avec la moitié profonde comme couche de sauvegarde."
     ]
   },
@@ -84,6 +84,6 @@
   "fixItFast": [
     "Ils sont sous vos pieds ? Encadrez-vous avec les avant-bras et shrimp vos hanches vers l'extérieur.",
     "Ils ont une poignée de pantalon ? Dénudez-le avec les deux mains avant qu'ils ne se déposent.",
-    "Vous êtes aplati ? Tournez-vous sur le côté et frappez votre genou à l’intérieur."
+    "Vous êtes aplati ? Tournez-vous sur le côté et envoyez votre genou à l’intérieur."
   ]
 }

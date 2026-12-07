@@ -24,8 +24,8 @@
     "Genoux sous la ligne des hanches"
   ],
   "safetySummary": [
-    "Les Mount Armbar peuvent provoquer une hyperextension ou une luxation du coude : appuyez au moment où le bras est complètement étendu.",
-    "Si vous sentez que votre bras est isolé au-dessus de votre tête, tapotez avant qu'il ne puisse étendre le coude.",
+    "Les Mount Armbar peuvent provoquer une hyperextension ou une luxation du coude : tapez au moment où le bras est complètement étendu.",
+    "Si vous sentez que votre bras est isolé au-dessus de votre tête, tapez avant qu'il ne puisse étendre le coude.",
     "Ne faites pas de pont de manière explosive si vous sentez que l'adversaire a déjà isolé votre bras - cela peut provoquer des blessures à l'épaule ou au coude.",
     "La pression de crossface de Mount peut fatiguer le cou ; tournez toujours la tête vers le tapis lorsque la pression apparaît."
   ],
@@ -34,7 +34,7 @@
     "decisionTree": [
       {
         "condition": "L'adversaire saisit votre manche et tire pour isoler votre bras",
-        "action": "Faites pivoter votre bras en tirant (ne résistez pas) et frappez à nouveau vers votre poitrine. Si le bras reste coincé au-dessus de votre tête, l'entrée Armbar est définie."
+        "action": "Faites pivoter votre bras en tirant, sans résister, puis ramenez-le vers votre poitrine. Si le bras reste coincé au-dessus de votre tête, l'entrée Armbar est définie."
       },
       {
         "condition": "Les genoux de l'adversaire glissent au-delà de la ligne de vos hanches",
@@ -55,7 +55,7 @@
     ],
     "exitStrategies": [
       "S'ils atteignent un Mount élevé (genoux aux aisselles), faites un pont fort d'un côté, emprisonnez leur pied le plus éloigné avec votre main et faites-les rouler en récupération Guard.",
-      "Si le bras est déjà isolé au-dessus de votre tête, tapotez avant qu’il puisse hyperétendre le coude – ne faites pas de pont avec un bras isolé.",
+      "Si le bras est déjà isolé au-dessus de votre tête, tapez avant qu’il puisse hyperétendre le coude – ne faites pas de pont avec un bras isolé.",
       "Si la survie de Mount échoue, donnez la priorité à la défense de la voie des bras : garder les coudes serrés empêche l'attaque la plus dangereuse (Armbar)."
     ]
   },
@@ -67,6 +67,6 @@
   "fixItFast": [
     "S'ils ont déjà un Mount haut (genoux aux aisselles) : faites un pont fort d'un côté, emprisonnez leur pied le plus éloigné avec votre main et faites-les rouler en récupération Guard.",
     "S'ils vous harcèlent : heurtez-vous immédiatement du côté le plus fort, coincez une jambe entre la vôtre et franchissez l'autre direction pour vous échapper.",
-    "S'ils se redressent pour attaquer un étranglement par le collier : amenez vos avant-bras vers votre visage/cou, gardez les coudes baissés et frappez-les pour les déséquilibrer pendant qu'ils soulèvent leur poids."
+    "S'ils se redressent pour attaquer un étranglement par le collier : amenez vos avant-bras vers votre visage/cou, gardez les coudes baissés et bousculez-les pour les déséquilibrer pendant qu'ils chargent leur poids."
   ]
 }

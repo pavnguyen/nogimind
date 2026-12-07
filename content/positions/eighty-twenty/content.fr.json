@@ -1,0 +1,50 @@
+{
+  "id": "eighty-twenty",
+  "locale": "fr",
+  "title": "80/20",
+  "description": "Le 80/20 se place entre le 50/50 et le saddle. Votre jambe intérieure passe à travers la ligne de genou et votre hanche finit plus près de leur genou que la leur du vôtre, donc l'essentiel de l'enchevêtrement est à vous. C'est une position d'entrée et de contrôle. Les finitions viennent après la ligne de genou, jamais avant.",
+  "topPlayerGoals": [
+    "Garder leur ligne de genou piégée avec la jambe intérieure",
+    "Cacher votre talon pendant que vous resserrez",
+    "Empiler le contrôle vers le saddle avant de regarder la cheville ou le talon"
+  ],
+  "bottomPlayerGoals": [
+    "Libérer la ligne de genou avant tout le reste",
+    "Dégager la jambe secondaire au lieu de tirer le pied droit vers vous",
+    "Sortir ou taper tôt si le talon tourne alors que le genou est encore piégé"
+  ],
+  "controlPoints": [
+    "Votre jambe intérieure passe la ligne de genou, pas au-dessus de la cuisse",
+    "Pression de hanche sur la cuisse piégée pour l'empêcher de tourner",
+    "Leur pied épinglé sur votre hanche et la jambe secondaire bloquée"
+  ],
+  "escapePriorities": [
+    "La ligne de genou d'abord, le pied ensuite",
+    "Faire tourner la jambe libre plutôt que la tirer d'un coup",
+    "Se relever quand la prise se relâche, et taper tôt sur la rotation"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Monter vers le saddle inside sankaku",
+      "nextPositionId": "saddle-inside-sankaku",
+      "relatedSkillIds": [
+        "eighty-twenty",
+        "saddle-inside-sankaku-control"
+      ],
+      "why": "Le saddle ferme la ligne de genou par l'autre côté et retire le straight ankle lock de l'équation"
+    },
+    {
+      "action": "Redescendre vers le backside 50/50",
+      "nextPositionId": "backside-50-50",
+      "relatedSkillIds": [
+        "backside-50-50-control"
+      ],
+      "why": "Si la jambe intérieure est bloquée, l'angle backside garde le contrôle au lieu de tout perdre"
+    }
+  ],
+  "dangerSignals": [
+    "Votre talon est exposé pendant que votre ligne de genou est piégée",
+    "Ils commencent à tourner votre pied et vos hanches ne suivent pas",
+    "Leur jambe secondaire se libère et se pose, ce qui vous retire le contrôle"
+  ]
+}

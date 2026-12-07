@@ -2,11 +2,11 @@
   "id": "headquarters-passing",
   "locale": "vi",
   "name": "Headquarters Passing",
-  "description": "Đứng ở headquarters để kiểm soát hông của đối phương và buộc họ phải chọn giữa Knee Cut, Backstep hoặc Leg Drag. Headquarters là vị trí passing trung tâm mà từ đó mọi hệ thống Guard passing đều bắt nguồn.",
+  "description": "Đứng ở headquarters để kiểm soát hông đối phương và buộc họ phải chọn giữa Knee Cut, Backstep hoặc Leg Drag. Headquarters là vị trí passing trung tâm mà từ đó mọi hệ thống Guard passing đều bắt nguồn.",
   "shortInstruction": "Từ headquarters (một đầu gối nâng lên, một đầu gối hạ xuống), kiểm soát hông xa của họ bằng tay gần của bạn và chặn ống chân gần của họ bằng đầu gối trụ của bạn. Đọc phản ứng của họ rồi chọn pass.",
-  "summary": "Headquarters Passing là khái niệm passing quan trọng nhất trong BJJ hiện đại. Từ headquarters (một đầu gối nâng lên để Guard tựa vào khung ống chân, một đầu gối hạ xuống làm trụ), bạn điều khiển chuyển động hông của đối phương và buộc họ phản ứng. Cây quyết định có ba nhánh chính: (1) Knee Cut nếu họ ấn ống chân vào đầu gối của bạn, (2) Backstep nếu họ tạo khoảng cách bằng cách thoát hông, (3) Leg Drag nếu họ đứng đối mặt với bạn. Hệ thống này dựa trên việc đọc góc hông và vị trí khung ống chân của đối thủ.",
+  "summary": "Headquarters Passing là khái niệm passing quan trọng nhất trong BJJ hiện đại. Từ headquarters (một đầu gối nâng lên để Guard tựa vào khung ống chân, một đầu gối hạ xuống làm trụ), bạn điều khiển chuyển động hông đối phương và buộc họ phản ứng. Cây quyết định có ba nhánh chính: (1) Knee Cut nếu họ ấn ống chân vào đầu gối bạn, (2) Backstep nếu họ tạo khoảng cách bằng cách thoát hông, (3) Leg Drag nếu họ đứng đối mặt với bạn. Hệ thống này dựa trên việc đọc góc hông và vị trí khung ống chân đối thủ.",
   "whyItWorks": [
-    "Headquarters kiểm soát cả hông gần (đầu gối trụ của bạn) và hông xa (điều khiển bằng tay của bạn)",
+    "Headquarters kiểm soát cả hông gần (đầu gối trụ của bạn) và hông xa (điều khiển bằng tay bạn)",
     "Đứng ở headquarters buộc đối thủ phải giao tranh (khung ống chân) hoặc rút lui (thoát hông), cả hai phản ứng đều lộ ra đường pass",
     "Cây quyết định của headquarters bao gồm 90% phản ứng của người chơi Guard từ Open Guard",
     "Headquarters là vị trí pass phổ quát, dùng được cả khi mặc gi lẫn No-Gi, chống lại mọi loại Guard"
@@ -26,12 +26,12 @@
   "safetySummary": [
     "Không tạo áp lực quá mức lên đầu gối trụ, đầu gối phải tựa vào hông, không lún vào khớp",
     "Cẩn thận Heel Hook khi Backstep, hãy bảo vệ chân trước của bạn khi vòng ra phía sau",
-    "Nếu đối thủ lăn mạnh trong lúc bạn pass, hãy bảo vệ đầu của bạn và thiết lập lại vị trí"
+    "Nếu đối thủ lăn mạnh trong lúc bạn pass, hãy bảo vệ đầu bạn và thiết lập lại vị trí"
   ],
   "keyCorrections": [
     "Nếu họ cứ chơi lại Guard: bạn chưa xóa hẳn khung ống chân, hãy tập trung chặn ống chân trước khi pass",
     "Nếu họ cứ bám theo để sweep: base của bạn quá hẹp ở headquarters, hãy mở rộng stance",
-    "Nếu họ cứ tấn công vào chân bạn: hông của bạn quá cao, hãy hạ hông xuống để vô hiệu hóa mối đe dọa đó"
+    "Nếu họ cứ tấn công vào chân bạn: hông bạn quá cao, hãy hạ hông xuống để vô hiệu hóa mối đe dọa đó"
   ],
   "systemLogic": {
     "corePrinciple": "Headquarters Passing có ba nhánh dựa trên phản ứng của đối thủ: Knee Cut → Backstep → Leg Drag",
@@ -50,9 +50,10 @@
       },
       {
         "condition": "Lựa chọn giữa các nhánh",
-        "action": "đọc vị trí hông của đối thủ. Knee Shield → Knee Cut. Họ xoay vào bạn → Long Step. Họ giữ khoảng cách hoặc đe dọa sweep → Backstep"
+        "action": "đọc vị trí hông đối thủ. Knee Shield → Knee Cut. Họ xoay vào bạn → Long Step. Họ giữ khoảng cách hoặc đe dọa sweep → Backstep"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Headquarters là vị trí pass quan trọng nhất trong BJJ, thành thạo nó là bạn có cả một hệ thống pass Guard",
@@ -60,7 +61,7 @@
     "Pass từ headquarters được mọi grappler No-Gi cấp cao dùng (Gordon Ryan, JT Torres, Lepri)"
   ],
   "fixItFast": [
-    "Nếu khung ống chân của họ quá khỏe: dồn trọng lượng lên ống chân để làm nó xẹp xuống trước khi pass",
+    "Nếu khung ống chân họ quá khỏe: dồn trọng lượng lên ống chân để làm nó xẹp xuống trước khi pass",
     "Nếu họ cứ vòng ra ngoài: đuổi theo vòng tròn bằng Backstep, bạn sẽ kết thúc bằng Leg Drag",
     "Nếu họ kéo Guard: hãy đứng lên và tái lập headquarters từ tư thế đứng"
   ]

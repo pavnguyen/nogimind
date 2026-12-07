@@ -2,14 +2,14 @@
   "id": "back-survival",
   "locale": "fr",
   "name": "Retour Survie",
-  "description": "Donnez la priorité à la protection du cou et aux combats avec les mains lorsque l'adversaire a seatbelt ou des crochets. Le but est de survivre suffisamment longtemps pour créer un espace pour une évasion complète.",
+  "description": "Quoi faire une fois que le seatbelt est en place et les crochets rentrés. Protéger le cou, continuer le hand fight et respirer. Ce n'est pas encore le moment de sortir. Le but est de tenir assez longtemps pour qu'une sortie s'ouvre.",
   "shortInstruction": "Menton rentré, les deux mains sur le bras qui s'étouffe, protégez le cou avant de dégager les crochets et ne vous détournez jamais de l'adversaire.",
-  "summary": "La survie arrière est une action de retenue : protéger le cou, empêcher le starter de couler et gérer sa respiration tout en préparant la séquence de fuite. La priorité est toujours la main qui s'étouffe, puis le corps Triangle, puis les crochets.",
+  "summary": "La survie au dos est une action de maintien, et un maintien a un ordre. La main qui étrangle d'abord, puis le Body Triangle, puis les crochets. Le rear naked choke termine plus de rounds depuis le dos que n'importe quelle autre soumission, donc la main qui pourrait le verrouiller passe avant le reste. Une fois que l'étranglement ne descend plus, la sortie a le temps de fonctionner.",
   "whyItWorks": [
-    "Le rear-naked choke est le pourcentage de soumission le plus élevé de Back Control, l'empêcher de se verrouiller est votre première priorité de survie.",
-    "Garder votre menton rentré ferme l'espace entre votre mâchoire et votre épaule, ce qui rend plus difficile pour le bras étouffant d'atteindre les artères carotides.",
-    "Les deux mains sur le bras d'étouffement vous font gagner du temps - même si elles ont le seatbelt, vous pouvez empêcher l'arrivée en contrôlant la poignée.",
-    "Le corps Triangle est inconfortable mais peut survivre – ne gaspillez pas d'énergie à le combattre jusqu'à ce que la menace d'étranglement soit neutralisée."
+    "Le rear naked choke est la finition la plus fréquente depuis le dos, donc empêcher son verrouillage est le premier travail",
+    "Le menton rentré ferme l'espace entre la mâchoire et l'épaule et rend l'accès aux artères plus difficile",
+    "Deux mains sur le bras qui étrangle achètent du temps. Le seatbelt peut rester, la finition non",
+    "Le Body Triangle est inconfortable mais survivable. S'y attaquer avant l'étranglement, c'est le mauvais ordre"
   ],
   "commonMistakes": [
     "Tourner la tête loin du bras qui s'étouffe (exposant l'autre côté du cou) au lieu de garder le menton contre la poitrine",
@@ -23,16 +23,16 @@
     "Respirez lentement, bougez de manière délibérée"
   ],
   "safetySummary": [
-    "Le rear-naked choke peut provoquer une perte de conscience en 4 à 8 secondes s'il est complètement verrouillé : appuyez tôt et réinitialisez",
+    "Le rear-naked choke peut provoquer une perte de conscience en 4 à 8 secondes s'il est complètement verrouillé : tapez tôt et réinitialisez",
     "Ne laissez pas la fierté vous empêcher de taper - de multiples pertes de RNC à l'entraînement permettent de meilleures évasions que de combattre tout le monde au bord du gouffre.",
     "Si vous sentez la mâchoire s'ouvrir (le bras qui s'étouffe glisser sous le menton), il est temps d'allouer 100% de votre défense au combat à mains nues.",
-    "Communiquez avec votre partenaire d'entraînement : un tapotement est un signal d'apprentissage, pas un échec."
+    "Communiquez avec votre partenaire d'entraînement : un tap est un signal d'apprentissage, pas un échec."
   ],
   "systemLogic": {
     "corePrinciple": "La survie du dos suit une hiérarchie stricte : protéger d'abord le cou, puis contrôler le bras qui s'étouffe, gérer la respiration, et ensuite seulement organiser la fuite. Chaque couche prépare la suivante : sauter des couches vous expose à une finition immédiate.",
     "decisionTree": [
       {
-        "condition": "L'adversaire a seatbelt grip mais aucun starter verrouillé",
+        "condition": "L'adversaire a seatbelt grip mais aucun choke verrouillé",
         "action": "Gardez le menton rentré, les deux mains sur l'avant-bras et le pont qui s'étouffent pour les empêcher de régler l'étranglement."
       },
       {
@@ -50,7 +50,7 @@
     ],
     "exitStrategies": [
       "Si vous sentez la mâchoire s'ouvrir (le bras qui s'étouffe glisse sous le menton), consacrez 100 % de votre défense au combat à main : saisissez son avant-bras avec les deux mains et tirez-le vers votre poitrine.",
-      "Si le starter est déjà verrouillé d’un côté, appuyez immédiatement – ​​n’attendez pas une meilleure position défensive.",
+      "Si le choke est déjà verrouillé d’un côté, tapez immédiatement – ​​n’attendez pas une meilleure position défensive.",
       "Une fois la menace d'étranglement neutralisée, commencez la séquence d'évasion arrière : combat à main → dégager les crochets → rendre → récupérer Guard."
     ]
   },
@@ -60,8 +60,8 @@
     "Une approche de survie calme et systématique préserve l'énergie nécessaire à la séquence d'évasion qui suit"
   ],
   "fixItFast": [
-    "S'ils ont déjà le starter verrouillé d'un côté : appuyez immédiatement, n'attendez pas une meilleure position défensive",
-    "S'ils travaillent jusqu'au seatbelt mais n'ont pas encore verrouillé le starter : gardez votre menton rentré et passez votre bras le plus proche sur votre poitrine pour bloquer leur prise.",
+    "S'ils ont déjà le choke verrouillé d'un côté : tapez immédiatement, n'attendez pas une meilleure position défensive",
+    "S'ils travaillent jusqu'au seatbelt mais n'ont pas encore verrouillé le choke : gardez votre menton rentré et passez votre bras le plus proche sur votre poitrine pour bloquer leur prise.",
     "S'ils vous roulent sur le ventre depuis le dos : protégez immédiatement votre cou avec les deux mains, écartez votre base et préparez-vous au stand-up de lutte."
   ]
 }

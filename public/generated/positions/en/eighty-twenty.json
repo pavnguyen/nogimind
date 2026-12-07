@@ -1,0 +1,66 @@
+{
+  "id": "eighty-twenty",
+  "category": "leg_entanglement",
+  "status": "dangerous",
+  "nextPositionId": "saddle-inside-sankaku",
+  "relatedSkillIds": [
+    "eighty-twenty",
+    "backside-50-50-control",
+    "saddle-inside-sankaku-control",
+    "fifty-fifty-to-heel-exposure",
+    "leg-lock-defense"
+  ],
+  "relatedConceptIds": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "locale": "en",
+  "title": "80/20",
+  "description": "The 80/20 sits between the 50/50 and the saddle. Your inside leg threads through the knee line and your hip ends up closer to their knee than theirs is to yours, so you own most of the entanglement. It is an entry and control position. Finishes come after the knee line is secured, never before.",
+  "topPlayerGoals": [
+    "Keep their knee line trapped with the inside leg",
+    "Hide your own heel while you tighten the position",
+    "Stack control toward the saddle before you look at the ankle or the heel"
+  ],
+  "bottomPlayerGoals": [
+    "Free your knee line before anything else",
+    "Clear the secondary leg instead of pulling your foot straight back",
+    "Escape or tap early if the heel turns while the knee is still trapped"
+  ],
+  "controlPoints": [
+    "Your inside leg through the knee line, not across the thigh",
+    "Hip pressure on the trapped thigh so they cannot rotate out",
+    "Their foot pinned to your hip and the secondary leg blocked"
+  ],
+  "escapePriorities": [
+    "Knee line first, then the foot",
+    "Circle the leg free rather than yanking it",
+    "Stand up when the grip loosens, and tap early to rotation"
+  ],
+  "advancementOptions": [
+    {
+      "action": "Upgrade to the saddle inside sankaku",
+      "nextPositionId": "saddle-inside-sankaku",
+      "relatedSkillIds": [
+        "eighty-twenty",
+        "saddle-inside-sankaku-control"
+      ],
+      "why": "The saddle closes the knee line from the other side and takes the straight ankle lock out of the picture"
+    },
+    {
+      "action": "Drop back to the backside 50/50",
+      "nextPositionId": "backside-50-50",
+      "relatedSkillIds": [
+        "backside-50-50-control"
+      ],
+      "why": "If the inside leg is blocked, the backside angle keeps the control instead of losing the position entirely"
+    }
+  ],
+  "dangerSignals": [
+    "Your heel is exposed while your knee line is trapped",
+    "They start to rotate your foot and your hips cannot follow",
+    "Their secondary leg comes free and posts, which takes away your control"
+  ]
+}

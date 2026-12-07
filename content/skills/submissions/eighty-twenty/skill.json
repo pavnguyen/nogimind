@@ -1,0 +1,85 @@
+{
+  "id": "eighty-twenty",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "name": "80/20",
+  "aliases": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "80 20 guard"
+  ],
+  "tags": [
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "leg entanglement",
+    "50/50",
+    "saddle"
+  ],
+  "relatedSkills": [
+    {
+      "id": "saddle-inside-sankaku-control",
+      "type": "chain"
+    },
+    {
+      "id": "backside-50-50-control",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "supporting"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "reverse-closed-guard",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "backside-50-50-control",
+    "fifty-fifty-to-heel-exposure"
+  ],
+  "relatedPositions": [
+    "eighty-twenty",
+    "backside-50-50",
+    "saddle-inside-sankaku",
+    "outside-ashi"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

@@ -25,12 +25,12 @@
   ],
   "safetySummary": [
     "Knee tap là một sweep có tác động thấp - đối thủ tiếp đất bằng hông chứ không phải đầu hoặc cổ",
-    "Đừng duỗi đầu gối của bạn quá mức bằng cách đặt nó quá xa trên lưng họ",
+    "Đừng duỗi đầu gối bạn quá mức bằng cách đặt nó quá xa trên lưng họ",
     "Nếu đối phương chống lại knee tap bằng cách lùi lại, thay vào đó hãy sẵn sàng vòng sang Single Leg"
   ],
   "keyCorrections": [
     "Nếu họ không rơi: bạn chưa kéo họ về phía trước đủ, hãy tăng lực kéo về phía trước bằng underhook",
-    "Nếu họ bước qua đầu bạn: vị trí đầu của bạn quá thấp - hãy giữ đầu bạn ở ngang vai họ",
+    "Nếu họ bước qua đầu bạn: vị trí đầu bạn quá thấp - hãy giữ đầu bạn ở ngang vai họ",
     "Nếu họ sprawl tấn công bạn: chuyển sang Single Leg, underhook của bạn cho bạn entry vào Single Leg"
   ],
   "systemLogic": {
@@ -42,17 +42,18 @@
       },
       {
         "condition": "Sử dụng Phương án 2 (Single Leg)",
-        "action": "nếu họ đưa chân xa ra sau để chống knee tap, hãy chuyển sang Single Leg trên chân trụ. Trọng lượng của họ đã dồn vào post"
+        "action": "nếu họ đưa chân xa ra sau để chống knee tap, hãy chuyển sang Single Leg trên chân trụ. Trọng lượng họ đã dồn vào post"
       },
       {
         "condition": "Sử dụng Tùy chọn 3 (Go Behind)",
-        "action": "nếu họ lao vào bạn để phòng thủ, hãy theo đà và go-behind. Việc họ quay lưng về phía bạn làm lộ lưng của họ"
+        "action": "nếu họ lao vào bạn để phòng thủ, hãy theo đà và go-behind. Việc họ quay lưng về phía bạn làm lộ lưng họ"
       },
       {
         "condition": "Ứng dụng chung",
         "action": "Dogfight vốn đã không ổn định, hãy vào một lựa chọn thay vì dừng lại"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Dogfight knee tap là sweep phổ biến nhất từ Half Guard đáy trong No-Gi, nó hoạt động ở mọi cấp độ",

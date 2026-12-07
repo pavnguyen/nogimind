@@ -1,0 +1,73 @@
+{
+  "id": "leg-weave-passing",
+  "locale": "en",
+  "name": "Leg Weave Passing",
+  "description": "The leg weave pins the bottom player's thigh with your knee and shin, then passes over it. It is the answer to a half guard that will not open and a knee shield that keeps coming back. The weave does not need speed. It needs the thigh pinned long enough for your hips to walk around.",
+  "shortInstruction": "Thread your knee and shin over their thigh, close your knee to your own elbow, drop your weight onto the pinned thigh, then walk your hips around and settle side control before freeing the leg.",
+  "summary": "Half guard gets hard when the bottom player can keep the knee in the way. The leg weave takes that knee out of the conversation by pinning the thigh under your shin. From there the hips can travel. The mistake almost everyone makes is freeing the weaving leg too early, which is the same as leaving the position before the pass has finished.",
+  "whyItWorks": [
+    "The shin across the thigh turns the leg into a wedge, so the bottom player cannot bring the knee back through",
+    "Your weight sits on the pinned thigh, which stops the hip escape before it starts",
+    "The weave is narrow, so your chest stays low and they cannot create distance with frames",
+    "It works with no gi because the control is structural, not a grip"
+  ],
+  "commonMistakes": [
+    "Weaving the shin over the knee, which leaves the knee free to move",
+    "Keeping the hips high, so the bottom player can still turn under you",
+    "Pulling the leg out early, before side control is settled",
+    "Reaching with the hands while the weave is loose, which is how the guard gets replaced"
+  ],
+  "coachingCues": [
+    "Shin over thigh, knee to elbow",
+    "Weight on the pinned leg",
+    "Walk the hips, do not rush the leg",
+    "Free the leg last"
+  ],
+  "safetySummary": [
+    "Low risk. There is no rotation and no lock, but the shin sits on the thigh and the knee line is close, so keep the pressure steady",
+    "Do not torque the thigh or twist the knee to hold the weave. If the leg is not pinned, change the angle",
+    "Give your partner room to tap or tell you the knee is taking pressure, and move off the leg immediately"
+  ],
+  "keyCorrections": [
+    "If they bring the knee back: your shin is too high. Weave over the thigh and close the knee",
+    "If they turn under you: your weight is too far forward. Drop the hip onto the pinned leg",
+    "If the guard keeps coming back: you freed the leg too early. Hold it until side control is settled",
+    "If they go deep half: do not chase, switch to the over-under or the body lock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Leg Weave Passing: weave the shin over the thigh, close the knee to the elbow, put weight on the pinned leg, then walk the hips around and free the leg last.",
+    "decisionTree": [
+      {
+        "condition": "They hold a knee shield",
+        "action": "weave over the thigh and close the knee before the shield can push you away"
+      },
+      {
+        "condition": "They turn under for the deep half",
+        "action": "switch to the over-under or body lock"
+      },
+      {
+        "condition": "They frame on your shoulder",
+        "action": "keep the weave and lower your chest, the frames lose power when the shoulder drops"
+      },
+      {
+        "condition": "They recover to quarter guard",
+        "action": "keep the pinned leg and settle, the quarter guard is the last layer before the pass finishes"
+      }
+    ],
+    "exitStrategies": [
+      "If the weave gets broken, reset to headquarters and re-enter",
+      "If they escape the leg entirely, disengage to a standing pass"
+    ]
+  },
+  "moneyDetails": [
+    "The weave goes over the thigh, and your knee finishes next to your own elbow. Any wider and the thigh slides free",
+    "Your hip is the weight. The arms only keep the shin in place",
+    "Free the weaving leg only after the chest is on their ribs, never while the hips are still travelling"
+  ],
+  "fixItFast": [
+    "Thigh slides out: weave deeper and close the knee to the elbow",
+    "They keep turning under: lower the hip onto the pinned thigh",
+    "You pass and lose it: hold the weave until side control is settled",
+    "They go deep half: stop the weave and switch, do not fight the leg"
+  ]
+}

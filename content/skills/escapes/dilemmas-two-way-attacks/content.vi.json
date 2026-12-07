@@ -2,14 +2,14 @@
   "id": "dilemmas-two-way-attacks",
   "locale": "vi",
   "name": "Vấn đề nan giải và tấn công hai chiều",
-  "description": "Tạo ra hai mối đe dọa để đối thủ phải phòng thủ một tuyến và vạch trần tuyến kia. Một tình thế tiến thoái lưỡng nan buộc đối phương phải lựa chọn giữa hai phương án tồi - công việc của bạn là đưa ra lựa chọn đó và tận dụng một trong hai phương án phản ứng.",
+  "description": "Hai mối đe dọa không thể chống cùng lúc. Một đòn buộc họ phản ứng, và chính phản ứng đó mở ra đòn thứ hai.",
   "shortInstruction": "Liên kết hai đòn tấn công bổ sung cho nhau để phòng thủ cái này mở ra cái kia. Nếu họ chặn sweep, hãy kết liễu. Nếu họ chặn đòn kết liễu, hãy hoàn tất sweep.",
-  "summary": "Một thế tiến thoái lưỡng nan là bất kỳ vị trí nào mà phản ứng phòng thủ của đối phương trước một đòn tấn công sẽ mở ra một đòn tấn công thứ hai, nguy hiểm không kém. Các tình huống khó xử mạnh mẽ nhất liên kết một sweep và một submission (ví dụ: scissor sweep → Kimura từ Closed Guard) hoặc một pass và một Backstep (ví dụ: pass sang một bên để lộ lưng). Hệ thống dạy bạn cách tấn công theo chuỗi thay vì bắn các kỹ thuật đơn lẻ và khởi động lại khi thất bại.",
+  "summary": "Dilemma là thế mà cách trả lời đòn thứ nhất đưa họ vào đòn thứ hai. Cặp quen thuộc là sweep với submission, hoặc pass với lấy lưng. Mục tiêu không phải ném thêm đòn. Mục tiêu là làm mỗi cách phòng đều phải trả giá. Dựng đúng thì họ chọn đường nào cũng vào vị trí xấu hơn.",
   "whyItWorks": [
-    "Bộ não con người bị giới hạn trong việc xử lý một mối đe dọa lớn tại một thời điểm - một tình huống khó xử thực sự sẽ phân tán sự chú ý của họ và đảm bảo độ trễ phản ứng",
-    "Các cuộc tấn công liên kết tạo ra áp lực gộp - ngay cả khi họ phòng thủ hoàn hảo đòn tấn công đầu tiên, họ vẫn đến một vị trí tồi tệ hơn so với nơi họ bắt đầu",
-    "Các cuộc tấn công hai chiều khai thác bản năng phòng thủ của đối thủ - phản ứng đã được huấn luyện của họ trước một mối đe dọa sẽ trở thành sơ hở cho mối đe dọa thứ hai",
-    "Những võ sĩ cấp cao nhất (Danaher, Gordon Ryan) xây dựng toàn bộ trò chơi của họ xoay quanh những tình huống khó xử hơn là các kỹ thuật cá nhân"
+    "Người phòng chỉ giải được một vấn đề một lúc, nên hai đe dọa thật buộc một trong hai bị chậm",
+    "Chuỗi đòn cộng dồn áp lực: phòng đúng một đòn vẫn để họ tệ hơn lúc đầu",
+    "Phản xạ đã tập thì đoán được. Câu trả lời họ thuộc lòng trở thành cửa cho đòn thứ hai",
+    "Lối chơi đỉnh cao dựng theo cách này. Danaher và Gordon Ryan nối đòn chứ không sưu tầm từng đòn rời"
   ],
   "commonMistakes": [
     "Cam kết 100% cho một cuộc tấn công và không có kế hoạch B khi thất bại",
@@ -56,7 +56,8 @@
         "condition": "Các ví dụ về vấn đề nan giải thường gặp",
         "action": "Closed Guard: scissor sweep (họ post → Kimura) hoặc Armbar (họ tạo tư thế → Triangle). Mount: Armbar (họ bảo vệ cánh tay → khóa chéo) hoặc khóa chéo (họ bảo vệ cổ → Armbar). Back: rear-naked choke (bảo vệ cổ → bow-and-arrow) hoặc bow-and-arrow (bảo vệ hông → RNC). Leg Lock: Heel Hook (họ phòng thủ bên trong → bên ngoài ashi) hoặc Straight Ankle Lock (họ phòng thủ Heel Hook → Ankle Lock)"
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
     "Các tình huống khó xử là cơ chế tính điểm chính ở BJJ cấp cao, phần lớn số điểm và submission đến từ các cuộc tấn công hai chiều chứ không phải các kỹ thuật đơn lẻ",

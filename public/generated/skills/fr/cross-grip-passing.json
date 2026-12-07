@@ -1,0 +1,150 @@
+{
+  "id": "cross-grip-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Cross Grip Passing",
+  "aliases": [
+    "cross grip pass",
+    "cross grip pressure pass",
+    "cross grip"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:low",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "cross grip",
+    "cross grip pass",
+    "pressure passing",
+    "outside passing",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-knee-shield",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "headquarters-top",
+    "knee-cut-position",
+    "bodylock-passing-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "pressure-direction",
+    "head-position",
+    "inside-position",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Ils se retournent vers vous : la prise est trop au milieu. Prenez-la plus loin",
+    "Ils remettent le genou : votre poitrine est arrivée après les hanches. Posez la poitrine d'abord",
+    "La prise se fait arracher : passez à l'épaule opposée et repartez de là",
+    "Vous ne franchissez pas la jambe : vous passez de face. Avancez les hanches vers l'extérieur et prenez l'angle"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Cross Grip Passing repose sur une seule prise : une main va chercher le côté opposé du torse ou de la jambe, et elle y reste pendant tout le passage. La prise ne les déplace pas. Elle garde votre poids sur eux, donc la pression tient quand ils essaient de se retourner ou de remettre le genou.",
+  "shortInstruction": "Cherchez la hanche, le genou ou l'épaule du côté opposé. Gardez le coude serré, mettez votre poids dans la prise, puis passez les hanches au-delà de leur ligne de genou et stabilisez avant de lâcher.",
+  "summary": "La plupart des passages ratent parce que les mains et les hanches font deux choses différentes. Le cross grip règle ça : la main épingle le côté opposé, les hanches passent par-dessus, et le passage suit. Ce n'est pas la voie rapide. C'est celle qui continue de marcher quand le joueur de garde est à l'aise et a une réponse à chaque pas.",
+  "whyItWorks": [
+    "La prise est du côté opposé, donc pour vous faire face ils doivent tourner vers votre poids, et c'est exactement ce que le joueur de garde ne peut pas se permettre",
+    "Votre poids descend par le bras dans leur hanche ou leur épaule, donc le passage ne dépend pas de la vitesse de vos pieds",
+    "Épingler le côté opposé retire la fuite de hanche qu'ils utiliseraient pour reconstruire la garde derrière vous",
+    "La prise reste solide et légale en no-gi, où il n'y a ni col ni manche à saisir"
+  ],
+  "commonMistakes": [
+    "Chercher avec un bras tendu. Le cross grip se prend coude serré, pas au bout du bras",
+    "Laisser la prise glisser au milieu du corps, où elle ne contrôle plus aucune hanche",
+    "Courir le passage avec les pieds pendant que la prise reste passive, ce qui leur laisse la place de tourner",
+    "Lâcher dès que le genou est franchi, avant que la poitrine se pose, et ils remettent la garde"
+  ],
+  "coachingCues": [
+    "En travers, puis vers le bas",
+    "Coude serré, poids dans le bras",
+    "Hanches au-delà du genou, la poitrine suit",
+    "Stabilisez avant de lâcher"
+  ],
+  "safetySummary": [
+    "Risque faible. Pas de rotation, pas de clé, mais vous posez du poids sur leur hanche et leur genou : augmentez la pression progressivement et ne tombez pas sur un genou piégé",
+    "Laissez à votre partenaire la place de taper ou de dire stop quand le crossface ou la pression de hanche devient lourde, et retirez le poids tout de suite",
+    "Ne tordez pas l'épaule ou le genou pour faire tenir la prise. Si elle ne tient pas, le problème est l'angle, pas la force"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cross Grip Passing : prenez la prise du côté opposé, gardez le coude serré, passez les hanches par-dessus le côté épinglé et posez la poitrine avant de lâcher.",
+    "decisionTree": [
+      {
+        "condition": "Ils framment avec les deux mains sur vos épaules",
+        "action": "prenez la hanche opposée à la place, les frames n'atteignent pas une prise aussi basse"
+      },
+      {
+        "condition": "Ils tournent dans la prise",
+        "action": "gardez la prise et avancez les hanches de l'autre côté, c'est leur rotation qui ouvre le passage"
+      },
+      {
+        "condition": "Ils récupèrent le genou",
+        "action": "reculer d'un pas, reprendre le cross grip et stabiliser avant de repartir"
+      },
+      {
+        "condition": "Ils se redressent et cherchent un underhook",
+        "action": "passez au body lock, le cross grip a déjà tourné leurs épaules"
+      }
+    ],
+    "exitStrategies": [
+      "Si le passage bloque, gardez la prise et remettez-vous en headquarters au lieu de forcer le pas",
+      "Si vous perdez complètement la prise, décrochez et rentrez à nouveau plutôt que de tenir une demi-position"
+    ]
+  },
+  "moneyDetails": [
+    "La prise passe en travers avant que le poids descende. Main d'abord, poitrine ensuite",
+    "Votre coude reste à l'intérieur de leurs frames. Un bras tendu leur donne un levier et ne vous donne rien",
+    "La dernière chose à bouger est la poitrine. Les hanches passent, la poitrine se pose, puis la prise peut partir"
+  ],
+  "fixItFast": [
+    "La prise se fait peler : prenez-la plus profond et plus près de la hanche opposée",
+    "Ils tournent sans arrêt : arrêtez d'avancer et mettez plus de poids dans la prise",
+    "Vous franchissez le genou et le perdez : votre poitrine est en retard, posez-la avant de continuer",
+    "Le passage semble lent : c'est normal, vérifiez que le poids est vraiment sur la prise"
+  ]
+}

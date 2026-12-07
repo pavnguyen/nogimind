@@ -1,0 +1,150 @@
+{
+  "id": "crazy-dog-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Crazy Dog Passing",
+  "aliases": [
+    "crazy dog",
+    "crazy dog pass",
+    "crazy dog passing"
+  ],
+  "tags": [
+    "family:passing",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:modern_passing",
+    "pressure"
+  ],
+  "keywords": [
+    "crazy dog",
+    "crazy dog pass",
+    "cross body pass",
+    "hip control",
+    "no gi passing"
+  ],
+  "relatedSkills": [
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "alternative"
+    },
+    {
+      "id": "tripod-folding-pass",
+      "type": "supporting"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "bodylock-passing-position",
+    "side-control-top",
+    "turtle-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "pressure-direction",
+    "base-balance",
+    "angle-creation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "bodylock-pass",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If they sit up: your head is too high. Drop it to the far side before you sit through",
+    "If they underhook: the grip is too shallow. Take the far hip closer to the bone and keep the elbow tight",
+    "If they get their knee back: your hips went too early. Set the head and grip first",
+    "If they turn away: follow the turn and take the back"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Crazy dog is a cross-body pass built around a grip on the far hip or far knee, with the head low on the other side. The grip kills the underhook before it starts, and the low head takes away the space the guard player would use to sit up. It is a pressure position, not a scramble.",
+  "shortInstruction": "Take the far hip or knee, drop your head to the opposite side of their body, sit your hips through the gap and keep the grip until you are past the knee line.",
+  "summary": "The pass is popular because it shuts down the two things guard players rely on most: the underhook and the sit-up. Everything in it is one idea, cross-body control, and the versions differ only in where the entry comes from. That makes it easy to learn badly: take the grip without the head position and it is just a slow way to get swept.",
+  "whyItWorks": [
+    "The far hip grip stops the underhook at the source, because the arm that would pummel in is the one you are controlling",
+    "The head on the opposite side blocks the sit-up, which removes the guard player's most direct escape",
+    "Your hips travel through the middle, so the pass covers ground without you standing up",
+    "Cross-body control works without gi grips, so nothing changes when the sleeves disappear"
+  ],
+  "commonMistakes": [
+    "Taking the grip and keeping the head high, which leaves the sit-up open",
+    "Reaching for the far hip with a straight arm, which is an arm drag waiting to happen",
+    "Sitting through before the head is low and the grip is set",
+    "Holding the grip after the pass, when the pin is the thing that needs attention"
+  ],
+  "coachingCues": [
+    "Grip far, head low",
+    "Hips through the gap",
+    "Do not reach, walk",
+    "Pin before you celebrate"
+  ],
+  "safetySummary": [
+    "Medium risk, because your head is low next to their hips. Keep the neck in line, and do not let your head end up underneath them in a scramble",
+    "Do not push your head or shoulder into their neck to force a turn. If the pass needs that, the angle is wrong",
+    "If they posture up while your head is low, stop the pass and come up. Staying there invites a front headlock"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Crazy Dog Passing: take the far hip or knee, put your head on the opposite side, sit the hips through and keep the grip until the knee line is passed.",
+    "decisionTree": [
+      {
+        "condition": "They keep their elbows tight and hide the far hip",
+        "action": "take the far knee instead, the same cross-body position works from there"
+      },
+      {
+        "condition": "They sit up as you take the grip",
+        "action": "drop the head to the far side and circle, the sit-up closes when the head is low"
+      },
+      {
+        "condition": "They turn away from the pass",
+        "action": "follow the turn and take the back"
+      },
+      {
+        "condition": "They go to turtle",
+        "action": "keep the grip and switch to a turtle ride"
+      }
+    ],
+    "exitStrategies": [
+      "If the sit-through fails, come back up to headquarters and re-enter",
+      "If they recover guard, let the grip go and reset to a standing pass"
+    ]
+  },
+  "moneyDetails": [
+    "The head goes to the opposite side of the grip, not next to it. Both on the same side and nothing is blocked",
+    "Your grip arm stays bent and close. The further it extends, the more the guard player can arm drag you",
+    "The sit-through is small. A big step gives them the room to frame, a short one keeps the weight on them"
+  ],
+  "fixItFast": [
+    "They keep sitting up: head lower, before the hips",
+    "Your arm gets dragged: shorten the grip and keep the elbow tight",
+    "You pass and they recover: pin first, the pass is not done at the knee line",
+    "Your head feels trapped: come up and reset, do not fight from under their chest"
+  ]
+}

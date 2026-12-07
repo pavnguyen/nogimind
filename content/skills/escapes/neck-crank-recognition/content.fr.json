@@ -1,74 +1,74 @@
 {
   "id": "neck-crank-recognition",
   "locale": "fr",
-  "name": "Reconnaissance de la manivelle du cou",
-  "description": "Apprenez à faire la distinction entre un étranglement sûr et une manivelle dangereuse. Une manivelle attaque la colonne cervicale en appuyant sur le menton ou l'arrière de la tête plutôt que sur les artères carotides, et doit être reconnue immédiatement pour pouvoir la tapoter ou l'ajuster.",
-  "shortInstruction": "Si vous ressentez une pression sur le menton ou sur l'arrière de la tête (et non sur les côtés du cou), vous êtes courbé et non étouffé. Tapez tôt et protégez votre colonne cervicale.",
-  "summary": "La reconnaissance du cou est la capacité de distinguer instantanément un étranglement sanguin qui cible les artères carotides et un cou qui cible la colonne cervicale. Un étranglement sanguin peut s'entraîner en toute sécurité avec un partenaire d'entraînement : il coupe le flux sanguin vers le cerveau et provoque une perte de conscience sans dommages structurels. Une manivelle attaque les vertèbres, les disques et les ligaments de la colonne cervicale et peut causer des dommages cumulatifs au fil des années d'entraînement. La principale différence : les starters appliquent une pression sur les côtés du cou (carotide), les manivelles appliquent une pression sur le menton, l'arrière de la tête ou le haut de la colonne vertébrale.",
+  "name": "Reconnaître un neck crank",
+  "description": "Distinguer un étranglement sûr d'un neck crank dangereux. Un crank attaque la colonne cervicale en appuyant sur le menton ou l'arrière de la tête plutôt que sur les carotides, et il faut le reconnaître tout de suite pour taper ou ajuster.",
+  "shortInstruction": "Si la pression arrive sur le menton ou sur l'arrière de la tête, et pas sur les côtés du cou, c'est un crank, pas un étranglement. Tapez tôt et protégez la colonne cervicale.",
+  "summary": "Reconnaître un neck crank, c'est séparer en une seconde deux choses qui se ressemblent : l'étranglement sanguin, qui vise les carotides, et le crank, qui vise la colonne cervicale. Un étranglement sanguin s'entraîne sans danger avec un partenaire. Il coupe le sang vers le cerveau et la perte de connaissance est réversible, sans dégât structurel. Un crank attaque vertèbres, disques et ligaments de la colonne cervicale, et les dégâts s'accumulent au fil des années. La différence tient à l'endroit où la pression tombe : sur les côtés du cou pour un étranglement, sur le menton, l'arrière de la tête ou le haut de la colonne pour un crank.",
   "whyItWorks": [
-    "Les étranglements sanguins sont sans danger car ils interrompent le flux sanguin sans endommager les structures du cou – la perte de conscience est réversible et sans effets durables",
-    "Les manivelles du cou sont dangereuses car elles compriment, font tourner ou hyperfléchissent la colonne cervicale – les dommages sont cumulatifs et peuvent entraîner des problèmes chroniques.",
-    "Le menton est l'indicateur le plus fiable : si la pression est exercée sur votre menton et pousse votre tête vers votre poitrine ou votre épaule, il s'agit d'une manivelle.",
-    "La pression carotidienne (côtés du cou) sans pression sur le menton/la colonne vertébrale est toujours un étranglement et peut être défendue en toute sécurité."
+    "L'étranglement sanguin est sûr parce qu'il coupe le flux sans abîmer les structures du cou. La perte de connaissance est réversible, sans séquelle",
+    "Le crank est dangereux parce qu'il comprime, fait tourner ou hyperfléchit la colonne cervicale. Les dégâts s'accumulent et deviennent chroniques",
+    "Le menton est l'indicateur le plus fiable. Si la pression pousse votre tête vers la poitrine ou vers l'épaule, c'est un crank",
+    "Une pression carotidienne, sur les côtés du cou, sans pression sur le menton ni sur la colonne, reste un étranglement et se défend sans risque"
   ],
   "commonMistakes": [
-    "En supposant que chaque attaque main sur le cou est un étranglement – ​​beaucoup sont des manivelles déguisées",
-    "Essayer de « endurcir » une manivelle en pensant qu'elle « viendra » comme un étranglement ; les manivelles ne se résolvent pas, elles ne font qu'empirer",
-    "Ne pas taper assez tôt sur les manivelles pendant l'entraînement - les dégâts s'accumulent au fil des mois et des années",
-    "Confondre un ouvre-boîte (manivelle) avec un starter à collier (coffre-fort), les deux peuvent être appliqués à partir de Guard mais ont des mécanismes complètement différents"
+    "Prendre toute attaque main sur le cou pour un étranglement. Beaucoup sont des cranks déguisés",
+    "Vouloir durcir un crank en pensant qu'il va s'installer comme un étranglement. Un crank ne se résout pas, il empire",
+    "Taper trop tard sur les cranks à l'entraînement. Les dégâts s'accumulent sur des mois et des années",
+    "Confondre un can opener, qui est un crank, avec un collar choke, qui est sûr. Les deux partent de Guard mais la mécanique n'a rien à voir"
   ],
   "coachingCues": [
-    "Pression du menton = manivelle, appuyez maintenant",
-    "Pression latérale sur le cou = étouffer, défendre en toute sécurité",
-    "Compression de la colonne vertébrale = tapotement immédiat",
-    "En cas de doute, appuyez sur, protégez le cou"
+    "Pression sur le menton, c'est un crank, tapez maintenant",
+    "Pression sur les côtés du cou, c'est un étranglement, défendez",
+    "Colonne comprimée, tap immédiat",
+    "Dans le doute, tapez et protégez le cou"
   ],
   "safetySummary": [
-    "Les manivelles du cou peuvent provoquer une hernie discale, des entorses ligamentaires, un conflit nerveux et des douleurs chroniques au cou.",
-    "L'ouvre-boîte (en poussant l'arrière de la tête vers la poitrine à partir de Guard) est la manivelle dangereuse la plus courante dans BJJ.",
-    "Le Twister (verrouillage de la colonne vertébrale de Back Control) fait tourner de manière agressive la colonne cervicale et peut provoquer des blessures graves s'il est appliqué soudainement.",
-    "Certaines variations Guillotine et D'arce peuvent devenir des manivelles si l'angle est désactivé. Si vous ressentez une pression au niveau du menton, appuyez et réinitialisez.",
-    "Même les manivelles légères provoquent des dommages cumulatifs – n'acceptez pas 10 manivelles « légères » par semaine comme entraînement normal."
+    "Un neck crank peut provoquer une hernie discale, une entorse ligamentaire, une irritation nerveuse et des douleurs cervicales chroniques",
+    "Le can opener, qui pousse l'arrière de la tête vers la poitrine depuis le Guard, est le crank dangereux le plus courant en BJJ",
+    "Le Twister, une clé de colonne depuis Back Control, fait tourner la colonne cervicale avec violence et peut blesser gravement si on l'applique d'un coup",
+    "Certaines Guillotine et certains D'arce deviennent des cranks quand l'angle est mauvais. Si la pression arrive sur le menton, tapez et remettez à zéro",
+    "Même les cranks légers laissent des dégâts. Dix cranks légers par semaine ne sont pas un entraînement normal"
   ],
   "keyCorrections": [
-    "Si vous ressentez une pression au niveau du menton lors d'une tentative de soumission : appuyez immédiatement - n'attendez pas de voir si cela se transforme en étranglement.",
-    "Si votre partenaire d'entraînement utilise systématiquement des manivelles au lieu d'étranglements : discutez avec lui de la technique et de la sécurité.",
-    "Si vous êtes l'attaquant et que votre partenaire tape dans une position que vous pensiez être un étranglement : réexaminez votre angle : vous pourriez démarrer sans vous en rendre compte."
+    "Si la pression tombe sur le menton pendant une tentative de soumission : tapez tout de suite, n'attendez pas de voir si ça devient un étranglement",
+    "Si votre partenaire applique systématiquement des cranks au lieu d'étranglements : parlez-en avec lui, technique et sécurité",
+    "Si vous êtes l'attaquant et que votre partenaire tape sur ce que vous croyiez être un étranglement : revoyez votre angle, vous étiez peut-être en train de cranker"
   ],
   "systemLogic": {
-    "corePrinciple": "La reconnaissance du cou et de la manivelle nécessite de comprendre les trois types d'attaques du cou : l'étranglement sanguin, l'étranglement aérien et la manivelle.",
+    "corePrinciple": "Reconnaître un neck crank suppose de distinguer trois attaques du cou : l'étranglement sanguin, l'étranglement à air et le crank",
     "decisionTree": [
       {
         "condition": "Application générale",
-        "action": "Étranglement sanguin (étranglement) : une pression est appliquée sur les artères carotides des deux côtés du cou. Provoquer une perte de conscience en empêchant le sang oxygéné d’atteindre le cerveau. Structure : col croisé, arrière nu, Triangle, Guillotine (lorsqu'il est correctement appliqué), batte de baseball. S'entraîner en toute sécurité avec une application contrôlée"
+        "action": "Étranglement sanguin : la pression va sur les carotides, des deux côtés du cou. Le sang oxygéné n'atteint plus le cerveau, d'où la perte de connaissance. Exemples : cross-collar, rear-naked, Triangle, Guillotine quand elle est bien posée, baseball bat. S'entraîne sans risque si l'application est contrôlée"
       },
       {
         "condition": "Application générale",
-        "action": "Starter à air : une pression est appliquée à la trachée/trachée. Provoque des difficultés respiratoires mais ne coupe pas la circulation sanguine. Structure : starter avant, quelques variations de col croisé, quelques variations de batte de baseball. Risque de blessure plus élevé que l'étranglement sanguin"
+        "action": "Étranglement à air : la pression va sur la trachée. La respiration devient difficile, mais le flux sanguin n'est pas coupé. Exemples : front choke, certaines variantes cross-collar et baseball bat. Risque de blessure plus élevé que l'étranglement sanguin"
       },
       {
-        "condition": "Manivelle cervicale : une pression est appliquée sur la colonne cervicale via le menton, l'arrière de la tête ou la base du crâne. Structure : ouvre-boîte, Twister, quelques variantes Guillotine (une fois roulé), quelques variantes D'arce, quelques variantes Triangle. PAS sûr de s’entraîner de manière agressive",
-        "action": "dommages cumulés"
-      },
-      {
-        "condition": "Application générale",
-        "action": "Règle de reconnaissance : si vous ressentez une pression sur les côtés de votre cou (près de l'os de la mâchoire) = probablement un étranglement sanguin. Si vous ressentez une pression sur le menton, l'arrière de la tête ou le haut de la colonne vertébrale = c'est définitivement une manivelle"
+        "condition": "Crank cervical : pression sur la colonne cervicale par le menton, l'arrière de la tête ou la base du crâne. Exemples : can opener, Twister, certaines variantes de Guillotine roulée, de D'arce et de Triangle",
+        "action": "dégâts cumulatifs"
       },
       {
         "condition": "Application générale",
-        "action": "Règle de réponse : étouffement de sang = défendre ou s'échapper. Manivelle = taper immédiatement si une pression importante est appliquée"
+        "action": "Règle de reconnaissance : pression sur les côtés du cou, près de la mâchoire, c'est probablement un étranglement sanguin. Pression sur le menton, l'arrière de la tête ou le haut de la colonne, c'est un crank"
+      },
+      {
+        "condition": "Application générale",
+        "action": "Règle de réponse : étranglement sanguin, défendre ou sortir. Crank, taper tout de suite dès que la pression est réelle"
       }
     ]
   },
   "moneyDetails": [
-    "La reconnaissance du cou et de la manivelle prévient la source la plus courante de blessures chroniques liées à l'entraînement en BJJ : les dommages cumulatifs au cou",
-    "Connaître la différence entre une manivelle et un starter vous permet d'entraîner les soumissions en toute sécurité à pleine intensité",
-    "Protéger votre cou pendant plus de 10 ans d'entraînement nécessite de tapoter discipliné les manivelles à chaque séance d'entraînement.",
-    "Un cou en bonne santé à 50 ans vaut plus que n'importe quel robinet que vous avez évité à 25 ans"
+    "Reconnaître les cranks évite la première cause de blessure chronique en BJJ, les dégâts accumulés au cou",
+    "Savoir distinguer un crank d'un étranglement permet de travailler les soumissions à pleine intensité sans casser personne",
+    "Protéger son cou sur dix ans d'entraînement, c'est taper sur les cranks à chaque séance, sans exception",
+    "Un cou en bon état à 50 ans vaut plus que tous les taps évités à 25"
   ],
   "fixItFast": [
-    "Si vous ressentez une pression au niveau du menton ou de la colonne vertébrale : appuyez immédiatement : vous ne perdez absolument rien en appuyant tôt sur une manivelle.",
-    "Si vous ressentez une pression ambiguë (vous ne savez pas s'il s'agit d'une manivelle ou d'un starter) : appuyez sur, l'incertitude signifie qu'il ne s'agit probablement pas d'un starter propre.",
-    "Si votre cou est raide ou douloureux après l'entraînement : vous ne tapez pas assez tôt pour faire des manivelles. Privilégier la protection du cou"
+    "Si la pression tombe sur le menton ou sur la colonne : tapez tout de suite, taper tôt sur un crank ne coûte rien",
+    "Si la pression est ambiguë, crank ou étranglement : tapez. Le doute veut dire que ce n'est probablement pas un étranglement propre",
+    "Si votre cou est raide ou douloureux après l'entraînement : vous tapez trop tard sur les cranks. Priorité à la protection du cou"
   ]
 }

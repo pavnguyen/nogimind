@@ -1,0 +1,89 @@
+{
+  "id": "reverse-closed-guard",
+  "domain": "guard_offense",
+  "level": "advanced",
+  "name": "Reverse Closed Guard",
+  "aliases": [
+    "reverse closed guard",
+    "reverse-closed",
+    "reversed closed guard"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "reverse closed guard",
+    "leg lock entry",
+    "k-guard",
+    "outside ashi",
+    "no gi guard"
+  ],
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "supporting"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "chain"
+    },
+    {
+      "id": "half-butterfly-to-leg-entanglements",
+      "type": "chain"
+    },
+    {
+      "id": "single-leg-x-control",
+      "type": "supporting"
+    },
+    {
+      "id": "eighty-twenty",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "closed-guard-posture-control"
+  ],
+  "relatedPositions": [
+    "reverse-closed-guard",
+    "closed-guard",
+    "k-guard-position",
+    "outside-ashi"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "inside-position",
+    "knee-line",
+    "guard-retention-layers"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2026-12-07T00:00:00.000Z"
+}

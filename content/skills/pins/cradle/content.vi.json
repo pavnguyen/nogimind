@@ -1,0 +1,74 @@
+{
+  "id": "cradle",
+  "locale": "vi",
+  "name": "Cradle",
+  "description": "Cradle khóa đầu và một bên gối đối thủ bằng hai bàn tay đan vào nhau. Near side là đầu với gối gần, far side là đầu với gối xa. Cú khóa làm ba việc cùng lúc: pin, lấy mất frame để người dưới xoay vào, và xoay họ đủ để mở lưng. Đòn này đến từ wrestling và không cần vải hay bất cứ thứ gì của gi.",
+  "shortInstruction": "Từ side control hoặc turtle top, đặt cẳng tay crossface dưới đầu họ, tay kia luồn dưới gối xa rồi đan hai bàn tay. Kéo đầu và gối lại gần nhau, giữ ngực trên sườn họ và bước hông vòng quanh để xoay họ.",
+  "summary": "Phần lớn người tập gặp cradle từ phía dưới trước: đầu và gối bị ép vào nhau, không còn frame, không còn chỗ xoay. Học từ phía trên mới hiểu vì sao bên dưới lại khó chịu đến vậy. Đây là một thế pin trước tiên. Cú xoay ra lưng và đòn siết là những nhánh chỉ mở khi khóa đã chặt. Đuổi cú xoay sớm thì người dưới ngồi dậy, và đó là cách phần lớn cradle hỏng.",
+  "whyItWorks": [
+    "Đầu và gối là hai đầu của cột sống. Kéo chúng lại với nhau thì người dưới không bridge hay xoay được mà không phải chống lại chính cơ thể mình",
+    "Hai bàn tay đan thành một vòng họ không gỡ được, vì hai cánh tay thành một khối thay vì hai cú nắm rời",
+    "Crossface đẩy đầu họ ra xa, nên vai xoay trước khi tay gần kịp dựng frame",
+    "Ngực giữ trên sườn trong lúc hông bước vòng quanh, và chính cú bước đó biến thế pin thành cú lấy lưng thay vì một cú siết"
+  ],
+  "commonMistakes": [
+    "Siết bằng tay thay vì bước hông. Cradle là một vị trí, không phải cuộc thi sức",
+    "Đan tay trước mặt thay vì dưới đầu, để cổ tự do và khóa thì lỏng",
+    "Để crossface trượt xuống hàm hoặc xuống cổ. Nó thuộc về ngang má và bên đầu",
+    "Đuổi cú xoay khi khóa còn lỏng. Người dưới ngồi dậy, còn bạn thì mỏi tay mà không được gì"
+  ],
+  "coachingCues": [
+    "Đầu và gối, một vòng khóa",
+    "Ngực trên sườn, hông bước vòng",
+    "Crossface ngang má",
+    "Pin trước, xoay sau"
+  ],
+  "safetySummary": [
+    "Rủi ro trung bình, vì lực truyền qua đầu và cổ. Crossface là áp lực vị trí, không bao giờ là cú vặn, và cradle không bao giờ được vào bằng cú giật",
+    "Đừng siết cổ hay kéo đầu vào ngực để ép ra đòn hoặc ép xoay. Cổ partner đang lệch đường thì giữ lại khóa",
+    "Nhánh siết từ cradle là đòn kết thúc từ thế kiểm soát. Drill ở nhịp partner còn kịp tap, và không tăng tốc để thắng hand fight",
+    "Partner nói lực đang vào cổ chứ không phải vào vị trí thì thả ra. Không có phiên bản nào của đòn này đáng đánh đổi bằng cái cổ"
+  ],
+  "keyCorrections": [
+    "Họ bridge: đầu và gối chưa gặp nhau. Siết vòng khóa lại trước khi bước",
+    "Họ ngồi dậy: bạn đuổi cú xoay quá sớm. Đặt ngực lại lên sườn và đan tay lại",
+    "Họ gỡ được gối: đổi sang near-side cradle hoặc xuống north-south, đừng đuổi theo chân",
+    "Cú xoay bị khựng: bước hông xa hơn, đừng kéo tay mạnh hơn"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cradle: khóa đầu và gối xa trong một vòng tay, giữ ngực trên sườn, và xoay người dưới bằng cách bước hông thay vì siết tay.",
+    "decisionTree": [
+      {
+        "condition": "Họ co khuỷu và dựng frame",
+        "action": "crossface mạnh hơn và bước hông về phía đầu họ, frame mở ra khi vai xoay"
+      },
+      {
+        "condition": "Họ bridge vào bạn",
+        "action": "hạ ngực xuống và siết vòng khóa trước khi đi tiếp, cradle trên một cú bridge là cradle chưa chặt"
+      },
+      {
+        "condition": "Họ gỡ được gối gần",
+        "action": "đổi sang far-side cradle hoặc trượt về north-south và giữ kiểm soát đầu"
+      },
+      {
+        "condition": "Họ xoay ra",
+        "action": "đi theo cú xoay bằng hông và lấy lưng thay vì giữ thế pin"
+      }
+    ],
+    "exitStrategies": [
+      "Cradle hỏng thì giữ kiểm soát đầu và vào lại từ side control",
+      "Họ gỡ về guard thì thả khóa, reset về thế pass và lấy lại pin, đừng đuổi theo cú đan tay"
+    ]
+  },
+  "moneyDetails": [
+    "Chỗ đan tay nằm dưới đầu và dưới gối, không nằm trên. Tay ở dưới, khuỷu ép sát sườn mình",
+    "Crossface đi ngang qua má, nên đầu họ xoay ra và vai đi theo",
+    "Hông bạn xoay thành vòng quanh sườn họ. Tay giữ vòng khóa, hông làm phần xoay"
+  ],
+  "fixItFast": [
+    "Khóa cứ tuột: đan sâu hơn dưới đầu và gối, đừng đan ngang qua trên",
+    "Họ ngồi dậy: ngừng xoay và đặt ngực xuống lại",
+    "Họ gỡ được một chân: giữ đầu và vào north-south, đừng tranh gối",
+    "Thấy cổ họ gập: nới crossface và lấy góc từ đầu thay vì từ cổ"
+  ]
+}

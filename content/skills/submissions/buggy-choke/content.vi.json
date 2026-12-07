@@ -2,9 +2,9 @@
   "id": "buggy-choke",
   "locale": "vi",
   "name": "Buggy Choke",
-  "description": "Một choke từ phía dưới sử dụng chân của bạn quấn quanh cổ và cánh tay của đối thủ - một cuộc tấn công tuyệt vọng có rủi ro cao, có phần thưởng cao và không nên thay thế các nguyên tắc cơ bản về sinh tồn và thoát khỏi.",
-  "shortInstruction": "Quấn chân bạn quanh cổ và cánh tay của họ, siết chặt, Buggy Choke là một đòn tấn công bất ngờ từ phía dưới Side Control.",
-  "summary": "Buggy Choke là một choke đặc trưng No-Gi từ phía dưới Side Control. Bạn quấn chân quanh cổ và một cánh tay của đối phương, tạo ra blood choke bằng cách ép cổ họ vào đùi bạn. Đó là submission hợp pháp nhưng được coi là 'tỷ lệ phần trăm thấp' vì nó yêu cầu thời gian và loại nội dung cụ thể. Quan trọng hơn, việc cố gắng ép Buggy Choke thường khiến bạn mất underhook và hông, vốn là nền tảng của việc thoát Side Control. Nó phải là một vũ khí bất ngờ chứ không phải là một chiến lược thoát chủ yếu.",
+  "description": "Một choke từ phía dưới sử dụng chân bạn quấn quanh cổ và cánh tay đối thủ - một cuộc tấn công tuyệt vọng có rủi ro cao, có phần thưởng cao và không nên thay thế các nguyên tắc cơ bản về sinh tồn và thoát khỏi.",
+  "shortInstruction": "Quấn chân bạn quanh cổ và cánh tay họ, siết chặt, Buggy Choke là một đòn tấn công bất ngờ từ phía dưới Side Control.",
+  "summary": "Buggy Choke là một choke đặc trưng No-Gi từ phía dưới Side Control. Bạn quấn chân quanh cổ và một cánh tay đối phương, tạo ra blood choke bằng cách ép cổ họ vào đùi bạn. Đó là submission hợp pháp nhưng được coi là 'tỷ lệ phần trăm thấp' vì nó yêu cầu thời gian và loại nội dung cụ thể. Quan trọng hơn, việc cố gắng ép Buggy Choke thường khiến bạn mất underhook và hông, vốn là nền tảng của việc thoát Side Control. Nó phải là một vũ khí bất ngờ chứ không phải là một chiến lược thoát chủ yếu.",
   "whyItWorks": [
     "Tạo ra blood choke từ một vị trí (dưới Side Control) mà người chơi ở dưới thường không có mối đe dọa submission.",
     "Yếu tố bất ngờ rất quan trọng, hầu hết những người chơi hàng đầu đều không mong đợi một choke từ phía dưới Side Control.",
@@ -30,11 +30,11 @@
   ],
   "keyCorrections": [
     "Nếu họ stack bạn, bạn đã cam kết quá sớm hoặc sai góc độ - thả ra và đặt lại khung.",
-    "Nếu họ rút tay ra, nghĩa là quấn chân của bạn quá lỏng - quấn chặt hơn hoặc bỏ vòng quấn.",
+    "Nếu họ rút tay ra, nghĩa là quấn chân bạn quá lỏng - quấn chặt hơn hoặc bỏ vòng quấn.",
     "Nếu bạn không thể hoàn thành, hãy chuyển về lối thoát Side Control thông thường (thoát hông, underhook)."
   ],
   "systemLogic": {
-    "corePrinciple": "Dưới Side Control: đối thủ nặng ở một bên (crossface bên) → quấn chân quanh cổ và cánh tay của họ → bóp → bóp cổ.",
+    "corePrinciple": "Dưới Side Control: đối thủ nặng ở một bên (crossface bên) → quấn chân quanh cổ và cánh tay họ → bóp → bóp cổ.",
     "decisionTree": [
       {
         "condition": "họ post khi rảnh rỗi",
@@ -44,18 +44,19 @@
         "condition": "Ứng dụng chung",
         "action": "Buggy Choke là một lựa chọn cấp ba, khung và thoát hông là chính, Kimura và các đòn tấn công khác là phụ."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Việc quấn chân phải bao gồm cổ VÀ một cánh tay của họ - chỉ quấn cổ sẽ không giữ được choke.",
+    "Việc quấn chân phải bao gồm cổ VÀ một cánh tay họ - chỉ quấn cổ sẽ không giữ được choke.",
     "Giữ chân trên của bạn qua lưng để ngăn họ tuột ra khỏi lớp bọc.",
-    "Cảm giác choke xuất phát từ việc ép hai đùi của bạn vào nhau - không phải do kéo bằng chân.",
+    "Cảm giác choke xuất phát từ việc ép hai đùi bạn vào nhau - không phải do kéo bằng chân.",
     "Nếu họ đứng dậy, Buggy Choke sẽ mất lực - ngay lập tức quay trở lại khung và thoát ra khỏi hông."
   ],
   "nextStep": "Sau khi hiểu rõ Buggy Choke, hãy tập trung vào các cách thoát Side Control chính: khung, thoát hông và phục hồi underhook.",
   "fixItFast": [
-    "Họ stack bạn? Thả ra và đóng khung trên hông của họ.",
-    "Chân trượt ra? Quấn chặt hơn quanh cánh tay của họ - kiểm soát cánh tay là điều cần thiết.",
+    "Họ stack bạn? Thả ra và đóng khung trên hông họ.",
+    "Chân trượt ra? Quấn chặt hơn quanh cánh tay họ - kiểm soát cánh tay là điều cần thiết.",
     "Không thể choke? Quay trở lại khung và lối thoát hông - lối thoát quan trọng hơn submission."
   ]
 }

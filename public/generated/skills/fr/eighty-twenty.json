@@ -1,0 +1,163 @@
+{
+  "id": "eighty-twenty",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "80/20",
+  "aliases": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "80 20 guard"
+  ],
+  "tags": [
+    "family:leg-lock",
+    "risk:high",
+    "meta:emerging",
+    "tier:modern-expansion",
+    "modern-no-gi",
+    "group:leg_lock",
+    "leg-entanglement"
+  ],
+  "keywords": [
+    "80/20",
+    "8020",
+    "eighty twenty",
+    "leg entanglement",
+    "50/50",
+    "saddle"
+  ],
+  "relatedSkills": [
+    {
+      "id": "saddle-inside-sankaku-control",
+      "type": "chain"
+    },
+    {
+      "id": "backside-50-50-control",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "supporting"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "reverse-closed-guard",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "eighty-twenty",
+    "backside-50-50",
+    "saddle-inside-sankaku",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "exposure-before-finish",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "backside-50-50-control",
+    "fifty-fifty-to-heel-exposure"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'ils libèrent la ligne de genou : la jambe intérieure n'est pas assez loin. Remettez la position au lieu de poursuivre",
+    "Si la jambe secondaire se pose : bloquez-la avec la hanche avant toute autre chose",
+    "S'ils se retournent vers vous : leur hanche est libre, reculez vers le 50/50 et recommencez",
+    "Si votre talon est exposé : arrêtez d'améliorer et défendez. La position ne vaut pas le risque"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le 80/20 est la position entre le 50/50 et le saddle. Votre jambe intérieure passe la ligne de genou et votre hanche finit plus près de leur genou que la leur du vôtre, donc l'essentiel du contrôle est à vous. C'est une entrée, pas une finition. L'exposition du talon ne compte qu'une fois la ligne de genou piégée.",
+  "shortInstruction": "Passez la jambe intérieure à travers la ligne de genou, épinglez leur pied sur votre hanche, bloquez la jambe secondaire et cachez votre talon avant de regarder la cheville.",
+  "summary": "Le nom décrit la part de contrôle, pas une règle de points. Dans le 50/50, les deux peuvent attaquer. Dans le 80/20, l'un a l'angle et l'autre est derrière. C'est pourquoi la position mérite d'être apprise comme une étape à part au lieu de sauter du 50/50 au saddle, et c'est aussi pourquoi elle vient avec une obligation : celui qui est derrière doit défendre la ligne de genou, pas chercher un pied.",
+  "whyItWorks": [
+    "La jambe intérieure à travers la ligne de genou détourne leur hanche, donc la hanche opposée ne peut pas tourner pour sortir",
+    "Épingler leur pied sur votre hanche garde la jambe là où vous la contrôlez au lieu de la laisser glisser sur vos côtes",
+    "Bloquer la jambe secondaire retire la seule sortie qui marche vraiment, le pied libre qui vous repousse",
+    "Cacher votre propre talon pendant que vous améliorez la position garde leur contre-attaque hors du jeu"
+  ],
+  "commonMistakes": [
+    "Chasser le talon avant que la ligne de genou soit tenue, ce qui échange une finition que vous n'avez pas contre un talon que vous exposez",
+    "Laisser la jambe secondaire libre pendant que vous vous concentrez sur la jambe piégée",
+    "Laisser la jambe intérieure en travers de la cuisse au lieu de passer la ligne de genou, ce qui ramène au 50/50",
+    "Se détourner de leur jambe libre pour savourer la position, ce qui est exactement le moment où elle se défait"
+  ],
+  "coachingCues": [
+    "La ligne de genou d'abord",
+    "Pied sur la hanche",
+    "Bloquez la seconde jambe",
+    "Cachez le talon, puis finissez"
+  ],
+  "safetySummary": [
+    "Risque élevé. C'est un enchevêtrement de jambes, donc la hiérarchie de sécurité s'applique aux deux : sachez où est le talon et dans quel sens le genou peut tourner avant d'ajouter une finition",
+    "Ne reapez pas et ne forcez pas pour tenir la position. Le contrôle, c'est la ligne de genou et la hanche, pas la cheville",
+    "Drillez avec un partenaire qui sait quand taper, et n'ajoutez jamais de vitesse pour gagner un hand fight. Les règles du heel hook s'appliquent ici",
+    "Si vous ne savez pas si la ligne de genou est piégée, arrêtez et remettez la position. Deviner, c'est comme ça qu'on blesse un genou"
+  ],
+  "systemLogic": {
+    "corePrinciple": "80/20 : passez la jambe intérieure à travers la ligne de genou, épinglez le pied sur la hanche, bloquez la jambe secondaire, cachez le talon, et seulement ensuite cherchez la finition.",
+    "decisionTree": [
+      {
+        "condition": "Ils bloquent la jambe de reap",
+        "action": "passez à l'outside sankaku au lieu de forcer la jambe intérieure"
+      },
+      {
+        "condition": "Ils gardent la ligne de genou libre",
+        "action": "reculez vers le backside 50/50 et rentrez avec un meilleur angle"
+      },
+      {
+        "condition": "Leur jambe secondaire se pose sur votre hanche",
+        "action": "dégagez-la avec la hanche avant d'améliorer, la jambe libre est la vraie sortie"
+      },
+      {
+        "condition": "Ils cherchent votre talon",
+        "action": "cachez le talon et défendez la ligne de genou, n'échangez pas les finitions"
+      }
+    ],
+    "exitStrategies": [
+      "Si l'enchevêtrement n'est pas propre, décrochez et rentrez depuis le 50/50 au lieu de tenir une demi-position",
+      "Si leur ligne de genou se libère, lâchez et relevez-vous au lieu de courir après le pied"
+    ]
+  },
+  "moneyDetails": [
+    "La jambe intérieure passe la ligne de genou, pas par-dessus la cuisse",
+    "Leur pied reste sur votre hanche. S'il glisse sur vos côtes, le point de contrôle est perdu",
+    "Vos hanches sont le mur qui les empêche de se retourner, donc elles restent basses et connectées"
+  ],
+  "fixItFast": [
+    "La ligne de genou se libère : la jambe intérieure n'est pas assez profonde, repassez-la",
+    "Ils se retournent : votre hanche ne presse pas la cuisse, reposez-la",
+    "Leur jambe libre se pose : bloquez-la d'abord et arrêtez d'améliorer",
+    "Vous sentez votre talon tourner : arrêtez et défendez, la position se reconstruit"
+  ]
+}

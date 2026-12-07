@@ -1,0 +1,159 @@
+{
+  "id": "banana-split",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Banana Split",
+  "aliases": [
+    "suloev stretch",
+    "suloev",
+    "banana split submission"
+  ],
+  "tags": [
+    "family:compression",
+    "family:leg-lock",
+    "risk:high",
+    "tier:safety-critical",
+    "meta:modern_common",
+    "modern-no-gi",
+    "group:leg_lock",
+    "stretch"
+  ],
+  "keywords": [
+    "banana split",
+    "suloev stretch",
+    "legs apart",
+    "compression",
+    "truck",
+    "no gi submission"
+  ],
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "crab-ride",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-safety-basics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "back-attack-system",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "crab-ride-position",
+    "back-control-position",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "safe-unsafe-rotation",
+    "control-before-submission",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "truck-twister",
+    "calf-compression-locks"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "S'ils se retournent : le truck n'est pas verrouillé. Reconstruisez le crochet avant d'ouvrir",
+    "S'ils rapprochent les jambes : vous avez ouvert trop tôt. La jambe piégée doit être contrôlée d'abord",
+    "Si la pression tombe sur le genou : la ligne est fausse, ouvrez dans l'axe de la hanche",
+    "Si votre partenaire devient silencieux : arrêtez et vérifiez, le silence n'est pas un tap"
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Banana Split écarte les jambes depuis le truck ou depuis un contrôle du dos. Une jambe est piégée dans les vôtres, l'autre est étirée à l'opposé, donc la charge arrive sur l'aine et l'ischio-jambier. C'est un étirement, pas une torsion, et ce n'est pas une attaque du cou ou de la colonne. La position doit être en place avant qu'on ajoute la moindre pression.",
+  "shortInstruction": "Depuis le truck ou le crab ride, piégez une jambe dans les vôtres, amenez l'autre en travers de vos hanches et ouvrez les jambes lentement. Arrêtez quand la position tient toute seule.",
+  "summary": "C'est une des rares soumissions où la position compte plus que la finition. Si le truck est bien construit, l'écartement est disponible et le joueur du dessous a un tap clair. Si le truck est approximatif, la technique devient une course pour voir jusqu'où les jambes vont, et c'est comme ça que l'aine et l'ischio se blessent. La compétence, c'est le contrôle, pas l'étirement.",
+  "whyItWorks": [
+    "La jambe piégée immobilise un côté des hanches, donc l'étirement tombe sur une seule ligne au lieu des deux",
+    "Ouvrir les jambes dans l'axe de la hanche charge l'aine, ce qui arrête le défenseur avant qu'il puisse tourner",
+    "Le truck sépare les épaules des hanches, donc le joueur du dessous ne peut pas ponter dans la pression",
+    "Le contrôle reste positionnel, donc la pression peut être retirée dès que le partenaire tape"
+  ],
+  "commonMistakes": [
+    "Ouvrir les jambes avant que le truck soit construit, ce qui transforme une soumission en scramble",
+    "Écarter vite pour gagner un hand fight, ce qui est l'origine de la plupart des blessures à l'entraînement",
+    "Chercher la finition depuis le côté au lieu de la ligne des hanches",
+    "Tenir l'écartement après le tap, même une seconde"
+  ],
+  "coachingCues": [
+    "Le truck d'abord, l'écartement ensuite",
+    "Jambes ouvertes dans l'axe des hanches",
+    "Lent jusqu'au tap",
+    "Pas de secousse, pas de rebond"
+  ],
+  "safetySummary": [
+    "Risque élevé. La charge passe par l'aine et l'ischio-jambier, qui ne préviennent pas comme une articulation. Appliquez lentement et arrêtez au premier tap",
+    "C'est un étirement, jamais une torsion, et jamais une attaque du cou ou de la colonne. Si la pression part ailleurs que dans la face interne de la cuisse, la position est fausse",
+    "Apprenez le tap à votre partenaire avant de driller, et mettez-vous d'accord sur un rythme lent. N'utilisez jamais ça pour gagner un round",
+    "Si le joueur du dessous ne peut pas taper avec la main, un tap verbal suffit et doit être respecté immédiatement"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Banana Split : construisez le truck, piégez une jambe dans les vôtres, ouvrez les jambes dans l'axe de la hanche lentement, et arrêtez au premier tap.",
+    "decisionTree": [
+      {
+        "condition": "Ils défendent le truck",
+        "action": "restez en crab ride et cherchez le dos au lieu de forcer l'écartement"
+      },
+      {
+        "condition": "Ils se retournent vers vous",
+        "action": "gardez la jambe piégée et resserrez avant de rouvrir"
+      },
+      {
+        "condition": "Ils donnent un coup de pied avec la jambe libre",
+        "action": "amenez cette jambe en travers de vos hanches et reprenez l'ouverture lentement"
+      },
+      {
+        "condition": "Ils tapent",
+        "action": "relâchez l'écartement et le truck, et remettez-vous en position neutre"
+      }
+    ],
+    "exitStrategies": [
+      "Si l'écartement n'est pas disponible, prenez le dos depuis le truck au lieu de forcer les jambes",
+      "S'ils sortent du truck, remettez-vous en crab ride au lieu de courir après les jambes"
+    ]
+  },
+  "moneyDetails": [
+    "La jambe piégée est entre vos jambes, pas sous votre bras. C'est ce qui fait de l'écartement une position",
+    "La jambe libre traverse vos hanches et s'ouvre dans l'axe de la hanche, pas vers le plafond",
+    "La pression vient de vos hanches qui bougent, pas de vos mains qui tirent"
+  ],
+  "fixItFast": [
+    "Les jambes ne s'ouvrent pas : le truck n'est pas posé, réparez ça d'abord",
+    "Ils tournent sans arrêt : vos hanches sont trop hautes, baissez-les et repiégez la jambe",
+    "Ça ressemble à une torsion de genou : la ligne est fausse, ouvrez dans l'axe de la hanche",
+    "Ils tapent : lâchez tout, ne relâchez pas pour tenir"
+  ]
+}

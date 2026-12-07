@@ -2,20 +2,20 @@
   "id": "inside-position",
   "locale": "en",
   "name": "Inside Position",
-  "description": "The ability to place hands, head, knees, or hips on the inside lane to win control races. Inside Position is the foundation of all grappling control, whoever controls the inside controls the engagement.",
+  "description": "Where your hands, head, knees and hips sit relative to their center line. Win the inside lane and every grip, sweep and Guard entry gets cheaper. Lose it and you spend the round reaching around them.",
   "shortInstruction": "Beat their hands, knees, and elbows to the inside line. Your inside limb controls their center axis. Never concede Inside Position without re-Pummeling.",
-  "summary": "Inside Position is the control of the space between your body and the opponent's center line. From here, all submissions, sweeps, passes, and pins are generated. The Inside Position exists at four levels: hand inside (Pummeling for wrist/elbow control), knee inside (Pummeling for Guard/Half Guard), hip inside (Inside Position for passing/sweeping), and head inside (head control for takedowns/Turtle breaks). Loss of Inside Position at any level cascades upward, losing the knee inside leads to losing the hip inside.",
+  "summary": "Grappling comes down to who owns the space between your body and their center line: Inside Position. Submissions, sweeps, passes and pins all grow out of it. It runs on four levels: hand inside (pummeling for the wrist or elbow), knee inside (Guard and Half Guard), hip inside (passing and sweeping), head inside (takedowns and Turtle breaks). The levels stack. Lose the knee inside and the hip inside usually goes with it.",
   "whyItWorks": [
-    "Inside Position gives you mechanical leverage, your limb is between their limb and their center, allowing you to control their movement direction",
-    "The inside hand/arm can attack submissions, control posture, and block their attempts from a shorter, stronger mechanical path",
-    "Inside knee position (knee between their legs) is the prerequisite for every Guard entry, sweep, and Leg Lock attack",
-    "The opponent cannot attack effectively from outside position, they must first pummel back inside, which gives you time to read and counter"
+    "Your limb sits between theirs and their center, so you steer their movement",
+    "From inside, the same hand can attack, hold their posture and block their grip, all on a shorter line",
+    "Knee inside is the entry condition for Guard, sweeps and leg locks. No knee inside, no offense",
+    "They cannot attack from outside. They have to pummel back in first, and that gap is your time to read it and counter"
   ],
   "commonMistakes": [
-    "Fighting from outside position (reaching around, grabbing at limbs) rather than Pummeling back inside",
-    "Conceding Inside Position to chase a submission, finishing from outside position is much lower percentage",
+    "Fighting from outside position (reaching around, grabbing at limbs)",
+    "Giving up Inside Position to chase a finish. Finishing from the outside is a much worse bet",
     "Pummeling only the upper body while neglecting the lower body (knee Inside Position)",
-    "Letting the opponent establish Inside Position first and then trying to fight out of it with strength instead of technique"
+    "Letting the opponent establish Inside Position first and then trying to fight out of it with strength"
   ],
   "coachingCues": [
     "Inside beats outside, always",
@@ -30,7 +30,7 @@
   ],
   
   "systemLogic": {
-    "corePrinciple": "Inside Position operates at four connected levels - Hand Inside → Knee Inside → Hip Inside → Head Inside, and winning at any level gives you mechanical control of the opponent's center line. If you lose a level, pummel back rather than fighting from outside.",
+    "corePrinciple": "Inside Position operates at four connected levels - Hand Inside → Knee Inside → Hip Inside → Head Inside, and winning at any level gives you mechanical control of the opponent's center line. If you lose a level, pummel back.",
     "decisionTree": [
       {
         "condition": "Opponent has inside hand position (their hand between your arm and body)",

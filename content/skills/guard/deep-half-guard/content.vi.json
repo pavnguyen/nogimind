@@ -2,13 +2,13 @@
   "id": "deep-half-guard",
   "locale": "vi",
   "name": "Deep Half Guard",
-  "description": "Đặt hông của bạn dưới trọng tâm của đối phương, kiểm soát chân gần và thực hiện các sweep (waiter sweep, lùi hoặc sweep lên trên) khi passer vượt quá mức về phía trước.",
+  "description": "Đặt hông bạn dưới trọng tâm của đối phương, kiểm soát chân gần và thực hiện các sweep (waiter sweep, lùi hoặc sweep lên trên) khi passer vượt quá mức về phía trước.",
   "shortInstruction": "Hông dưới hông, đầu nghiêng về phía xa, kiểm soát chân gần - Deep Half là tư thế cuối cùng để sweep.",
-  "summary": "Deep Half Guard là một trong những vị trí sweep mạnh mẽ nhất trong No-Gi. Bằng cách trượt hông của bạn dưới hông của đối phương và kiểm soát chân gần của họ, bạn khiến họ gần như không thể tạo áp lực mà không mất thăng bằng. Điểm khác biệt chính so với Half Guard thông thường là đầu của bạn hướng về phía xa (qua hông của họ), cho phép bạn thực hiện các động tác lùi và sweep mà Half Guard thông thường không thể cung cấp.",
+  "summary": "Deep Half Guard là một trong những vị trí sweep mạnh mẽ nhất trong No-Gi. Bằng cách trượt hông bạn dưới hông đối phương và kiểm soát chân gần của họ, bạn khiến họ gần như không thể tạo áp lực mà không mất thăng bằng. Điểm khác biệt chính so với Half Guard thông thường là đầu bạn hướng về phía xa (qua hông họ), cho phép bạn thực hiện các động tác lùi và sweep mà Half Guard thông thường không thể cung cấp.",
   "whyItWorks": [
-    "Hông của bạn ở dưới hông của họ có nghĩa là họ không thể dồn trọng lượng lên bạn mà không ngã qua khung của bạn.",
+    "Hông bạn ở dưới hông họ có nghĩa là họ không thể dồn trọng lượng lên bạn mà không ngã qua khung của bạn.",
     "Việc kiểm soát chân gần của họ (bằng cách quấn hoặc giữ mắt cá chân) sẽ loại bỏ khả năng dựa vào bên đó của họ.",
-    "Đầu của bạn ở phía xa chặn crossface của họ và cho phép bạn tiếp cận hông xa của họ.",
+    "Đầu bạn ở phía xa chặn crossface của họ và cho phép bạn tiếp cận hông xa của họ.",
     "Nguyên tắc Danaher: ở bên dưới không phải là bất lợi nếu bạn kiểm soát căn cứ của họ - bạn sweep từ bên dưới."
   ],
   "commonMistakes": [
@@ -20,17 +20,17 @@
   "coachingCues": [
     "Hướng về phía xa, hông dưới hông.",
     "Kiểm soát chân gần, sở hữu sweep.",
-    "Cảm nhận trọng lượng của họ - nếu họ nhẹ, Deep Half sẽ không hoạt động.",
+    "Cảm nhận trọng lượng họ - nếu họ nhẹ, Deep Half sẽ không hoạt động.",
     "underhook hoặc chết, không có nó, bạn không thể đi lên."
   ],
   "safetySummary": [
-    "Giữ cổ của bạn được bảo vệ, quay đầu về phía xa có nghĩa là cổ của bạn tiếp xúc với Guillotine nếu họ ở tư thế ngẩng cao.",
-    "Đừng để họ đè bẹp lưng bạn - hãy nằm nghiêng để bảo vệ cột sống của bạn.",
+    "Giữ cổ bạn được bảo vệ, quay đầu về phía xa có nghĩa là cổ bạn tiếp xúc với Guillotine nếu họ ở tư thế ngẩng cao.",
+    "Đừng để họ đè bẹp lưng bạn - hãy nằm nghiêng để bảo vệ cột sống bạn.",
     "Nếu họ stack bạn quá nhiều, hãy chuyển sang vị trí an toàn hơn (Half Guard hoặc Turtle) thay vì chống lại stack."
   ],
   "keyCorrections": [
     "Nếu họ san bằng bạn, bạn sẽ thua underhook, hãy đập trở lại underhook trước khi cố gắng sweep.",
-    "Nếu bạn không thể sweep họ, nghĩa là trọng lượng của họ đã lùi quá xa - hãy đợi cho họ lao về phía trước một lần nữa.",
+    "Nếu bạn không thể sweep họ, nghĩa là trọng lượng họ đã lùi quá xa - hãy đợi cho họ lao về phía trước một lần nữa.",
     "Nếu họ lùi ra khỏi Deep Half, hãy theo họ bằng hông và chuyển sang Single Leg X hoặc X-Guard."
   ],
   "systemLogic": {
@@ -44,18 +44,19 @@
         "condition": "Deep Half là vị trí chuyển tiếp",
         "action": "bạn có thể sweep, lùi hoặc vướng vào chân."
       }
-    ]
+    ],
+    "exitStrategies": []
   },
   "moneyDetails": [
-    "Đầu của bạn PHẢI hướng về phía xa, nếu đầu của bạn vẫn ở phía gần, bạn đang chơi Half Guard bình thường, không phải Deep Half.",
+    "Đầu bạn PHẢI hướng về phía xa, nếu đầu bạn vẫn ở phía gần, bạn đang chơi Half Guard bình thường, không phải Deep Half.",
     "Kiểm soát mắt cá chân gần của họ bằng tay xa của bạn - điều này ngăn họ bước ra ngoài và căn cứ.",
-    "Đẩy vai của bạn vào hông của họ để tạo khoảng trống cho sweep của bạn - động tác đẩy hông tạo ra động lượng.",
+    "Đẩy vai bạn vào hông họ để tạo khoảng trống cho sweep của bạn - động tác đẩy hông tạo ra động lượng.",
     "Khi họ post để ngăn chặn sweep, cánh tay đó dễ bị Kimura hoặc Back Take."
   ],
   "nextStep": "Sau khi sweep từ Deep Half, hãy tìm hiểu waiter sweep và cách lấy lại từ Deep Half để hoàn thành hệ thống Half Guard dưới cùng của bạn.",
   "fixItFast": [
     "Bạn đang bị san phẳng? Hãy tấn công underhook của bạn và đến bên bạn ngay lập tức.",
-    "Không thể sweep? Hông của bạn chưa đủ sâu - hãy đẩy hông của bạn sâu hơn vào bên dưới hông của họ.",
+    "Không thể sweep? Hông bạn chưa đủ sâu - hãy đẩy hông bạn sâu hơn vào bên dưới hông họ.",
     "Họ rút lui à? Đi theo họ và chuyển sang X một chân - đừng để họ thiết lập lại khoảng cách vượt qua."
   ]
 }
