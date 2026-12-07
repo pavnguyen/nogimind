@@ -43,6 +43,16 @@ static, content-driven SPA/PWA with no backend.
   `fausse récolte` or `Récolter la conscience`. Keep the canonical casing as
   well: `Knee Shield`, `Head Position`, `Knee Line`, `Single Leg X`, never
   `knee shield`, `knee line` or `X sur une jambe`.
+- **Write content like a person.** Every skill, position, concept and UI copy draft
+  must be written with the `humanize-skills` ruleset installed at
+  `.agents/skills/humanize-skills/` (core rules, the language file for that locale, and
+  `modes/general.md`). Load it with the `skill` tool before drafting, in EN, VI and FR
+  alike. The patterns it bans are the ones that make the app read as generated prose:
+  significance inflation, negative parallelism (`not just X, but Y`), reflexive triads,
+  hedge stacking, empty intensifiers, French connector downpour and `véritable`, and
+  Vietnamese `không chỉ ... mà còn`. Write with it on the first draft instead of
+  humanizing afterwards, and keep the fact-lock: no invented technique detail, coach
+  quote or competition claim to make a line sound livelier.
 - **Report checks honestly.** Never claim a check passed if it failed, was
   skipped or could not run.
 - **Do not weaken checks to go green.** No skipped tests, no loosened
