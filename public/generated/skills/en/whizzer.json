@@ -1,0 +1,144 @@
+{
+  "id": "whizzer",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Whizzer",
+  "aliases": [
+    "whizzer",
+    "whizzer defense",
+    "overhook defense",
+    "single leg defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "whizzer",
+    "single leg defense",
+    "overhook",
+    "sprawl",
+    "takedown defense"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "supporting"
+    },
+    {
+      "id": "sprawl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "front-headlock-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "inside-position",
+    "head-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Overhook: your arm wraps over their arm and your hand holds your own chest or wrist.",
+    "Hips: your hips drop back and down before you drive the shoulder into them.",
+    "Finish: circle the trapped leg out, then either go behind or circle to the front headlock."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Whizzer is an overhook used to defend a single leg. When the opponent holds your leg and drives, you wrap their arm with an overhook, hip back, and use their own arm to push back or circle away.",
+  "shortInstruction": "Overhook their arm, drop your hips and sprawl, then drive the overhook down and circle your leg out or use the pressure to come behind.",
+  "summary": "The Whizzer is a defensive frame against a single leg. It does not stop the takedown by itself. The overhook plus hip pressure plus a circle creates the angle to free the leg or take the back.",
+  "whyItWorks": [
+    "An overhook on the arm ties up the arm that is holding your leg",
+    "Dropping the hips back removes your weight from their drive",
+    "Driving the overhook down bends their posture and weakens the grip on the leg",
+    "Circling the leg away changes the angle so they can no longer finish"
+  ],
+  "commonMistakes": [
+    "Holding the overhook without taking your hips back, so they keep driving through",
+    "Trying to lift the leg with your hands while their grip is still set",
+    "Turning your back with the whizzer, which exposes the back",
+    "Hanging on the overhook instead of circling the leg out"
+  ],
+  "coachingCues": [
+    "Whizzer the arm, then hips back",
+    "Sprawl and drive the shoulder down",
+    "Circle the leg out",
+    "Then go behind or to the front headlock"
+  ],
+  "safetySummary": [
+    "Dropping your hips in a sprawl can bring your weight onto the partner head and neck. Keep your chest and knees controlled when you sprawl.",
+    "Do not crank the overhook, especially if the partner arm is already extended in the shot.",
+    "Drill the circle and the go-behind at low speed before live use."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Overhook the arm, drop the hips to stop the drive, then circle the leg free and come behind.",
+    "decisionTree": [
+      {
+        "condition": "They drive straight through",
+        "action": "sprawl hard, hips back, drive the overhook down"
+      },
+      {
+        "condition": "They switch to the far side of the leg",
+        "action": "re-circle and use the whizzer to keep their posture broken"
+      },
+      {
+        "condition": "They stand up with the leg",
+        "action": "hold the whizzer and circle behind as they rise"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, come behind or take the front headlock",
+      "If they lift the leg, switch to the Sumi Gaeshi or sit through",
+      "If you end up on the bottom, recover guard instead of fighting the grip"
+    ]
+  },
+  "moneyDetails": [
+    "The whizzer is a frame, not the finish. The circle is what frees the leg.",
+    "Hips back before shoulder down."
+  ],
+  "fixItFast": [
+    "If they keep driving, drop your hips further back instead of pulling on the leg.",
+    "If the leg will not free, circle your kneecap to the outside and re-sprawl.",
+    "If they lift you, abandon the whizzer and sit through or go to Sumi Gaeshi."
+  ]
+}

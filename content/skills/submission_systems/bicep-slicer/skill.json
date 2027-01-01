@@ -1,0 +1,67 @@
+{
+  "id": "bicep-slicer",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "name": "Bicep Slicer",
+  "aliases": [
+    "bicep crush",
+    "elbow slicer"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:specialized",
+    "risk:high",
+    "family:compression",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "bicep slicer",
+    "compression",
+    "elbow",
+    "armbar counter"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "armbar-system",
+    "leg-lock-safety-basics"
+  ],
+  "relatedPositions": [
+    "side-control-top",
+    "mount-top",
+    "closed-guard"
+  ],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "leg-lock-safety-hierarchy"
+  ],
+  "archetypeIds": [
+    "submission-chain-hunter"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

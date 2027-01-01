@@ -1,0 +1,146 @@
+{
+  "id": "straight-ankle-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Straight Ankle Lock Defense",
+  "aliases": [
+    "ankle lock defense",
+    "ankle lock escape",
+    "straight foot lock defense",
+    "defending the ankle lock"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "ankle lock",
+    "defense",
+    "escape",
+    "foot lock",
+    "knee line"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "straight-ankle-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "toe-hold-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "single-leg-x",
+    "outside-ashi",
+    "backside-50-50"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "straight-ankle-lock-safety"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bàn chân: duỗi mũi bàn chân và xoay về phía hông xa của họ.",
+    "Đầu gối: giữ gập và kéo qua đường của họ trước khi duỗi chân.",
+    "Tay: gỡ tay họ trên cẳng chân để bàn chân rời khỏi hông họ."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Straight Ankle Lock Defense hướng dẫn cách chặn khóa cổ chân trước khi lực duỗi vào và cách rút chân ra khi khóa đã vào. Cuộc chiến nằm ở Knee Line và góc của bàn chân.",
+  "shortInstruction": "Duỗi mũi bàn chân, giữ đầu gối gập và kéo bàn chân về phía hông xa của họ. Gỡ tay họ đang giữ cẳng chân và đưa đầu gối qua Knee Line của họ. Nếu họ khóa được đường và ngửa ra sau, tap.",
+  "summary": "Straight Ankle Lock hoạt động khi đối thủ kiểm soát Knee Line của bạn, đặt bàn chân bạn lên hông họ và ngửa ra sau để duỗi cổ chân. Phòng thủ từ sớm: duỗi mũi bàn chân, xoay bàn chân về phía hông xa của họ, gỡ tay họ trên cẳng chân và đưa đầu gối qua đường của họ. Nếu đường đã bị khóa và họ ngửa ra sau, tap.",
+  "whyItWorks": [
+    "Duỗi mũi bàn chân giữ cổ chân thẳng nên lực duỗi có đòn bẩy yếu hơn",
+    "Xoay bàn chân về phía hông xa của họ làm tay nắm trượt khỏi gót",
+    "Gỡ tay họ trên cẳng chân lấy đi điểm neo giữ bàn chân trên hông họ",
+    "Đưa đầu gối qua đường của họ phá góc mà đòn kết thúc cần"
+  ],
+  "commonMistakes": [
+    "Kéo thẳng bàn chân về sau thay vì xoay về phía hông xa",
+    "Để đầu gối duỗi thẳng và bị kẹp dưới nách họ",
+    "Giấu gót như đang chống Heel Hook, làm cổ chân dễ vào khóa hơn",
+    "Đợi tới khi họ ngửa ra sau mới phòng thủ"
+  ],
+  "coachingCues": [
+    "Mũi bàn chân duỗi",
+    "Đầu gối gập",
+    "Xoay bàn chân",
+    "Gỡ tay trên cẳng chân",
+    "Đầu gối qua đường"
+  ],
+  "safetySummary": [
+    "Straight Ankle Lock tấn công cổ chân và dây chằng. Tập chậm và dừng tại tap.",
+    "Nếu cổ chân bị khóa và lực duỗi đã vào, tap sớm.",
+    "Tập động tác duỗi mũi bàn chân và xoay chân thật chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Duỗi mũi bàn chân, xoay chân về phía hông xa, gỡ tay trên cẳng chân và đưa đầu gối qua đường của họ.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang đặt thế khóa",
+        "action": "duỗi mũi bàn chân, giữ đầu gối gập và kéo bàn chân về phía hông xa của họ"
+      },
+      {
+        "condition": "Bàn chân đã trên hông họ nhưng họ chưa ngửa",
+        "action": "gỡ tay họ trên cẳng chân rồi xoay bàn chân và đầu gối ra khỏi đường của họ"
+      },
+      {
+        "condition": "Knee Line đã khóa và họ bắt đầu ngửa ra sau",
+        "action": "tap, đừng liều cổ chân"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu rút được bàn chân, lấy lại guard hoặc đứng lên",
+      "Nếu họ chuyển sang Heel Hook, giấu gót và gỡ Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Rút chân ra trước khi họ ngửa. Bàn chân còn trên hông là còn đòn.",
+    "Gỡ tay trên cẳng chân trước, sau đó mới xoay chân."
+  ],
+  "fixItFast": [
+    "Nếu họ giữ chặt bàn chân, duỗi mũi bàn chân và xoay về phía hông xa của họ.",
+    "Nếu đầu gối đang thẳng, gập lại rồi kéo qua đường.",
+    "Nếu họ ngửa ra sau và khóa chặt, tap."
+  ]
+}

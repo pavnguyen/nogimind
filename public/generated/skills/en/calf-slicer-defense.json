@@ -1,0 +1,146 @@
+{
+  "id": "calf-slicer-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Calf Slicer Defense",
+  "aliases": [
+    "calf slicer escape",
+    "compression lock defense",
+    "defending calf slicer",
+    "leg compression escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "calf slicer",
+    "defense",
+    "escape",
+    "compression lock",
+    "leg lock",
+    "calf"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "bicep-slicer-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Toes: point them to free the foot from the trap",
+    "Knee: straighten the leg to open the compression angle",
+    "Hip: turn it out so the calf leaves their shin and hamstring line"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Calf Slicer Defense covers how to stop the compression before the foot is trapped and how to straighten the leg once the calf is caught. The lock needs a bent knee and a trapped foot.",
+  "shortInstruction": "Point your toes and straighten the leg to slide the calf out of the compression. Free the trapped foot, pull your Knee Line out and turn your hip. If the calf is locked and the pain rises, tap.",
+  "summary": "The Calf Slicer compresses the calf between the attacker shin and your own shin or hamstring. It needs a bent knee and a trapped foot. Defend by pointing the toes, straightening the leg, freeing the foot and turning your hip out of the line. If the wedge is tight and pressure is rising, tap.",
+  "whyItWorks": [
+    "Straightening the leg opens the angle the compression needs",
+    "Pointing the toes frees the foot from the trap",
+    "Pulling the Knee Line out stops the attacker from keeping the calf isolated",
+    "Turning the hip takes the calf off their shin and hamstring line"
+  ],
+  "commonMistakes": [
+    "Keeping the knee bent and the foot trapped while pushing at the shin",
+    "Pulling the foot against the trap instead of pointing the toes",
+    "Waiting for pain before tapping",
+    "Fighting the compression with a slow push instead of straightening the leg fast"
+  ],
+  "coachingCues": [
+    "Point the toes",
+    "Straighten the leg",
+    "Free the foot",
+    "Turn the hip out",
+    "Pain rising? Tap"
+  ],
+  "safetySummary": [
+    "The Calf Slicer compresses muscle and nerves. Apply it slowly and stop at the tap.",
+    "As the defender, tap when the wedge is tight and pressure is rising.",
+    "Drill the straightening and the foot escape at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Point the toes, straighten the leg, free the foot, then turn the hip out of the compression.",
+    "decisionTree": [
+      {
+        "condition": "They are placing the shin across your calf",
+        "action": "point the toes and straighten the leg before they trap the foot"
+      },
+      {
+        "condition": "The calf is caught but the foot is not trapped",
+        "action": "free the foot and turn your hip out"
+      },
+      {
+        "condition": "The wedge is tight and pressure is rising",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg straightens, recover guard or stand up",
+      "If they switch to a Knee Bar, switch to Knee Bar Defense and sit up"
+    ]
+  },
+  "moneyDetails": [
+    "Defend the foot and the angle: straight leg, pointed toes.",
+    "No slow push. Straighten the leg."
+  ],
+  "fixItFast": [
+    "If the shin is across your calf, point the toes and straighten the leg.",
+    "If the foot is trapped, free it before you push.",
+    "If the wedge is tight, tap."
+  ]
+}

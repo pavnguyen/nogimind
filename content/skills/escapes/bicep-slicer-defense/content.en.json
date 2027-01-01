@@ -1,0 +1,67 @@
+{
+  "id": "bicep-slicer-defense",
+  "locale": "en",
+  "name": "Bicep Slicer Defense",
+  "description": "Bicep Slicer Defense covers how to stop the forearm from folding onto the upper arm and how to free the arm once the wedge is set. The lock needs a bent elbow and a wrist trapped against your body.",
+  "shortInstruction": "Straighten the arm before they close the wedge, pull the elbow toward their knee line and circle the wrist free. If the forearm is locked against your upper arm, tap.",
+  "summary": "The Bicep Slicer folds your forearm onto your upper arm and uses their shin, thigh or chest as the wedge. Defense starts by keeping the arm from folding: straighten it, free the wrist, and move your elbow around their inside knee. If the fold is locked and the pressure rises, tap.",
+  "whyItWorks": [
+    "A straight arm cannot fold into the wedge",
+    "Freeing the wrist removes the grip that keeps the forearm trapped",
+    "Circling the elbow around their inside knee opens the space to pull the arm out",
+    "Moving outside their knee puts you in position to pass once the arm is free"
+  ],
+  "commonMistakes": [
+    "Pulling the wrist straight back against the wedge",
+    "Letting the elbow stay bent and folded while fighting with the hand",
+    "Trying to muscle the arm out with the elbow locked",
+    "Waiting until the forearm is tight to react"
+  ],
+  "coachingCues": [
+    "Straighten the arm first",
+    "Free the wrist",
+    "Circle the elbow out",
+    "Get outside the knee",
+    "Arm locked? Tap"
+  ],
+  "safetySummary": [
+    "The Bicep Slicer compresses muscles, nerves and the elbow joint. Apply it slowly and stop at the tap.",
+    "As the defender, tap when the fold is tight and pressure is rising.",
+    "Drill the straightening and the wrist escape at low speed."
+  ],
+  "keyCorrections": [
+    "Arm: straighten the elbow before the wedge closes",
+    "Wrist: free the wrist, then circle the hand out",
+    "Elbow: bring it around the inside knee to open the exit"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Straighten the arm, free the wrist, circle the elbow around their knee and pass out.",
+    "decisionTree": [
+      {
+        "condition": "They begin to fold your arm",
+        "action": "straighten the elbow and free the wrist before the wedge closes"
+      },
+      {
+        "condition": "The forearm is folded but the grip is not tight",
+        "action": "circle the elbow around their inside knee and pull the arm out"
+      },
+      {
+        "condition": "The fold is locked and pressure is rising",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Once the arm is free, settle into side control on the outside of their knee",
+      "If the arm cannot free, tap and reset"
+    ]
+  },
+  "moneyDetails": [
+    "The elbow straightens first. A bent arm is already half in the slicer.",
+    "Free the wrist, then walk the elbow out."
+  ],
+  "fixItFast": [
+    "If they trap your wrist, straighten the arm and pull the elbow toward their knee.",
+    "If the elbow is folding, free the wrist before you push.",
+    "If the wedge is tight, tap."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "whizzer",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Whizzer",
+  "aliases": [
+    "whizzer",
+    "whizzer defense",
+    "overhook defense",
+    "single leg defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "whizzer",
+    "single leg defense",
+    "overhook",
+    "sprawl",
+    "takedown defense"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "supporting"
+    },
+    {
+      "id": "sprawl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "front-headlock-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "inside-position",
+    "head-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Overhook: tay bạn vòng qua tay họ, tay bạn giữ ngực mình hoặc cổ tay mình.",
+    "Hông: hông bạn hạ lùi xuống trước khi đẩy vai vào họ.",
+    "Kết thúc: vòng chân bị kẹp ra ngoài, rồi lên sau lưng hoặc vòng vào front headlock."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Whizzer là thế overhook dùng để chống single leg. Khi đối thủ giữ chân bạn và lao tới, bạn vòng tay qua cánh tay họ, đưa hông lùi và dùng chính tay họ để đẩy lại hoặc vòng ra.",
+  "shortInstruction": "Overhook tay họ, hạ hông và sprawl, rồi đẩy overhook xuống và vòng chân ra ngoài hoặc dùng áp lực để lên sau lưng.",
+  "summary": "Whizzer là khung phòng thủ chống single leg. Nó không tự chặn đòn vật. Overhook cộng áp lực hông cộng một vòng xoay tạo góc để gỡ chân hoặc bắt back.",
+  "whyItWorks": [
+    "Overhook trên tay khóa tay đang giữ chân bạn",
+    "Hạ hông lùi lấy trọng lượng bạn khỏi lực lao của họ",
+    "Đẩy overhook xuống làm cong thế đứng và yếu thế nắm chân",
+    "Vòng chân ra đổi góc để họ không kết thúc được"
+  ],
+  "commonMistakes": [
+    "Giữ overhook mà không đưa hông lùi, nên họ lao qua",
+    "Cố nhấc chân bằng tay khi thế nắm của họ còn chặt",
+    "Xoay lưng lại với whizzer, làm hở back",
+    "Bám overhook mà không vòng chân ra"
+  ],
+  "coachingCues": [
+    "Whizzer tay họ, rồi hông lùi",
+    "Sprawl và đẩy vai xuống",
+    "Vòng chân ra ngoài",
+    "Rồi lên sau lưng hoặc vào front headlock"
+  ],
+  "safetySummary": [
+    "Hạ hông trong sprawl có thể dồn trọng lượng lên đầu và cổ bạn tập. Giữ ngực và đầu gối có kiểm soát khi sprawl.",
+    "Không bẻ overhook, nhất là khi tay bạn tập đã duỗi trong cú vào.",
+    "Tập cú vòng và go-behind chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Overhook cánh tay, hạ hông để chặn lực lao, rồi vòng chân ra và lên sau lưng.",
+    "decisionTree": [
+      {
+        "condition": "Họ lao thẳng tới",
+        "action": "sprawl mạnh, hông lùi, đẩy overhook xuống"
+      },
+      {
+        "condition": "Họ đổi sang phía xa của chân",
+        "action": "vòng lại và dùng whizzer giữ thế đứng của họ bị phá"
+      },
+      {
+        "condition": "Họ đứng lên cùng chân bị giữ",
+        "action": "giữ whizzer và vòng ra sau khi họ đứng"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời ra, lên sau lưng hoặc vào front headlock",
+      "Nếu họ nhấc chân lên, chuyển Sumi Gaeshi hoặc sit through",
+      "Nếu bạn xuống dưới, lấy lại guard thay vì tranh thế nắm"
+    ]
+  },
+  "moneyDetails": [
+    "Whizzer là khung, không phải đòn kết thúc. Cú vòng mới là thứ gỡ chân.",
+    "Hông lùi trước, vai xuống sau."
+  ],
+  "fixItFast": [
+    "Nếu họ cứ lao tới, hạ hông lùi thêm thay vì kéo chân.",
+    "Nếu chân không rời, vòng đầu gối ra ngoài và sprawl lại.",
+    "Nếu họ nhấc được bạn, bỏ whizzer và sit through hoặc sang Sumi Gaeshi."
+  ]
+}

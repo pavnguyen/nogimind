@@ -1,0 +1,66 @@
+{
+  "id": "americana-defense",
+  "domain": "escapes",
+  "level": "beginner",
+  "name": "Americana Defense",
+  "aliases": [
+    "americana escape",
+    "keylock defense",
+    "defending americana"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "defense",
+    "escape",
+    "wrist"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "americana",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "levers"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

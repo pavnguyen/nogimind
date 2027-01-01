@@ -1,0 +1,144 @@
+{
+  "id": "sickle-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Sickle Sweep",
+  "aliases": [
+    "sickle sweep",
+    "sickle sweep no gi",
+    "open guard sickle sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "sickle sweep",
+    "sweep",
+    "open guard",
+    "de la riva",
+    "off-balance",
+    "hook"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "de-la-riva-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "tripod-sweep",
+      "type": "chain"
+    },
+    {
+      "id": "seated-guard-retention",
+      "type": "supporting"
+    },
+    {
+      "id": "technical-stand-up",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "seated-guard",
+    "de-la-riva-guard",
+    "supine-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "angle-creation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "seated-guard-retention"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hook: place the foot deep behind the heel",
+    "Top foot: steer the hip or thigh to cut the base",
+    "Hand: control their near hand so they cannot post"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Sickle Sweep cuts one leg across the opponent base from open guard. A hook behind the heel pulls the leg out while the other leg steers the hip, and they fall to the side.",
+  "shortInstruction": "Put one foot behind their heel like a sickle and the other foot on their hip or thigh. Pull the hooked heel across and push the hip to cut their base, then come up or take the leg.",
+  "summary": "The Sickle Sweep works from the open guard against a standing or crouching opponent. Your bottom foot hooks behind their heel, your top foot controls the hip or thigh, and you pull the heel across while your top leg pushes the hip. Their base gets cut to the side. Follow the sweep to top position or the leg.",
+  "whyItWorks": [
+    "The hook behind the heel pulls their support leg across the centerline",
+    "The top foot on the hip steers their base away from the pull",
+    "Pulling and steering at the same time cuts the base to the side",
+    "Controlling the near hand stops them from posting on the fall"
+  ],
+  "commonMistakes": [
+    "Pulling the heel without steering the hip",
+    "Leaving the posting hand free",
+    "Hooking too shallow, the heel slips out",
+    "Stopping after the sweep instead of coming up or taking the leg"
+  ],
+  "coachingCues": [
+    "Hook behind the heel",
+    "Steer the hip",
+    "Pull heel, push hip",
+    "Cut the base sideways",
+    "Come up or take the leg"
+  ],
+  "safetySummary": [
+    "The Sickle Sweep is a low-risk sweep. Control the partner as they fall to the side.",
+    "Clear the space around you before live rounds.",
+    "Drill the hook and the hip steer slowly before adding speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hook behind the heel, steer the hip, pull the heel and push the hip to cut the base, then come up.",
+    "decisionTree": [
+      {
+        "condition": "They stand in your open guard",
+        "action": "place the bottom foot behind their heel and the top foot on their hip or thigh"
+      },
+      {
+        "condition": "They step their leg back to avoid the hook",
+        "action": "follow the leg with the hook and steer the hip with the top foot"
+      },
+      {
+        "condition": "They post a hand to stop the fall",
+        "action": "control the near hand before you pull the heel across"
+      }
+    ],
+    "exitStrategies": [
+      "If they fall, come up to top position or take the leg",
+      "If they step out, reset the open guard or stand up"
+    ]
+  },
+  "moneyDetails": [
+    "The sweep cuts the base sideways: pull the heel, push the hip.",
+    "A deep hook and a controlled hand do most of the work."
+  ],
+  "fixItFast": [
+    "If the heel slips out, hook deeper behind it.",
+    "If they do not fall, steer the hip more before pulling.",
+    "If they post, control the hand first."
+  ]
+}

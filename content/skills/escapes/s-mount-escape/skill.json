@@ -1,0 +1,69 @@
+{
+  "id": "s-mount-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "S Mount Escape",
+  "aliases": [
+    "s mount escape",
+    "escaping s mount",
+    "s-mount armbar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "s mount",
+    "escape",
+    "armbar defense",
+    "mount",
+    "hitchhiker"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "s-mount-control",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "relatedPositions": [
+    "mount-bottom"
+  ],
+  "relatedConcepts": [
+    "frames",
+    "early-vs-late-defense",
+    "elbow-knee-connection"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

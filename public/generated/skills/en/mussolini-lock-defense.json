@@ -1,0 +1,146 @@
+{
+  "id": "mussolini-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Mussolini Lock Defense",
+  "aliases": [
+    "mussolini lock escape",
+    "shin lock defense",
+    "defending the mussolini lock",
+    "50/50 shin lock defense"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:emerging",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "mussolini lock",
+    "defense",
+    "escape",
+    "shin lock",
+    "50/50",
+    "cross-achilles"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "mussolini-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "straight-ankle-lock-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "backside-50-50",
+    "single-leg-x",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Foot: keep it on your own side of the centerline, toes pointed",
+    "Knee: keep it bent and pull it back across their line",
+    "Timing: retract the foot before they cross their legs over your Achilles"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Mussolini Lock Defense covers how to stop the shin lock before the anchor is set and how to pull the foot back once their legs cross your Achilles. The lock only exists while your foot stays across your centerline.",
+  "shortInstruction": "Keep your foot on your own side of the centerline, toes pointed and knee bent. If they pull the foot across, retract it before they cross their legs. If the forearm sits on your shin, tap.",
+  "summary": "The Mussolini Lock is a Cross-Achilles shin lock from the 50/50. The attacker brings your foot across your centerline, crosses their legs over your Achilles, seats their forearm on your lower shin and rotates their torso. Defend before the cross: keep the foot on your side, retract it early, keep the Knee Line. Once the anchor is set, tap.",
+  "whyItWorks": [
+    "A foot on your own side of the centerline removes the lever the lock needs",
+    "Retracting the foot before their legs cross stops the anchor from forming",
+    "A bent knee makes it harder for them to pin your lower shin",
+    "Keeping your Knee Line stops them from turning the knee to finish"
+  ],
+  "commonMistakes": [
+    "Letting them walk the foot across your centerline",
+    "Reaching for the heel instead of retracting the foot",
+    "Turning away, which gives them the backside",
+    "Waiting until the forearm sits on your shin to react",
+    "Straightening the leg into the shear"
+  ],
+  "coachingCues": [
+    "Foot on your side",
+    "Retract, do not reach",
+    "Keep the knee bent",
+    "Knee Line or tap",
+    "Forearm seated? Tap"
+  ],
+  "safetySummary": [
+    "The Mussolini Lock shears the lower shin against the ankle. Apply it slowly in drills and stop at the tap.",
+    "If their forearm sits on your shin and the rotation starts, tap early.",
+    "Do not twist the foot to test the lock."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the foot on your side of the centerline, retract it early, and keep your Knee Line. If the anchor is set, tap.",
+    "decisionTree": [
+      {
+        "condition": "They reach to bring your foot across",
+        "action": "point the toes and pull the foot back to your side before they cross it"
+      },
+      {
+        "condition": "Your foot is across but their anchor is not set",
+        "action": "bend the knee and retract the foot, or clear their Knee Line and sit up"
+      },
+      {
+        "condition": "Their forearm sits on your shin and their body anchors the foot",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Stand up or recover guard if you retract the foot early",
+      "If they switch to a Heel Hook, hide the heel and clear the Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "The defense is won before the cross: keep the foot on your side.",
+    "Retract the foot, not the heel."
+  ],
+  "fixItFast": [
+    "If they pull your foot across, point the toes and yank it back.",
+    "If their legs cross over your Achilles, tap.",
+    "If the shear is already on your shin, tap."
+  ]
+}

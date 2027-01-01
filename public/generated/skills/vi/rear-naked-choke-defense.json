@@ -1,0 +1,144 @@
+{
+  "id": "rear-naked-choke-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Rear Naked Choke Defense",
+  "aliases": [
+    "RNC defense",
+    "rear naked choke escape",
+    "defending the back choke",
+    "choke defense from the back"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "rear naked choke",
+    "defense",
+    "escape",
+    "back control",
+    "hand fight",
+    "chin tuck"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "rear-naked-choke-system",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "back-survival",
+      "type": "chain"
+    },
+    {
+      "id": "body-triangle-escape",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "hip-line-shoulder-line",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-survival"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Cằm: cúi vào ngực trước mọi việc khác.",
+    "Tay: hai tay trên cổ tay và cẳng tay của tay đang siết, ép sát ngực.",
+    "Xoay: trượt vai qua đường hông họ về phía tay đang siết."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Rear Naked Choke Defense hướng dẫn thứ tự phòng thủ từ sau lưng: bảo vệ cổ, thắng hand fight, trượt đường vai và xoay ra. Choke thua hay thắng trong hai giây đầu sau khi seatbelt vào.",
+  "shortInstruction": "Cúi cằm, đặt hai tay lên tay đang siết và giữ đường khuỷu không vắt qua cổ. Hạ vai qua đường hông họ, gỡ một hook và xoay vào guard. Nếu choke đã khóa, tap.",
+  "summary": "Rear Naked Choke cần cẳng tay vắt qua cổ, ngực áp lưng và không còn khoảng hở. Phòng thủ theo thứ tự: cằm xuống, hai tay lên tay đang siết, đưa vai xuống thảm, hạ vai qua đường hông họ, gỡ một hook và xoay. Nếu choke đã khóa và lực siết đã vào, tap.",
+  "whyItWorks": [
+    "Cằm cúi và hai tay trên tay đang siết giữ cẳng tay khỏi cổ",
+    "Kiểm soát cổ tay và khuỷu ngăn họ nối tay để khóa siết",
+    "Hạ vai qua đường hông họ mở hook đầu tiên",
+    "Xoay về phía tay đang siết đưa bạn ra khỏi lưng trước khi hook thứ hai theo kịp"
+  ],
+  "commonMistakes": [
+    "Chống hook trước khi kiểm soát tay đang siết",
+    "Đẩy tay đang siết lên thay vì ép nó vào ngực",
+    "Xoay ra xa tay đang siết",
+    "Để lộ cổ khi cố ngồi dậy"
+  ],
+  "coachingCues": [
+    "Cằm xuống trước",
+    "Hai tay trên tay đang siết",
+    "Vai qua đường hông họ",
+    "Gỡ một hook",
+    "Choke khóa? Tap"
+  ],
+  "safetySummary": [
+    "Rear Naked Choke chặn máu lên não. Tập chậm và dừng tại tap.",
+    "Nếu choke đã khóa, tap sớm. Đừng để ngất trong buổi tập.",
+    "Tập hand fight và xoay thật chậm với bạn tập kiểm soát lực."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cúi cằm, kiểm soát tay đang siết bằng hai tay, hạ vai qua đường hông họ, rồi gỡ hook và xoay.",
+    "decisionTree": [
+      {
+        "condition": "Seatbelt đã vào nhưng choke chưa khóa",
+        "action": "cúi cằm và đặt hai tay lên tay đang siết"
+      },
+      {
+        "condition": "Cẳng tay đã gần cổ",
+        "action": "ép nó vào ngực, hạ vai qua đường hông họ và gỡ một hook"
+      },
+      {
+        "condition": "Choke đã khóa và lực siết đã vào",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu gỡ được một hook, xoay vào guard hoặc đứng lên",
+      "Nếu họ chuyển sang Body Triangle, mở khóa ở cổ chân và xoay"
+    ]
+  },
+  "moneyDetails": [
+    "Kiểm soát tay đang siết trước khi chống hook.",
+    "Cú trượt vai là cú xoay: đường hông của họ là cánh cửa."
+  ],
+  "fixItFast": [
+    "Nếu tay đang siết trượt dưới cằm, ép nó vào ngực bằng hai tay.",
+    "Nếu không xoay được, hạ vai qua đường hông họ xa hơn.",
+    "Nếu choke đã khóa, tap."
+  ]
+}

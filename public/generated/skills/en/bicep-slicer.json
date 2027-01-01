@@ -1,0 +1,137 @@
+{
+  "id": "bicep-slicer",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Bicep Slicer",
+  "aliases": [
+    "bicep crush",
+    "elbow slicer"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:specialized",
+    "risk:high",
+    "family:compression",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "bicep slicer",
+    "compression",
+    "elbow",
+    "armbar counter"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-top",
+    "mount-top",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "leg-lock-safety-hierarchy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "armbar-system",
+    "leg-lock-safety-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Wedge: their forearm folds completely onto the upper arm, with no gap at the elbow.",
+    "Grip: the figure-four closes around the wrist and your body adds the pressure, not just the hands.",
+    "Direction: the pressure goes into the elbow crease and bicep, never into the neck or face."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Bicep Slicer is a compression lock on the arm. You fold the forearm onto the upper arm and drive the elbow joint or the bicep into a tight wedge. It is often used when the Armbar is defended and the arm stays bent.",
+  "shortInstruction": "Trap their forearm with your shin or thigh, weave their wrist through, then fold the elbow with a tight figure-four and bring your body in to tighten.",
+  "summary": "The Bicep Slicer compresses the muscles and joint of the arm like a Calf Slicer compresses the leg. The elbow stays bent and the forearm is folded back. It is a secondary attack, useful when the arm is trapped and the straight Armbar is blocked.",
+  "whyItWorks": [
+    "Folding the forearm onto the upper arm compresses the bicep and elbow joint in a small space",
+    "A shin or thigh as the wedge stops the forearm from moving away",
+    "Your own figure-four grip closes the space and turns the arm into one fixed unit",
+    "The attack is available in positions where the Armbar is already being defended"
+  ],
+  "commonMistakes": [
+    "Trying the Bicep Slicer while the arm is straight, when the Armbar is the better finish",
+    "Leaving space at the elbow so the forearm can slide out",
+    "Cranking fast instead of closing the wedge step by step",
+    "Using it as a first attack instead of a chain option"
+  ],
+  "coachingCues": [
+    "Bend the arm first",
+    "Shin or thigh in the elbow crease",
+    "Close the figure-four, then bring the body in",
+    "Tight wedge, slow pressure"
+  ],
+  "safetySummary": [
+    "The Bicep Slicer is a high-risk compression lock. It can injure the elbow joint, bicep and forearm before the partner feels a clear warning.",
+    "Apply pressure very slowly and stop at the first sign of discomfort. No jerking or bouncing.",
+    "Beginners should learn the position without pressure before they try it live."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Fold the arm fully, put the shin or thigh in the elbow crease as a wedge, close the figure-four, then tighten with the body.",
+    "decisionTree": [
+      {
+        "condition": "The arm straightens and the elbow opens",
+        "action": "switch to the Armbar, the space is already there"
+      },
+      {
+        "condition": "They peel your figure-four",
+        "action": "re-close the grip below the elbow and pull the arm to your chest"
+      },
+      {
+        "condition": "They roll away from the pressure",
+        "action": "follow the roll and keep the wedge, or step over to mount"
+      }
+    ],
+    "exitStrategies": [
+      "If the elbow opens, finish the Armbar on the same arm",
+      "If the grip breaks, reset the wedge or move to the Kimura"
+    ]
+  },
+  "moneyDetails": [
+    "Bend the elbow first, then put the wedge in. A straight arm gives no compression.",
+    "The Bicep Slicer is a chain attack after a defended Armbar, not a first choice."
+  ],
+  "fixItFast": [
+    "If nothing compresses, close the gap at the elbow and fully fold the forearm.",
+    "If the forearm slides out, tighten your shin or thigh wedge and re-close the four.",
+    "If they roll, follow the roll with your body instead of pulling with the arms."
+  ]
+}

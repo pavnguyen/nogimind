@@ -1,0 +1,67 @@
+{
+  "id": "tripod-sweep",
+  "locale": "vi",
+  "name": "Tripod Sweep",
+  "description": "Tripod Sweep là cú quật open guard cơ bản khi đối thủ đứng. Một bàn chân trên hông và một bàn chân sau gót biến base của họ thành chân vạc, rồi bạn đẩy và kéo cùng lúc.",
+  "shortInstruction": "Ngồi đối diện họ, đặt một bàn chân trên hông và chân kia sau gót. Kiểm soát bàn tay hoặc cổ chân tự do của họ, rồi đẩy hông và kéo gót để quật họ ngửa ra sau.",
+  "summary": "Tripod Sweep hoạt động khi đối thủ đứng trước open guard của bạn. Đặt một bàn chân trên hông và chân kia sau gót, kiểm soát một bàn tay hoặc cổ chân, rồi đẩy hông và kéo gót cùng lúc. Họ ngã qua bàn chân bạn đang giữ. Đi theo lên top hoặc vào khóa chân.",
+  "whyItWorks": [
+    "Bàn chân trên hông đẩy trọng lượng họ ra sau",
+    "Bàn chân sau gót lấy bước tiến của họ và tạo cú vấp",
+    "Đẩy và kéo cùng lúc quật base họ qua gót",
+    "Tay nắm trên bàn tay họ ngăn họ chống tay hồi lại"
+  ],
+  "commonMistakes": [
+    "Đẩy hông mà không có bàn chân sau gót",
+    "Để tay chống của họ tự do chạm thảm",
+    "Ngồi quá xa nên bàn chân trên hông không với tới",
+    "Quật mà không theo lên top hoặc vào khóa chân"
+  ],
+  "coachingCues": [
+    "Chân trên hông, chân sau gót",
+    "Kiểm soát tay hoặc cổ chân",
+    "Đẩy và kéo cùng lúc",
+    "Quật họ qua gót",
+    "Đi theo lên top"
+  ],
+  "safetySummary": [
+    "Tripod Sweep rủi ro thấp. Giữ kiểm soát bạn tập khi họ ngã.",
+    "Khi tập, ngã ra thảm theo chân đã kiểm soát, không ngã lên đầu gối.",
+    "Dọn khoảng trống quanh bạn trước khi đối kháng."
+  ],
+  "keyCorrections": [
+    "Chân trên hông: đẩy trọng lượng họ ra sau.",
+    "Chân sau gót: kéo về phía bạn để lấy bước chân.",
+    "Tay nắm: kiểm soát bàn tay hoặc cổ chân để họ không chống được."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Đặt một bàn chân trên hông và một chân sau gót, kiểm soát một bàn tay, rồi đẩy hông và kéo gót cùng lúc.",
+    "decisionTree": [
+      {
+        "condition": "Họ đứng với một chân bước tới",
+        "action": "đặt bàn chân trên lên hông họ và bàn chân dưới sau gót họ"
+      },
+      {
+        "condition": "Họ chống tay để ngăn cú ngã",
+        "action": "kiểm soát cổ tay hoặc cổ chân trước khi đẩy và kéo"
+      },
+      {
+        "condition": "Họ bước ra khỏi tầm",
+        "action": "giữ chân trên hông, đưa hông theo họ và đặt lại tay nắm"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu họ ngã, lên top hoặc lấy chân họ đưa ra",
+      "Nếu họ bước ra xa, đứng dậy hoặc về lại Seated Guard"
+    ]
+  },
+  "moneyDetails": [
+    "Cú quật là một cú đẩy và một cú kéo. Chân hông đẩy, chân gót kéo.",
+    "Tay nắm trên bàn tay hoặc cổ chân chặn cú chống."
+  ],
+  "fixItFast": [
+    "Nếu họ không ngã, kiểm tra bàn chân sau gót có thật sự ở đó không.",
+    "Nếu họ chống tay, kiểm soát bàn tay trước khi đẩy.",
+    "Nếu họ bước ra sau, đưa hông theo trước khi đặt lại."
+  ]
+}

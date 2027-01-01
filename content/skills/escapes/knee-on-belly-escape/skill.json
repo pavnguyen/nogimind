@@ -1,0 +1,68 @@
+{
+  "id": "knee-on-belly-escape",
+  "domain": "escapes",
+  "level": "beginner",
+  "name": "Knee On Belly Escape",
+  "aliases": [
+    "knee on belly escape",
+    "escape knee on stomach",
+    "knee ride escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "knee on belly",
+    "escape",
+    "knee ride",
+    "frame",
+    "shrimp"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "knee-on-belly-control",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "relatedPositions": [
+    "knee-on-belly",
+    "side-control-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedConcepts": [
+    "frames",
+    "positional-hierarchy",
+    "early-vs-late-defense"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "Guard-retention-specialist"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

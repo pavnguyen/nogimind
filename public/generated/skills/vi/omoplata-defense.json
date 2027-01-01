@@ -1,0 +1,136 @@
+{
+  "id": "omoplata-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Omoplata Defense",
+  "aliases": [
+    "omoplata escape",
+    "defending the omoplata",
+    "escape omoplata"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "omoplata",
+    "defense",
+    "escape",
+    "shoulder",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "omoplata-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "chain"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Tư thế: ngực cao và xa đối thủ trước khi họ kéo bạn xuống.",
+    "Lăn: lăn tới qua vai của tay bị kẹp, không lăn ra sau.",
+    "Bước qua: đưa chân rảnh qua chân đối thủ và xoay hông về phía họ."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Omoplata Defense là cách chặn đòn khóa vai trước khi tay bị ghì và cách thoát khi chân đã vòng quanh tay. Việc đầu tiên là thế đứng, rồi lăn hoặc bước qua.",
+  "shortInstruction": "Ngồi cao lên, giữ khuỷu gập, rồi lăn tới qua đòn hoặc ngồi dậy kéo tay ra trước khi họ ép bạn nằm phẳng.",
+  "summary": "Omoplata cần vai bạn bị ghì xuống và hông đối thủ nằm trên cánh tay trên. Phòng thủ bắt đầu bằng thế đứng và khuỷu gập. Nếu thế đã vào, lăn tới qua vai bạn hoặc bước qua chân để gỡ tay.",
+  "whyItWorks": [
+    "Ngồi cao lên chặn họ kéo vai bạn xuống thảm",
+    "Khuỷu gập cho bạn chỗ để lăn ra khỏi đòn",
+    "Lăn tới qua vai làm giảm áp lực lên cánh tay",
+    "Bước qua chân đặt trọng lượng bạn sang phía kia và mở thế khóa"
+  ],
+  "commonMistakes": [
+    "Nằm phẳng khi tay bị kẹp dưới hông",
+    "Kéo tay thẳng ra chống lại chân",
+    "Lăn ra sau thay vì lăn qua vai",
+    "Bỏ mặc không thoát, để vai bị ép nặng"
+  ],
+  "coachingCues": [
+    "Ngồi cao, khuỷu gập",
+    "Lăn tới qua vai",
+    "Ngồi dậy và gỡ tay",
+    "Bước qua chân nếu lăn bị chặn"
+  ],
+  "safetySummary": [
+    "Omoplata tấn công khớp vai. Ép chậm và dừng khi tap.",
+    "Người thủ: tap sớm nếu tay bị ghì và vai bị ép trước khi lăn được.",
+    "Tập cú lăn tới chậm với bạn tập kiểm soát cú tiếp đất."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Ngồi cao, giữ khuỷu gập, lăn tới qua vai hoặc bước qua chân, rồi gỡ tay.",
+    "decisionTree": [
+      {
+        "condition": "Tay đang bị kéo dưới người họ",
+        "action": "ngồi cao và giữ khuỷu gập trước khi vai chạm thảm"
+      },
+      {
+        "condition": "Chân vòng quanh tay và vai bị ghì",
+        "action": "lăn tới qua vai"
+      },
+      {
+        "condition": "Họ ngồi dậy để kết thúc",
+        "action": "bước qua chân và xoay về phía họ"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại guard hoặc lên trên",
+      "Nếu họ chuyển sang Armbar, dùng Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Thế đứng và khuỷu gập chặn Omoplata trước khi nó bắt đầu.",
+    "Lăn tới, không lăn ra sau."
+  ],
+  "fixItFast": [
+    "Nếu vai bị ghì, chống người lên và đưa ngực ra xa.",
+    "Nếu không ngồi dậy được, lăn tới qua vai.",
+    "Nếu lăn bị chặn, bước qua chân và xoay vào họ."
+  ]
+}

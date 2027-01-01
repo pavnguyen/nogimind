@@ -1,0 +1,75 @@
+{
+  "id": "de-la-riva-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "De La Riva Defense",
+  "aliases": [
+    "DLR defense",
+    "defending de la riva",
+    "passing de la riva",
+    "de la riva escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:modern_passing"
+  ],
+  "keywords": [
+    "de la riva",
+    "dlr",
+    "defense",
+    "escape",
+    "passing",
+    "guard pass",
+    "hook"
+  ],
+  "modernSystemGroup": "modern_passing",
+  "relatedSkills": [
+    {
+      "id": "de-la-riva-sweeps",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-drag-basics",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "headquarters-passing",
+    "leg-drag-basics"
+  ],
+  "relatedPositions": [
+    "de-la-riva-guard",
+    "headquarters-top"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "knee-line",
+    "inside-position"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

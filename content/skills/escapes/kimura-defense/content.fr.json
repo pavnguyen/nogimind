@@ -1,0 +1,66 @@
+{
+  "id": "kimura-defense",
+  "locale": "fr",
+  "name": "Kimura Defense",
+  "description": "Kimura Defense explique comment arrêter la clé d’épaule avant que le verrou ne se ferme et comment sortir quand la prise est close. Le point clé est de garder le coude contre le corps et de ne pas laisser le bras s’éloigner.",
+  "shortInstruction": "Gardez le coude contre les côtes, cachez la main, et tournez-vous vers l’attaquant ou roulez avec la pression au lieu de tirer à l’opposé.",
+  "summary": "Le Kimura a besoin du poignet tenu et de votre coude plié à angle droit. La défense commence par cacher la main et garder le coude proche. Si la prise se ferme, tournez-vous vers l’attaquant ou roulez à travers la clé pour relâcher la pression et libérer le bras.",
+  "whyItWorks": [
+    "Un coude serré enlève l’angle droit dont le Kimura a besoin",
+    "Cacher la main empêche le poignet d’être isolé",
+    "Se tourner vers l’attaquant raccourcit le levier nécessaire à la clé",
+    "Rouler avec la pression garde l’épaule dans une amplitude sûre pendant qu’on libère la prise"
+  ],
+  "commonMistakes": [
+    "Tirer le bras droit away de l’attaquant, ce qui lui donne l’angle",
+    "Laisser la main visible là où il peut la prendre",
+    "Rouler à l’opposé avec la clé en place, ce qui charge l’épaule",
+    "Attendre que le verrou soit fermé pour réagir"
+  ],
+  "coachingCues": [
+    "Coude aux côtes, cachez la main",
+    "Tournez-vous vers lui, ne tirez pas à l’opposé",
+    "Roulez avec la pression",
+    "Tenez votre poignet pour bloquer le verrou"
+  ],
+  "safetySummary": [
+    "Le Kimura attaque l’articulation de l’épaule. Appliquez lentement et arrêtez au tap, une blessure d’épaule met longtemps à guérir.",
+    "Ne forcez pas le bras derrière le dos une fois l’épaule déjà tournée.",
+    "Répétez la rotation et la roulade lentement pour garder l’épaule dans une amplitude sûre."
+  ],
+  "keyCorrections": [
+    "Coude : serré contre les côtes, devant le tronc.",
+    "Main : cachée près de la poitrine ou entre les jambes pour ne pas être isolée.",
+    "Sortie : tournez-vous vers l’attaquant ou roulez à travers, puis libérez le coude."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Garder le coude serré, cacher la main, puis se tourner vers l’attaquant ou rouler avec la pression pour libérer le bras.",
+    "decisionTree": [
+      {
+        "condition": "La prise n’est pas encore fermée",
+        "action": "rentrez le coude et cachez la main avant qu’il ne ferme le verrou"
+      },
+      {
+        "condition": "Le verrou est fermé",
+        "action": "roulez avec la pression et tournez-vous vers l’attaquant"
+      },
+      {
+        "condition": "Il termine et l’épaule est tournée",
+        "action": "tapez, ne luttez pas contre la limite"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez la garde ou tournez-vous sur le côté",
+      "S’il passe à l’Armbar, utilisez l’Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Coude serré, main cachée. Le Kimura a besoin de l’espace que vous lui donnez.",
+    "Tournez-vous ou roulez avec, jamais à l’opposé."
+  ],
+  "fixItFast": [
+    "S’il prend le poignet, rentrez le coude aux côtes tout de suite.",
+    "Si la clé est fermée, roulez avec la pression et tournez-vous vers lui.",
+    "Si l’épaule est déjà tournée et verrouillée, tapez."
+  ]
+}

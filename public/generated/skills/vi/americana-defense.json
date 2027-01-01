@@ -1,0 +1,136 @@
+{
+  "id": "americana-defense",
+  "domain": "escapes",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Americana Defense",
+  "aliases": [
+    "americana escape",
+    "keylock defense",
+    "defending americana"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "defense",
+    "escape",
+    "wrist"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "americana",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "levers"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Cổ tay: giữ không chạm thảm và di chuyển về phía ngực.",
+    "Khuỷu: giữ sát sườn, không đẩy ra bên.",
+    "Thoát: xoay vào đối thủ hoặc bridge, rồi duỗi tay để phá thế kẹp."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Americana Defense là cách chặn đòn khóa vai trước khi cổ tay bị ghì và cách thoát khi thế kẹp hình bốn đã vào. Việc đầu tiên là giữ cổ tay không chạm thảm và khuỷu sát người.",
+  "shortInstruction": "Giữ cổ tay không chạm thảm, giữ khuỷu sát sườn, xoay vào đối thủ, rồi lăn hoặc bridge để gỡ tay.",
+  "summary": "Americana cần cổ tay bạn phẳng trên thảm và khuỷu tay được nâng ra khỏi người. Phòng thủ bắt đầu bằng việc giữ cổ tay di chuyển và khuỷu sát người. Nếu thế kẹp đã đóng, xoay vào đối thủ hoặc bridge để đổi góc và giảm áp lực lên vai.",
+  "whyItWorks": [
+    "Cổ tay không nằm trên thảm thì không bị ghì để làm đòn",
+    "Khuỷu sát người lấy đi khoảng trống họ cần để nâng khuỷu",
+    "Xoay vào đối thủ đổi góc trước khi vai bị ép nặng",
+    "Bridge nhấc trọng lượng họ lên và làm lỏng thế kẹp để kéo tay ra"
+  ],
+  "commonMistakes": [
+    "Để cổ tay phẳng trên thảm khi họ đặt thế kẹp",
+    "Đẩy tay đối thủ ra bằng cánh tay duỗi",
+    "Xoay ra xa khi thế kẹp đã vào, làm nặng vai",
+    "Đợi đến khi thế kẹp hình bốn đóng lại mới phản ứng"
+  ],
+  "coachingCues": [
+    "Cổ tay rời thảm, khuỷu sát",
+    "Xoay vào, đừng xoay ra xa",
+    "Bridge để làm lỏng thế kẹp",
+    "Duỗi tay khi thế kẹp tuột"
+  ],
+  "safetySummary": [
+    "Americana tấn công khớp vai. Ép chậm và dừng khi tap.",
+    "Người thủ: tap sớm nếu vai bị ép nặng và không xoay hay bridge được.",
+    "Tập xoay và bridge chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ cổ tay không chạm thảm, giữ khuỷu sát, rồi xoay vào hoặc bridge để giảm áp lực vai và gỡ tay.",
+    "decisionTree": [
+      {
+        "condition": "Họ đang ghì cổ tay",
+        "action": "giữ cổ tay không chạm thảm và khuỷu sát trước khi thế kẹp đóng"
+      },
+      {
+        "condition": "Thế kẹp hình bốn đã vào",
+        "action": "xoay vào đối thủ và bridge để làm lỏng thế kẹp"
+      },
+      {
+        "condition": "Vai bị ép nặng và khóa",
+        "action": "tap, đừng chống giới hạn cuối"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại guard hoặc xoay nghiêng người",
+      "Nếu họ chuyển sang Armbar, dùng Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Cổ tay rời thảm, khuỷu sát. Americana cần khoảng trống bạn cho nó.",
+    "Xoay vào hoặc bridge, không bao giờ xoay ra xa."
+  ],
+  "fixItFast": [
+    "Nếu họ ghì cổ tay, nâng cổ tay về phía ngực ngay.",
+    "Nếu thế kẹp đóng lại, xoay vào đối thủ và bridge.",
+    "Nếu vai đã bị ép nặng, tap."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "sumi-gaeshi",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "name": "Sumi Gaeshi",
+  "aliases": [
+    "sumi gaeshi",
+    "butterfly throw",
+    "sacrifice throw",
+    "sumi gaeshi takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "sumi gaeshi",
+    "butterfly guard",
+    "throw",
+    "sacrifice",
+    "hook"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "supporting"
+    },
+    {
+      "id": "lateral-drop-headlock-throw",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard",
+    "neutral-standing"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "connection-before-control",
+    "posts"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

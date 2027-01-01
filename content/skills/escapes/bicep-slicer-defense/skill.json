@@ -1,0 +1,73 @@
+{
+  "id": "bicep-slicer-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Bicep Slicer Defense",
+  "aliases": [
+    "bicep slicer escape",
+    "arm compression lock defense",
+    "defending bicep slicer",
+    "arm slicer defense"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:specialized",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "bicep slicer",
+    "defense",
+    "escape",
+    "compression lock",
+    "arm"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "bicep-slicer",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "calf-slicer-defense",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "armbar-defense"
+  ],
+  "relatedPositions": [
+    "side-control-bottom",
+    "mount-bottom",
+    "closed-guard"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "elbow-knee-connection",
+    "frames"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

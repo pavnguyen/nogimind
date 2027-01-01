@@ -1,0 +1,138 @@
+{
+  "id": "kneebar-defense",
+  "domain": "escapes",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Kneebar Defense",
+  "aliases": [
+    "kneebar escape",
+    "defending kneebar",
+    "knee bar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "kneebar",
+    "defense",
+    "escape",
+    "knee",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "knee-bar",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bàn chân: giấu sát hông để không bị kéo để duỗi.",
+    "Đầu gối: xoay đầu gối về phía hông đối thủ, ra khỏi chiều duỗi.",
+    "Thoát: ngồi dậy, đưa trọng lượng lên nền, rồi kéo chân ra."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Kneebar Defense là cách chặn đòn bẻ quá mức đầu gối trước khi chân bị khóa và cách thoát khi thế kẹp đã vào. Mấu chốt là giấu Knee Line, xoay chân và ngồi dậy trước khi họ duỗi.",
+  "shortInstruction": "Giấu bàn chân, xoay đầu gối về phía hông họ, ngồi dậy và dồn trọng lượng tới trước, rồi kéo chân ra trước khi họ duỗi.",
+  "summary": "Kneebar cần đầu gối bạn duỗi thẳng và hông họ nằm dưới đùi bạn. Phòng thủ bắt đầu bằng việc giấu bàn chân và xoay đầu gối ra khỏi chiều duỗi. Ngồi dậy lấy đi đòn bẩy. Nếu hông đã vào và đầu gối đã khóa, tap.",
+  "whyItWorks": [
+    "Giấu bàn chân lấy đi đòn bẩy họ cần để duỗi đầu gối",
+    "Xoay đầu gối đổi góc, nên hông họ đẩy vào cạnh khớp",
+    "Ngồi dậy đưa trọng lượng tới trước và lấy đi lực duỗi",
+    "Kéo chân ra khi hông họ còn phẳng giúp gỡ đầu gối trước khi họ đặt lại"
+  ],
+  "commonMistakes": [
+    "Để chân duỗi thẳng trong khi cố kéo về",
+    "Nằm ngửa khi họ đặt hông dưới đầu gối",
+    "Xoay đầu gối vào chiều duỗi thay vì ra khỏi nó",
+    "Đợi đến khi chân bị khóa mới ngồi dậy"
+  ],
+  "coachingCues": [
+    "Giấu bàn chân, xoay đầu gối",
+    "Ngồi dậy, trọng lượng tới trước",
+    "Kéo chân ra",
+    "Đừng nằm phẳng"
+  ],
+  "safetySummary": [
+    "Kneebar là đòn khóa đầu gối rủi ro cao. Ép chậm và dừng khi tap.",
+    "Người thủ: tap sớm nếu chân bị khóa và lực duỗi đã bắt đầu.",
+    "Tập ngồi dậy và xoay đầu gối chậm với bạn tập kiểm soát áp lực."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giấu bàn chân, xoay đầu gối, ngồi dậy để lấy đi đòn bẩy, rồi kéo chân ra.",
+    "decisionTree": [
+      {
+        "condition": "Họ đang đặt thế kneebar",
+        "action": "giấu bàn chân và xoay đầu gối trước khi hông họ vào"
+      },
+      {
+        "condition": "Hông họ nằm dưới đùi bạn",
+        "action": "ngồi dậy và đưa trọng lượng tới trước"
+      },
+      {
+        "condition": "Chân đã khóa và lực duỗi bắt đầu",
+        "action": "tap, đừng liều đầu gối"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời ra, lấy lại guard hoặc đứng lên",
+      "Nếu họ chuyển sang Heel Hook, dùng Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Cú ngồi dậy lấy đi lực duỗi. Người nằm phẳng cho Kneebar tất cả.",
+    "Xoay đầu gối ra khỏi chiều duỗi, không xoay vào."
+  ],
+  "fixItFast": [
+    "Nếu chân duỗi ra, ngồi dậy và dồn trọng lượng tới trước ngay.",
+    "Nếu họ đặt hông vào, xoay đầu gối về phía hông họ.",
+    "Nếu chân đã khóa và đầu gối bị ép, tap."
+  ]
+}

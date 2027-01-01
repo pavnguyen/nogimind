@@ -1,0 +1,136 @@
+{
+  "id": "arm-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Arm Triangle Escape",
+  "aliases": [
+    "arm triangle escape",
+    "katagatame escape",
+    "head and arm choke defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "arm triangle",
+    "escape",
+    "defense",
+    "mount",
+    "side control"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "arm-triangle-mount",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "early-vs-late-defense",
+    "pressure-direction"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Khung: bàn tay hoặc cẳng tay lên tay đang siết, gần cổ bạn.",
+    "Bên: xoay nghiêng về phía tay bị kẹp, không xoay ra xa.",
+    "Thoát: bước đầu gối vào, stack, rồi kéo tay bị kẹp ra."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Arm Triangle Escape giúp bạn thoát khỏi đòn nghẹt đầu và tay. Đòn thoát bắt đầu trước khi hai tay khóa lại: đặt khung lên tay đang siết, xoay lên đầu gối và lấy lại khoảng trống.",
+  "shortInstruction": "Đặt khung lên tay đang siết, nằm nghiêng người, lên đầu gối để stack, rồi gỡ tay bị kẹp và lấy lại guard hoặc lên trên.",
+  "summary": "Arm Triangle kín khi ngực đối thủ đè nặng và tay bạn bị kẹp nằm sát cổ. Phòng thủ bắt đầu bằng khung lên tay đang siết và xoay nghiêng người. Bước đầu gối vào tạo khoảng trống để kéo tay bị kẹp ra và hồi phục.",
+  "whyItWorks": [
+    "Khung trên tay đang siết chặn nó trượt dưới cổ",
+    "Nằm nghiêng giúp gỡ tay bị kẹp dễ hơn",
+    "Lên đầu gối đặt trọng lượng bạn lên hông họ và phá áp lực",
+    "Gỡ được tay bị kẹp đưa bạn về phòng thủ hai tay"
+  ],
+  "commonMistakes": [
+    "Đẩy đầu đối thủ thay vì tay đang siết",
+    "Nằm ngửa trong khi áp lực ngực tăng dần",
+    "Cố kéo tay bị kẹp thẳng ra trước khi tạo khoảng trống",
+    "Quay ra xa phía tay bị kẹp, làm đòn siết chặt hơn"
+  ],
+  "coachingCues": [
+    "Khung tay đang siết, nằm nghiêng",
+    "Bước đầu gối vào, stack họ",
+    "Gỡ tay, lấy lại guard",
+    "Quay về phía tay bị kẹp"
+  ],
+  "safetySummary": [
+    "Arm Triangle là đòn nghẹt mạch máu. Ép chậm và nhả khi họ tap.",
+    "Người thủ: tap sớm nếu đòn siết chặt và thấy chóng mặt.",
+    "Tập khung và bước đầu gối chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Đặt khung lên tay đang siết, xoay nghiêng, stack từ đầu gối, rồi gỡ tay bị kẹp và hồi phục.",
+    "decisionTree": [
+      {
+        "condition": "Hai tay chưa khóa",
+        "action": "đặt khung lên tay đang siết và xoay nghiêng trước khi khóa đóng"
+      },
+      {
+        "condition": "Khóa đã vào",
+        "action": "bước đầu gối vào và stack để giảm áp lực"
+      },
+      {
+        "condition": "Họ có góc và đòn siết chặt",
+        "action": "tap, đừng liều bị ngất"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại guard hoặc lên trên",
+      "Nếu họ lên mount trong lúc bạn thoát, dùng Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Khung lên tay, không phải lên đầu.",
+    "Nằm nghiêng trước khi kéo tay ra."
+  ],
+  "fixItFast": [
+    "Nếu đòn siết hơn, đặt khung lên tay đang siết thay vì đẩy đầu.",
+    "Nếu không kéo được tay, bước đầu gối vào và stack trước.",
+    "Nếu khóa đã vào và chóng mặt, tap."
+  ]
+}

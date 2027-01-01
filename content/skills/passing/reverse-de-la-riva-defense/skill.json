@@ -1,0 +1,73 @@
+{
+  "id": "reverse-de-la-riva-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Reverse De La Riva Defense",
+  "aliases": [
+    "RDLR defense",
+    "defending reverse de la riva",
+    "passing reverse de la riva",
+    "reverse de la riva escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:modern_passing"
+  ],
+  "keywords": [
+    "reverse de la riva",
+    "rdlr",
+    "defense",
+    "escape",
+    "passing",
+    "leg entanglement"
+  ],
+  "modernSystemGroup": "modern_passing",
+  "relatedSkills": [
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-drag-basics",
+      "type": "chain"
+    },
+    {
+      "id": "de-la-riva-defense",
+      "type": "chain"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "de-la-riva-defense"
+  ],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "headquarters-top"
+  ],
+  "relatedConcepts": [
+    "inside-position",
+    "base-balance",
+    "knee-line"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

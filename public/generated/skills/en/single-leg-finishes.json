@@ -1,0 +1,138 @@
+{
+  "id": "single-leg-finishes",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Single Leg Finishes",
+  "aliases": [
+    "single leg finish",
+    "finishing the single leg",
+    "run the pipe",
+    "single leg takedown finish"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "single leg",
+    "finish",
+    "run the pipe",
+    "takedown",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "ankle-pick-low-single",
+      "type": "supporting"
+    },
+    {
+      "id": "whizzer",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "hip-line-shoulder-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "single-leg-bjj"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Grip: the leg stays tight to your chest, with your head on the inside of the knee.",
+    "Hips: your hips drive through their hip line, not away from it.",
+    "Choice: run the pipe when they defend heavy, shelf when they stay light, circle behind when they turn."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Single Leg Finishes covers the options once you have the leg: run the pipe, the shelf, the back step and the cut to the back. The finish depends on your hip position and their balance, not on pulling harder.",
+  "shortInstruction": "Keep the leg tight to your chest, drive your hips through the gap, and pick the finish by how they defend: run the pipe, shelf the leg, or circle behind.",
+  "summary": "Most single legs fail at the finish, not at the entry. Once you hold the leg, the choice comes down to their balance. If they are heavy on the leg, run the pipe. If they balance on it, lift and shelf it. If they turn away, circle behind.",
+  "whyItWorks": [
+    "Keeping the leg tight to your chest stops them from pulling it back to the mat",
+    "Driving your hips through their hip line takes their base away",
+    "Run the pipe cuts the leg across and makes them hop, which breaks balance",
+    "The shelf puts their knee over your shoulder, so their weight is off the mat and easier to move"
+  ],
+  "commonMistakes": [
+    "Pulling the leg with the arms while your hips stay behind",
+    "Standing tall with the leg, which lets them balance and defend",
+    "Keeping the leg far from your chest, so they straighten out",
+    "Choosing the finish before you see how they defend"
+  ],
+  "coachingCues": [
+    "Leg tight to the chest",
+    "Hips through, head down",
+    "Run the pipe or shelf it, based on their balance",
+    "Circle behind if they turn"
+  ],
+  "safetySummary": [
+    "Finishing the single leg can put the opponent in an awkward fall. Control the leg and guide them down rather than dropping them.",
+    "Do not twist the trapped leg or knee to force the finish.",
+    "Drill the finish with the partner at half resistance before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the leg tight, drive the hips through, then choose the finish from the opponent balance: run the pipe, shelf, or circle behind.",
+    "decisionTree": [
+      {
+        "condition": "They keep their weight on the trapped leg",
+        "action": "run the pipe, cut the leg across so they have to hop"
+      },
+      {
+        "condition": "They lift their weight off the leg",
+        "action": "shelf the knee over your shoulder and drive through"
+      },
+      {
+        "condition": "They turn away from you",
+        "action": "circle behind and take the back"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, reset to the stance and re-enter",
+      "If they sprawl, go to the front headlock",
+      "If you end on top, settle before attacking"
+    ]
+  },
+  "moneyDetails": [
+    "The finish starts at your chest. If the leg is away from you, the takedown is not there.",
+    "Pick the finish from their balance, not from your plan."
+  ],
+  "fixItFast": [
+    "If they pull the leg back, tighten it to your chest before anything else.",
+    "If you stall, drive the hips through instead of standing with it.",
+    "If they turn away, stop running the pipe and circle behind."
+  ]
+}

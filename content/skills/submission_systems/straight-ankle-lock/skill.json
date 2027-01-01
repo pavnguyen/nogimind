@@ -1,0 +1,73 @@
+{
+  "id": "straight-ankle-lock",
+  "domain": "submission_systems",
+  "level": "intermediate",
+  "name": "Straight Ankle Lock",
+  "aliases": [
+    "achilles lock",
+    "straight foot lock",
+    "ankle lock"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:leg-lock",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "straight ankle lock",
+    "achilles lock",
+    "foot lock",
+    "plantarflexion",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "toe-hold-system",
+      "type": "chain"
+    },
+    {
+      "id": "shotgun-ankle-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-safety-basics",
+    "straight-ankle-lock-safety"
+  ],
+  "relatedPositions": [
+    "single-leg-x",
+    "outside-ashi",
+    "eighty-twenty"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "levers"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

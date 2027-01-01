@@ -1,0 +1,71 @@
+{
+  "id": "darce-anaconda-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "D'Arce / Anaconda Defense",
+  "aliases": [
+    "darce defense",
+    "anaconda escape",
+    "head and arm choke escape",
+    "darce escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "darce",
+    "anaconda",
+    "defense",
+    "front headlock",
+    "escape"
+  ],
+  "modernSystemGroup": "front_headlock",
+  "relatedSkills": [
+    {
+      "id": "darce-choke",
+      "type": "alternative"
+    },
+    {
+      "id": "anaconda-choke",
+      "type": "alternative"
+    },
+    {
+      "id": "front-headlock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "guillotine-defense-escape",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "front-headlock-defense"
+  ],
+  "relatedPositions": [
+    "front-headlock-bottom",
+    "side-control-bottom"
+  ],
+  "relatedConcepts": [
+    "head-position",
+    "frames",
+    "early-vs-late-defense"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

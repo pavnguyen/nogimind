@@ -1,0 +1,147 @@
+{
+  "id": "false-reap-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "False Reap Defense",
+  "aliases": [
+    "false reap escape",
+    "defending false reap",
+    "false reap counter",
+    "backside leg lock defense"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:false_reap"
+  ],
+  "keywords": [
+    "false reap",
+    "defense",
+    "escape",
+    "knee line",
+    "backside",
+    "leg lock"
+  ],
+  "modernSystemGroup": "false_reap",
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "heel-hook-defense",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Knee: keep it turned toward the attacker, out of the outside hook line",
+    "Heel: hide it against your thigh before you fight the hook",
+    "Hips: back them out so the outside hook loses tension"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "False Reap Defense covers how to keep the knee safe when the attacker swings their outside leg into the False Reap. The goal is to clear the outside hook and keep your Knee Line before the backside angle opens.",
+  "shortInstruction": "Keep your knee turned toward the attacker, hide the heel, and back your hips out. Clear the outside hook before it closes. If the knee starts to rotate, tap.",
+  "summary": "The False Reap hooks your near leg from the outside and rolls the attacker to the backside angle. Defense starts with your knee: face it toward the attacker and do not let the outside hook turn the leg. Hide the heel, back the hips out, clear the hook and sit up. If the backside angle is set and the knee rotates, tap.",
+  "whyItWorks": [
+    "Facing the knee toward the attacker keeps it out of the outside rotation line",
+    "A hidden heel removes the grip the attack needs to rotate the foot",
+    "Backing the hips out opens space to clear the outside hook",
+    "Clearing the hook stops the attacker from rolling to the backside angle"
+  ],
+  "commonMistakes": [
+    "Letting the outside hook turn the knee away from the attacker",
+    "Rolling away, which gives the attacker the backside angle",
+    "Leaving the heel exposed while fighting the hook",
+    "Waiting until the attacker has rolled under to react"
+  ],
+  "coachingCues": [
+    "Knee faces the attacker",
+    "Hide the heel",
+    "Back the hips out",
+    "Clear the outside hook",
+    "Knee rotates? Tap"
+  ],
+  "safetySummary": [
+    "The False Reap can put rotational load on the knee. Train it slowly and stop at the tap.",
+    "If you feel the knee turn or twist, tap early.",
+    "Drill the clear and the hip retreat at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the knee facing the attacker, hide the heel, back the hips out, then clear the outside hook.",
+    "decisionTree": [
+      {
+        "condition": "They are still threading the outside hook",
+        "action": "turn the knee toward them and hide the heel before the hook closes"
+      },
+      {
+        "condition": "The outside hook is set but the backside angle is not",
+        "action": "back the hips out and clear the hook"
+      },
+      {
+        "condition": "They have the backside angle and the knee begins to rotate",
+        "action": "tap, do not fight the rotation"
+      }
+    ],
+    "exitStrategies": [
+      "If the hook clears, recover guard or sit up",
+      "If they switch to a Heel Hook, hide the heel and clear the Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Stop the outside hook before the roll. A set hook gives them the backside.",
+    "Knee toward the attacker, heel hidden, hips back."
+  ],
+  "fixItFast": [
+    "If they thread the outside hook, turn your knee toward them and hide the heel.",
+    "If the hook is set, back your hips out and clear the leg.",
+    "If the knee twists, tap."
+  ]
+}

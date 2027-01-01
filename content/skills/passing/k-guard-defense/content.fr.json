@@ -1,0 +1,67 @@
+{
+  "id": "k-guard-defense",
+  "locale": "fr",
+  "name": "K-Guard Defense",
+  "description": "K-Guard Defense explique comment enlever le pied sur votre hanche éloignée, dégager le crochet sur votre jambe proche et passer sans exposer la jambe. La K-Guard a besoin des deux connexions pour rouler sous vous, en retirer une tue l’entrée.",
+  "shortInstruction": "Chassez leur pied de votre hanche éloignée, tendez la jambe proche et reculez-la pour dégager le crochet. Gardez la Knee Line sûre, installez-vous en headquarters et passez. S’ils cherchent le talon, cachez-le et dégagez la ligne.",
+  "summary": "La K-Guard place un pied sur votre hanche éloignée et crochète votre jambe proche pour rouler sous vous vers les clés de jambe et les back takes. Défendez en enlevant le pied de la hanche éloignée, en dégageant le crochet de la jambe proche et en gardant la Knee Line sûre. Une fois les connexions parties, installez-vous en headquarters et passez ou faites un backstep.",
+  "whyItWorks": [
+    "Enlever le pied de votre hanche éloignée les empêche de rouler sous vos hanches",
+    "Reculer la jambe proche dégage le crochet et sort la jambe de l’attaque",
+    "Garder la Knee Line sûre retire les entrées vers le Heel Hook et la Saddle",
+    "Garder les hanches carrées vous empêche de tourner dans l’angle de la K-Guard"
+  ],
+  "commonMistakes": [
+    "Laisser le pied sur votre hanche éloignée pendant qu’on se bat contre le crochet",
+    "Fléchir le genou proche dans le crochet",
+    "Avancer et leur donner la rotation",
+    "Ignorer le talon pendant qu’on se bat contre le crochet"
+  ],
+  "coachingCues": [
+    "Hanche éloignée d’abord",
+    "Jambe proche tendue, reculez",
+    "Knee Line sûre",
+    "Hanches carrées",
+    "Dégagez les deux, puis passez"
+  ],
+  "safetySummary": [
+    "La K-Guard ouvre sur le Heel Hook, les clés de jambe et les back takes. Gardez la Knee Line sûre pendant que vous dégagez les prises.",
+    "Cachez le talon quand ils le cherchent. Ne tordez pas le genou pour sortir du crochet.",
+    "Répétez l’enlèvement du pied et le recul lentement avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Hanche éloignée : chassez leur pied de votre hanche d’abord.",
+    "Jambe proche : tendez-la et reculez-la pour dégager le crochet.",
+    "Knee Line : cachez le talon et gardez la ligne dégagée avant de passer."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Chassez le pied de la hanche éloignée, dégagez le crochet de la jambe proche par un recul, gardez la Knee Line sûre puis passez.",
+    "decisionTree": [
+      {
+        "condition": "Ils placent encore la K-Guard",
+        "action": "gardez le pied hors de votre hanche éloignée et les hanches carrées"
+      },
+      {
+        "condition": "Le pied et le crochet sont posés",
+        "action": "chassez le pied, tendez la jambe proche et reculez-la pour dégager le crochet"
+      },
+      {
+        "condition": "Ils cherchent le talon pendant le passage",
+        "action": "cachez le talon, dégagez la Knee Line et installez-vous en headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "Si les deux connexions sont dégagées, passez depuis headquarters ou faites un backstep",
+      "S’ils roulent dessous vers la Saddle, passez à la Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Tuez le pied sur la hanche éloignée d’abord. Sans lui, ils ne roulent pas sous vous.",
+    "Jambe proche tendue et en arrière. Une jambe fléchie reste crochetée."
+  ],
+  "fixItFast": [
+    "Si leur pied est sur votre hanche éloignée, chassez-le avec la main.",
+    "Si la jambe proche est crochetée, tendez-la et reculez.",
+    "S’ils cherchent le talon, cachez-le et dégagez la Knee Line avant de passer."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "sickle-sweep",
+  "locale": "fr",
+  "name": "Sickle Sweep",
+  "description": "Le Sickle Sweep coupe une jambe en travers de la base de l’adversaire depuis la garde ouverte. Un crochet derrière le talon tire la jambe pendant que l’autre jambe dirige la hanche, et il tombe sur le côté.",
+  "shortInstruction": "Placez un pied derrière leur talon comme une faucille et l’autre sur leur hanche ou leur cuisse. Tirez le talon crocheté en travers et poussez la hanche pour couper la base, puis remontez ou prenez la jambe.",
+  "summary": "Le Sickle Sweep fonctionne depuis la garde ouverte contre un adversaire debout ou fléchi. Votre pied du bas crochète derrière leur talon, votre pied du haut contrôle la hanche ou la cuisse, et vous tirez le talon en travers pendant que la jambe du haut pousse la hanche. Leur base est coupée sur le côté. Suivez le balayage jusqu’en position du dessus ou vers la jambe.",
+  "whyItWorks": [
+    "Le crochet derrière le talon tire la jambe d’appui en travers de la ligne médiane",
+    "Le pied du haut sur la hanche dirige la base à l’opposé de la traction",
+    "Tirer et diriger en même temps coupe la base sur le côté",
+    "Contrôler la main proche les empêche de poser la main à la chute"
+  ],
+  "commonMistakes": [
+    "Tirer le talon sans diriger la hanche",
+    "Laisser la main de rattrapage libre",
+    "Crocheter trop peu profond, le talon glisse",
+    "S’arrêter après le balayage au lieu de remonter ou de prendre la jambe"
+  ],
+  "coachingCues": [
+    "Crochetez derrière le talon",
+    "Dirigez la hanche",
+    "Tirez le talon, poussez la hanche",
+    "Coupez la base sur le côté",
+    "Remontez ou prenez la jambe"
+  ],
+  "safetySummary": [
+    "Le Sickle Sweep est un balayage à faible risque. Gardez le contrôle du partenaire quand il tombe sur le côté.",
+    "Dégagez l’espace autour de vous avant l’opposition.",
+    "Répétez le crochet et la direction de la hanche lentement avant d’ajouter de la vitesse."
+  ],
+  "keyCorrections": [
+    "Crochet : placez le pied profondément derrière le talon.",
+    "Pied du haut : dirigez la hanche ou la cuisse pour couper la base.",
+    "Main : contrôlez leur main proche pour qu’ils ne puissent pas se rattraper."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Crochetez derrière le talon, dirigez la hanche, tirez le talon et poussez la hanche pour couper la base, puis remontez.",
+    "decisionTree": [
+      {
+        "condition": "Ils se tiennent debout dans votre garde ouverte",
+        "action": "placez le pied du bas derrière leur talon et le pied du haut sur leur hanche ou leur cuisse"
+      },
+      {
+        "condition": "Ils reculent la jambe pour éviter le crochet",
+        "action": "suivez la jambe avec le crochet et dirigez la hanche avec le pied du haut"
+      },
+      {
+        "condition": "Ils posent une main pour arrêter la chute",
+        "action": "contrôlez la main proche avant de tirer le talon en travers"
+      }
+    ],
+    "exitStrategies": [
+      "S’ils tombent, remontez dessus ou prenez la jambe",
+      "S’ils sortent, remettez la garde ouverte ou levez-vous"
+    ]
+  },
+  "moneyDetails": [
+    "Le balayage coupe la base sur le côté : tirez le talon, poussez la hanche.",
+    "Un crochet profond et une main contrôlée font l’essentiel du travail."
+  ],
+  "fixItFast": [
+    "Si le talon glisse, crochetez plus profondément derrière lui.",
+    "S’ils ne tombent pas, dirigez davantage la hanche avant de tirer.",
+    "S’ils posent la main, contrôlez-la d’abord."
+  ]
+}

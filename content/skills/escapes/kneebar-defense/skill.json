@@ -1,0 +1,68 @@
+{
+  "id": "kneebar-defense",
+  "domain": "escapes",
+  "level": "advanced",
+  "name": "Kneebar Defense",
+  "aliases": [
+    "kneebar escape",
+    "defending kneebar",
+    "knee bar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "kneebar",
+    "defense",
+    "escape",
+    "knee",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "knee-bar",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "relatedPositions": [
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

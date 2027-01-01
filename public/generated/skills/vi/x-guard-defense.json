@@ -1,0 +1,146 @@
+{
+  "id": "x-guard-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "X-Guard Defense",
+  "aliases": [
+    "x guard defense",
+    "x guard escape",
+    "defending x guard",
+    "passing x guard",
+    "x guard counter"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:x_guard"
+  ],
+  "keywords": [
+    "x-guard",
+    "defense",
+    "escape",
+    "passing",
+    "guard pass",
+    "balance"
+  ],
+  "modernSystemGroup": "x_guard",
+  "relatedSkills": [
+    {
+      "id": "x-guard-control",
+      "type": "alternative"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "x-guard-position",
+    "headquarters-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "inside-position",
+    "knee-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "headquarters-passing",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Base: giữ rộng và trọng lượng thấp, không đổ tới trước trên X.",
+    "Chân: duỗi chân bị khóa thẳng và nặng, rồi bước ra sau.",
+    "Bàn chân: gạt bàn chân họ khỏi hông trước khi cố vượt."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "X-Guard Defense hướng dẫn cách phá thế X-Guard, gỡ chân bị khóa và vượt guard. X-Guard cần trọng lượng của bạn đổ tới trước và đầu gối gần họ, nên phòng thủ bắt đầu từ base và khoảng cách.",
+  "shortInstruction": "Mở rộng base và giữ trọng lượng thấp, đừng để họ nhấc chân bị khóa. Gạt bàn chân họ khỏi hông, bước chân ra sau để gỡ. Rồi vào headquarters và vượt guard.",
+  "summary": "X-Guard dùng cả hai chân họ kiểm soát một chân bạn và lấy chính thăng bằng của bạn để quật. Phòng thủ bằng cách giữ base rộng, giữ chân bị khóa thẳng và nặng, đẩy hông ra sau để móc mất lực căng. Gạt bàn chân họ khỏi hông, gỡ chân ra rồi vượt từ headquarters.",
+  "whyItWorks": [
+    "Base rộng ngăn họ nhấc chân bị khóa và lấy thăng bằng của bạn",
+    "Đẩy hông ra sau làm móc X-Guard sau đầu gối lỏng ra",
+    "Chân bị khóa thẳng và nặng khó nhấc hơn chân gập",
+    "Gạt bàn chân trên hông lấy đi khả năng kiểm soát khoảng cách của họ"
+  ],
+  "commonMistakes": [
+    "Đổ người tới trước vào X-Guard, cho họ trọng lượng để nhấc",
+    "Để họ móc chân thứ hai sau đầu gối",
+    "Bước thẳng ra sau với đầu gối gập thay vì duỗi chân dài và nặng",
+    "Cố vượt trước khi gỡ hết móc"
+  ],
+  "coachingCues": [
+    "Base rộng, trọng lượng thấp",
+    "Đừng để họ nhấc",
+    "Gạt chân trên hông",
+    "Bước chân ra sau và gỡ",
+    "Gỡ móc rồi mới vượt"
+  ],
+  "safetySummary": [
+    "X-Guard tấn công thăng bằng và có thể dẫn vào khóa chân. Giữ đầu gối an toàn khi gỡ chân.",
+    "Đừng vặn đầu gối để kéo chân ra.",
+    "Tập base, cú gạt chân trên hông và bước ra sau thật chậm."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Base rộng, chân nặng, gạt chân trên hông ra, bước chân rời ra rồi vượt từ headquarters.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang vào X-Guard",
+        "action": "mở rộng base và giữ trọng lượng thấp để họ không nhấc được chân bị khóa"
+      },
+      {
+        "condition": "Hai chân đã vào và cú quật bắt đầu",
+        "action": "đẩy hông ra sau, giữ chân thẳng và nặng, gạt bàn chân họ khỏi hông"
+      },
+      {
+        "condition": "Móc đã gỡ nhưng guard họ mở",
+        "action": "vào headquarters và chọn Knee Cut hoặc leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời ra, vào headquarters và vượt",
+      "Nếu họ chuyển sang Single Leg X, đổi sang Single Leg X Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Đừng đổ người vào X. Base rộng, hông ra sau.",
+    "Gỡ chân trước khi vượt. Vượt khi móc còn là một pha vật lộn."
+  ],
+  "fixItFast": [
+    "Nếu họ nhấc chân, mở rộng base và đè trọng lượng xuống.",
+    "Nếu bàn chân trên hông đẩy bạn, dùng tay gạt nó ra.",
+    "Nếu móc đã sâu, bước chân ra sau để gỡ trước khi vượt."
+  ]
+}

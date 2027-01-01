@@ -1,0 +1,66 @@
+{
+  "id": "triangle-defense",
+  "locale": "en",
+  "name": "Triangle Defense",
+  "description": "Triangle Defense covers how to escape before the legs lock and how to survive once they do. The first job is posture and a hand inside the triangle, then the stack or the step over.",
+  "shortInstruction": "Posture up, keep one arm inside, stack their hips off the mat, then turn your head to the open side and step over to free the leg.",
+  "summary": "The Triangle is tight when the opponent angle is square to your neck and your arm is trapped inside. Defense starts with posture and keeping the choking arm from crossing your neck. Once the legs lock, stack their hips and step over to open the triangle.",
+  "whyItWorks": [
+    "Posture up stops the legs from closing behind your head",
+    "Keeping an arm inside prevents the lock from closing around the neck",
+    "Stacking their hips puts your weight over them and breaks their angle",
+    "Stepping over to the open side opens the triangle before they can adjust"
+  ],
+  "commonMistakes": [
+    "Leaning forward into the triangle instead of posturing up",
+    "Pulling the trapped arm straight out, which tightens the choke",
+    "Staying square to the opponent, which lets them lock the angle",
+    "Trying to stand without first opening the legs"
+  ],
+  "coachingCues": [
+    "Posture up, arm inside",
+    "Stack the hips, do not lean in",
+    "Turn the head to the open side",
+    "Step over to open the legs"
+  ],
+  "safetySummary": [
+    "The Triangle is a blood choke and can put a partner to sleep quickly. Release as soon as they tap.",
+    "As the defender, tap early if the choke is tight and you feel dizzy, and do not spin out of a locked triangle with a sudden twist.",
+    "Drill the stack and step over slowly before live rounds."
+  ],
+  "keyCorrections": [
+    "Posture: spine long, head up, chest away from the opponent.",
+    "Arm: keep the trapped arm inside and grip your own hand to protect the neck.",
+    "Escape: stack the hips, turn the head to the open side, then step over the leg."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Posture up, keep an arm inside, stack the hips, then turn to the open side and step over to open the triangle.",
+    "decisionTree": [
+      {
+        "condition": "The legs are not locked yet",
+        "action": "posture up and keep the arm inside before the lock closes"
+      },
+      {
+        "condition": "The legs are locked",
+        "action": "stack the hips and step over the leg on the open side"
+      },
+      {
+        "condition": "They are already finishing the choke",
+        "action": "tap, do not risk going to sleep"
+      }
+    ],
+    "exitStrategies": [
+      "If the legs open, recover posture or come up to the top",
+      "If the triangle opens into an armbar, switch to the Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Posture and arm inside first. The stack comes after.",
+    "Turn to the open side, not into the lock."
+  ],
+  "fixItFast": [
+    "If the legs keep closing, posture up and keep the arm inside before they lock.",
+    "If the stack does not break it, step over the leg on the open side.",
+    "If the choke is tight and you feel dizzy, tap."
+  ]
+}

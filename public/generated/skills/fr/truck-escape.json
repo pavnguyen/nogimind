@@ -1,0 +1,140 @@
+{
+  "id": "truck-escape",
+  "domain": "escapes",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Truck Escape",
+  "aliases": [
+    "truck escape",
+    "escaping the truck",
+    "truck defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "truck",
+    "escape",
+    "back control",
+    "twister",
+    "leg"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "truck-twister",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "turtle-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Direction : roulez avec la torsion, vers le côté où les hanches sont tournées, jamais contre.",
+    "Jambe : tournez le genou piégé dans le sens de la roulade pour ouvrir la prise.",
+    "Colonne : allongez le corps dès que la jambe est libre, puis récupérez la garde."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Truck Escape traite la position où l’adversaire tord le bas de votre corps et piège une jambe pendant qu’il contrôle votre dos. Le but est de détordre la colonne, libérer la jambe piégée et revenir en position neutre ou en garde.",
+  "shortInstruction": "Roulez avec la torsion au lieu de la combattre, libérez la jambe piégée, puis allongez le corps et récupérez la garde ou remontez au-dessus.",
+  "summary": "Le Truck tourne les hanches à l’opposé des épaules, ce qui charge le bas du dos et le genou. Résister directement à la torsion l’aggrave. Rouler dans le sens de la torsion libère la jambe et permet de redresser la colonne, avant de revenir en position neutre.",
+  "whyItWorks": [
+    "Rouler avec la torsion retire la rotation du bas du dos au lieu de l’ajouter",
+    "Tourner le genou piégé dans le sens de la roulade ouvre la prise sur la jambe",
+    "Allonger le corps dès que la jambe est libre enlève la pression sur la colonne",
+    "Revenir en garde ou passer au-dessus met fin à l’exposition du dos"
+  ],
+  "commonMistakes": [
+    "Tordre le tronc contre la rotation, ce qui charge le bas du dos",
+    "Tirer la jambe piégée droit pour l’arracher à la prise",
+    "Rester à plat pendant qu’il installe la position",
+    "Ignorer le cou en travaillant la jambe"
+  ],
+  "coachingCues": [
+    "Roulez avec la torsion",
+    "Libérez la jambe piégée, puis redressez-vous",
+    "Protégez le cou pendant la rotation",
+    "Remontez au-dessus si vous pouvez"
+  ],
+  "safetySummary": [
+    "Pour celui qui applique le Truck : ne forcez pas la torsion et n’attaquez pas le genou d’un coup. Le bas du dos encaisse en premier.",
+    "Pour celui qui sort : tapez si le bas du dos ou le genou devient vif, et ne combattre pas la torsion par une torsion inverse.",
+    "Répétez la direction de roulade lentement avec un partenaire avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Rouler avec la torsion pour décharger le bas du dos, libérer la jambe piégée, redresser la colonne, puis récupérer la garde ou remonter.",
+    "decisionTree": [
+      {
+        "condition": "Il tient la torsion sans piéger la jambe",
+        "action": "roulez avec la torsion et redressez-vous immédiatement"
+      },
+      {
+        "condition": "Il piège la jambe et installe le Truck",
+        "action": "tournez le genou dans la roulade pour ouvrir la prise"
+      },
+      {
+        "condition": "Il attaque le cou pendant la rotation",
+        "action": "gardez le menton rentré et dégagez d’abord le bras qui étrangle"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, récupérez half guard ou single leg x",
+      "S’il abandonne le Truck, enchaînez le Back Escape",
+      "Si vous remontez au-dessus, stabilisez avant d’attaquer"
+    ]
+  },
+  "moneyDetails": [
+    "Roulez avec la torsion, jamais contre.",
+    "Libérez la jambe d’abord, puis redressez la colonne."
+  ],
+  "fixItFast": [
+    "Si le bas du dos est chargé, arrêtez de tordre en arrière et roulez dans le sens.",
+    "Si la jambe reste piégée, tournez le genou dans le sens de la roulade.",
+    "S’il attaque le cou, rentrez le menton et dégagez le bras avant la jambe."
+  ]
+}

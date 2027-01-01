@@ -1,0 +1,66 @@
+{
+  "id": "straight-ankle-lock",
+  "locale": "fr",
+  "name": "Straight Ankle Lock",
+  "description": "Le Straight Ankle Lock, aussi appelé Achilles lock ou straight foot lock, amène le pied en plantarflexion (orteils vers le bas) en pinçant le tendon d’Achille et l’articulation de la cheville. Il se termine depuis un contrôle de jambe où la Knee Line est contrôlée et le pied se trouve à l’extérieur.",
+  "shortInstruction": "Coincez le pied sous l’aisselle, placez le tranchant de l’avant-bras ou du poignet sous le tendon d’Achille, posez la poitrine sur le tibia, puis étendez les hanches pour pointer les orteils.",
+  "summary": "Le Straight Ankle Lock est la base du jeu de soumissions de jambe. Il demande trois choses : le contrôle de la Knee Line, le pied serré contre les côtes et l’extension des hanches. Quand les trois s’alignent, le pied n’a plus de marge et la cheville est forcée au-delà de son amplitude.",
+  "whyItWorks": [
+    "La plantarflexion pousse le talus contre l’articulation de la cheville et le tendon d’Achille, une direction avec très peu de jeu",
+    "Coincer le pied sous l’aisselle supprime l’espace dont l’adversaire a besoin pour dégager la jambe",
+    "L’extension des hanches met le poids du corps dans la clé, donc la prise ne s’effrite pas quand il pousse",
+    "La prise est simple et reste utilisable quand le Heel Hook est interdit"
+  ],
+  "commonMistakes": [
+    "Terminer avec la force des bras alors que les hanches restent immobiles, la clé fuit et la jambe sort",
+    "Laisser un espace entre le pied et les côtes, ce qui donne à l’adversaire de quoi tourner et casser la Knee Line",
+    "Attaquer avant de contrôler la Knee Line, il tourne ou passe la jambe et s’échappe",
+    "Tenir longtemps une prise mal placée au lieu de réinitialiser la position"
+  ],
+  "coachingCues": [
+    "Pied contre les côtes, aucun espace",
+    "Tranchant de l’avant-bras sous le tendon d’Achille",
+    "Poitrine sur le tibia, puis extension des hanches",
+    "Orteils vers le sol, lentement"
+  ],
+  "safetySummary": [
+    "Le Straight Ankle Lock peut déchirer le tendon d’Achille et les ligaments de la cheville, et la blessure arrive parfois avant une douleur nette. Appliquez lentement et arrêtez au tap.",
+    "Pas d’extension de hanches explosive ni de torsion soudaine pour finir.",
+    "Soyez plus prudent avec un partenaire qui a une ancienne blessure de cheville."
+  ],
+  "keyCorrections": [
+    "Prise : le pied sous l’aisselle, le tranchant de l’avant-bras ou du poignet sous le tendon d’Achille, les mains verrouillées sur la poitrine.",
+    "Contrôle : le genou de l’adversaire reste d’un côté de votre corps, jamais par-dessus la poitrine.",
+    "Finition : poitrine sur le tibia avec les hanches vers l’avant, prise serrée."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Isoler le pied, contrôler la Knee Line, verrouiller la cheville, puis étendre les hanches pour pointer les orteils.",
+    "decisionTree": [
+      {
+        "condition": "Il tire le pied vers lui",
+        "action": "resserrez le pied contre les côtes, puis étendez à nouveau"
+      },
+      {
+        "condition": "Il tourne le genou vers vous pour sortir",
+        "action": "suivez le genou et gardez les hanches alignées avec le tibia"
+      },
+      {
+        "condition": "Il se retourne sur le genou",
+        "action": "relâchez proprement et rentrez à nouveau, ne courez pas après un pied libre"
+      }
+    ],
+    "exitStrategies": [
+      "Si le pied glisse, passez au Toe Hold sur la même jambe",
+      "S’il dégage la jambe, relevez-vous et reprenez le contrôle"
+    ]
+  },
+  "moneyDetails": [
+    "Un pied serré contre les côtes avec une extension lente des hanches bat toujours un grand tirage.",
+    "Le Straight Ankle Lock se combine au Toe Hold : l’un attaque l’extension, l’autre la rotation."
+  ],
+  "fixItFast": [
+    "Si la clé ne mord pas, fermez l’espace entre le pied et les côtes.",
+    "S’il tourne le genou vers vous, déplacez tout le corps avec la jambe au lieu de tirer des bras.",
+    "Si la position s’écroule, lâchez et reconstruisez avant sa propre attaque."
+  ]
+}

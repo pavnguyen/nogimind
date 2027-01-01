@@ -1,0 +1,69 @@
+{
+  "id": "truck-escape",
+  "domain": "escapes",
+  "level": "advanced",
+  "name": "Truck Escape",
+  "aliases": [
+    "truck escape",
+    "escaping the truck",
+    "truck defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "truck",
+    "escape",
+    "back control",
+    "twister",
+    "leg"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "truck-twister",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "relatedPositions": [
+    "back-control-position",
+    "turtle-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "scramble-controller"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

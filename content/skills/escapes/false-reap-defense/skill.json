@@ -1,0 +1,76 @@
+{
+  "id": "false-reap-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "False Reap Defense",
+  "aliases": [
+    "false reap escape",
+    "defending false reap",
+    "false reap counter",
+    "backside leg lock defense"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:false_reap"
+  ],
+  "keywords": [
+    "false reap",
+    "defense",
+    "escape",
+    "knee line",
+    "backside",
+    "leg lock"
+  ],
+  "modernSystemGroup": "false_reap",
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "heel-hook-defense",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-defense",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "single-leg-x"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

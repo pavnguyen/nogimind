@@ -1,0 +1,67 @@
+{
+  "id": "calf-slicer-defense",
+  "locale": "fr",
+  "name": "Calf Slicer Defense",
+  "description": "Calf Slicer Defense explique comment arrêter la compression avant que le pied ne soit piégé et comment tendre la jambe quand le mollet est pris. La clé demande un genou fléchi et un pied piégé.",
+  "shortInstruction": "Pointez le pied et tendez la jambe pour faire glisser le mollet hors de la compression. Libérez le pied piégé, sortez votre Knee Line et tournez la hanche. Si le mollet est verrouillé et la douleur monte, tapez.",
+  "summary": "Le Calf Slicer comprime le mollet entre le tibia de l’attaquant et votre tibia ou vos ischio-jambiers. Il demande un genou fléchi et un pied piégé. Défendez en pointant le pied, en tendant la jambe, en libérant le pied et en tournant la hanche hors de la ligne. Si le coin est serré et la pression monte, tapez.",
+  "whyItWorks": [
+    "Tendre la jambe ouvre l’angle nécessaire à la compression",
+    "Pointer le pied libère le pied du piège",
+    "Sortir la Knee Line empêche l’attaquant de garder le mollet isolé",
+    "Tourner la hanche sort le mollet de la ligne de son tibia et de ses ischio-jambiers"
+  ],
+  "commonMistakes": [
+    "Garder le genou fléchi et le pied piégé tout en poussant sur le tibia",
+    "Tirer le pied contre le piège au lieu de pointer le pied",
+    "Attendre la douleur pour taper",
+    "Combattre la compression par une poussée lente au lieu de tendre la jambe"
+  ],
+  "coachingCues": [
+    "Pointez le pied",
+    "Tendez la jambe",
+    "Libérez le pied",
+    "Tournez la hanche",
+    "Douleur qui monte ? Tapez"
+  ],
+  "safetySummary": [
+    "Le Calf Slicer comprime muscles et nerfs. Appliquez-le lentement et arrêtez au tap.",
+    "Défenseur : tapez quand le coin est serré et la pression monte.",
+    "Répétez l’extension de la jambe et la sortie du pied lentement avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Pied : pointez-le pour le libérer du piège.",
+    "Genou : tendez la jambe pour ouvrir l’angle de compression.",
+    "Hanche : tournez-la pour sortir le mollet de la ligne de leur tibia et de leurs ischio-jambiers."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Pointez le pied, tendez la jambe, libérez le pied puis tournez la hanche hors de la compression.",
+    "decisionTree": [
+      {
+        "condition": "Il place son tibia sur votre mollet",
+        "action": "pointez le pied et tendez la jambe avant qu’il ne piège le pied"
+      },
+      {
+        "condition": "Le mollet est pris mais le pied n’est pas piégé",
+        "action": "libérez le pied et tournez la hanche hors de la ligne"
+      },
+      {
+        "condition": "Le coin est serré et la pression monte",
+        "action": "tapez"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se tend, récupérez la garde ou levez-vous",
+      "S’il passe au Kneebar, passez à la défense du Kneebar et redressez-vous"
+    ]
+  },
+  "moneyDetails": [
+    "Défendez le pied et l’angle : jambe tendue, pied pointé.",
+    "Pas de poussée lente. Tendez la jambe."
+  ],
+  "fixItFast": [
+    "Si son tibia est sur votre mollet, pointez le pied et tendez la jambe.",
+    "Si le pied est piégé, libérez-le avant de pousser.",
+    "Si le coin est serré, tapez."
+  ]
+}

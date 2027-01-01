@@ -1,0 +1,67 @@
+{
+  "id": "crucifix-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Crucifix Escape",
+  "aliases": [
+    "crucifix escape",
+    "escape from crucifix"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "crucifix",
+    "escape",
+    "arm trapped",
+    "back control",
+    "position"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "crucifix-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "relatedPositions": [
+    "back-control-position",
+    "side-control-bottom",
+    "turtle-bottom"
+  ],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "early-vs-late-defense"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

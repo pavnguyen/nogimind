@@ -1,0 +1,67 @@
+{
+  "id": "tripod-sweep",
+  "locale": "fr",
+  "name": "Tripod Sweep",
+  "description": "Le Tripod Sweep est un balayage de garde ouverte de base contre un adversaire debout. Un pied sur la hanche et un pied derrière le talon transforment sa base en trépied, puis vous poussez et tirez en même temps.",
+  "shortInstruction": "Asseyez-vous face à eux, mettez un pied sur leur hanche et l’autre derrière leur talon. Contrôlez leur main ou leur cheville libre, puis poussez la hanche et tirez le talon pour les faire basculer en arrière.",
+  "summary": "Le Tripod Sweep fonctionne quand l’adversaire se tient debout dans votre garde ouverte. Mettez un pied sur sa hanche et l’autre derrière son talon, contrôlez une main ou une cheville, puis poussez la hanche et tirez le talon en même temps. Il bascule par-dessus le talon que vous tenez. Suivez-le dessus ou vers la clé de jambe.",
+  "whyItWorks": [
+    "Le pied sur la hanche pousse son poids vers l’arrière",
+    "Le pied derrière le talon enlève son appui et crée le croche-pied",
+    "Pousser et tirer en même temps fait basculer sa base par-dessus le talon",
+    "Une prise sur sa main l’empêche de poser la main pour se rattraper"
+  ],
+  "commonMistakes": [
+    "Pousser la hanche sans avoir le pied derrière le talon",
+    "Laisser sa main libre se poser sur le tapis",
+    "Rester trop loin pour que le pied sur la hanche n’atteigne pas",
+    "Balayer sans suivre dessus ou vers la clé de jambe"
+  ],
+  "coachingCues": [
+    "Pied sur la hanche, pied derrière le talon",
+    "Main ou cheville contrôlée",
+    "Poussez et tirez ensemble",
+    "Faites-les basculer par le talon",
+    "Suivez dessus"
+  ],
+  "safetySummary": [
+    "Le Tripod Sweep est un balayage à faible risque. Gardez le contrôle du partenaire quand il tombe.",
+    "En exercice, tombez sur le tapis avec la jambe contrôlée, pas sur le genou.",
+    "Dégagez l’espace autour de vous avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Pied sur la hanche : poussez leur poids vers l’arrière.",
+    "Pied derrière le talon : tirez-le vers vous pour enlever l’appui.",
+    "Prise : contrôlez leur main ou leur cheville pour qu’ils ne puissent pas se rattraper."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Mettez un pied sur la hanche et un derrière le talon, contrôlez une main, puis poussez la hanche et tirez le talon ensemble.",
+    "decisionTree": [
+      {
+        "condition": "Ils sont debout avec une jambe avancée",
+        "action": "mettez le pied du haut sur leur hanche et le pied du bas derrière leur talon"
+      },
+      {
+        "condition": "Ils posent une main pour arrêter la chute",
+        "action": "contrôlez le poignet ou la cheville avant de pousser et de tirer"
+      },
+      {
+        "condition": "Ils reculent hors de portée",
+        "action": "gardez le pied sur la hanche, suivez-les avec les hanches et remettez la prise"
+      }
+    ],
+    "exitStrategies": [
+      "S’ils basculent, montez dessus ou prenez la jambe offerte",
+      "S’ils reculent, levez-vous ou revenez en Seated Guard"
+    ]
+  },
+  "moneyDetails": [
+    "Le balayage est une poussée et une traction. Le pied sur la hanche pousse, le pied derrière le talon tire.",
+    "Une prise sur la main ou la cheville arrête le rattrapage."
+  ],
+  "fixItFast": [
+    "S’ils ne basculent pas, vérifiez que le pied est vraiment derrière le talon.",
+    "S’ils posent la main, contrôlez-la avant de pousser.",
+    "S’ils reculent, suivez avec les hanches avant de remettre la prise."
+  ]
+}

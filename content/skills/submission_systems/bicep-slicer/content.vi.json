@@ -1,0 +1,66 @@
+{
+  "id": "bicep-slicer",
+  "locale": "vi",
+  "name": "Bicep Slicer",
+  "description": "Bicep Slicer là đòn ép nén lên cánh tay. Bạn gập cẳng tay vào cánh tay trên và ép khớp khuỷu hoặc bắp tay vào một nêm chặt. Đòn thường dùng khi Armbar bị phòng thủ và cánh tay vẫn gập.",
+  "shortInstruction": "Kẹp cẳng tay họ bằng ống chân hoặc đùi, luồn cổ tay họ qua, rồi gập khuỷu tay bằng thế kẹp chặt và đưa người vào để siết.",
+  "summary": "Bicep Slicer ép các cơ và khớp của cánh tay giống như Calf Slicer ép chân. Khuỷu tay vẫn gập và cẳng tay bị bẻ lại. Đây là đòn phụ, dùng được khi cánh tay bị khóa và Armbar thẳng bị chặn.",
+  "whyItWorks": [
+    "Gập cẳng tay vào cánh tay trên ép bắp tay và khớp khuỷu trong một khoảng rất hẹp",
+    "Ống chân hoặc đùi làm nêm chặn cẳng tay không cho chạy ra",
+    "Thế kẹp chặt của chính bạn làm kín khoảng trống và biến cánh tay thành một khối cố định",
+    "Đòn có sẵn ngay trong thế Armbar đang bị phòng thủ"
+  ],
+  "commonMistakes": [
+    "Thử Bicep Slicer khi cánh tay còn thẳng, khi đó Armbar tốt hơn",
+    "Để hở ở khuỷu tay nên cẳng tay tuột ra được",
+    "Bẻ nhanh thay vì khóa nêm theo từng bước",
+    "Dùng nó làm đòn đầu thay vì đòn nối tiếp"
+  ],
+  "coachingCues": [
+    "Gập tay trước",
+    "Ống chân hoặc đùi vào nếp khuỷu",
+    "Khóa thế kẹp, rồi đưa người vào",
+    "Nêm chặt, ép chậm"
+  ],
+  "safetySummary": [
+    "Bicep Slicer là đòn nén có rủi ro cao. Nó có thể làm đau khớp khuỷu, bắp tay và cẳng tay trước khi bạn tập thấy dấu hiệu rõ.",
+    "Ép rất chậm và dừng ngay khi thấy khó chịu. Không giật hay bật.",
+    "Người mới nên học tư thế không ép lực trước khi thử khi đang vật."
+  ],
+  "keyCorrections": [
+    "Nêm: cẳng tay họ gập hẳn vào cánh tay trên, không hở ở khuỷu.",
+    "Thế kẹp: thế kẹp khóa quanh cổ tay và cả người đưa lực vào, không chỉ hai bàn tay.",
+    "Hướng: lực đi vào nếp khuỷu và bắp tay, không bao giờ vào cổ hay mặt."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gập hẳn cánh tay, đặt ống chân hoặc đùi vào nếp khuỷu làm nêm, khóa thế kẹp, rồi siết bằng cả người.",
+    "decisionTree": [
+      {
+        "condition": "Cánh tay duỗi ra và khuỷu mở",
+        "action": "chuyển sang Armbar, khoảng trống đã có sẵn"
+      },
+      {
+        "condition": "Họ gỡ thế kẹp",
+        "action": "khóa lại dưới khuỷu tay và kéo cánh tay vào ngực"
+      },
+      {
+        "condition": "Họ xoay người tránh lực ép",
+        "action": "đi theo chiều xoay và giữ nêm, hoặc bước qua mount"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu khuỷu mở ra, kết thúc Armbar trên cùng cánh tay",
+      "Nếu thế kẹp bị phá, đặt lại nêm hoặc chuyển Kimura"
+    ]
+  },
+  "moneyDetails": [
+    "Gập khuỷu trước, rồi mới đặt nêm. Cánh tay thẳng thì không có lực nén.",
+    "Bicep Slicer là đòn nối sau Armbar bị chặn, không phải lựa chọn đầu."
+  ],
+  "fixItFast": [
+    "Nếu không thấy lực nén, đóng khoảng cách ở khuỷu tay và gập hẳn cẳng tay.",
+    "Nếu cẳng tay tuột ra, siết nêm ống chân hoặc đùi và khóa lại thế kẹp.",
+    "Nếu họ xoay người, đi theo bằng cả thân thay vì kéo bằng tay."
+  ]
+}

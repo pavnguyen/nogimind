@@ -1,0 +1,75 @@
+{
+  "id": "single-leg-x-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Single Leg X Defense",
+  "aliases": [
+    "SLX defense",
+    "single leg x escape",
+    "defending single leg x",
+    "passing single leg x"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:single_leg_x"
+  ],
+  "keywords": [
+    "single leg x",
+    "slx",
+    "defense",
+    "escape",
+    "passing",
+    "leg lock",
+    "balance"
+  ],
+  "modernSystemGroup": "single_leg_x",
+  "relatedSkills": [
+    {
+      "id": "single-leg-x-control",
+      "type": "alternative"
+    },
+    {
+      "id": "single-leg-x-basics",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "x-guard-defense",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "headquarters-passing"
+  ],
+  "relatedPositions": [
+    "single-leg-x",
+    "headquarters-top",
+    "outside-ashi"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "knee-line",
+    "leg-lock-safety-hierarchy"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

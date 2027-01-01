@@ -1,0 +1,142 @@
+{
+  "id": "arm-in-guillotine",
+  "domain": "submission_systems",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Arm-In Guillotine",
+  "aliases": [
+    "arm in guillotine",
+    "arm-in choke",
+    "high elbow guillotine"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:front-headlock",
+    "modern-no-gi",
+    "group:front_headlock"
+  ],
+  "keywords": [
+    "arm-in guillotine",
+    "guillotine",
+    "front headlock",
+    "choke",
+    "neck"
+  ],
+  "modernSystemGroup": "front_headlock",
+  "relatedSkills": [
+    {
+      "id": "guillotine-system",
+      "type": "chain"
+    },
+    {
+      "id": "high-wrist-guillotine",
+      "type": "alternative"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "supporting"
+    },
+    {
+      "id": "darce-choke",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "front-headlock-top",
+    "front-headlock-bottom",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "elbow-knee-connection",
+    "control-before-submission"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "front-headlock-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "front-headlock-system"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Strangulation : le tranchant de l’avant-bras ou le poignet passe sous le menton, profond le long du cou.",
+    "Prise : la main étrangleuse attrape le poignet de l’autre bras, le bras piégé reste à l’intérieur.",
+    "Finition : coude contre les côtes, poitrine haute, puis penchez-vous en arrière et soulevez."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "L’Arm-In Guillotine est une strangulation depuis le front headlock où le cou de l’adversaire est piégé avec l’un de ses bras. Ce bras comble l’espace autour du cou, la prise mord donc avec moins de serrage qu’une guillotine classique.",
+  "shortInstruction": "Piégez le cou et un bras dans un verrou, ramenez le coude contre vos côtes, puis étendez le corps pour soulever et finir.",
+  "summary": "Dans l’Arm-In Guillotine, un bras de l’adversaire reste à l’intérieur de la prise. Ce bras ferme un côté du cou et rend la strangulation plus efficace. La finition vient de la position de la poitrine et du coude, pas d’une contraction des bras.",
+  "whyItWorks": [
+    "Le bras piégé remplit un côté du cou, la strangulation se ferme avec moins de course",
+    "Amener le coude contre les côtes fait de l’avant-bras la lame qui étrangle, pas le biceps",
+    "L’extension du corps éloigne la tête de son appui et ajoute de la pression sur le cou",
+    "La position se connecte au D’Arce et à l’anaconda depuis le même contrôle"
+  ],
+  "commonMistakes": [
+    "Serrer avec les bras au lieu de garder le coude collé aux côtes",
+    "Laisser la tête plus basse que les hanches, il pousse vers l’avant et sort",
+    "Verrouiller sur le menton au lieu de passer sous le cou",
+    "Garder la prise pendant qu’il se redresse au lieu de changer d’angle"
+  ],
+  "coachingCues": [
+    "Menton au-dessus du cou, le bras reste à l’intérieur",
+    "Coude contre les côtes",
+    "Soulevez la tête, puis étendez",
+    "Prenez l’angle, ne restez pas de face"
+  ],
+  "safetySummary": [
+    "L’Arm-In Guillotine est une strangulation sanguine qui peut endormir un partenaire très vite. Appliquez avec contrôle et relâchez au tap.",
+    "Ne tordez pas le cou et ne posez pas votre poids sur la tête une fois la prise verrouillée.",
+    "Les débutants répètent la prise et l’angle avant d’ajouter de la vitesse."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Piéger le cou et un bras en front headlock, fermer l’espace avec le coude aux côtes, puis soulever et étendre le corps.",
+    "decisionTree": [
+      {
+        "condition": "Il se redresse avec le bras piégé",
+        "action": "gardez le coude serré et tirez la poitrine vers son épaule"
+      },
+      {
+        "condition": "Il se retourne contre la strangulation",
+        "action": "passez au D’Arce ou à l’anaconda dans son mouvement"
+      },
+      {
+        "condition": "Il attrape votre main pour défaire la prise",
+        "action": "sortez les hanches et resserrez le coude"
+      }
+    ],
+    "exitStrategies": [
+      "Si la strangulation n’aboutit pas, passez au D’Arce quand il revient",
+      "S’il libère le cou, revenez au contrôle de front headlock"
+    ]
+  },
+  "moneyDetails": [
+    "Le bras piégé est la strangulation : gardez-le à l’intérieur et le cou se ferme seul.",
+    "Coude aux côtes, poitrine haute : c’est la finition, pas la contraction."
+  ],
+  "fixItFast": [
+    "Si ça serre le visage, glissez le poignet plus profond sous le menton.",
+    "S’il se redresse, amenez la poitrine vers son épaule et ramenez le coude aux côtes.",
+    "S’il se retourne, lâchez la guillotine et prenez le D’Arce ou l’anaconda."
+  ]
+}

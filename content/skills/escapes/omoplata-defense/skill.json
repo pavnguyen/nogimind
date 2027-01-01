@@ -1,0 +1,66 @@
+{
+  "id": "omoplata-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Omoplata Defense",
+  "aliases": [
+    "omoplata escape",
+    "defending the omoplata",
+    "escape omoplata"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "omoplata",
+    "defense",
+    "escape",
+    "shoulder",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "omoplata-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "chain"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "relatedPositions": [
+    "closed-guard",
+    "side-control-bottom"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

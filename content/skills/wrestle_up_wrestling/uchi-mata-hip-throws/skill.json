@@ -1,0 +1,68 @@
+{
+  "id": "uchi-mata-hip-throws",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "name": "Uchi Mata / Hip Throws",
+  "aliases": [
+    "uchi mata",
+    "hip throw",
+    "o goshi",
+    "harai goshi"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "uchi mata",
+    "hip throw",
+    "takedown",
+    "underhook",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "body-lock-takedown",
+      "type": "chain"
+    },
+    {
+      "id": "hand-fighting",
+      "type": "supporting"
+    },
+    {
+      "id": "duck-under",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedConcepts": [
+    "hip-line-shoulder-line",
+    "base-balance",
+    "angle-creation"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sumi-gaeshi",
+  "locale": "vi",
+  "name": "Sumi Gaeshi",
+  "description": "Sumi Gaeshi là đòn quật hy sinh từ butterfly guard. Bạn dùng hook ở mặt trong đùi, chủ động ngã ra sau và nâng đối thủ qua thân khi họ lao tới.",
+  "shortInstruction": "Đặt hook cao ở mặt trong đùi và nắm tay xa hoặc lưng, ngã nghiêng sang một bên, rồi nâng hook và duỗi chân để đưa họ qua người.",
+  "summary": "Sumi Gaeshi biến đà lao tới của đối thủ thành đòn quật. Không ép được với người đứng lùi. Đòn ăn khi họ dồn vào butterfly guard: bạn hạ người dưới nền của họ và nâng bằng hook để họ lăn qua vai bạn.",
+  "whyItWorks": [
+    "Ngã nghiêng đặt người bạn dưới trọng tâm họ thay vì trước mặt họ",
+    "Hook nâng mặt trong đùi trong khi tay nắm tay xa chặn họ chống",
+    "Bước tới của họ cung cấp đà bạn cần để lăn họ qua",
+    "Lăn qua vai giữ lưng bạn khỏi thảm và cho bạn lên trên"
+  ],
+  "commonMistakes": [
+    "Ngã thẳng lưng ra sau thay vì lăn qua vai",
+    "Nâng hook nhưng bỏ tay xa, nên họ chống và chặn đòn",
+    "Thử quật khi họ đứng yên và ngả ra sau",
+    "Hook quá thấp ở cẳng chân thay vì mặt trong đùi"
+  ],
+  "coachingCues": [
+    "Hook cao ở mặt trong đùi",
+    "Nắm tay xa, rồi ngã nghiêng",
+    "Nâng chân, lăn qua vai",
+    "Lên trên"
+  ],
+  "safetySummary": [
+    "Sumi Gaeshi lăn bạn tập qua người. Kiểm soát cú lăn và để họ tiếp đất nghiêng, không tiếp đất bằng đầu hay cổ.",
+    "Không dùng đòn với bạn tập chưa sẵn sàng ngã.",
+    "Tập cú lăn khi bạn tập kiểm soát trước, rồi mới thêm lực nâng chậm."
+  ],
+  "keyCorrections": [
+    "Hook: mu bàn chân đặt cao ở mặt trong đùi, không phải cẳng chân.",
+    "Lăn: ngã lên hông và vai để nâng và lăn, không nằm thẳng lưng xuống thảm.",
+    "Kết thúc: kéo tay xa qua, nâng hook và lên trên."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hook mặt trong đùi, nắm tay xa, ngã lên vai, nâng hook và lăn đối thủ qua người.",
+    "decisionTree": [
+      {
+        "condition": "Họ dồn tới vào butterfly guard",
+        "action": "ngã nghiêng và nâng hook đưa họ qua"
+      },
+      {
+        "condition": "Họ đứng lùi và chống",
+        "action": "đừng ngã, giữ hook và trở về Butterfly Sweeps"
+      },
+      {
+        "condition": "Họ bước chân xa ra ngoài",
+        "action": "dùng thời điểm đó đổi góc và sweep"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu đòn quật thất bại, trở về thế butterfly guard",
+      "Khi lên được, ổn định ở trên hoặc bắt back"
+    ]
+  },
+  "moneyDetails": [
+    "Đây là phản ứng với lực dồn tới, không phải đòn ép.",
+    "Lăn qua vai, không bao giờ nằm thẳng lưng."
+  ],
+  "fixItFast": [
+    "Nếu họ chống và chặn đòn, ghì tay xa và nâng cao hơn.",
+    "Nếu bạn nằm thẳng lưng, hãy ngã lên vai.",
+    "Nếu hook tuột, đưa hook cao hơn lên mặt trong đùi trước khi ngã."
+  ]
+}

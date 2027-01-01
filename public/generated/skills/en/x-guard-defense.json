@@ -1,0 +1,146 @@
+{
+  "id": "x-guard-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "X-Guard Defense",
+  "aliases": [
+    "x guard defense",
+    "x guard escape",
+    "defending x guard",
+    "passing x guard",
+    "x guard counter"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:x_guard"
+  ],
+  "keywords": [
+    "x-guard",
+    "defense",
+    "escape",
+    "passing",
+    "guard pass",
+    "balance"
+  ],
+  "modernSystemGroup": "x_guard",
+  "relatedSkills": [
+    {
+      "id": "x-guard-control",
+      "type": "alternative"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "chain"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "x-guard-position",
+    "headquarters-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "inside-position",
+    "knee-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "headquarters-passing",
+    "outside-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Base: keep it wide and your weight down, never forward over the X",
+    "Leg: make the trapped leg straight and heavy, then step it back",
+    "Foot: push their foot off your hip before you try to pass"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "X-Guard Defense covers how to break the X-Guard grips, free the trapped leg and pass. The X-Guard needs your weight forward and your knee close, so the defense starts with base and distance.",
+  "shortInstruction": "Widen your base and keep your weight down, do not let them lift your trapped leg. Push their hip foot off, step your leg back and free it. Then settle in headquarters and pass.",
+  "summary": "The X-Guard controls one of your legs with both of theirs and uses your own balance against you. Defend by keeping a wide base, keeping your trapped leg straight and heavy, and backing your hips away so the hooks lose tension. Push the foot off your hip, step the leg free and pass from headquarters.",
+  "whyItWorks": [
+    "A wide base stops them from lifting your trapped leg and taking your balance",
+    "Backing the hips away loosens the X-Guard hook behind your knee",
+    "A straight, heavy trapped leg is harder to lift than a bent one",
+    "Removing the foot on your hip takes away their distance control"
+  ],
+  "commonMistakes": [
+    "Leaning forward into the X-Guard, which gives them your weight to lift",
+    "Letting them hook the second leg behind your knee",
+    "Stepping straight back with a bent knee instead of making the leg long and heavy",
+    "Trying to pass before the hooks are clear"
+  ],
+  "coachingCues": [
+    "Wide base, weight down",
+    "Do not let them lift",
+    "Push the hip foot off",
+    "Step the leg back and free",
+    "Clear the hooks, then pass"
+  ],
+  "safetySummary": [
+    "The X-Guard attacks your base and can lead to leg entries. Keep your knee safe when you free the leg.",
+    "Do not twist the trapped knee to pull it free.",
+    "Drill the base, the hip-foot push and the step back at low speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Wide base, heavy leg, push the hip foot off, step the leg free, then pass from headquarters.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the X-Guard",
+        "action": "widen your base and keep your weight down so they cannot lift the trapped leg"
+      },
+      {
+        "condition": "Both legs are on you and the sweep starts",
+        "action": "back your hips away, make the leg straight and heavy, and push the foot off your hip"
+      },
+      {
+        "condition": "The hooks are clear but they open their guard",
+        "action": "settle in headquarters and choose the Knee Cut or the leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, settle in headquarters and pass",
+      "If they transition to Single Leg X, switch to Single Leg X Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Do not lean into the X. Base wide, hips back.",
+    "Free the leg before you pass. A pass with hooks still in is a scramble."
+  ],
+  "fixItFast": [
+    "If they lift your leg, widen your base and push your weight down.",
+    "If the foot on your hip pushes you, knock it off with your hand.",
+    "If the hook is deep, step your leg back to free it before you pass."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "straight-ankle-lock",
+  "locale": "vi",
+  "name": "Straight Ankle Lock",
+  "description": "Straight Ankle Lock, còn gọi là Achilles lock hay straight foot lock, ép bàn chân duỗi xuống (plantarflexion) trong khi bạn kẹp gân Achilles và khớp cổ chân. Bạn kết thúc đòn từ một thế khóa chân có kiểm soát Knee Line và bàn chân ở phía ngoài.",
+  "shortInstruction": "Kẹp bàn chân dưới nách, đặt cạnh cẳng tay hoặc cổ tay dưới gân Achilles, đè ngực lên cẳng chân rồi duỗi hông để ép mũi chân duỗi xuống.",
+  "summary": "Straight Ankle Lock là nền của game leg lock. Đòn cần ba thứ: kiểm soát Knee Line, bàn chân kẹp sát sườn và duỗi hông. Khi ba thứ đó thẳng hàng, bàn chân không còn chỗ nào để thoát và khớp cổ chân bị ép duỗi quá tầm.",
+  "whyItWorks": [
+    "Plantarflexion ép xương talus tựa vào khớp cổ chân và gân Achilles, hướng này gần như không có độ dư",
+    "Kẹp bàn chân dưới nách lấy đi khoảng trống mà đối thủ cần để rút chân ra",
+    "Duỗi hông đưa trọng lượng cơ thể vào đòn, nên lực khóa không mất khi họ đẩy",
+    "Cách kẹp đơn giản và dùng được khi luật không cho phép Heel Hook"
+  ],
+  "commonMistakes": [
+    "Kết thúc bằng sức tay trong khi hông đứng yên, nên lực khóa bị hụt và họ rút được chân",
+    "Để khoảng cách giữa bàn chân và sườn, tạo chỗ cho họ xoay và phá Knee Line",
+    "Tấn công khi chưa kiểm soát Knee Line, họ xoay người hoặc bước chân qua và thoát",
+    "Giữ một thế kẹp lỗi quá lâu thay vì chỉnh lại tư thế"
+  ],
+  "coachingCues": [
+    "Bàn chân sát sườn, không hở",
+    "Cạnh cẳng tay dưới gân Achilles",
+    "Ngực đè lên cẳng chân, rồi duỗi hông",
+    "Mũi chân duỗi xuống, từ từ"
+  ],
+  "safetySummary": [
+    "Straight Ankle Lock có thể làm đứt gân Achilles và dây chằng cổ chân, chấn thương có thể tới trước khi đối thủ thấy đau rõ. Tập chậm và dừng khi bạn tập tap.",
+    "Không duỗi hông giật hoặc xoay đột ngột để kết thúc.",
+    "Cẩn thận hơn với bạn tập từng bị chấn thương cổ chân."
+  ],
+  "keyCorrections": [
+    "Kẹp: bàn chân nằm dưới nách, cạnh cẳng tay hoặc cổ tay nằm dưới gân Achilles, hai tay khóa vào ngực.",
+    "Kiểm soát: đầu gối đối thủ nằm một bên người bạn, không bao giờ băng qua trước ngực.",
+    "Kết thúc: đè ngực lên cẳng chân và đẩy hông tới trước, giữ chặt thế kẹp."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cô lập bàn chân, kiểm soát Knee Line, kẹp cổ chân, rồi duỗi hông để ép mũi chân duỗi xuống.",
+    "decisionTree": [
+      {
+        "condition": "Họ kéo bàn chân về phía người",
+        "action": "kẹp lại bàn chân sát sườn, rồi duỗi hông lần nữa"
+      },
+      {
+        "condition": "Họ quay đầu gối về phía bạn để thoát",
+        "action": "đi theo đầu gối và giữ hông thẳng với cẳng chân"
+      },
+      {
+        "condition": "Họ xoay người lên đầu gối",
+        "action": "nhả sạch và vào lại, đừng đuổi theo bàn chân đã lỏng"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu bàn chân tuột, chuyển sang Toe Hold trên cùng chân đó",
+      "Nếu họ thoát chân, đứng lên và vào lại thế khóa"
+    ]
+  },
+  "moneyDetails": [
+    "Bàn chân kẹp sát sườn cộng duỗi hông chậm luôn thắng một cú kéo mạnh.",
+    "Straight Ankle Lock đi cặp với Toe Hold: một đòn ép duỗi, đòn kia xoay."
+  ],
+  "fixItFast": [
+    "Nếu đòn không ăn, đóng khoảng cách giữa bàn chân và sườn.",
+    "Nếu họ quay đầu gối về phía bạn, di chuyển cả người theo chân thay vì kéo bằng tay.",
+    "Nếu thế bị sập, nhả ra và vào lại trước khi họ tấn công."
+  ]
+}

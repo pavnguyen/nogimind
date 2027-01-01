@@ -1,0 +1,136 @@
+{
+  "id": "armbar-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Armbar Defense",
+  "aliases": [
+    "armbar escape",
+    "defending the armbar",
+    "escape armbar"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "armbar",
+    "defense",
+    "escape",
+    "arm",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "armbar-system",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Mains : tenez votre propre poignet ou joignez les mains pour que le bras reste un bloc.",
+    "Coude : amenez le coude au sol avant de stacker ou de tourner.",
+    "Stack : avancez les pieds sous ses hanches et poussez l’épaule vers l’avant, pas seulement les hanches."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Armbar Defense explique comment sortir avant que le bras ne soit complètement tendu. On commence par garder le coude fléchi et les mains jointes, puis on stack ou on change l’angle pour libérer le bras.",
+  "shortInstruction": "Gardez le coude fléchi et tenez votre propre poignet, stackez ses hanches hors du sol, puis passez par-dessus ou tournez le coude vers le sol pour libérer le bras.",
+  "summary": "Un Armbar est dangereux quand votre bras est tendu et que ses hanches sont sous votre coude. La défense suit un ordre : coude fléchi, mains verrouillées, coude au sol, puis stack ou rotation. Faites-le tôt, avant qu’il ne stabilise ses hanches.",
+  "whyItWorks": [
+    "Un coude fléchi empêche l’articulation d’atteindre sa limite",
+    "Verrouiller les mains fait un seul bras de deux, il ne peut pas isoler le poignet",
+    "Stacker ses hanches hors du sol retire le levier nécessaire pour tendre le bras",
+    "Tourner le coude vers le sol change l’angle, ses hanches poussent donc au mauvais endroit"
+  ],
+  "commonMistakes": [
+    "Tendre le bras en essayant de le retirer",
+    "Laisser les mains se séparer, le poignet est isolé",
+    "Rester à plat pendant qu’il place ses hanches sous le coude",
+    "Stacker avec les jambes tendues au lieu de marcher les pieds dedans"
+  ],
+  "coachingCues": [
+    "Coude fléchi, mains verrouillées",
+    "Coude au sol, puis tournez",
+    "Stackez ses hanches, avancez les pieds",
+    "Ne tirez pas droit"
+  ],
+  "safetySummary": [
+    "L’Armbar attaque l’articulation du coude. Pour l’attaquant : appliquez lentement et arrêtez au tap. Pour le défenseur : tapez tôt si le bras est tendu et les hanches placées.",
+    "Ne secouez pas le bras en exercice et ne sortez pas d’un armbar verrouillé par une torsion soudaine.",
+    "Répétez le stack et la rotation lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Garder le coude fléchi, verrouiller les mains, poser le coude au sol, puis stacker ou tourner pour libérer le bras.",
+    "decisionTree": [
+      {
+        "condition": "Il place encore l’armbar",
+        "action": "verrouillez les mains et ramenez le coude contre vos côtes avant qu’il ne se stabilise"
+      },
+      {
+        "condition": "Ses hanches sont sous votre coude",
+        "action": "stackez ses hanches hors du sol et tournez le coude vers le sol"
+      },
+      {
+        "condition": "Le bras est tendu et les hanches placées",
+        "action": "tapez, ne prenez pas de risque avec le coude"
+      }
+    ],
+    "exitStrategies": [
+      "Si le stack réussit, remontez dans sa garde ou en mount",
+      "Si le bras se libère, récupérez la garde ou redressez-vous"
+    ]
+  },
+  "moneyDetails": [
+    "Coude fléchi d’abord. Un bras tendu est déjà à moitié au tap.",
+    "Stackez les hanches, pas les épaules."
+  ],
+  "fixItFast": [
+    "S’il tend le bras, verrouillez les mains et ramenez le coude à la poitrine.",
+    "Si vous ne stackez pas, tournez d’abord le coude vers le sol.",
+    "Si le bras est tendu et verrouillé, tapez."
+  ]
+}

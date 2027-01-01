@@ -1,0 +1,67 @@
+{
+  "id": "de-la-riva-defense",
+  "locale": "en",
+  "name": "De La Riva Defense",
+  "description": "De La Riva Defense covers how to clear the inside hook, strip the grip on your leg and pass. The guard needs your weight over the hook and your knee bent, so the defense starts with posture and leg position.",
+  "shortInstruction": "Keep your weight centered and the near leg straight and back. Strip the grip on your ankle or wrist, step the hooked leg free or backstep, then pass with the leg drag or the Knee Cut.",
+  "summary": "The De La Riva guard hooks the inside of your near leg and uses a grip on your ankle or wrist to off-balance you into sweeps and leg entries. Defend by keeping your weight off the hook, stripping the grip, and clearing the hook with a step back or a backstep. Pass on the cleared side with the leg drag or Knee Cut.",
+  "whyItWorks": [
+    "Centered weight stops them from pulling you forward and sideways over the hook",
+    "A straight near leg makes the inside hook easier to shed",
+    "Stripping the grip removes the off-balance that sets every De La Riva attack",
+    "Stepping the leg back opens the space to clear the hook and choose the pass"
+  ],
+  "commonMistakes": [
+    "Leaning forward over the De La Riva hook, which gives them the off-balance",
+    "Stepping forward with the hooked leg still trapped",
+    "Ignoring the grip on your ankle while fighting the hook",
+    "Trying the Knee Cut with the hook still behind the knee"
+  ],
+  "coachingCues": [
+    "Weight centered, off the hook",
+    "Strip the grip first",
+    "Step the leg back or backstep",
+    "Clear the hook",
+    "Then leg drag or Knee Cut"
+  ],
+  "safetySummary": [
+    "The De La Riva guard is an entry to X-Guard, Single Leg X and leg locks. Keep the knee straight and safe when you clear the hook.",
+    "Do not twist the hooked knee to rip it free.",
+    "Drill the grip strip, the step back and the backstep at low speed."
+  ],
+  "keyCorrections": [
+    "Base: keep your weight centered and off the De La Riva hook",
+    "Leg: make the near leg straight and step it back to clear the hook",
+    "Grip: strip the ankle or wrist grip before you pass"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Center your weight, strip the grip, clear the hook with a step back or backstep, then pass.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the De La Riva guard",
+        "action": "keep your weight centered and do not lean into the hook"
+      },
+      {
+        "condition": "The hook is in and they pull your ankle grip",
+        "action": "strip the grip, straighten the near leg and step it back or backstep to clear the hook"
+      },
+      {
+        "condition": "The hook is clear and they open their guard",
+        "action": "pass with the leg drag or the Knee Cut"
+      }
+    ],
+    "exitStrategies": [
+      "If the hook clears, enter headquarters and pass",
+      "If they transition to X-Guard or Single Leg X, switch to the matching defense"
+    ]
+  },
+  "moneyDetails": [
+    "Strip the grip first. Without it the hook cannot lift you.",
+    "The near leg stays straight. A bent leg keeps the hook in place."
+  ],
+  "fixItFast": [
+    "If the hook is in, strip the grip on your leg and step the leg back.",
+    "If you cannot step back, backstep to the other side and pass.",
+    "If they switch to X-Guard or Single Leg X, change to that defense."
+  ]
+}

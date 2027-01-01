@@ -1,0 +1,138 @@
+{
+  "id": "butterfly-sweeps",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Butterfly Sweeps",
+  "aliases": [
+    "butterfly sweep",
+    "butterfly guard sweeps",
+    "hook sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "butterfly guard",
+    "sweep",
+    "hook",
+    "elevation",
+    "over-under"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "inside-position",
+    "connection-before-control"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hooks : le cou-de-pied sur l’intérieur de la cuisse, genou fléchi et proche de votre poitrine.",
+    "Posture : votre front reste sous son menton, pas derrière sa hanche.",
+    "Finition : étendez la jambe du balayage, poussez l’épaule dans sa poitrine et remontez au-dessus."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Les Butterfly Sweeps utilisent les hooks en position assise sur l’intérieur des cuisses pour soulever et faire basculer l’adversaire. Le balayage fonctionne quand vous gardez la tête sous son menton et connectez le haut du corps avant de lever.",
+  "shortInstruction": "Placez un hook sur chaque intérieur de cuisse, fermez la distance avec des underhooks ou la position de tête, puis étendez une jambe et poussez vers l’avant pour le faire basculer par-dessus le hook.",
+  "summary": "Le Butterfly Sweep fait basculer l’adversaire par-dessus un hook. Le balayage ne vient pas d’un grand mouvement de jambes. Il vient d’une connexion serrée du haut du corps, de la tête sous la ligne du menton et d’une levée qui déplace ses hanches par-dessus le hook. Quand il pose la main, la même prise donne un back take ou un arm drag.",
+  "whyItWorks": [
+    "Le hook est sur l’intérieur de la cuisse, l’extension de la jambe soulève ce côté des hanches",
+    "La tête sous la ligne du menton casse sa posture et lui enlève sa base",
+    "Un underhook relie votre haut du corps au sien, il suit votre levée au lieu de reculer",
+    "La levée dans l’axe du hook enlève son point d’équilibre, d’où la bascule"
+  ],
+  "commonMistakes": [
+    "Balancer les jambes sans connexion du haut du corps, il recule simplement",
+    "Se pencher en arrière au lieu de garder la poitrine proche",
+    "Des hooks trop bas sur le mollet, qui soulèvent le pied au lieu de la hanche",
+    "Tenter le balayage alors que sa tête et son bras sont posés à l’intérieur de la garde"
+  ],
+  "coachingCues": [
+    "Hooks serrés sur l’intérieur des cuisses",
+    "Tête sous son menton, poitrine proche",
+    "Étendez la jambe et poussez l’épaule",
+    "Faites-le basculer par-dessus le hook, puis remontez"
+  ],
+  "safetySummary": [
+    "La chute d’un Butterfly Sweep peut être inconfortable si l’adversaire tombe sur vous. Contrôlez le balayage et accompagnez-le au sol au lieu de le laisser tomber.",
+    "Ne posez pas votre poids sur ses côtes ou sa tête pendant la finition.",
+    "Commencez lentement pour apprendre la position de tête avant la levée."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Placer les hooks, connecter le haut du corps, mettre la tête sous le menton, puis lever et pousser par-dessus le hook.",
+    "decisionTree": [
+      {
+        "condition": "Il pose la main du côté du balayage",
+        "action": "gardez le hook et passez à l’arm drag ou au back take"
+      },
+      {
+        "condition": "Il se relève",
+        "action": "utilisez le hook pour wrestle-up ou passez au single leg"
+      },
+      {
+        "condition": "Il recule son poids",
+        "action": "étendez le hook et faites-le basculer par-dessus"
+      }
+    ],
+    "exitStrategies": [
+      "S’il pose la main, prenez le dos ou l’arm drag",
+      "Si le balayage stagne, passez au Sumi Gaeshi",
+      "S’il se relève, montez avec un single leg ou un butterfly wrestle-up"
+    ]
+  },
+  "moneyDetails": [
+    "Tête sous la ligne du menton, poitrine contre poitrine. Le balayage vient de la position, pas de la vitesse des jambes.",
+    "Hook sur l’intérieur de la cuisse, pas sur le mollet."
+  ],
+  "fixItFast": [
+    "S’il recule, fermez la distance avec un underhook avant de lever.",
+    "Si le balayage semble faible, montez le hook plus haut sur l’intérieur de la cuisse.",
+    "S’il pose la main, arrêtez le balayage et prenez l’arm drag."
+  ]
+}

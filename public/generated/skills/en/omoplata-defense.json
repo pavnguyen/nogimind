@@ -1,0 +1,136 @@
+{
+  "id": "omoplata-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Omoplata Defense",
+  "aliases": [
+    "omoplata escape",
+    "defending the omoplata",
+    "escape omoplata"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "omoplata",
+    "defense",
+    "escape",
+    "shoulder",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "omoplata-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "chain"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Posture: chest up and away from the opponent before they pull you down.",
+    "Roll: forward over the shoulder of the trapped arm, not backward.",
+    "Step over: bring the free leg over the opponent leg and turn your hips toward them."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Omoplata Defense covers how to stop the shoulder lock before the arm is pinned and how to escape once the legs are around your arm. The first job is posture, then the roll or the step over.",
+  "shortInstruction": "Posture up, keep the elbow bent, then either roll forward through the lock or sit up and pull the arm free before they flatten you.",
+  "summary": "The Omoplata needs your shoulder pinned down and the opponent hip over your upper arm. Defense starts with posture and a bent elbow. If the position is set, roll forward over your own shoulder or step over the leg to free the arm.",
+  "whyItWorks": [
+    "Posture up stops them from pulling your shoulder to the mat",
+    "A bent elbow gives you room to roll out of the lock",
+    "Rolling forward over the shoulder releases the pressure on the arm",
+    "Stepping over the leg puts your weight on the other side and opens the lock"
+  ],
+  "commonMistakes": [
+    "Staying flat with the arm trapped under the hip",
+    "Pulling the arm straight out against the leg",
+    "Trying to roll backward instead of over the shoulder",
+    "Ignoring the escape and waiting for the shoulder to get loaded"
+  ],
+  "coachingCues": [
+    "Posture up, elbow bent",
+    "Roll forward over the shoulder",
+    "Sit up and free the arm",
+    "Step over the leg if the roll is blocked"
+  ],
+  "safetySummary": [
+    "The Omoplata attacks the shoulder. Apply it slowly and stop at the tap.",
+    "As the defender, tap early if the arm is pinned and the shoulder is loaded before you can roll.",
+    "Drill the forward roll at low speed with a partner who controls the landing."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Posture up, keep the elbow bent, roll forward over the shoulder or step over the leg, then free the arm.",
+    "decisionTree": [
+      {
+        "condition": "The arm is being pulled under them",
+        "action": "posture up and keep the elbow bent before the shoulder reaches the mat"
+      },
+      {
+        "condition": "The legs are around the arm and the shoulder is pinned",
+        "action": "roll forward over the shoulder"
+      },
+      {
+        "condition": "They sit up to finish",
+        "action": "step over the leg and turn toward them"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover guard or come up on top",
+      "If they transition to the Armbar, use the Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Posture and bent elbow beat the Omoplata before it starts.",
+    "Roll forward, not backward."
+  ],
+  "fixItFast": [
+    "If your shoulder is being pinned, post up and pull the chest away.",
+    "If you cannot sit up, roll forward over the shoulder instead.",
+    "If the roll is blocked, step over the leg and turn into them."
+  ]
+}

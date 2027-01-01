@@ -1,0 +1,146 @@
+{
+  "id": "straight-ankle-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Straight Ankle Lock Defense",
+  "aliases": [
+    "ankle lock defense",
+    "ankle lock escape",
+    "straight foot lock defense",
+    "defending the ankle lock"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "ankle lock",
+    "defense",
+    "escape",
+    "foot lock",
+    "knee line"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "straight-ankle-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "toe-hold-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "single-leg-x",
+    "outside-ashi",
+    "backside-50-50"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "straight-ankle-lock-safety"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Foot: point the toes and circle the foot toward their far hip",
+    "Knee: keep it bent and pull it past their line before you extend the leg",
+    "Hands: peel their grip on your shin so the foot leaves their hip"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Straight Ankle Lock Defense covers how to stop the foot lock before the extension lands and how to pull the foot free when the grip is already set. The fight is about the Knee Line and the angle of the foot.",
+  "shortInstruction": "Point your toes, keep the knee bent, and pull your foot toward their far hip. Clear their grip on your shin and get your knee past their Knee Line. If they lock the line and lean back, tap.",
+  "summary": "The Straight Ankle Lock works when the attacker controls your Knee Line, puts your foot on their hip and leans back to extend the ankle. Defend early: point the toes, circle the foot toward their far hip, peel the grip on your shin and bring the knee past their line. If the line is locked and they lean back, tap.",
+  "whyItWorks": [
+    "Pointing the toes keeps the ankle straight, so the extension has less of a lever",
+    "Circling the foot toward their far hip makes the grip slip off the heel",
+    "Peeling the grip on your shin removes the anchor that holds your foot to their hip",
+    "Bringing the knee past their line takes away the angle the finish needs"
+  ],
+  "commonMistakes": [
+    "Pulling the foot straight back instead of circling it toward the far hip",
+    "Letting the knee stay straight and pinned under their armpit",
+    "Hiding the heel like it is a Heel Hook, which turns the ankle into the lock",
+    "Waiting until they lean back to start defending"
+  ],
+  "coachingCues": [
+    "Toes pointed",
+    "Knee bent",
+    "Circle the foot",
+    "Clear the shin grip",
+    "Knee past the line"
+  ],
+  "safetySummary": [
+    "The Straight Ankle Lock attacks the ankle and its ligaments. Apply it slowly in drills and stop at the tap.",
+    "If the ankle is locked and the extension has started, tap early.",
+    "Drill the toe point and the foot circle at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Point the toes, circle the foot toward their far hip, peel the grip on your shin and bring the knee past their line.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the lock",
+        "action": "point the toes, keep the knee bent and pull the foot toward their far hip"
+      },
+      {
+        "condition": "Your foot is on their hip but they have not leaned back",
+        "action": "peel their grip on your shin, then circle the foot and the knee off their line"
+      },
+      {
+        "condition": "The Knee Line is locked and they start to lean back",
+        "action": "tap, do not risk the ankle"
+      }
+    ],
+    "exitStrategies": [
+      "If the foot comes free, recover guard or stand up",
+      "If they switch to a Heel Hook, hide the heel and clear the Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Get the foot out before they lean back. A foot on their hip keeps the lock alive.",
+    "Peel the grip on your shin first, circle the foot second."
+  ],
+  "fixItFast": [
+    "If they hold the foot tight, point the toes and circle toward their far hip.",
+    "If the knee is straight, bend it and pull it past the line.",
+    "If they lean back and lock it, tap."
+  ]
+}

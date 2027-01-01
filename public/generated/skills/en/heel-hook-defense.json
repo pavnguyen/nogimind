@@ -1,0 +1,148 @@
+{
+  "id": "heel-hook-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Heel Hook Defense",
+  "aliases": [
+    "heel hook escape",
+    "defending the heel hook",
+    "heel hook counter",
+    "hide the heel"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "heel hook",
+    "defense",
+    "escape",
+    "heel hide",
+    "knee line",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "heel-hook-finishing-system",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "heel-hook-safety"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Heel: keep it tucked to your buttock, never resting on the mat",
+    "Hips: move them away from their hips before you turn",
+    "Turn: rotate toward the free leg, not away from the trapped leg"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Heel Hook Defense covers how to hide the heel, clear the Knee Line and turn out before rotational force reaches the knee. It is the defensive half of every Heel Hook exchange.",
+  "shortInstruction": "Hide your heel against your thigh, move your hips away from theirs, clear the secondary leg, then turn toward your free leg. If the knee starts to rotate, tap.",
+  "summary": "A Heel Hook finishes by rotating the knee through the heel. Defense runs in order: hide the heel, separate the hips, clear the second leg, then turn toward your free leg. When the grip is locked and rotation starts, tap.",
+  "whyItWorks": [
+    "A hidden heel gives the attacker no handle to rotate the knee",
+    "Hip separation breaks the angle between their hips and your knee, so the rotational lever gets shorter",
+    "Clearing the secondary leg stops them from following your turn",
+    "Turning toward the free leg moves the knee with the rotation instead of against it"
+  ],
+  "commonMistakes": [
+    "Rotating away from the trapped leg, which tightens the lock",
+    "Pulling the leg straight out instead of hiding the heel first",
+    "Leaving the secondary hook in place so the attacker follows you",
+    "Waiting until the heel is captured to start defending"
+  ],
+  "coachingCues": [
+    "Heel to your glute first",
+    "Hips away, not leg out",
+    "Clear the second leg",
+    "Turn toward the free leg",
+    "Knee rotating? Tap"
+  ],
+  "safetySummary": [
+    "The Heel Hook attacks the knee ligaments. Apply it slowly in drills and stop at the tap.",
+    "If you feel rotation on the knee, tap at once. Do not wait for pain.",
+    "Drill the hide and the turn at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hide the heel, separate the hips, clear the secondary leg, then turn toward the free leg.",
+    "decisionTree": [
+      {
+        "condition": "They are still hunting the heel",
+        "action": "tuck the heel against your thigh and move your hips away from theirs"
+      },
+      {
+        "condition": "The heel is caught but the grip is not locked",
+        "action": "clear the secondary leg and turn toward your free leg"
+      },
+      {
+        "condition": "The grip is locked and the knee begins to rotate",
+        "action": "tap, do not fight the rotation"
+      }
+    ],
+    "exitStrategies": [
+      "If the heel hides and the Knee Line clears, recover guard or stand up",
+      "If they switch to a Kneebar, keep the knee bent and sit up"
+    ]
+  },
+  "moneyDetails": [
+    "Hide the heel before you turn. A turn with the heel exposed feeds the lock.",
+    "Hips away first, then the second leg, then the rotation."
+  ],
+  "fixItFast": [
+    "If they catch the heel, tuck it to your glute and move your hips back.",
+    "If the second leg still hooks you, clear it before you turn.",
+    "If the knee rotates, tap."
+  ]
+}

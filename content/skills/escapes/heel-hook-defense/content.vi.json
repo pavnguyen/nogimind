@@ -1,0 +1,67 @@
+{
+  "id": "heel-hook-defense",
+  "locale": "vi",
+  "name": "Heel Hook Defense",
+  "description": "Heel Hook Defense hướng dẫn cách giấu gót, thoát Knee Line và xoay ra trước khi lực xoay tác động tới đầu gối. Đây là nửa phòng thủ của mọi tình huống Heel Hook.",
+  "shortInstruction": "Giấu gót sát đùi, đẩy hông rời xa hông họ, gỡ chân phụ, rồi xoay về phía chân tự do. Nếu đầu gối bắt đầu bị xoay, tap.",
+  "summary": "Heel Hook kết thúc bằng cách xoay đầu gối qua gót. Phòng thủ theo thứ tự: giấu gót, tách hông, gỡ chân phụ, rồi xoay về phía chân tự do. Khi khóa đã chặt và đầu gối bắt đầu xoay, tap.",
+  "whyItWorks": [
+    "Gót bị giấu thì đối thủ không có tay nắm để xoay đầu gối",
+    "Tách hông phá góc giữa hông họ và đầu gối bạn, đòn bẩy xoay yếu đi",
+    "Gỡ chân phụ để họ không theo kịp cú xoay của bạn",
+    "Xoay về phía chân tự do cho đầu gối đi cùng chiều xoay thay vì chống lại"
+  ],
+  "commonMistakes": [
+    "Xoay ra xa chân bị khóa, càng xoay càng siết",
+    "Kéo thẳng chân ra thay vì giấu gót trước",
+    "Để chân phụ vẫn móc nên họ theo kịp bạn",
+    "Đợi tới khi gót bị bắt mới phòng thủ"
+  ],
+  "coachingCues": [
+    "Gót sát mông trước",
+    "Hông rời ra, không kéo chân",
+    "Gỡ chân phụ",
+    "Xoay về phía chân tự do",
+    "Đầu gối xoay? Tap"
+  ],
+  "safetySummary": [
+    "Heel Hook tấn công dây chằng đầu gối. Tập chậm và dừng khi bạn tập tap.",
+    "Nếu thấy đầu gối bị xoay, tap ngay. Đừng đợi tới khi đau.",
+    "Tập động tác giấu gót và xoay thật chậm trước khi đối kháng."
+  ],
+  "keyCorrections": [
+    "Gót: giữ sát mông, không để gót tựa trên thảm.",
+    "Hông: đẩy hông rời khỏi hông họ trước khi xoay.",
+    "Xoay: xoay về phía chân tự do, không xoay ra xa chân bị khóa."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giấu gót, tách hông, gỡ chân phụ, rồi xoay về phía chân tự do.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang tìm gót",
+        "action": "ép gót sát đùi và đẩy hông rời xa hông họ"
+      },
+      {
+        "condition": "Gót bị bắt nhưng khóa chưa chặt",
+        "action": "gỡ chân phụ và xoay về phía chân tự do"
+      },
+      {
+        "condition": "Khóa đã chặt và đầu gối bắt đầu xoay",
+        "action": "tap, không chống lại lực xoay"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu giấu được gót và thoát Knee Line, lấy lại guard hoặc đứng lên",
+      "Nếu họ chuyển sang Kneebar, giữ đầu gối gập và ngồi dậy"
+    ]
+  },
+  "moneyDetails": [
+    "Giấu gót trước khi xoay. Gót lộ mà xoay thì chỉ nuôi khóa.",
+    "Hông rời ra trước, rồi gỡ chân phụ, rồi xoay."
+  ],
+  "fixItFast": [
+    "Nếu họ bắt được gót, ép gót sát mông và đẩy hông ra sau.",
+    "Nếu chân phụ còn móc, gỡ nó trước khi xoay.",
+    "Nếu đầu gối xoay, tap."
+  ]
+}

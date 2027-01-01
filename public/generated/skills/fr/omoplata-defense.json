@@ -1,0 +1,136 @@
+{
+  "id": "omoplata-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Omoplata Defense",
+  "aliases": [
+    "omoplata escape",
+    "defending the omoplata",
+    "escape omoplata"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "omoplata",
+    "defense",
+    "escape",
+    "shoulder",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "omoplata-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "chain"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Posture : poitrine haute et loin de l’adversaire avant qu’il ne vous tire au sol.",
+    "Roulade : vers l’avant, par-dessus l’épaule du bras piégé, pas en arrière.",
+    "Passage : amenez la jambe libre par-dessus sa jambe et tournez les hanches vers lui."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Omoplata Defense explique comment arrêter la clé d’épaule avant que le bras ne soit plaqué et comment sortir quand les jambes entourent votre bras. Le premier travail est la posture, puis la roulade ou le passage par-dessus.",
+  "shortInstruction": "Redressez-vous, gardez le coude fléchi, puis roulez vers l’avant à travers la clé ou asseyez-vous pour libérer le bras avant qu’il ne vous aplatisse.",
+  "summary": "L’Omoplata a besoin de votre épaule plaquée et de la hanche de l’adversaire sur votre bras. La défense commence par la posture et un coude fléchi. Si la position est installée, roulez vers l’avant par-dessus l’épaule ou passez par-dessus la jambe pour libérer le bras.",
+  "whyItWorks": [
+    "Se redresser l’empêche de tirer votre épaule au sol",
+    "Un coude fléchi donne la place de rouler hors de la clé",
+    "Rouler vers l’avant par-dessus l’épaule relâche la pression sur le bras",
+    "Passer par-dessus la jambe place votre poids de l’autre côté et ouvre le verrou"
+  ],
+  "commonMistakes": [
+    "Rester à plat avec le bras piégé sous la hanche",
+    "Tirer le bras droit contre la jambe",
+    "Rouler en arrière au lieu de rouler par-dessus l’épaule",
+    "Ne rien faire et laisser l’épaule se charger"
+  ],
+  "coachingCues": [
+    "Redressez-vous, coude fléchi",
+    "Roulez vers l’avant par-dessus l’épaule",
+    "Asseyez-vous et libérez le bras",
+    "Passez par-dessus la jambe si la roulade est bloquée"
+  ],
+  "safetySummary": [
+    "L’Omoplata attaque l’épaule. Appliquez lentement et arrêtez au tap.",
+    "En défense, tapez tôt si le bras est plaqué et l’épaule chargée avant de pouvoir rouler.",
+    "Répétez la roulade vers l’avant lentement avec un partenaire qui contrôle la réception."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Se redresser, garder le coude fléchi, rouler vers l’avant par-dessus l’épaule ou passer par-dessus la jambe, puis libérer le bras.",
+    "decisionTree": [
+      {
+        "condition": "Le bras est tiré sous lui",
+        "action": "redressez-vous et gardez le coude fléchi avant que l’épaule ne touche le sol"
+      },
+      {
+        "condition": "Les jambes entourent le bras et l’épaule est plaquée",
+        "action": "roulez vers l’avant par-dessus l’épaule"
+      },
+      {
+        "condition": "Il se redresse pour finir",
+        "action": "passez par-dessus la jambe et tournez-vous vers lui"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez la garde ou remontez",
+      "S’il passe à l’Armbar, utilisez l’Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Posture et coude fléchi battent l’Omoplata avant même le début.",
+    "Roulez vers l’avant, pas en arrière."
+  ],
+  "fixItFast": [
+    "Si l’épaule est plaquée, appuyez-vous et éloignez la poitrine.",
+    "Si vous ne vous asseyez pas, roulez vers l’avant par-dessus l’épaule.",
+    "Si la roulade est bloquée, passez par-dessus la jambe et tournez vers lui."
+  ]
+}

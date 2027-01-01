@@ -1,0 +1,66 @@
+{
+  "id": "americana-defense",
+  "locale": "en",
+  "name": "Americana Defense",
+  "description": "Americana Defense covers how to stop the shoulder lock before the wrist is pinned and how to escape once the figure-four is set. The first job is to keep the wrist off the mat and the elbow close to your body.",
+  "shortInstruction": "Keep the wrist off the mat, keep the elbow tight to your ribs, turn into the attacker, then roll or bridge to free the arm.",
+  "summary": "The Americana needs your wrist flat on the mat and your elbow lifted away from your body. Defense starts by keeping the wrist moving and the elbow tight. If the grip closes, turn into the attacker or bridge to change the angle and relieve the shoulder.",
+  "whyItWorks": [
+    "A wrist that stays off the mat cannot be pinned for the lock",
+    "A tight elbow removes the space the attacker needs to lift it",
+    "Turning into the attacker changes the angle before the shoulder is loaded",
+    "Bridging lifts their weight and loosens the grip enough to pull the arm out"
+  ],
+  "commonMistakes": [
+    "Leaving the wrist flat on the mat while they set the grip",
+    "Pushing the attacker arm away with a straight arm",
+    "Rolling away with the lock set, which loads the shoulder",
+    "Waiting until the figure-four is closed before reacting"
+  ],
+  "coachingCues": [
+    "Wrist off the mat, elbow tight",
+    "Turn in, do not roll away",
+    "Bridge to loosen the grip",
+    "Straighten the arm when the grip slips"
+  ],
+  "safetySummary": [
+    "The Americana attacks the shoulder. Apply it slowly and stop at the tap.",
+    "As the defender, tap early if the shoulder is loaded and you cannot turn or bridge.",
+    "Drill the turn and the bridge at low speed before live rounds."
+  ],
+  "keyCorrections": [
+    "Wrist: keep it off the mat and moving toward your chest.",
+    "Elbow: keep it tucked to your ribs, not out to the side.",
+    "Escape: turn into the attacker or bridge, then straighten the arm to break the grip."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the wrist off the mat, keep the elbow tight, then turn in or bridge to relieve the shoulder and free the arm.",
+    "decisionTree": [
+      {
+        "condition": "They are still pinning the wrist",
+        "action": "keep the wrist off the mat and the elbow close before the grip closes"
+      },
+      {
+        "condition": "The figure-four is set",
+        "action": "turn into the attacker and bridge to loosen the grip"
+      },
+      {
+        "condition": "The shoulder is loaded and locked",
+        "action": "tap, do not fight the end range"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover guard or turn to your side",
+      "If they switch to the Armbar, use the Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Wrist off the mat, elbow tight. The Americana needs the space you give it.",
+    "Turn in or bridge, never roll away."
+  ],
+  "fixItFast": [
+    "If they pin the wrist, lift it toward your chest right away.",
+    "If the grip closes, turn into the attacker and bridge.",
+    "If the shoulder is already loaded, tap."
+  ]
+}

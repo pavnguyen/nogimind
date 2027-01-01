@@ -1,0 +1,67 @@
+{
+  "id": "old-school-sweep",
+  "locale": "en",
+  "name": "Old School Sweep",
+  "description": "The Old School Sweep comes from bottom Half Guard with a deep underhook. You hold their far ankle, put your head under their chest and roll them over your trapped leg.",
+  "shortInstruction": "Win the deep underhook, grab their far ankle with your free hand, put your head under their chest and roll them over your trapped leg to top position.",
+  "summary": "The Old School Sweep starts from bottom Half Guard with the underhook. Your free hand holds their far ankle, your head goes under their chest, and you roll toward the underhook side to take top position. From Lockdown you can Whip Up first to move their weight forward and then finish the Old School.",
+  "whyItWorks": [
+    "The deep underhook controls their upper body and stops the crossface",
+    "Holding the far ankle takes away the leg they need to post",
+    "Your head under their chest lifts their center off your hips",
+    "Rolling toward the underhook side sends them over the trapped leg"
+  ],
+  "commonMistakes": [
+    "Shooting the underhook without controlling the far ankle",
+    "Leaving the head on the outside, so they can crossface you",
+    "Rolling away from the underhook side",
+    "Forgetting to free the trapped leg as you come up"
+  ],
+  "coachingCues": [
+    "Deep underhook",
+    "Grab the far ankle",
+    "Head under the chest",
+    "Roll to the underhook side",
+    "Free the leg, settle on top"
+  ],
+  "safetySummary": [
+    "The Old School Sweep is a low-risk sweep. Keep your head and neck safe as you roll.",
+    "Do not crank the far ankle or knee during the roll.",
+    "Drill the Whip Up and the roll at low speed before live rounds."
+  ],
+  "keyCorrections": [
+    "Underhook: get it deep to their far hip before you roll",
+    "Head: put it under their chest, not on the outside",
+    "Roll: go toward the underhook side and free the trapped leg on the way up"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Win the deep underhook, grab the far ankle, put the head under the chest and roll them over the trapped leg.",
+    "decisionTree": [
+      {
+        "condition": "They crossface and flatten you",
+        "action": "whip your legs to move their weight forward, then shoot the deep underhook"
+      },
+      {
+        "condition": "You have the underhook and the far ankle",
+        "action": "put your head under their chest and roll to the underhook side"
+      },
+      {
+        "condition": "They post the far leg wide",
+        "action": "switch to the Dogfight and take them down"
+      }
+    ],
+    "exitStrategies": [
+      "If the roll completes, settle in top Half Guard or side control",
+      "If they post wide, come up into Dogfight"
+    ]
+  },
+  "moneyDetails": [
+    "The underhook and the far ankle work together. One without the other is a scramble.",
+    "Head under the chest, roll to the underhook side."
+  ],
+  "fixItFast": [
+    "If the underhook is shallow, Whip Up first and re-shoot it.",
+    "If they crossface you, move your head under their chest before you roll.",
+    "If the far ankle is out of reach, switch to Dogfight."
+  ]
+}

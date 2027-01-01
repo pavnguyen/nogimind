@@ -1,0 +1,138 @@
+{
+  "id": "body-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Body Triangle Escape",
+  "aliases": [
+    "body triangle escape",
+    "back triangle escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "body triangle",
+    "escape",
+    "back control",
+    "ribs",
+    "lock"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "body-triangle-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape",
+    "back-survival"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bên: xoay về phía bàn chân vắt qua bụng, không xoay ra xa.",
+    "Đẩy: đẩy chân vắt xuống về phía chân mình bằng tay và hông.",
+    "Thời điểm: duỗi thẳng người ngay khi chân rời ra, trước khi họ khóa lại."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Body Triangle Escape giúp bạn thoát khỏi thế kẹp chân quanh thân. Đối thủ đặt một chân qua bụng, chân kia sau lưng, ép và khóa sườn bạn. Bạn mở thế khóa bằng cách xoay về phía bàn chân của chân vắt qua bụng và gỡ chân ra.",
+  "shortInstruction": "Xử lý thế khóa ở cổ chân, xoay thân về phía bàn chân vắt qua bụng, rồi đẩy chân xuống và duỗi thẳng người.",
+  "summary": "Body Triangle siết chặt khi thế khóa đã đóng. Đòn thoát bắt đầu bằng việc hít thở đều, rồi xoay về phía bàn chân vắt qua bụng. Khi chân không còn ép sườn, thế khóa mở ra và bạn làm tiếp Back Escape cơ bản.",
+  "whyItWorks": [
+    "Xoay về phía bàn chân tạo khe ở thế khóa thay vì kéo ngược góc mạnh nhất",
+    "Đẩy chân vắt xuống làm giảm áp lực lên sườn",
+    "Duỗi thẳng người mở chân tam giác trước khi họ khóa lại",
+    "Đòn thoát đưa bạn về vị trí Back Escape cơ bản, nơi các công cụ khác hoạt động"
+  ],
+  "commonMistakes": [
+    "Kéo chân thẳng về trước thay vì xoay hông",
+    "Hoảng và mất hơi khi cố đẩy chân lên bằng sức tay",
+    "Xoay sai bên, quay vào cánh tay đang siết",
+    "Đứng lên mà chưa gỡ chân, thế khóa vẫn siết"
+  ],
+  "coachingCues": [
+    "Hít thở, rồi xoay về phía bàn chân",
+    "Đẩy chân vắt xuống",
+    "Duỗi thẳng người, gỡ chân",
+    "Rồi làm Back Escape"
+  ],
+  "safetySummary": [
+    "Người siết: không bẻ tam giác đột ngột, vì sườn và lưng dưới phải chịu lực.",
+    "Người thoát: tap nếu sườn đau gắt hoặc thấy khó thở.",
+    "Người bị kẹp: bảo vệ cổ cùng lúc với việc gỡ chân."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Xoay về phía bàn chân, đẩy chân vắt xuống, duỗi thẳng người để mở khóa, rồi làm tiếp Back Escape.",
+    "decisionTree": [
+      {
+        "condition": "Họ khóa tam giác quanh sườn bạn",
+        "action": "hít thở, kiểm soát cổ tay, bắt đầu xoay về phía bàn chân"
+      },
+      {
+        "condition": "Họ khóa lại khi bạn xoay",
+        "action": "giữ chân vắt xuống bằng hông và xoay tiếp"
+      },
+      {
+        "condition": "Họ đưa thế khóa lên gần ngực",
+        "action": "cổ bạn đang gặp nguy, bảo vệ tay đang siết trước, rồi gỡ chân"
+      }
+    ],
+    "exitStrategies": [
+      "Khi chân rời ra, làm tiếp Back Escape",
+      "Nếu họ bỏ tam giác để tấn công cổ, dùng khung của Back Survival",
+      "Nếu bạn ở trên, đừng đuổi theo đòn kết thúc, ổn định thế trước"
+    ]
+  },
+  "moneyDetails": [
+    "Xoay về phía bàn chân, không xoay ra xa.",
+    "Mở khóa ở cổ chân, không phải ở đầu gối."
+  ],
+  "fixItFast": [
+    "Nếu khóa vẫn chặt, đừng kéo nữa, xoay mạnh hơn về phía bàn chân.",
+    "Nếu hết hơi, tap, đặt lại và làm khung sớm hơn ở hiệp sau.",
+    "Nếu họ chuyển lên cổ, gỡ tay đang siết trước, rồi xử lý chân."
+  ]
+}

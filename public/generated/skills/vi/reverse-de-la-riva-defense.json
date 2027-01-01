@@ -1,0 +1,144 @@
+{
+  "id": "reverse-de-la-riva-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Reverse De La Riva Defense",
+  "aliases": [
+    "RDLR defense",
+    "defending reverse de la riva",
+    "passing reverse de la riva",
+    "reverse de la riva escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:modern_passing"
+  ],
+  "keywords": [
+    "reverse de la riva",
+    "rdlr",
+    "defense",
+    "escape",
+    "passing",
+    "leg entanglement"
+  ],
+  "modernSystemGroup": "modern_passing",
+  "relatedSkills": [
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-drag-basics",
+      "type": "chain"
+    },
+    {
+      "id": "de-la-riva-defense",
+      "type": "chain"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "headquarters-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "inside-position",
+    "base-balance",
+    "knee-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "de-la-riva-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Chân: giữ chân gần thẳng và bước ra sau để gỡ móc ngoài.",
+    "Hông: giữ vuông để không xoay vào móc.",
+    "Tay nắm: gỡ tay họ trên chân trước khi vượt."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Reverse De La Riva Defense hướng dẫn cách gỡ móc ngoài, giữ họ khỏi xoay xuống X-Guard hoặc Single Leg X và vượt guard. Móc bọc mặt ngoài chân gần của bạn, nên phòng thủ xoay quanh góc của chân đó.",
+  "shortInstruction": "Giữ chân gần thẳng, bước ra sau và gỡ tay nắm. Gỡ móc ngoài, giữ hông vuông, rồi vượt từ headquarters hoặc bằng leg drag. Nếu họ xoay xuống dưới, đẩy hông ra sau.",
+  "summary": "Reverse De La Riva móc mặt ngoài chân gần của bạn từ góc ngược và mở đường vào X-Guard, Single Leg X, Saddle và Kimura trap. Phòng thủ bằng cách giữ chân gần thẳng và bước ra sau để gỡ móc, gỡ tay nắm và giữ hông vuông. Rồi vượt từ headquarters hoặc bằng leg drag.",
+  "whyItWorks": [
+    "Chân gần thẳng làm móc ngoài tuột ra",
+    "Bước chân ra sau phá góc họ cần để xoay xuống dưới bạn",
+    "Gỡ tay nắm lấy đi kiểm soát tạo ra cú xoay",
+    "Giữ hông vuông ngăn họ vào khóa chân bên dưới bạn"
+  ],
+  "commonMistakes": [
+    "Gập đầu gối gần, để móc ngoài cắm sâu",
+    "Bước tới trước vào móc và cho họ góc",
+    "Để hông xoay theo móc",
+    "Đuổi theo cú vượt trước khi móc được gỡ"
+  ],
+  "coachingCues": [
+    "Chân gần thẳng",
+    "Bước ra sau, phá góc",
+    "Gỡ tay nắm",
+    "Hông vuông",
+    "Gỡ móc rồi mới vượt"
+  ],
+  "safetySummary": [
+    "Reverse De La Riva dẫn vào X-Guard, Single Leg X, Saddle và khóa chân. Giữ đầu gối an toàn khi gỡ móc.",
+    "Đừng vặn đầu gối để kéo chân ra.",
+    "Tập bước ra sau, gỡ tay nắm và giữ hông vuông thật chậm."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ chân gần thẳng, bước ra sau, gỡ tay nắm, gỡ móc ngoài rồi vượt.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang luồn móc ngoài",
+        "action": "giữ chân gần thẳng và hông vuông để móc không cắm sâu"
+      },
+      {
+        "condition": "Móc đã vào và họ xoay xuống dưới bạn",
+        "action": "bước chân ra sau, gỡ tay nắm và giữ hông vuông"
+      },
+      {
+        "condition": "Móc đã gỡ và guard họ mở",
+        "action": "vượt từ headquarters hoặc bằng leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu gỡ được móc, vào headquarters và vượt",
+      "Nếu họ xoay xuống Saddle, đổi sang Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Đừng xoay hông theo móc. Hông vuông, chân thẳng.",
+    "Bước ra sau để phá góc trước khi vượt."
+  ],
+  "fixItFast": [
+    "Nếu móc ngoài cắm vào, duỗi thẳng chân và bước ra sau.",
+    "Nếu họ xoay xuống dưới bạn, gỡ tay nắm và giữ hông vuông.",
+    "Nếu móc đã gỡ, vào headquarters và vượt."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "half-guard-top-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Half Guard Top Passing",
+  "aliases": [
+    "half guard pass",
+    "passing half guard",
+    "top half guard"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:passing",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "half guard",
+    "passing",
+    "knee cut",
+    "underhook",
+    "flatten"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "headquarters-top",
+    "half-guard-bottom",
+    "knee-shield-half-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "knee-line",
+    "pressure-direction",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "headquarters-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Tête : votre tête passe au-dessus de son épaule éloignée et votre poitrine reste sur la sienne.",
+    "Knee Line : libérez votre genou piégé en poussant son genou proche au sol et en sortant votre genou.",
+    "Stabilisation : une fois passé, gardez poitrine contre poitrine et pression des hanches pour empêcher la re-garde."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Half Guard Top Passing explique comment passer du dessus quand l’adversaire tient une de vos jambes. On commence par le contrôle de la tête et de l’épaule, puis on passe par l’underhook, le knee cut et le back step.",
+  "shortInstruction": "Gagnez la tête et le far underhook, écrasez le knee shield au sol, puis passez en knee cut ou en back step en gardant la Knee Line.",
+  "summary": "Passer la Half Guard, c’est battre la Knee Line et l’underhook en même temps. S’il prend vos hanches, vous subissez un balayage. Du dessus, contrôlez la tête, libérez la Knee Line, puis stabilisez poitrine contre poitrine ou passez par l’extérieur.",
+  "whyItWorks": [
+    "Le contrôle de la tête l’empêche de se redresser et de construire l’underhook",
+    "Gagner le far underhook retourne son propre cadre contre lui et l’aplatit",
+    "Libérer la Knee Line lui retire le levier nécessaire pour repousser vos hanches",
+    "Poitrine contre poitrine avec les hanches basses empêche la re-garde et fixe le passage"
+  ],
+  "commonMistakes": [
+    "Courir après le pied ou la cheville au lieu de contrôler la tête et l’épaule",
+    "Laisser le far underhook libre, ce qui lui permet de vous balayer",
+    "Se relever au milieu du passage, ce qui lui laisse l’espace pour reconstruire la garde",
+    "Se poser de côté sans bloquer la hanche proche"
+  ],
+  "coachingCues": [
+    "Gagnez la tête d’abord, puis le far underhook",
+    "Écrasez le knee shield au sol",
+    "Libérez le genou, puis coupez ou faites un back step",
+    "Poitrine contre poitrine, hanches basses"
+  ],
+  "safetySummary": [
+    "Gardez la pression contrôlée quand vous traversez la Knee Line. Une chute soudaine sur la jambe piégée peut blesser le genou adverse.",
+    "Si le partenaire revient d’une blessure au genou, évitez la pression lourde sur la jambe piégée et utilisez le back step.",
+    "Répétez le back step lentement, le placement du pied près de la jambe piégée peut être instable."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Contrôler la tête, gagner le far underhook, aplatir le knee shield, libérer la Knee Line, puis passer en knee cut ou en back step.",
+    "decisionTree": [
+      {
+        "condition": "Il garde un knee shield fort",
+        "action": "écrasez le shield au sol avec l’épaule avant de libérer le genou"
+      },
+      {
+        "condition": "Il obtient l’underhook",
+        "action": "passez au back step et tournez à l’opposé de l’underhook"
+      },
+      {
+        "condition": "Il reste à plat",
+        "action": "poussez le knee cut et stabilisez poitrine contre poitrine"
+      }
+    ],
+    "exitStrategies": [
+      "Si le knee cut stagne, passez au back step",
+      "S’il récupère un knee shield, revenez à headquarters avant de replonger",
+      "S’il balaye, gardez la base et passez au Bodylock Pass"
+    ]
+  },
+  "moneyDetails": [
+    "Battez l’underhook d’abord, passez ensuite. Passer sans l’underhook, c’est un combat permanent.",
+    "Libérez la Knee Line avant d’avancer."
+  ],
+  "fixItFast": [
+    "S’il se redresse, mettez la tête au-dessus de son épaule éloignée et baissez la poitrine.",
+    "S’il prend l’underhook, faites un back step avant qu’il ne finisse le balayage.",
+    "Si le passage stagne aux jambes, revenez à headquarters et réajustez la cible."
+  ]
+}

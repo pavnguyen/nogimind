@@ -1,0 +1,142 @@
+{
+  "id": "old-school-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Old School Sweep",
+  "aliases": [
+    "old school sweep",
+    "old school half guard sweep",
+    "lockdown old school sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "old school sweep",
+    "sweep",
+    "half guard",
+    "lockdown",
+    "underhook",
+    "dogfight"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "lockdown",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-bottom-escape",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "dogfight"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "connection-before-control"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Underhook : prenez-le profond jusqu’à leur hanche éloignée avant de rouler.",
+    "Tête : mettez-la sous leur poitrine, pas à l’extérieur.",
+    "Roulade : allez du côté de l’underhook et libérez la jambe piégée en remontant."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "L’Old School Sweep part de la Half Guard du bas avec un underhook profond. Vous tenez leur cheville éloignée, mettez la tête sous la poitrine et roulez par-dessus la jambe piégée.",
+  "shortInstruction": "Gagnez l’underhook profond, attrapez leur cheville éloignée avec la main libre, mettez la tête sous leur poitrine et roulez-les par-dessus la jambe piégée vers la position du dessus.",
+  "summary": "L’Old School Sweep part de la Half Guard du bas avec l’underhook. Votre main libre tient leur cheville éloignée, votre tête passe sous leur poitrine, et vous roulez du côté de l’underhook pour prendre le dessus. Depuis le Lockdown, vous pouvez faire le Whip Up d’abord pour déplacer leur poids vers l’avant puis finir l’Old School.",
+  "whyItWorks": [
+    "L’underhook profond contrôle le haut du corps et arrête le crossface",
+    "Tenir la cheville éloignée enlève la jambe dont ils ont besoin pour se rattraper",
+    "La tête sous leur poitrine soulève leur centre de gravité hors de vos hanches",
+    "Rouler du côté de l’underhook les envoie par-dessus la jambe piégée"
+  ],
+  "commonMistakes": [
+    "Prendre l’underhook sans contrôler la cheville éloignée",
+    "Laisser la tête à l’extérieur, ils peuvent faire le crossface",
+    "Rouler à l’opposé du côté de l’underhook",
+    "Oublier de libérer la jambe piégée en remontant"
+  ],
+  "coachingCues": [
+    "Underhook profond",
+    "Attrapez la cheville éloignée",
+    "Tête sous la poitrine",
+    "Roulez du côté de l’underhook",
+    "Libérez la jambe, installez-vous dessus"
+  ],
+  "safetySummary": [
+    "L’Old School Sweep est un balayage à faible risque. Protégez la tête et le cou pendant la roulade.",
+    "Ne forcez pas sur la cheville ou le genou éloigné pendant la roulade.",
+    "Répétez le Whip Up et la roulade lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gagnez l’underhook profond, attrapez la cheville éloignée, mettez la tête sous la poitrine et roulez-les par-dessus la jambe piégée.",
+    "decisionTree": [
+      {
+        "condition": "Ils font le crossface et vous aplatissent",
+        "action": "faites le Whip Up pour déplacer leur poids vers l’avant, puis prenez l’underhook profond"
+      },
+      {
+        "condition": "Vous avez l’underhook et la cheville éloignée",
+        "action": "mettez la tête sous leur poitrine et roulez du côté de l’underhook"
+      },
+      {
+        "condition": "Ils écartent la jambe éloignée pour se rattraper",
+        "action": "passez au Dogfight et faites-les tomber"
+      }
+    ],
+    "exitStrategies": [
+      "Si la roulade aboutit, installez-vous en Half Guard du dessus ou en side control",
+      "S’ils écartent la jambe, montez en Dogfight"
+    ]
+  },
+  "moneyDetails": [
+    "L’underhook et la cheville éloignée vont ensemble. Un seul des deux, c’est un scramble.",
+    "Tête sous la poitrine, roulez du côté de l’underhook."
+  ],
+  "fixItFast": [
+    "Si l’underhook est court, faites le Whip Up puis reprenez-le.",
+    "S’ils font le crossface, mettez la tête sous leur poitrine avant de rouler.",
+    "Si la cheville éloignée est hors de portée, passez au Dogfight."
+  ]
+}

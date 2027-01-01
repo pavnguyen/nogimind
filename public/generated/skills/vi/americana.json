@@ -1,0 +1,139 @@
+{
+  "id": "americana",
+  "domain": "submission_systems",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Americana",
+  "aliases": [
+    "keylock",
+    "figure-four keylock",
+    "v1"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:submission",
+    "modern-no-gi",
+    "group:mount_attacks"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "shoulder lock",
+    "mount",
+    "side control"
+  ],
+  "modernSystemGroup": "mount_attacks",
+  "relatedSkills": [
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-control",
+      "type": "supporting"
+    },
+    {
+      "id": "arm-triangle-mount",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-top",
+    "side-control-top",
+    "north-south"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-pin"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Cổ tay: giữ phẳng trên thảm và thấp hơn đường vai, không đẩy ra bên.",
+    "Thế kẹp: cẳng tay bạn luồn dưới khuỷu họ, tay bạn nắm cổ tay mình thành hình bốn.",
+    "Kết thúc: nâng khuỷu họ về phía đầu trong khi ngực vẫn đè nặng vai họ."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Americana, còn gọi là keylock, là đòn khóa vai: ấn cổ tay đối thủ xuống thảm rồi nâng khuỷu tay lên. Từ mount hoặc side control, bạn kẹp cổ tay rồi ép khuỷu lên và vòng về phía đầu.",
+  "shortInstruction": "Ấn cổ tay họ xuống thảm, luồn tay kia dưới khuỷu tay, nắm cổ tay của chính bạn, rồi nâng khuỷu và xoay vai.",
+  "summary": "Americana tấn công vai bằng cách ghì cổ tay và bẻ khuỷu về phía đầu. Đây là đòn cơ bản dựa trên thế ghì. Kết thúc đòn phụ thuộc vào nền vững và lực nâng khuỷu có kiểm soát, không phải sức tay.",
+  "whyItWorks": [
+    "Ghì cổ tay xuống thảm loại bàn tay họ khỏi cuộc tranh nắm",
+    "Nâng khuỷu xoay xương cánh tay trong khi vai vẫn bị ghì, tạo lực lên khớp",
+    "Thế kẹp của bạn buộc cổ tay bị khóa vào tay bạn, nên vai không còn chỗ xoay",
+    "Nền và ngực vẫn đè nặng, nên họ không xoay ra được trong lúc bạn nâng"
+  ],
+  "commonMistakes": [
+    "Nâng cả cổ tay lẫn khuỷu, nên cả cánh tay di chuyển và vai không bị cô lập",
+    "Để hở giữa cổ tay và thảm",
+    "Mất nền và bị xoay trong khi đang giữ thế kẹp",
+    "Cố ép khóa khi khuỷu tay họ vẫn nằm trên thảm"
+  ],
+  "coachingCues": [
+    "Cổ tay phẳng trên thảm",
+    "Luồn dưới khuỷu, khóa cổ tay mình",
+    "Nâng khuỷu, xoay vai",
+    "Hông nặng, đầu gối rộng"
+  ],
+  "safetySummary": [
+    "Americana tấn công khớp vai. Ép chậm và dừng ngay khi bạn tập tap, vì chấn thương vai có thể khiến họ nghỉ tập lâu.",
+    "Không giật khuỷu hay dồn trọng lượng đột ngột khi thế kẹp đã vào.",
+    "Giữ nền trước khi ép, để bạn không bị ngã vào chính đòn của mình."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Ghì cổ tay, luồn dưới khuỷu, khóa thế kẹp, rồi nâng khuỷu và xoay vai về phía đầu.",
+    "decisionTree": [
+      {
+        "condition": "Họ duỗi thẳng tay",
+        "action": "chuyển sang Armbar, cánh tay đã lộ ra"
+      },
+      {
+        "condition": "Họ xoay về phía bạn",
+        "action": "mở rộng nền và để họ xoay trong khi bạn giữ thế kẹp"
+      },
+      {
+        "condition": "Họ giấu bàn tay dưới người",
+        "action": "dùng đầu và vai đẩy khuỷu ra, hoặc chuyển Kimura"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu cánh tay duỗi thẳng, kết thúc bằng Armbar",
+      "Nếu họ giấu tay, chuyển Kimura hoặc arm triangle"
+    ]
+  },
+  "moneyDetails": [
+    "Cổ tay phẳng, khuỷu lên. Nếu cả hai cùng di chuyển thì không có đòn nào khóa.",
+    "Americana và Armbar là hai câu trả lời cho cùng một cánh tay bị kẹp."
+  ],
+  "fixItFast": [
+    "Nếu đòn không khóa, kiểm tra cổ tay có phẳng trên thảm không.",
+    "Nếu họ xoay được bạn, mở rộng đầu gối và hạ hông trước khi nâng lại.",
+    "Nếu khuỷu vẫn nằm dưới, dùng đầu đẩy nó lên rồi khóa lại thế kẹp."
+  ]
+}

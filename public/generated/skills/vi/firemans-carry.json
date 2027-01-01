@@ -1,0 +1,137 @@
+{
+  "id": "firemans-carry",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Fireman's Carry",
+  "aliases": [
+    "firemans carry",
+    "kata guruma",
+    "fireman carry takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "firemans carry",
+    "kata guruma",
+    "takedown",
+    "duck under",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "alternative"
+    },
+    {
+      "id": "double-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "inside-position",
+    "levers",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Luồn: đầu bạn đi dưới tay, sát sườn họ, không đi ra bên.",
+    "Nắm: tay xa nắm chân xa trên đầu gối, tay gần kiểm soát cổ tay.",
+    "Kết thúc: hạ thấp và nâng bằng chân, lăn họ qua vai, rồi ổn định ở trên."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Fireman's Carry, hay Kata Guruma, là đòn vật mà bạn luồn dưới một tay đối thủ, đưa thân họ lên vai rồi lăn họ xuống thảm.",
+  "shortInstruction": "Kiểm soát một cổ tay, luồn đầu dưới tay đó, đặt vai vào nách họ, nắm chân xa, rồi nâng và lăn họ qua lưng.",
+  "summary": "Fireman's Carry ăn khi tay đối thủ duỗi ra hoặc đầu họ cúi xuống. Bạn luồn dưới, đặt vai sau đường nách và dùng chân để nâng và lăn. Thiếu thế nắm chân xa, họ chỉ cần bước ra.",
+  "whyItWorks": [
+    "Luồn dưới tay đặt vai bạn dưới trọng tâm của họ",
+    "Nắm chân xa chặn họ bước ra khỏi đòn",
+    "Nâng bằng chân, không bằng lưng, giúp giữ tải dễ hơn",
+    "Lăn họ qua vai lấy đi nền và đưa họ ngã ngửa"
+  ],
+  "commonMistakes": [
+    "Thử đòn khi họ giữ overhook chặt trên tay bạn luồn",
+    "Quên nắm chân xa, nên họ bước ra",
+    "Nâng bằng lưng thay vì bằng chân",
+    "Luồn quá cao, đầu ở trên thay vì dưới tay họ"
+  ],
+  "coachingCues": [
+    "Kiểm soát cổ tay, luồn dưới tay",
+    "Vai vào nách, chân xa trong tay",
+    "Hạ thấp người, nâng bằng chân",
+    "Lăn họ qua, lên trên"
+  ],
+  "safetySummary": [
+    "Fireman's Carry đưa đối thủ lên vai trước khi họ tiếp đất. Kiểm soát cú lăn và đừng để họ tiếp đất bằng đầu hay cổ.",
+    "Không dùng đòn với bạn tập chưa sẵn sàng được nâng và lăn.",
+    "Tập cú luồn và nắm chân xa chậm trước khi nâng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Kiểm soát một cổ tay, luồn dưới tay, đặt vai vào nách, nắm chân xa, rồi nâng và lăn họ qua.",
+    "decisionTree": [
+      {
+        "condition": "Họ giữ overhook chặt",
+        "action": "đừng ép đòn, dùng duck under hoặc single leg"
+      },
+      {
+        "condition": "Họ rút chân xa ra",
+        "action": "chuyển sang double leg hoặc body lock"
+      },
+      {
+        "condition": "Đòn đã vào vai",
+        "action": "nâng bằng chân và lăn họ qua vai"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu đòn kẹt, chuyển sang single leg",
+      "Nếu bạn ở trên, ổn định thế trước khi tấn công"
+    ]
+  },
+  "moneyDetails": [
+    "Nắm chân xa là cả đòn. Thiếu nó, họ bước ra.",
+    "Hạ thấp người, nâng bằng chân, không bằng lưng."
+  ],
+  "fixItFast": [
+    "Nếu thấy quá nặng, kiểm tra vai có nằm dưới nách không, không phải ở ngực.",
+    "Nếu họ bước ra, bạn chưa nắm chân xa. Nắm lại và thử lại.",
+    "Nếu họ overhook tay luồn, chuyển sang single leg."
+  ]
+}

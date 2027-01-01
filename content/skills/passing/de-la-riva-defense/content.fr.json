@@ -1,0 +1,67 @@
+{
+  "id": "de-la-riva-defense",
+  "locale": "fr",
+  "name": "De La Riva Defense",
+  "description": "De La Riva Defense explique comment dégager le crochet intérieur, enlever la prise sur la jambe et passer la garde. La garde a besoin de votre poids sur le crochet et de votre genou fléchi, la défense commence donc par la posture et la position de la jambe.",
+  "shortInstruction": "Gardez le poids centré et la jambe proche tendue, en arrière. Enlevez la prise sur votre cheville ou votre poignet, reculez la jambe crochetée ou faites un backstep, puis passez au leg drag ou au Knee Cut.",
+  "summary": "La De La Riva guard crochète l’intérieur de votre jambe proche et utilise une prise sur votre cheville ou votre poignet pour vous déséquilibrer vers les balayages et les entrées de clés de jambe. Défendez en gardant le poids hors du crochet, en enlevant la prise et en dégageant le crochet par un recul ou un backstep. Passez du côté dégagé au leg drag ou au Knee Cut.",
+  "whyItWorks": [
+    "Un poids centré les empêche de vous tirer vers l’avant et de côté par le crochet",
+    "Une jambe proche tendue rend le crochet intérieur plus facile à sortir",
+    "Enlever la prise retire le déséquilibre qui prépare toutes les attaques de De La Riva",
+    "Reculer la jambe ouvre l’espace pour dégager le crochet et choisir le passage"
+  ],
+  "commonMistakes": [
+    "Se pencher vers l’avant sur le crochet De La Riva, ce qui leur donne le déséquilibre",
+    "Avancer alors que la jambe crochetée est encore prise",
+    "Ignorer la prise sur votre cheville pendant qu’on se bat contre le crochet",
+    "Essayer le Knee Cut avec le crochet encore derrière le genou"
+  ],
+  "coachingCues": [
+    "Poids centré, hors du crochet",
+    "Enlevez la prise d’abord",
+    "Reculez la jambe ou backstep",
+    "Dégagez le crochet",
+    "Puis leg drag ou Knee Cut"
+  ],
+  "safetySummary": [
+    "La De La Riva guard ouvre sur la X-Guard, la Single Leg X et les clés de jambe. Gardez le genou tendu et sûr quand vous dégagez le crochet.",
+    "Ne tordez pas le genou crocheté pour arracher la jambe.",
+    "Répétez l’enlèvement de prise, le recul et le backstep lentement."
+  ],
+  "keyCorrections": [
+    "Base : gardez le poids centré et hors du crochet De La Riva.",
+    "Jambe : rendez la jambe proche tendue et reculez-la pour dégager le crochet.",
+    "Prise : enlevez leur prise sur votre cheville ou votre poignet avant de passer."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Centrez le poids, enlevez la prise, dégagez le crochet par un recul ou un backstep, puis passez.",
+    "decisionTree": [
+      {
+        "condition": "Ils placent encore la De La Riva guard",
+        "action": "gardez le poids centré et ne vous penchez pas dans le crochet"
+      },
+      {
+        "condition": "Le crochet est posé et ils tirent votre cheville",
+        "action": "enlevez la prise, tendez la jambe proche et reculez-la ou faites un backstep pour dégager le crochet"
+      },
+      {
+        "condition": "Le crochet est dégagé et leur garde s’ouvre",
+        "action": "passez au leg drag ou au Knee Cut"
+      }
+    ],
+    "exitStrategies": [
+      "Si le crochet se dégage, entrez en headquarters et passez",
+      "S’ils passent en X-Guard ou Single Leg X, passez à la défense correspondante"
+    ]
+  },
+  "moneyDetails": [
+    "Enlevez la prise d’abord. Sans elle, le crochet ne vous soulève pas.",
+    "La jambe proche reste tendue. Une jambe fléchie garde le crochet en place."
+  ],
+  "fixItFast": [
+    "Si le crochet est posé, enlevez la prise sur votre jambe et reculez-la.",
+    "Si vous ne pouvez pas reculer, faites un backstep de l’autre côté et passez.",
+    "S’ils passent en X-Guard ou Single Leg X, changez pour cette défense."
+  ]
+}

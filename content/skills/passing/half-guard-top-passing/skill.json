@@ -1,0 +1,72 @@
+{
+  "id": "half-guard-top-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Half Guard Top Passing",
+  "aliases": [
+    "half guard pass",
+    "passing half guard",
+    "top half guard"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:passing",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "half guard",
+    "passing",
+    "knee cut",
+    "underhook",
+    "flatten"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "headquarters-passing"
+  ],
+  "relatedPositions": [
+    "headquarters-top",
+    "half-guard-bottom",
+    "knee-shield-half-guard"
+  ],
+  "relatedConcepts": [
+    "knee-line",
+    "pressure-direction",
+    "inside-position"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

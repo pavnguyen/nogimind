@@ -1,0 +1,66 @@
+{
+  "id": "uchi-mata-hip-throws",
+  "locale": "en",
+  "name": "Uchi Mata / Hip Throws",
+  "description": "Uchi Mata and Hip Throws are standing throws that use a hip or inner thigh as the fulcrum. In no-gi they start from an underhook or an overhook and a strong body lock, then turn the opponent over your leg or hip.",
+  "shortInstruction": "Win an underhook or a body lock, step in close, place your hip or inner thigh inside their base, then turn and lift to throw them over it.",
+  "summary": "A hip throw works when the opponent weight is on your hip or your leg and their base is broken. Uchi Mata uses the inner thigh as the fulcrum for a far-side throw. The no-gi versions rely on body contact and head position instead of gi grips.",
+  "whyItWorks": [
+    "Stepping close removes the space they need to sprawl or step out",
+    "Putting your hip or inner thigh inside their base makes your body the pivot point",
+    "Breaking posture with the underhook or head position stops them from lifting their weight off your hip",
+    "Turning through with the hips moves their center of mass past your leg, which is what makes them fall"
+  ],
+  "commonMistakes": [
+    "Stepping too far away, so the throw becomes a pull with the arms",
+    "Turning the back without controlling their upper body first",
+    "Trying the throw while their posture is tall and their hips are back",
+    "Throwing sideways instead of turning through with the hips"
+  ],
+  "coachingCues": [
+    "Win the underhook or the body lock first",
+    "Chest to chest, step in close",
+    "Hip or inner thigh inside, turn through",
+    "Head down, hips turn"
+  ],
+  "safetySummary": [
+    "Standing throws can cause hard falls. Control the landing and support the partner down, especially on the head and neck.",
+    "Do not throw a partner who is off balance or unaware in drilling.",
+    "Drill the entry, the turn and the landing at low speed before live rounds."
+  ],
+  "keyCorrections": [
+    "Entry: your chest stays against their chest and your hips are inside their base.",
+    "Fulcrum: the hip goes across their near thigh, or the inner thigh goes high between their legs for Uchi Mata.",
+    "Finish: turn your hips through, keep your head down, and guide them over your leg."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Win upper body control, step close, place the hip or thigh as the fulcrum, then turn through with the hips to throw.",
+    "decisionTree": [
+      {
+        "condition": "They keep distance and posture tall",
+        "action": "keep fighting for the underhook before you commit to the throw"
+      },
+      {
+        "condition": "They sprawl or step back",
+        "action": "abandon the throw and return to hand fighting or switch to a single leg"
+      },
+      {
+        "condition": "Their weight is on your hip",
+        "action": "turn through and guide them over"
+      }
+    ],
+    "exitStrategies": [
+      "If the throw fails, switch to a single leg or a body lock takedown",
+      "If they take the back, circle out and recover stance"
+    ]
+  },
+  "moneyDetails": [
+    "Share your hips first and the shoulders follow.",
+    "Control the upper body before you turn the back."
+  ],
+  "fixItFast": [
+    "If they step out, win the underhook and close the distance before the next attempt.",
+    "If they stay tall, break posture with head and shoulder pressure first.",
+    "If the throw stalls, stop turning and go to a single leg or a body lock."
+  ]
+}

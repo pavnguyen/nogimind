@@ -1,0 +1,75 @@
+{
+  "id": "calf-slicer-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Calf Slicer Defense",
+  "aliases": [
+    "calf slicer escape",
+    "compression lock defense",
+    "defending calf slicer",
+    "leg compression escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "calf slicer",
+    "defense",
+    "escape",
+    "compression lock",
+    "leg lock",
+    "calf"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "bicep-slicer-defense",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "relatedPositions": [
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "frames"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

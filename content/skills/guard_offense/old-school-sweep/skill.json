@@ -1,0 +1,71 @@
+{
+  "id": "old-school-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Old School Sweep",
+  "aliases": [
+    "old school sweep",
+    "old school half guard sweep",
+    "lockdown old school sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "old school sweep",
+    "sweep",
+    "half guard",
+    "lockdown",
+    "underhook",
+    "dogfight"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "lockdown",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-bottom-escape",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "dogfight"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "connection-before-control"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

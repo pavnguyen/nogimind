@@ -1,0 +1,67 @@
+{
+  "id": "tripod-sweep",
+  "locale": "en",
+  "name": "Tripod Sweep",
+  "description": "The Tripod Sweep is a basic open guard sweep against a standing opponent. One foot on the hip and one foot behind the heel turn their base into a tripod, then push and pull at the same time.",
+  "shortInstruction": "Sit facing them, put one foot on their hip and the other behind their heel. Control their free hand or ankle, then push the hip and pull the heel to tip them backward.",
+  "summary": "The Tripod Sweep works when the opponent stands in your open guard. Put one foot on their hip and the other behind their heel, control a hand or ankle, then push the hip and pull the heel at the same time. They fall over the heel you are holding. Follow them up to top position or the leg.",
+  "whyItWorks": [
+    "The foot on the hip pushes their weight backward",
+    "The foot behind the heel takes their step away and creates the trip",
+    "Pushing and pulling at the same time tips their base over the heel",
+    "A grip on their hand stops them from posting and recovering"
+  ],
+  "commonMistakes": [
+    "Pushing the hip without the foot behind the heel",
+    "Leaving their posting hand free to catch the mat",
+    "Sitting too far away so the hip foot cannot reach",
+    "Sweeping without following up to top position or the leg"
+  ],
+  "coachingCues": [
+    "Foot on hip, foot behind heel",
+    "Hand or ankle controlled",
+    "Push and pull together",
+    "Tip them over the heel",
+    "Follow them up"
+  ],
+  "safetySummary": [
+    "The Tripod Sweep is a low-risk sweep. Keep control of the partner when they fall.",
+    "When you drill it, fall onto the mat with the controlled leg, not on the knee.",
+    "Clear the space around you before live rounds."
+  ],
+  "keyCorrections": [
+    "Foot on the hip: push their weight backward",
+    "Foot behind the heel: pull it toward you to take the step",
+    "Grip: control their hand or ankle so they cannot post"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Put one foot on the hip and one behind the heel, control a hand, then push the hip and pull the heel together.",
+    "decisionTree": [
+      {
+        "condition": "They stand with one leg forward",
+        "action": "put the top foot on their hip and the bottom foot behind their heel"
+      },
+      {
+        "condition": "They post a hand to stop the fall",
+        "action": "control the wrist or ankle before you push and pull"
+      },
+      {
+        "condition": "They step back out of range",
+        "action": "keep the foot on the hip, follow them with your hips and reset the grip"
+      }
+    ],
+    "exitStrategies": [
+      "If they fall, come up to top position or take the leg they give you",
+      "If they step away, come to your feet or reset to Seated Guard"
+    ]
+  },
+  "moneyDetails": [
+    "The sweep is a push and a pull. The hip foot pushes, the heel foot pulls.",
+    "A grip on the hand or ankle stops the post."
+  ],
+  "fixItFast": [
+    "If they do not fall, check the foot behind the heel is really there.",
+    "If they post, control the hand before you push.",
+    "If they step back, follow with your hips before you reset."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "americana",
+  "domain": "submission_systems",
+  "level": "beginner",
+  "name": "Americana",
+  "aliases": [
+    "keylock",
+    "figure-four keylock",
+    "v1"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:submission",
+    "modern-no-gi",
+    "group:mount_attacks"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "shoulder lock",
+    "mount",
+    "side control"
+  ],
+  "modernSystemGroup": "mount_attacks",
+  "relatedSkills": [
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-control",
+      "type": "supporting"
+    },
+    {
+      "id": "arm-triangle-mount",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "side-control-pin"
+  ],
+  "relatedPositions": [
+    "mount-top",
+    "side-control-top",
+    "north-south"
+  ],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "base-balance"
+  ],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

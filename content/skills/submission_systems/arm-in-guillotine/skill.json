@@ -1,0 +1,72 @@
+{
+  "id": "arm-in-guillotine",
+  "domain": "submission_systems",
+  "level": "intermediate",
+  "name": "Arm-In Guillotine",
+  "aliases": [
+    "arm in guillotine",
+    "arm-in choke",
+    "high elbow guillotine"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:front-headlock",
+    "modern-no-gi",
+    "group:front_headlock"
+  ],
+  "keywords": [
+    "arm-in guillotine",
+    "guillotine",
+    "front headlock",
+    "choke",
+    "neck"
+  ],
+  "modernSystemGroup": "front_headlock",
+  "relatedSkills": [
+    {
+      "id": "guillotine-system",
+      "type": "chain"
+    },
+    {
+      "id": "high-wrist-guillotine",
+      "type": "alternative"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "supporting"
+    },
+    {
+      "id": "darce-choke",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "front-headlock-system"
+  ],
+  "relatedPositions": [
+    "front-headlock-top",
+    "front-headlock-bottom",
+    "closed-guard"
+  ],
+  "relatedConcepts": [
+    "head-position",
+    "elbow-knee-connection",
+    "control-before-submission"
+  ],
+  "archetypeIds": [
+    "front-headlock-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

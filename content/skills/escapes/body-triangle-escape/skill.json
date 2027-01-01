@@ -1,0 +1,67 @@
+{
+  "id": "body-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Body Triangle Escape",
+  "aliases": [
+    "body triangle escape",
+    "back triangle escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "body triangle",
+    "escape",
+    "back control",
+    "ribs",
+    "lock"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "body-triangle-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "back-escape",
+    "back-survival"
+  ],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "exposure-before-finish"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

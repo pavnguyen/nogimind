@@ -1,0 +1,68 @@
+{
+  "id": "mussolini-lock-defense",
+  "locale": "fr",
+  "name": "Mussolini Lock Defense",
+  "description": "Mussolini Lock Defense explique comment arrêter la clé de tibia avant la mise en place de l’ancre et comment ramener le pied quand leurs jambes croisent votre Achilles. La clé n’existe que tant que votre pied reste de l’autre côté de votre ligne médiane.",
+  "shortInstruction": "Gardez le pied de votre côté de la ligne médiane, pointez le pied et gardez le genou fléchi. S’ils tirent le pied de l’autre côté, ramenez-le avant que leurs jambes ne se croisent. Si l’avant-bras se pose sur votre tibia, tapez.",
+  "summary": "Le Mussolini Lock est une clé de tibia en Cross-Achilles depuis le 50/50. L’attaquant fait passer votre pied de l’autre côté de votre ligne médiane, croise ses jambes sur votre Achilles, pose son avant-bras sur le bas de votre tibia et tourne le buste. Défendez avant le croisement : gardez le pied de votre côté, ramenez-le tôt, gardez la Knee Line. Quand l’ancre est posée, tapez.",
+  "whyItWorks": [
+    "Un pied de votre côté de la ligne médiane retire le levier nécessaire à la clé",
+    "Ramener le pied avant le croisement des jambes empêche l’ancre de se former",
+    "Un genou fléchi rend le blocage du bas du tibia plus difficile",
+    "Garder la Knee Line l’empêche de tourner le genou pour finir"
+  ],
+  "commonMistakes": [
+    "Laisser le pied passer de l’autre côté de la ligne médiane",
+    "Chercher le talon au lieu de ramener le pied",
+    "Tourner le dos, ce qui ouvre le backside",
+    "Attendre que l’avant-bras soit posé sur le tibia pour réagir",
+    "Tendre la jambe dans la cisaille"
+  ],
+  "coachingCues": [
+    "Pied de votre côté",
+    "Ramenez, ne cherchez pas le talon",
+    "Genou fléchi",
+    "Knee Line ou tap",
+    "Avant-bras posé ? Tapez"
+  ],
+  "safetySummary": [
+    "Le Mussolini Lock cisaille le bas du tibia contre la cheville. Appliquez-le lentement en exercice et arrêtez au tap.",
+    "Si son avant-bras se pose sur votre tibia et que la rotation commence, tapez tôt.",
+    "Ne tordez pas le pied pour tester la clé."
+  ],
+  "keyCorrections": [
+    "Pied : gardez-le de votre côté de la ligne médiane, pointez le pied.",
+    "Genou : gardez-le fléchi et ramenez-le au-delà de leur ligne.",
+    "Timing : ramenez le pied avant que leurs jambes ne se croisent sur votre Achilles."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gardez le pied de votre côté de la ligne médiane, ramenez-le tôt et gardez la Knee Line. Si l’ancre est posée, tapez.",
+    "decisionTree": [
+      {
+        "condition": "Il cherche à faire passer votre pied de l’autre côté",
+        "action": "pointez le pied et ramenez-le de votre côté avant le croisement"
+      },
+      {
+        "condition": "Le pied est passé mais l’ancre n’est pas posée",
+        "action": "fléchissez le genou et ramenez le pied, ou dégagez sa Knee Line et redressez-vous"
+      },
+      {
+        "condition": "Son avant-bras est posé sur votre tibia et son corps bloque le pied",
+        "action": "tapez"
+      }
+    ],
+    "exitStrategies": [
+      "Levez-vous ou récupérez la garde si le pied revient tôt",
+      "S’il passe au Heel Hook, cachez le talon et dégagez la Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "La défense se gagne avant le croisement : gardez le pied de votre côté.",
+    "Ramenez le pied, pas le talon."
+  ],
+  "fixItFast": [
+    "S’il tire votre pied de l’autre côté, pointez le pied et tirez-le d’un coup sec.",
+    "Si ses jambes croisent sur votre Achilles, tapez.",
+    "Si la cisaille est lancée, tapez."
+  ]
+}

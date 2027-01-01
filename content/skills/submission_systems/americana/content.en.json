@@ -1,0 +1,66 @@
+{
+  "id": "americana",
+  "locale": "en",
+  "name": "Americana",
+  "description": "The Americana, or keylock, is a shoulder lock that pins the opponent wrist to the mat and lifts the elbow. From mount or side control you trap the wrist, then press the elbow up and over toward the head.",
+  "shortInstruction": "Trap their wrist to the mat, thread your other arm under the elbow, grip your own wrist, then lift the elbow and turn the shoulder.",
+  "summary": "The Americana attacks the shoulder by pinning the wrist and bending the elbow toward the head. It is a basic pin-based submission. The finish depends on a wide base and a controlled elbow lift, not on arm strength.",
+  "whyItWorks": [
+    "Pinning the wrist to the mat removes the hand from the grip fight",
+    "Lifting the elbow turns the humerus while the shoulder stays pinned, which loads the joint",
+    "Your figure-four grip ties the trapped wrist to your own arm so the shoulder has nowhere to rotate",
+    "The base and your chest stay heavy, so the opponent cannot roll out during the lift"
+  ],
+  "commonMistakes": [
+    "Lifting the wrist and elbow together, so the whole arm moves and the shoulder is not isolated",
+    "Leaving a gap between the wrist and the mat",
+    "Losing the base and getting rolled while the grip is set",
+    "Trying to force the lock when their elbow is still on the mat"
+  ],
+  "coachingCues": [
+    "Wrist flat on the mat",
+    "Thread under the elbow, lock your own wrist",
+    "Lift the elbow, turn the shoulder",
+    "Heavy hips, wide knees"
+  ],
+  "safetySummary": [
+    "The Americana attacks the shoulder joint. Apply it slowly and stop at the tap, since shoulder injuries can limit training for a long time.",
+    "Do not jerk the elbow or add sudden body weight once the grip is in place.",
+    "Keep your own base before you add pressure, so you do not fall into the lock yourself."
+  ],
+  "keyCorrections": [
+    "Wrist: keep it flat on the mat and below the shoulder line, not out to the side.",
+    "Grip: your forearm goes under their elbow, your hand grabs your own wrist in a figure-four.",
+    "Finish: lift their elbow toward their head while your chest stays heavy on their shoulder."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Pin the wrist, thread under the elbow, close the figure-four, then lift the elbow and rotate the shoulder toward the head.",
+    "decisionTree": [
+      {
+        "condition": "They straighten the arm",
+        "action": "switch to the Armbar, the arm is now exposed"
+      },
+      {
+        "condition": "They roll toward you",
+        "action": "widen your base and let them roll while you keep the grip"
+      },
+      {
+        "condition": "They hide the hand under the body",
+        "action": "use your head and shoulder to lift the elbow out, or switch to the Kimura"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm straightens, finish with the Armbar",
+      "If they hide the hand, switch to the Kimura or the arm triangle"
+    ]
+  },
+  "moneyDetails": [
+    "Wrist flat, elbow up. If both move together, nothing locks.",
+    "The Americana and the Armbar are two answers to the same trapped arm."
+  ],
+  "fixItFast": [
+    "If nothing locks, check the wrist is pinned flat on the mat.",
+    "If they roll you, widen the knees and drop the hips before lifting again.",
+    "If the elbow stays down, use your head to lift it, then re-close the grip."
+  ]
+}

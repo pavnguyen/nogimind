@@ -1,0 +1,138 @@
+{
+  "id": "crucifix-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Crucifix Escape",
+  "aliases": [
+    "crucifix escape",
+    "escape from crucifix"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "crucifix",
+    "escape",
+    "arm trapped",
+    "back control",
+    "position"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "crucifix-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "side-control-bottom",
+    "turtle-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Cou : le bras libre reste sur le cou ou le bras qui étrangle, pas au sol.",
+    "Angle : roulez vers le côté du bras piégé pour relâcher la prise.",
+    "Récupération : ramenez les genoux et récupérez la garde dès que le bras est libre."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Crucifix Escape traite un contrôle où l’un de vos bras est piégé dans votre dos ou en travers du corps et où l’adversaire contrôle votre dos. Le but est de libérer le bras piégé et de revenir à une défense classique sans exposer le cou.",
+  "shortInstruction": "Protégez le cou avec le bras libre, travaillez la prise sur le bras piégé, puis roulez vers le bras piégé pour le libérer et récupérer la garde.",
+  "summary": "Le Crucifix est dangereux car un bras manque à la défense. L’échappée commence par le bras libre qui protège le cou, puis par le travail de la prise sur le bras piégé. Rouler vers le côté piégé, et non à l’opposé, est la direction qui libère le bras.",
+  "whyItWorks": [
+    "Le bras libre sur le cou gagne du temps pour travailler le bras",
+    "Rouler vers le bras piégé change l’angle de la prise et crée du jeu",
+    "Libérer le bras rend la défense à deux mains et arrête la finition",
+    "Revenir en garde ou en side control met fin au contrôle avant la strangulation"
+  ],
+  "commonMistakes": [
+    "Tirer le bras piégé droit en arrière contre la prise au lieu de changer l’angle",
+    "Rouler à l’opposé du côté piégé, ce qui resserre le contrôle",
+    "Laisser le cou libre pendant que les deux mains luttent",
+    "Se relever avec le bras encore piégé"
+  ],
+  "coachingCues": [
+    "Bras libre sur le cou d’abord",
+    "Roulez vers le bras piégé",
+    "Libérez le bras, puis récupérez la garde",
+    "Ne roulez pas à l’opposé"
+  ],
+  "safetySummary": [
+    "Pour celui qui contrôle : ne forcez pas le bras piégé ni le cou pendant la mise en place.",
+    "Pour celui qui sort : tapez si le bras ou l’épaule est attaqué avant la libération.",
+    "Répétez lentement jusqu’à ce que la direction de roulade devienne automatique."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Protéger le cou avec le bras libre, rouler vers le bras piégé pour relâcher la prise, libérer le bras, puis récupérer la garde.",
+    "decisionTree": [
+      {
+        "condition": "Il attaque le cou immédiatement",
+        "action": "bras libre au cou d’abord, puis travail du bras"
+      },
+      {
+        "condition": "Il vous roule sur le côté",
+        "action": "utilisez l’élan pour rouler vers le bras piégé"
+      },
+      {
+        "condition": "Il passe dans le dos",
+        "action": "continuez avec le cadre de Back Survival"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras est libre, récupérez la garde et stabilisez",
+      "S’il prend le dos, passez au Back Survival",
+      "Si vous finissez au-dessus, stabilisez le side control avant d’attaquer"
+    ]
+  },
+  "moneyDetails": [
+    "Le bras libre protège le cou d’abord.",
+    "La roulade va vers le bras piégé, jamais à l’opposé."
+  ],
+  "fixItFast": [
+    "Si le cou est exposé, arrêtez le bras et replacez le bras libre.",
+    "Si la prise reste serrée, roulez plus fort vers le bras piégé au lieu de tirer droit.",
+    "S’il passe dans le dos, utilisez le cadre de Back Survival."
+  ]
+}

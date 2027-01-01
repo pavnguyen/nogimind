@@ -1,0 +1,138 @@
+{
+  "id": "butterfly-sweeps",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Butterfly Sweeps",
+  "aliases": [
+    "butterfly sweep",
+    "butterfly guard sweeps",
+    "hook sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "butterfly guard",
+    "sweep",
+    "hook",
+    "elevation",
+    "over-under"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "inside-position",
+    "connection-before-control"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hooks: the instep sits on the inner thigh, knee bent and close to your chest.",
+    "Posture: your forehead stays under their chin, not behind their hip.",
+    "Finish: extend the sweeping leg, drive your shoulder into their chest, and come up over the top."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Butterfly Sweeps use seated hooks against the opponent inner thighs to lift and tip them over. The sweep works when you keep your head under theirs and connect your upper body before you lift.",
+  "shortInstruction": "Get a hook in on each inner thigh, close the distance with underhooks or head position, then extend one leg and drive forward to tip them over the hook.",
+  "summary": "The Butterfly Sweep tips the opponent over one of your hooks. The sweep does not come from swinging your legs hard. It comes from a tight upper body connection, your head under their chin line, and a lift that moves their hips over your hook. Once they post, the same grip gives you a back take or an arm drag.",
+  "whyItWorks": [
+    "The hook sits on the inner thigh, so extending the leg lifts that side of their hips",
+    "Head position under their chin line breaks their posture and removes their base",
+    "An underhook ties your upper body to theirs, so they move with your lift instead of stepping away",
+    "Lifting along the hook takes away their balance point, which is why they tip over"
+  ],
+  "commonMistakes": [
+    "Swinging the legs without an upper body connection, they simply step back",
+    "Leaning back instead of keeping the chest close to theirs",
+    "Hooks too low on the calf, which lifts the foot instead of the hip",
+    "Trying to sweep while their head and arm are posted inside your guard"
+  ],
+  "coachingCues": [
+    "Hooks tight on the inner thighs",
+    "Head under their chin, chest close",
+    "Extend the leg and drive the shoulder",
+    "Tip them over the hook, then come up on top"
+  ],
+  "safetySummary": [
+    "The landing in a Butterfly Sweep can be awkward if the opponent falls into you. Control the sweep and guide them down rather than dropping them.",
+    "Do not land your weight on their ribs or their head during the finish.",
+    "Start the drill at low speed to learn the head position before the lift."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Place the hooks, connect the upper body, put your head under their chin line, then lift and drive over the hook.",
+    "decisionTree": [
+      {
+        "condition": "They post with the hand on the sweep side",
+        "action": "keep the hook and switch to the arm drag or the back take"
+      },
+      {
+        "condition": "They stand up",
+        "action": "use the hook to wrestle up or shift to a single leg"
+      },
+      {
+        "condition": "They drop their weight back",
+        "action": "extend the hook and lift them over it"
+      }
+    ],
+    "exitStrategies": [
+      "If they post, take the back or the arm drag",
+      "If the sweep stalls, transition to Sumi Gaeshi",
+      "If they stand, come up with a single leg or butterfly wrestle-up"
+    ]
+  },
+  "moneyDetails": [
+    "Head under the chin line, chest to chest. The sweep comes from position, not from leg speed.",
+    "Hook the inner thigh, not the calf."
+  ],
+  "fixItFast": [
+    "If they step away, close the distance with an underhook before lifting.",
+    "If the sweep feels weak, move the hook higher on the inner thigh.",
+    "If they post, stop the sweep and take the arm drag."
+  ]
+}

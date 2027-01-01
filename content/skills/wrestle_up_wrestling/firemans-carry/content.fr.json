@@ -1,0 +1,66 @@
+{
+  "id": "firemans-carry",
+  "locale": "fr",
+  "name": "Fireman's Carry",
+  "description": "Le Fireman's Carry, ou Kata Guruma, est une projection où vous passez sous un bras de l’adversaire, chargez son corps sur vos épaules et le faites rouler au sol.",
+  "shortInstruction": "Contrôlez un poignet, passez la tête sous ce bras, mettez l’épaule dans son aisselle, attrapez la jambe éloignée, puis levez et faites-le rouler par-dessus votre dos.",
+  "summary": "Le Fireman's Carry fonctionne quand le bras de l’adversaire est tendu ou que sa tête descend. Vous passez dessous, placez l’épaule derrière sa ligne d’aisselle et utilisez les jambes pour lever et rouler. Sans la prise de la jambe éloignée, il sort simplement de la projection.",
+  "whyItWorks": [
+    "Passer sous le bras place votre épaule sous son centre de gravité",
+    "Tenir la jambe éloignée l’empêche de reculer hors de la projection",
+    "Lever avec les jambes, pas avec le dos, rend la charge gérable",
+    "Le faire rouler par-dessus l’épaule supprime sa base et le fait atterrir sur le dos"
+  ],
+  "commonMistakes": [
+    "Tenter la projection alors qu’il garde un overhook serré sur votre bras",
+    "Oublier la prise de la jambe éloignée, il sort",
+    "Lever avec le dos au lieu des jambes",
+    "Passer trop haut, tête haute au lieu d’être sous son bras"
+  ],
+  "coachingCues": [
+    "Contrôlez le poignet, passez sous le bras",
+    "Épaule dans l’aisselle, jambe éloignée en main",
+    "Fléchissez, levez avec les jambes",
+    "Faites-le rouler par-dessus, remontez"
+  ],
+  "safetySummary": [
+    "Le Fireman's Carry charge l’adversaire sur vos épaules avant sa chute. Contrôlez la roulade et ne le laissez pas tomber sur la tête ou le cou.",
+    "N’utilisez pas la projection sur un partenaire qui n’est pas prêt à être levé et roulé.",
+    "Répétez le passage sous le bras et la prise de jambe lentement avant la levée."
+  ],
+  "keyCorrections": [
+    "Passage : votre tête passe sous le bras, près de ses côtes, pas sur le côté.",
+    "Prise : la main éloignée prend la jambe au-dessus du genou, le bras proche contrôle le poignet.",
+    "Finition : fléchissez et levez avec les jambes, faites-le rouler par-dessus l’épaule, puis stabilisez au-dessus."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Contrôler un poignet, passer sous le bras, placer l’épaule dans l’aisselle, tenir la jambe éloignée, puis lever et faire rouler.",
+    "decisionTree": [
+      {
+        "condition": "Il garde un overhook serré",
+        "action": "ne forcez pas la projection, utilisez le duck under ou le single leg"
+      },
+      {
+        "condition": "Il retire la jambe éloignée",
+        "action": "passez au double leg ou au body lock"
+      },
+      {
+        "condition": "La projection est chargée",
+        "action": "levez avec les jambes et faites-le rouler par-dessus l’épaule"
+      }
+    ],
+    "exitStrategies": [
+      "Si la projection stagne, passez au single leg",
+      "Si vous finissez au-dessus, stabilisez avant d’attaquer"
+    ]
+  },
+  "moneyDetails": [
+    "La prise de la jambe éloignée est toute la projection. Sans elle, il sort.",
+    "Fléchissez, levez avec les jambes, pas le dos."
+  ],
+  "fixItFast": [
+    "Si c’est trop lourd, vérifiez que l’épaule est sous l’aisselle, pas sur la poitrine.",
+    "S’il sort, vous n’aviez pas la jambe éloignée. Reprenez la prise et réessayez.",
+    "S’il overhook votre bras, passez au single leg."
+  ]
+}

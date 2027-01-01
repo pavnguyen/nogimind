@@ -1,0 +1,138 @@
+{
+  "id": "single-leg-finishes",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Single Leg Finishes",
+  "aliases": [
+    "single leg finish",
+    "finishing the single leg",
+    "run the pipe",
+    "single leg takedown finish"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "single leg",
+    "finish",
+    "run the pipe",
+    "takedown",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "ankle-pick-low-single",
+      "type": "supporting"
+    },
+    {
+      "id": "whizzer",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "hip-line-shoulder-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "single-leg-bjj"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Nắm: chân giữ sát ngực, đầu ở phía trong đầu gối.",
+    "Hông: hông bạn đẩy qua đường hông của họ, không lùi ra.",
+    "Lựa chọn: run the pipe khi họ dồn nặng, shelf khi họ giữ nhẹ, vòng ra sau khi họ quay."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Single Leg Finishes gồm các lựa chọn khi bạn đã có chân: run the pipe, shelf, back step và vòng ra sau khi họ quay lưng. Kết thúc phụ thuộc vào vị trí hông và thăng bằng của họ, không phải kéo mạnh hơn.",
+  "shortInstruction": "Giữ chân sát ngực, đẩy hông qua khe, rồi chọn cách kết thúc theo cách họ phòng thủ: run the pipe, shelf chân, hoặc vòng ra sau.",
+  "summary": "Hầu hết single leg hỏng ở bước kết thúc chứ không phải bước vào. Khi đã giữ chân, lựa chọn phụ thuộc vào thăng bằng của họ. Nếu họ dồn nặng lên chân, run the pipe. Nếu họ giữ nhẹ, nâng và shelf. Nếu họ quay lưng, vòng ra sau.",
+  "whyItWorks": [
+    "Giữ chân sát ngực chặn họ kéo chân về thảm",
+    "Đẩy hông qua đường hông của họ lấy đi nền",
+    "Run the pipe cắt chân ngang và buộc họ nhảy lò cò, phá thăng bằng",
+    "Shelf đưa đầu gối họ lên vai bạn, trọng lượng họ rời thảm và dễ di chuyển hơn"
+  ],
+  "commonMistakes": [
+    "Kéo chân bằng tay trong khi hông vẫn ở sau",
+    "Đứng cao với chân, để họ giữ thăng bằng và phòng thủ",
+    "Để chân xa ngực, nên họ duỗi ra được",
+    "Chọn cách kết thúc trước khi xem họ phòng thủ thế nào"
+  ],
+  "coachingCues": [
+    "Chân sát ngực",
+    "Hông tới qua, đầu thấp",
+    "Run the pipe hoặc shelf, theo thăng bằng của họ",
+    "Vòng ra sau nếu họ quay"
+  ],
+  "safetySummary": [
+    "Kết thúc single leg có thể làm đối thủ ngã khó. Kiểm soát chân và dẫn họ xuống thay vì thả.",
+    "Không xoắn chân hay đầu gối bị kẹp để ép kết thúc.",
+    "Tập kết thúc với bạn tập ở nửa lực trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ chân sát, đẩy hông qua, rồi chọn cách kết thúc theo thăng bằng của đối thủ: run the pipe, shelf, hoặc vòng ra sau.",
+    "decisionTree": [
+      {
+        "condition": "Họ dồn trọng lượng lên chân bị giữ",
+        "action": "run the pipe, cắt chân ngang để họ phải nhảy"
+      },
+      {
+        "condition": "Họ nhấc trọng lượng khỏi chân",
+        "action": "shelf đầu gối lên vai và đẩy qua"
+      },
+      {
+        "condition": "Họ quay lưng lại",
+        "action": "vòng ra sau và bắt back"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời ra, về thế đứng và vào lại",
+      "Nếu họ sprawl, vào front headlock",
+      "Nếu bạn ở trên, ổn định trước khi tấn công"
+    ]
+  },
+  "moneyDetails": [
+    "Kết thúc bắt đầu ở ngực bạn. Chân rời ngực thì không còn đòn vật.",
+    "Chọn cách kết thúc theo thăng bằng của họ, không theo ý bạn."
+  ],
+  "fixItFast": [
+    "Nếu họ kéo chân về, siết chân sát ngực trước tiên.",
+    "Nếu bị kẹt, đẩy hông qua thay vì đứng ôm chân.",
+    "Nếu họ quay lưng, ngừng run the pipe và vòng ra sau."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "uchi-mata-hip-throws",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Uchi Mata / Hip Throws",
+  "aliases": [
+    "uchi mata",
+    "hip throw",
+    "o goshi",
+    "harai goshi"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "uchi mata",
+    "hip throw",
+    "takedown",
+    "underhook",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "body-lock-takedown",
+      "type": "chain"
+    },
+    {
+      "id": "hand-fighting",
+      "type": "supporting"
+    },
+    {
+      "id": "duck-under",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hip-line-shoulder-line",
+    "base-balance",
+    "angle-creation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bước vào: ngực bạn sát ngực họ và hông nằm trong nền của họ.",
+    "Điểm tựa: hông đi ngang qua đùi gần của họ, hoặc mặt trong đùi đưa cao giữa hai chân cho Uchi Mata.",
+    "Kết thúc: xoay hông qua, giữ đầu thấp và dẫn họ qua chân bạn."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Uchi Mata và Hip Throws là các đòn quật đứng dùng hông hoặc mặt trong đùi làm điểm tựa. Trong no-gi, đòn bắt đầu từ underhook hoặc overhook và body lock chắc, rồi xoay đối thủ qua chân hoặc hông.",
+  "shortInstruction": "Thắng underhook hoặc body lock, bước sát, đặt hông hoặc mặt trong đùi vào giữa nền của họ, rồi xoay và nâng để quật họ qua.",
+  "summary": "Hip throw ăn khi trọng lượng đối thủ đã nằm trên hông hoặc chân bạn và nền của họ bị phá. Uchi Mata dùng mặt trong đùi làm điểm tựa cho đòn quật phía xa. Bản no-gi dựa vào tiếp xúc thân và vị trí đầu thay vì nắm áo.",
+  "whyItWorks": [
+    "Bước sát lấy đi khoảng trống họ cần để sprawl hoặc bước ra",
+    "Đưa hông hoặc mặt trong đùi vào giữa nền biến người bạn thành trục xoay",
+    "Phá thế đứng bằng underhook hoặc vị trí đầu chặn họ nhấc trọng lượng khỏi hông bạn",
+    "Xoay hông thông qua đưa trọng tâm họ vượt qua chân bạn, đó là lý do họ ngã"
+  ],
+  "commonMistakes": [
+    "Bước quá xa, đòn quật biến thành cú kéo bằng tay",
+    "Xoay lưng khi chưa kiểm soát phần trên người họ",
+    "Thử quật khi họ đứng cao và hông ở sau",
+    "Quật ngang thay vì xoay hông thông qua"
+  ],
+  "coachingCues": [
+    "Thắng underhook hoặc body lock trước",
+    "Ngực sát ngực, bước vào sát",
+    "Hông hoặc mặt trong đùi vào trong, xoay qua",
+    "Đầu thấp, hông xoay"
+  ],
+  "safetySummary": [
+    "Đòn quật đứng có thể gây ngã mạnh. Kiểm soát cú tiếp đất và đỡ bạn tập xuống, nhất là đầu và cổ.",
+    "Không quật bạn tập đang mất thăng bằng hoặc không chú ý khi tập.",
+    "Tập bước vào, xoay và tiếp đất chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Thắng kiểm soát phần trên, bước sát, đặt hông hoặc đùi làm điểm tựa, rồi xoay hông qua để quật.",
+    "decisionTree": [
+      {
+        "condition": "Họ giữ khoảng cách và đứng cao",
+        "action": "tiếp tục tranh underhook trước khi cam kết đòn quật"
+      },
+      {
+        "condition": "Họ sprawl hoặc bước lùi",
+        "action": "bỏ đòn quật, quay về hand fighting hoặc chuyển sang single leg"
+      },
+      {
+        "condition": "Trọng lượng họ nằm trên hông bạn",
+        "action": "xoay qua và dẫn họ qua chân"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu đòn quật thất bại, chuyển sang single leg hoặc body lock takedown",
+      "Nếu họ bắt back, xoay ra và lấy lại thế đứng"
+    ]
+  },
+  "moneyDetails": [
+    "Đưa hông vào trước, vai sẽ theo sau.",
+    "Kiểm soát phần trên trước khi xoay lưng."
+  ],
+  "fixItFast": [
+    "Nếu họ bước ra, thắng underhook và bước sát trước lần sau.",
+    "Nếu họ đứng cao, phá thế đứng bằng đầu và vai trước.",
+    "Nếu đòn quật kẹt, ngừng xoay và chuyển sang single leg hoặc body lock."
+  ]
+}

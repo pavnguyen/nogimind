@@ -1,0 +1,142 @@
+{
+  "id": "arm-in-guillotine",
+  "domain": "submission_systems",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Arm-In Guillotine",
+  "aliases": [
+    "arm in guillotine",
+    "arm-in choke",
+    "high elbow guillotine"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:front-headlock",
+    "modern-no-gi",
+    "group:front_headlock"
+  ],
+  "keywords": [
+    "arm-in guillotine",
+    "guillotine",
+    "front headlock",
+    "choke",
+    "neck"
+  ],
+  "modernSystemGroup": "front_headlock",
+  "relatedSkills": [
+    {
+      "id": "guillotine-system",
+      "type": "chain"
+    },
+    {
+      "id": "high-wrist-guillotine",
+      "type": "alternative"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "supporting"
+    },
+    {
+      "id": "darce-choke",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "front-headlock-top",
+    "front-headlock-bottom",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "elbow-knee-connection",
+    "control-before-submission"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "front-headlock-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "front-headlock-system"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Choke: the blade of the forearm or the wrist sits under the chin, deep along the neck.",
+    "Grip: the choking hand grabs the wrist of the other arm, and the trapped arm stays inside.",
+    "Finish: elbow tight to your ribs, chest up, then lean back and lift."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Arm-In Guillotine is a front headlock choke where the opponent neck is trapped together with one of their arms. The arm fills the space around the neck, so the choke bites with less squeeze than an arm-out guillotine.",
+  "shortInstruction": "Trap their neck and one arm in a figure-four-like wrap, bring your choking elbow to your ribs, then extend your body to lift the choke.",
+  "summary": "In the Arm-In Guillotine one of the opponent arms stays inside your grip. That arm closes the gap on the side of the neck and makes the choke tighter. The finish comes from chest and elbow position, not from squeezing with the arms.",
+  "whyItWorks": [
+    "The trapped arm fills the space on one side of the neck, so the choke closes with less travel",
+    "Bringing your elbow to your ribs makes the forearm the choking edge instead of the bicep",
+    "Extending your body lifts their head away from their base and adds pressure to the neck",
+    "The position connects to the D’Arce and the anaconda from the same front headlock control"
+  ],
+  "commonMistakes": [
+    "Squeezing with the arms instead of keeping the elbow tight to the ribs",
+    "Leaving the opponent head below their hips so they can drive forward and escape",
+    "Locking the choke on the chin instead of under the neck",
+    "Holding the grip while the opponent posture holds, instead of re-angling the body"
+  ],
+  "coachingCues": [
+    "Chin over the neck, arm stays inside",
+    "Elbow to the ribs",
+    "Lift the head, then extend",
+    "Angle off, do not square up"
+  ],
+  "safetySummary": [
+    "The Arm-In Guillotine is a blood choke and can put a partner to sleep quickly. Apply it with control and release as soon as they tap.",
+    "Do not crank the neck or drop your weight on the head once the grip is locked.",
+    "Beginners should drill the grip and the angle before they add speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Trap the neck and one arm in the front headlock, close the space with the elbow to the ribs, then lift and extend the body.",
+    "decisionTree": [
+      {
+        "condition": "They posture up with the trapped arm",
+        "action": "keep the elbow tight and pull your chest toward their shoulder"
+      },
+      {
+        "condition": "They turn away from the choke",
+        "action": "switch to the D’Arce or the anaconda on the turn"
+      },
+      {
+        "condition": "They grip your hand to peel the choke",
+        "action": "angle your hips to the outside and re-tighten the elbow"
+      }
+    ],
+    "exitStrategies": [
+      "If the choke stalls, go to the D’Arce as they turn in",
+      "If they clear the neck, return to front headlock control"
+    ]
+  },
+  "moneyDetails": [
+    "The trapped arm is the choke: keep it inside and the neck closes on its own.",
+    "Elbow to the ribs, chest tall: this is the finish, not the squeeze."
+  ],
+  "fixItFast": [
+    "If it feels like a face lock, slide the wrist deeper under the chin.",
+    "If they posture, bring your chest to their shoulder and pull the elbow to your ribs.",
+    "If they turn, let the guillotine go and take the D’Arce or the anaconda."
+  ]
+}

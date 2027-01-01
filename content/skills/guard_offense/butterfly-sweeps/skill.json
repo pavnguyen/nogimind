@@ -1,0 +1,67 @@
+{
+  "id": "butterfly-sweeps",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Butterfly Sweeps",
+  "aliases": [
+    "butterfly sweep",
+    "butterfly guard sweeps",
+    "hook sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "butterfly guard",
+    "sweep",
+    "hook",
+    "elevation",
+    "over-under"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "inside-position",
+    "connection-before-control"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

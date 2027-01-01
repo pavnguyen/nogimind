@@ -1,0 +1,136 @@
+{
+  "id": "kimura-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Kimura Defense",
+  "aliases": [
+    "kimura escape",
+    "defending the kimura",
+    "escape kimura"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "kimura",
+    "defense",
+    "escape",
+    "shoulder",
+    "grip"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-bottom",
+    "mount-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "levers"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Khuỷu: giữ sát sườn, phía trước thân.",
+    "Tay: giấu gần ngực hoặc giữa hai chân để không bị cô lập.",
+    "Thoát: xoay vào đối thủ hoặc lăn qua, rồi kéo khuỷu ra."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Kimura Defense là cách chặn đòn khóa vai trước khi thế kẹp hình bốn vào và cách thoát khi thế kẹp đã khóa. Mấu chốt là giữ khuỷu sát người và không để cánh tay xa ra.",
+  "shortInstruction": "Giữ khuỷu sát sườn, giấu bàn tay, và xoay vào phía đối thủ hoặc lăn theo lực ép thay vì kéo ra xa.",
+  "summary": "Kimura cần cổ tay bị giữ và khuỷu tay bạn gập góc vuông. Phòng thủ bắt đầu bằng việc giấu bàn tay và giữ khuỷu gần người. Nếu thế kẹp đã đóng, xoay vào đối thủ hoặc lăn qua đòn để giảm lực ép và gỡ tay.",
+  "whyItWorks": [
+    "Khuỷu sát người lấy đi góc vuông mà Kimura cần",
+    "Giấu bàn tay chặn cổ tay bị cô lập",
+    "Xoay vào đối thủ rút ngắn đòn bẩy mà đòn khóa cần",
+    "Lăn theo lực ép giữ vai trong tầm an toàn trong khi gỡ thế kẹp"
+  ],
+  "commonMistakes": [
+    "Kéo thẳng tay ra xa đối thủ, tạo góc cho họ",
+    "Để bàn tay lộ ra chỗ họ bắt được",
+    "Xoay ra xa khi đòn đã khóa, làm nặng vai",
+    "Đợi đến khi thế kẹp hình bốn vào rồi mới phản ứng"
+  ],
+  "coachingCues": [
+    "Khuỷu vào sườn, giấu bàn tay",
+    "Xoay vào, đừng kéo ra xa",
+    "Lăn theo lực ép",
+    "Nắm cổ tay mình để chặn thế kẹp"
+  ],
+  "safetySummary": [
+    "Kimura tấn công khớp vai. Ép chậm và dừng khi tap, vì chấn thương vai mất lâu hồi phục.",
+    "Không bẻ tay ra sau lưng khi vai đã bị xoay.",
+    "Tập xoay và lăn chậm để vai luôn ở tầm an toàn."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ khuỷu sát, giấu bàn tay, rồi xoay vào đối thủ hoặc lăn theo lực ép để gỡ tay.",
+    "decisionTree": [
+      {
+        "condition": "Thế kẹp chưa vào",
+        "action": "ép khuỷu vào và giấu bàn tay trước khi họ khóa hình bốn"
+      },
+      {
+        "condition": "Thế kẹp hình bốn đã vào",
+        "action": "lăn theo lực ép và xoay vào đối thủ"
+      },
+      {
+        "condition": "Họ đang kết thúc và vai đã xoay",
+        "action": "tap, đừng chống giới hạn cuối"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại guard hoặc xoay nghiêng người",
+      "Nếu họ chuyển sang Armbar, dùng Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Khuỷu sát, bàn tay giấu. Kimura cần khoảng trống bạn cho nó.",
+    "Xoay vào hoặc lăn theo, không bao giờ kéo ra xa."
+  ],
+  "fixItFast": [
+    "Nếu họ bắt được cổ tay, ép khuỷu vào sườn ngay.",
+    "Nếu đòn đã khóa, lăn theo lực ép và xoay vào họ.",
+    "Nếu vai đã xoay và khóa, tap."
+  ]
+}

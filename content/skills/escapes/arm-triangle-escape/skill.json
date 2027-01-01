@@ -1,0 +1,66 @@
+{
+  "id": "arm-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Arm Triangle Escape",
+  "aliases": [
+    "arm triangle escape",
+    "katagatame escape",
+    "head and arm choke defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "arm triangle",
+    "escape",
+    "defense",
+    "mount",
+    "side control"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "arm-triangle-mount",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedConcepts": [
+    "frames",
+    "early-vs-late-defense",
+    "pressure-direction"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "armbar-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Armbar Defense",
+  "aliases": [
+    "armbar escape",
+    "defending the armbar",
+    "escape armbar"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "armbar",
+    "defense",
+    "escape",
+    "arm",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "armbar-system",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

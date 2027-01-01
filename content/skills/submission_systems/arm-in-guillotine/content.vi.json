@@ -1,0 +1,66 @@
+{
+  "id": "arm-in-guillotine",
+  "locale": "vi",
+  "name": "Arm-In Guillotine",
+  "description": "Arm-In Guillotine là đòn nghẹt từ front headlock, trong đó cổ đối thủ bị kẹp cùng một tay của họ. Cánh tay đó lấp khoảng trống quanh cổ, nên đòn ăn với ít lực siết hơn guillotine thường.",
+  "shortInstruction": "Kẹp cổ và một tay của họ vào thế kẹp, đưa khuỷu tay siết vào sườn, rồi duỗi người để nâng và siết đòn.",
+  "summary": "Trong Arm-In Guillotine, một tay đối thủ nằm bên trong thế kẹp. Tay đó làm kín khoảng trống một bên cổ và giúp đòn siết chặt hơn. Kết thúc đòn đến từ vị trí ngực và khuỷu tay, không phải từ sức siết của hai cánh tay.",
+  "whyItWorks": [
+    "Tay bị kẹp lấp một bên cổ, nên đòn kín với ít quãng đường hơn",
+    "Đưa khuỷu tay vào sườn biến cẳng tay thành cạnh siết thay vì bắp tay",
+    "Duỗi người nâng đầu họ ra khỏi thế đứng và tăng áp lực lên cổ",
+    "Thế này nối trực tiếp với D’Arce và anaconda từ cùng một front headlock"
+  ],
+  "commonMistakes": [
+    "Siết bằng hai tay thay vì giữ khuỷu tay sát sườn",
+    "Để đầu đối thủ thấp hơn hông, nên họ lao tới và thoát",
+    "Kẹp vào cằm thay vì luồn dưới cổ",
+    "Giữ nguyên thế kẹp khi họ đang chống người, thay vì đổi góc thân"
+  ],
+  "coachingCues": [
+    "Cằm tựa cổ, tay họ ở trong",
+    "Khuỷu tay vào sườn",
+    "Nâng đầu, rồi duỗi người",
+    "Nghiêng người ra ngoài, đừng thẳng góc"
+  ],
+  "safetySummary": [
+    "Arm-In Guillotine là đòn nghẹt mạch máu và có thể làm bạn tập ngất nhanh. Siết có kiểm soát và nhả ngay khi họ tap.",
+    "Không bẻ cổ hay dồn trọng lượng lên đầu khi thế kẹp đã khóa.",
+    "Người mới nên tập thế kẹp và góc trước khi tăng tốc độ."
+  ],
+  "keyCorrections": [
+    "Đòn: cạnh cẳng tay hoặc cổ tay nằm dưới cằm, đi sâu dọc theo cổ.",
+    "Thế kẹp: tay siết nắm cổ tay tay kia, tay đối thủ vẫn ở bên trong.",
+    "Kết thúc: khuỷu tay sát sườn, ngực cao, rồi ngả người ra sau và nâng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Kẹp cổ và một tay trong front headlock, khóa khoảng trống bằng khuỷu tay vào sườn, rồi nâng và duỗi người.",
+    "decisionTree": [
+      {
+        "condition": "Họ chống người lên bằng tay bị kẹp",
+        "action": "giữ khuỷu tay sát và kéo ngực bạn về phía vai họ"
+      },
+      {
+        "condition": "Họ quay lưng lại với đòn",
+        "action": "chuyển sang D’Arce hoặc anaconda theo chiều họ quay"
+      },
+      {
+        "condition": "Họ nắm tay bạn để gỡ thế kẹp",
+        "action": "xoay hông ra ngoài và siết lại khuỷu tay"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu đòn nghẹt không vào, chuyển D’Arce khi họ quay vào",
+      "Nếu họ gỡ được cổ, trở về front headlock control"
+    ]
+  },
+  "moneyDetails": [
+    "Tay bị kẹp chính là đòn: giữ nó bên trong thì cổ tự kín.",
+    "Khuỷu tay vào sườn, ngực cao: đó là cách kết thúc, không phải cách siết."
+  ],
+  "fixItFast": [
+    "Nếu thấy như khóa mặt, luồn cổ tay sâu hơn dưới cằm.",
+    "Nếu họ chống người, đưa ngực về vai họ và kéo khuỷu tay vào sườn.",
+    "Nếu họ quay, bỏ guillotine và bắt D’Arce hoặc anaconda."
+  ]
+}

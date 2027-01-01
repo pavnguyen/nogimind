@@ -1,0 +1,73 @@
+{
+  "id": "rear-naked-choke-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Rear Naked Choke Defense",
+  "aliases": [
+    "RNC defense",
+    "rear naked choke escape",
+    "defending the back choke",
+    "choke defense from the back"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "rear naked choke",
+    "defense",
+    "escape",
+    "back control",
+    "hand fight",
+    "chin tuck"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "rear-naked-choke-system",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "back-survival",
+      "type": "chain"
+    },
+    {
+      "id": "body-triangle-escape",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "back-survival"
+  ],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "hip-line-shoulder-line",
+    "frames"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

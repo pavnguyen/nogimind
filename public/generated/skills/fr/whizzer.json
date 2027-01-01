@@ -1,0 +1,144 @@
+{
+  "id": "whizzer",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Whizzer",
+  "aliases": [
+    "whizzer",
+    "whizzer defense",
+    "overhook defense",
+    "single leg defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "whizzer",
+    "single leg defense",
+    "overhook",
+    "sprawl",
+    "takedown defense"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "supporting"
+    },
+    {
+      "id": "sprawl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "front-headlock-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "inside-position",
+    "head-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Overhook : votre bras s’enroule par-dessus le sien et votre main tient votre poitrine ou votre poignet.",
+    "Hanches : elles reculent et descendent avant que l’épaule pousse.",
+    "Finition : sortez la jambe piégée en tournant, puis passez derrière ou au front headlock."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Whizzer est un overhook utilisé pour défendre un single leg. Quand l’adversaire tient votre jambe et pousse, vous enroulez son bras d’un overhook, reculez les hanches et utilisez son propre bras pour repousser ou tourner.",
+  "shortInstruction": "Passez en overhook sur son bras, reculez les hanches et sprawlez, puis poussez l’overhook vers le bas et sortez la jambe ou passez derrière.",
+  "summary": "Le Whizzer est un cadre défensif contre le single leg. Il n’arrête pas la projection à lui seul. L’overhook, la pression des hanches et une rotation créent l’angle pour libérer la jambe ou prendre le dos.",
+  "whyItWorks": [
+    "Un overhook sur le bras neutralise le bras qui tient votre jambe",
+    "Reculer les hanches retire votre poids de sa poussée",
+    "Pousser l’overhook vers le bas casse sa posture et affaiblit la prise de jambe",
+    "Sortir la jambe change l’angle, il ne peut plus finir"
+  ],
+  "commonMistakes": [
+    "Tenir l’overhook sans reculer les hanches, il passe au travers",
+    "Essayer de lever la jambe avec les mains alors que sa prise est encore serrée",
+    "Tourner le dos avec le whizzer, ce qui expose le dos",
+    "Rester accroché à l’overhook sans sortir la jambe"
+  ],
+  "coachingCues": [
+    "Whizzer le bras, puis hanches en arrière",
+    "Sprawlez et poussez l’épaule vers le bas",
+    "Sortez la jambe en tournant",
+    "Puis passez derrière ou au front headlock"
+  ],
+  "safetySummary": [
+    "Reculer les hanches en sprawl peut amener votre poids sur la tête et le cou du partenaire. Gardez poitrine et genoux contrôlés.",
+    "Ne forcez pas l’overhook, surtout si le bras du partenaire est déjà tendu dans la tentative.",
+    "Répétez la rotation et le passage derrière lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Overhooker le bras, reculer les hanches pour stopper la poussée, puis sortir la jambe et passer derrière.",
+    "decisionTree": [
+      {
+        "condition": "Il pousse droit",
+        "action": "sprawlez fort, hanches en arrière, poussez l’overhook vers le bas"
+      },
+      {
+        "condition": "Il change du côté éloigné de la jambe",
+        "action": "re-tournez et utilisez le whizzer pour garder sa posture cassée"
+      },
+      {
+        "condition": "Il se relève avec la jambe",
+        "action": "gardez le whizzer et passez derrière pendant sa remontée"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, passez derrière ou prenez le front headlock",
+      "S’il lève la jambe, passez au Sumi Gaeshi ou au sit through",
+      "Si vous finissez dessous, récupérez la garde au lieu de lutter sur la prise"
+    ]
+  },
+  "moneyDetails": [
+    "Le whizzer est un cadre, pas une finition. C’est la rotation qui libère la jambe.",
+    "Hanches en arrière avant l’épaule vers le bas."
+  ],
+  "fixItFast": [
+    "S’il pousse encore, reculez plus les hanches au lieu de tirer la jambe.",
+    "Si la jambe ne sort pas, tournez le genou vers l’extérieur et re-sprawlez.",
+    "S’il vous soulève, abandonnez le whizzer et faites un sit through ou un Sumi Gaeshi."
+  ]
+}

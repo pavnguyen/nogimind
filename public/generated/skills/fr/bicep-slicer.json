@@ -1,0 +1,137 @@
+{
+  "id": "bicep-slicer",
+  "domain": "submission_systems",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Bicep Slicer",
+  "aliases": [
+    "bicep crush",
+    "elbow slicer"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:specialized",
+    "risk:high",
+    "family:compression",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "bicep slicer",
+    "compression",
+    "elbow",
+    "armbar counter"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-top",
+    "mount-top",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "leg-lock-safety-hierarchy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "armbar-system",
+    "leg-lock-safety-basics"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Coin : l’avant-bras se replie complètement contre le bras, sans espace au coude.",
+    "Prise : le verrou se ferme autour du poignet et le corps ajoute la pression, pas seulement les mains.",
+    "Direction : la pression va dans le pli du coude et le biceps, jamais dans le cou ou le visage."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Bicep Slicer est une clé en compression sur le bras. Vous pliez l’avant-bras contre le bras et pressez l’articulation du coude ou le biceps dans un coin serré. Il sert souvent quand l’Armbar est défendu et que le bras reste fléchi.",
+  "shortInstruction": "Coincez son avant-bras avec votre tibia ou votre cuisse, enfilez son poignet, pliez le coude avec un verrou serré et amenez le corps pour fermer.",
+  "summary": "Le Bicep Slicer comprime les muscles et l’articulation du bras comme le Calf Slicer comprime la jambe. Le coude reste plié et l’avant-bras est replié. C’est une attaque secondaire, utile quand le bras est piégé et l’Armbar tendu bloqué.",
+  "whyItWorks": [
+    "Replier l’avant-bras contre le bras comprime le biceps et le coude dans un espace très réduit",
+    "Le tibia ou la cuisse sert de coin et empêche l’avant-bras de fuir",
+    "Votre verrou ferme l’espace et transforme le bras en un seul bloc fixe",
+    "L’attaque est disponible dans la position où l’Armbar est déjà défendu"
+  ],
+  "commonMistakes": [
+    "Tenter le Bicep Slicer avec le bras tendu, alors l’Armbar est la meilleure finition",
+    "Laisser un espace au coude, ce qui permet à l’avant-bras de glisser dehors",
+    "Forcer d’un coup au lieu de fermer le coin étape par étape",
+    "L’utiliser en première attaque au lieu d’une option en chaîne"
+  ],
+  "coachingCues": [
+    "Pliez d’abord le bras",
+    "Tibia ou cuisse dans le pli du coude",
+    "Fermez le verrou, puis amenez le corps",
+    "Coin serré, pression lente"
+  ],
+  "safetySummary": [
+    "Le Bicep Slicer est une compression à haut risque. Il peut blesser le coude, le biceps et l’avant-bras avant un signal clair pour le partenaire.",
+    "Appuyez très lentement et arrêtez au premier inconfort. Pas de secousse ni de rebond.",
+    "Les débutants apprennent la position sans pression avant de l’essayer en opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Plier complètement le bras, mettre le tibia ou la cuisse en coin dans le pli du coude, fermer le verrou, puis serrer avec le corps.",
+    "decisionTree": [
+      {
+        "condition": "Le bras s’étend et le coude s’ouvre",
+        "action": "passez à l’Armbar, l’espace est déjà là"
+      },
+      {
+        "condition": "Il ouvre votre verrou",
+        "action": "refermez la prise sous le coude et tirez le bras contre votre poitrine"
+      },
+      {
+        "condition": "Il roule pour fuir la pression",
+        "action": "suivez la roulade avec le coin, ou passez en mount"
+      }
+    ],
+    "exitStrategies": [
+      "Si le coude s’ouvre, finissez l’Armbar sur le même bras",
+      "Si la prise casse, replacez le coin ou passez au Kimura"
+    ]
+  },
+  "moneyDetails": [
+    "Pliez le coude d’abord, puis placez le coin. Un bras tendu ne comprime rien.",
+    "Le Bicep Slicer est une attaque en chaîne après un Armbar défendu, pas un premier choix."
+  ],
+  "fixItFast": [
+    "Si rien ne comprime, fermez l’espace au coude et pliez complètement l’avant-bras.",
+    "Si l’avant-bras glisse, resserrez le coin tibia ou cuisse et refermez le verrou.",
+    "S’il roule, suivez avec le corps au lieu de tirer des bras."
+  ]
+}

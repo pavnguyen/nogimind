@@ -1,0 +1,77 @@
+{
+  "id": "k-guard-defense",
+  "domain": "passing",
+  "level": "advanced",
+  "name": "K-Guard Defense",
+  "aliases": [
+    "k guard defense",
+    "k-guard escape",
+    "defending k guard",
+    "passing k guard",
+    "k guard counter"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:passing",
+    "modern-no-gi",
+    "group:k_guard"
+  ],
+  "keywords": [
+    "k-guard",
+    "defense",
+    "escape",
+    "passing",
+    "leg lock",
+    "heel hook"
+  ],
+  "modernSystemGroup": "k_guard",
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "headquarters-passing"
+  ],
+  "relatedPositions": [
+    "k-guard-position",
+    "headquarters-top",
+    "outside-ashi"
+  ],
+  "relatedConcepts": [
+    "knee-line",
+    "leg-lock-safety-hierarchy",
+    "inside-position"
+  ],
+  "archetypeIds": [
+    "pressure-passer",
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

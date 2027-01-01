@@ -1,0 +1,67 @@
+{
+  "id": "single-leg-x-defense",
+  "locale": "vi",
+  "name": "Single Leg X Defense",
+  "description": "Single Leg X Defense hướng dẫn cách gỡ chân bị khóa, ngăn họ xoay thành khóa chân và vượt guard. Thế này cho họ một chân của bạn, nên phòng thủ xoay quanh góc và khoảng cách.",
+  "shortInstruction": "Giữ chân bị khóa thẳng và nặng, đẩy hông ra sau và gạt bàn chân họ khỏi hông. Bước chân ra để gỡ, vào headquarters rồi vượt. Nếu họ tìm khóa chân, giấu gót và gỡ Knee Line.",
+  "summary": "Single Leg X kiểm soát một chân bạn bằng cả hai chân họ và mở đường vào Straight Ankle Lock và Heel Hook. Phòng thủ bằng cách giữ chân bị khóa thẳng và nặng, đẩy hông ra sau, gạt bàn chân trên hông ra và bước chân rời. Khi chân đã rời, vượt từ headquarters.",
+  "whyItWorks": [
+    "Chân thẳng và nặng khó gập và khóa hơn chân gập",
+    "Đẩy hông ra sau ngăn họ bước xuống dưới trọng tâm của bạn",
+    "Gạt bàn chân họ khỏi hông lấy đi kiểm soát khoảng cách",
+    "Gỡ chân trước khi vượt ngăn họ nhảy vào khóa chân giữa lúc vượt"
+  ],
+  "commonMistakes": [
+    "Gập đầu gối bị khóa, cho họ góc khóa chân tốt hơn",
+    "Bước tới trước vào Single Leg X và đưa trọng lượng cho họ",
+    "Cố vượt khi móc vẫn còn sau đầu gối",
+    "Bỏ qua gót trong khi chỉ chống móc"
+  ],
+  "coachingCues": [
+    "Chân thẳng và nặng",
+    "Hông ra sau",
+    "Gạt chân trên hông",
+    "Bước chân rời ra",
+    "Giấu gót, rồi vượt"
+  ],
+  "safetySummary": [
+    "Single Leg X dẫn thẳng vào Straight Ankle Lock và Heel Hook. Giữ Knee Line an toàn khi gỡ chân.",
+    "Giấu gót khi họ với tới, và đừng vặn đầu gối ra khỏi móc.",
+    "Tập duỗi chân và đẩy hông ra sau thật chậm."
+  ],
+  "keyCorrections": [
+    "Chân: giữ chân bị khóa thẳng và nặng, không gập.",
+    "Hông: đẩy ra sau trước khi đẩy bàn chân họ.",
+    "Knee Line: giấu gót và gỡ đường trước khi vượt."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ chân bị khóa thẳng và nặng, đẩy hông ra sau, gạt chân trên hông ra và bước chân rời trước khi vượt.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang vào khóa Single Leg X",
+        "action": "giữ chân bị khóa thẳng và trọng lượng thấp, đừng cho họ đầu gối gập"
+      },
+      {
+        "condition": "Khóa đã vào và họ đẩy hoặc kéo hông bạn",
+        "action": "đẩy hông ra sau, gạt bàn chân trên hông ra và bước chân rời"
+      },
+      {
+        "condition": "Chân đã rời nhưng họ với vào khóa chân",
+        "action": "giấu gót, gỡ Knee Line và vào headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời, vào headquarters và vượt",
+      "Nếu họ xoay xuống Saddle, đổi sang Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Chân thẳng và nặng. Đầu gối gập là lời mời.",
+    "Gỡ chân trước khi vượt, nếu không cú vượt thành pha khóa chân."
+  ],
+  "fixItFast": [
+    "Nếu họ khóa Single Leg X, duỗi thẳng chân và đè trọng lượng xuống.",
+    "Nếu họ theo vào khóa chân, giấu gót và gỡ Knee Line trước.",
+    "Nếu chân rời, bước vào headquarters trước khi vượt."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "single-leg-finishes",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "name": "Single Leg Finishes",
+  "aliases": [
+    "single leg finish",
+    "finishing the single leg",
+    "run the pipe",
+    "single leg takedown finish"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "single leg",
+    "finish",
+    "run the pipe",
+    "takedown",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "ankle-pick-low-single",
+      "type": "supporting"
+    },
+    {
+      "id": "whizzer",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "single-leg-bjj"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "hip-line-shoulder-line"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

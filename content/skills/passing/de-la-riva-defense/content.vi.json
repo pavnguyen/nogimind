@@ -1,0 +1,67 @@
+{
+  "id": "de-la-riva-defense",
+  "locale": "vi",
+  "name": "De La Riva Defense",
+  "description": "De La Riva Defense hướng dẫn cách gỡ móc trong, gỡ tay nắm trên chân và vượt guard. Guard này cần trọng lượng bạn đè lên móc và đầu gối gập, nên phòng thủ bắt đầu từ tư thế và vị trí chân.",
+  "shortInstruction": "Giữ trọng lượng giữa thân và chân gần thẳng, đưa ra sau. Gỡ tay nắm trên cổ chân hoặc cổ tay, bước chân đang bị móc ra hoặc backstep, rồi vượt bằng leg drag hoặc Knee Cut.",
+  "summary": "De La Riva guard móc mặt trong chân gần của bạn và dùng tay nắm cổ chân hoặc cổ tay để làm mất thăng bằng, dẫn vào sweep và khóa chân. Phòng thủ bằng cách giữ trọng lượng khỏi móc, gỡ tay nắm và gỡ móc bằng bước ra sau hoặc backstep. Vượt ở phía đã gỡ bằng leg drag hoặc Knee Cut.",
+  "whyItWorks": [
+    "Trọng lượng giữa thân ngăn họ kéo bạn tới trước và ngang qua móc",
+    "Chân gần thẳng làm móc trong dễ tuột hơn",
+    "Gỡ tay nắm lấy đi thế mất thăng bằng đứng sau mọi đòn từ De La Riva",
+    "Bước chân ra sau mở khoảng trống để gỡ móc và chọn cú vượt"
+  ],
+  "commonMistakes": [
+    "Đổ người tới trước trên móc De La Riva, cho họ thế mất thăng bằng",
+    "Bước tới trước khi chân bị móc vẫn còn",
+    "Bỏ qua tay nắm trên cổ chân trong khi chỉ chống móc",
+    "Cố Knee Cut khi móc vẫn còn sau đầu gối"
+  ],
+  "coachingCues": [
+    "Trọng lượng giữa thân, khỏi móc",
+    "Gỡ tay nắm trước",
+    "Bước chân ra sau hoặc backstep",
+    "Gỡ móc",
+    "Rồi leg drag hoặc Knee Cut"
+  ],
+  "safetySummary": [
+    "De La Riva guard là cửa vào X-Guard, Single Leg X và khóa chân. Giữ đầu gối thẳng và an toàn khi gỡ móc.",
+    "Đừng vặn đầu gối bị móc để giật chân ra.",
+    "Tập gỡ tay nắm, bước ra sau và backstep thật chậm."
+  ],
+  "keyCorrections": [
+    "Base: giữ trọng lượng giữa thân và khỏi móc De La Riva.",
+    "Chân: duỗi chân gần thẳng và bước ra sau để gỡ móc.",
+    "Tay nắm: gỡ tay họ trên cổ chân hoặc cổ tay trước khi vượt."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ trọng lượng giữa thân, gỡ tay nắm, gỡ móc bằng bước ra sau hoặc backstep, rồi vượt.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang vào De La Riva guard",
+        "action": "giữ trọng lượng giữa thân và không đổ người vào móc"
+      },
+      {
+        "condition": "Móc đã vào và họ kéo cổ chân bạn",
+        "action": "gỡ tay nắm, duỗi thẳng chân gần và bước ra sau hoặc backstep để gỡ móc"
+      },
+      {
+        "condition": "Móc đã gỡ và guard họ mở",
+        "action": "vượt bằng leg drag hoặc Knee Cut"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu gỡ được móc, vào headquarters và vượt",
+      "Nếu họ chuyển sang X-Guard hoặc Single Leg X, đổi sang defense tương ứng"
+    ]
+  },
+  "moneyDetails": [
+    "Gỡ tay nắm trước. Không có nó, móc không nhấc được bạn.",
+    "Chân gần giữ thẳng. Chân gập giữ móc tại chỗ."
+  ],
+  "fixItFast": [
+    "Nếu móc đã vào, gỡ tay nắm trên chân và bước chân ra sau.",
+    "Nếu không bước ra sau được, backstep sang phía kia và vượt.",
+    "Nếu họ chuyển sang X-Guard hoặc Single Leg X, đổi sang defense đó."
+  ]
+}

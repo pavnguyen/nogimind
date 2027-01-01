@@ -1,0 +1,66 @@
+{
+  "id": "arm-triangle-escape",
+  "locale": "fr",
+  "name": "Arm Triangle Escape",
+  "description": "Arm Triangle Escape vous libère de la strangulation tête et bras. L’échappée commence avant que les mains ne se ferment : cadre sur le bras qui étrangle, tournez-vous sur le côté et reprenez l’espace.",
+  "shortInstruction": "Cadrez le bras qui étrangle, restez sur le côté, montez sur les genoux pour stacker, puis libérez le bras piégé et récupérez la garde ou le dessus.",
+  "summary": "L’Arm Triangle se ferme quand la poitrine de l’adversaire est lourde et que votre bras piégé est contre votre cou. La défense commence par un cadre sur le bras qui étrangle et par le fait de se tourner sur le côté. Monter sur les genoux crée l’espace pour sortir le bras piégé et récupérer.",
+  "whyItWorks": [
+    "Un cadre sur le bras qui étrangle l’empêche de glisser sous le cou",
+    "Se tourner sur le côté rend le bras piégé plus facile à libérer",
+    "Monter sur les genoux met votre poids sur ses hanches et casse sa pression",
+    "Libérer le bras piégé rend la défense à deux mains"
+  ],
+  "commonMistakes": [
+    "Pousser la tête de l’adversaire au lieu du bras qui étrangle",
+    "Rester à plat sur le dos pendant que la pression monte",
+    "Tirer le bras piégé droit avant de créer l’espace",
+    "Tourner le dos au bras piégé, ce qui serre la strangulation"
+  ],
+  "coachingCues": [
+    "Cadrez le bras qui étrangle, restez sur le côté",
+    "Avancez les genoux, stackez",
+    "Libérez le bras, récupérez la garde",
+    "Tournez vers le bras piégé"
+  ],
+  "safetySummary": [
+    "L’Arm Triangle est une strangulation sanguine. Appliquez lentement et relâchez au tap.",
+    "En défense, tapez tôt si la strangulation est serrée et que vous avez la tête qui tourne.",
+    "Répétez le cadre et la montée sur les genoux lentement avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Cadre : main ou avant-bras sur le bras qui étrangle, près de votre cou.",
+    "Côté : tournez-vous sur le côté du bras piégé, pas à l’opposé.",
+    "Sortie : avancez les genoux, stackez, puis sortez le bras piégé."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cadrer le bras qui étrangle, se tourner sur le côté, stacker depuis les genoux, puis libérer le bras piégé et récupérer.",
+    "decisionTree": [
+      {
+        "condition": "Les mains ne sont pas fermées",
+        "action": "cadrez le bras qui étrangle et tournez-vous sur le côté avant la fermeture"
+      },
+      {
+        "condition": "Le verrou est fermé",
+        "action": "avancez les genoux et stackez pour enlever la pression"
+      },
+      {
+        "condition": "Il a l’angle et la strangulation est serrée",
+        "action": "tapez, ne risquez pas l’évanouissement"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez la garde ou remontez",
+      "S’il monte en mount pendant l’échappée, utilisez le Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Cadrez le bras, pas la tête.",
+    "Tournez-vous sur le côté avant de tirer le bras."
+  ],
+  "fixItFast": [
+    "Si la strangulation se resserre, cadrez le bras qui étrangle au lieu de pousser la tête.",
+    "Si vous ne sortez pas le bras, avancez les genoux et stackez d’abord.",
+    "Si le verrou est fermé et que vous avez la tête qui tourne, tapez."
+  ]
+}

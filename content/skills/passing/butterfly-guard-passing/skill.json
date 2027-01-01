@@ -1,0 +1,72 @@
+{
+  "id": "butterfly-guard-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "name": "Butterfly Guard Passing",
+  "aliases": [
+    "passing butterfly guard",
+    "butterfly pass",
+    "knee slice vs butterfly"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:passing",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "butterfly guard",
+    "passing",
+    "knee cut",
+    "split",
+    "headquarters"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "toreando-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "outside-passing",
+      "type": "chain"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "toreando-passing",
+    "headquarters-passing"
+  ],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard",
+    "headquarters-top"
+  ],
+  "relatedConcepts": [
+    "inside-position",
+    "knee-line",
+    "base-balance"
+  ],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

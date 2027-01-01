@@ -1,0 +1,144 @@
+{
+  "id": "reverse-de-la-riva-defense",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Reverse De La Riva Defense",
+  "aliases": [
+    "RDLR defense",
+    "defending reverse de la riva",
+    "passing reverse de la riva",
+    "reverse de la riva escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:passing",
+    "modern-no-gi",
+    "group:modern_passing"
+  ],
+  "keywords": [
+    "reverse de la riva",
+    "rdlr",
+    "defense",
+    "escape",
+    "passing",
+    "leg entanglement"
+  ],
+  "modernSystemGroup": "modern_passing",
+  "relatedSkills": [
+    {
+      "id": "reverse-de-la-riva-transitions",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-drag-basics",
+      "type": "chain"
+    },
+    {
+      "id": "de-la-riva-defense",
+      "type": "chain"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "headquarters-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "inside-position",
+    "base-balance",
+    "knee-line"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "de-la-riva-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Leg: keep the near leg straight and step it back to clear the outside hook",
+    "Hips: keep them square so you do not turn into the hook",
+    "Grip: strip the grip on your leg before you pass"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Reverse De La Riva Defense covers how to clear the outside hook, keep the attacker from rotating under into X-Guard or Single Leg X and pass. The hook wraps the outside of your near leg, so the defense is about the angle of that leg.",
+  "shortInstruction": "Keep the near leg straight, step it back and strip the grip. Clear the outside hook, keep your hips square, then pass from headquarters or with the leg drag. If they drop under, back your hips out.",
+  "summary": "Reverse De La Riva hooks the outside of your near leg from a reverse angle and opens entries to X-Guard, Single Leg X, the Saddle and the Kimura trap. Defend by keeping the near leg straight and stepping it back to clear the hook, stripping the grip and keeping your hips square. Then pass from headquarters or with the leg drag.",
+  "whyItWorks": [
+    "A straight near leg makes the outside hook slide off",
+    "Stepping the leg back breaks the angle they need to rotate under you",
+    "Stripping the grip removes the control that sets the rotation",
+    "Keeping the hips square stops them from entering the leg entanglements under you"
+  ],
+  "commonMistakes": [
+    "Bending the near knee, which lets the outside hook dig in",
+    "Stepping forward into the hook and giving them the angle",
+    "Letting the hips turn with the hook",
+    "Chasing the pass before the hook is clear"
+  ],
+  "coachingCues": [
+    "Near leg straight",
+    "Step back, break the angle",
+    "Strip the grip",
+    "Hips square",
+    "Clear the hook, then pass"
+  ],
+  "safetySummary": [
+    "Reverse De La Riva leads into X-Guard, Single Leg X, the Saddle and leg locks. Keep the knee safe when you clear the hook.",
+    "Do not twist the knee to pull it free.",
+    "Drill the step back, the grip strip and the hip square at low speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the near leg straight, step it back, strip the grip, clear the outside hook and pass.",
+    "decisionTree": [
+      {
+        "condition": "They are still threading the outside hook",
+        "action": "keep the near leg straight and your hips square so the hook cannot dig in"
+      },
+      {
+        "condition": "The hook is set and they rotate under you",
+        "action": "step the leg back, strip the grip and keep your hips square"
+      },
+      {
+        "condition": "The hook clears and they open their guard",
+        "action": "pass from headquarters or with the leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "If the hook clears, settle in headquarters and pass",
+      "If they drop under into the Saddle, switch to Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Do not turn your hips with the hook. Square hips, straight leg.",
+    "Step back to break the angle before you pass."
+  ],
+  "fixItFast": [
+    "If the outside hook bites, straighten the leg and step it back.",
+    "If they rotate under you, strip the grip and keep your hips square.",
+    "If the hook clears, enter headquarters and pass."
+  ]
+}

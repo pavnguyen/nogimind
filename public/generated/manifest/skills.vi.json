@@ -67,6 +67,72 @@
     "relatedSkillIds": []
   },
   {
+    "id": "americana-defense",
+    "domain": "escapes",
+    "level": "beginner",
+    "name": "Americana Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Americana cần cổ tay bạn phẳng trên thảm và khuỷu tay được nâng ra khỏi người. Phòng thủ bắt đầu bằng việc giữ cổ tay di chuyển và khuỷu sát người. Nếu thế kẹp đã đóng, xoay vào đối thủ hoặc bridge để đổi góc và giảm áp lực lên vai.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "arm-triangle-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Arm Triangle Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Arm Triangle kín khi ngực đối thủ đè nặng và tay bạn bị kẹp nằm sát cổ. Phòng thủ bắt đầu bằng khung lên tay đang siết và xoay nghiêng người. Bước đầu gối vào tạo khoảng trống để kéo tay bị kẹp ra và hồi phục.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "armbar-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Armbar Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Armbar nguy hiểm khi tay bạn duỗi thẳng và hông họ nằm dưới khuỷu tay. Phòng thủ theo thứ tự: giữ khuỷu gập, khóa hai tay, đưa khuỷu xuống thảm, rồi stack hoặc xoay để thoát. Làm sớm, trước khi họ ổn định hông.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "back-escape",
     "domain": "escapes",
     "level": "intermediate",
@@ -105,6 +171,76 @@
     "relatedSkillIds": []
   },
   {
+    "id": "bicep-slicer-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Bicep Slicer Defense",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:specialized",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "Bicep Slicer gập cẳng tay bạn vào cánh tay trên và dùng cẳng chân, đùi hoặc ngực họ làm nêm. Phòng thủ bắt đầu bằng việc giữ tay không gập: duỗi thẳng, gỡ cổ tay và đưa khuỷu vòng qua đầu gối trong của họ. Nếu thế gập đã khóa và lực tăng, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "armbar-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "body-triangle-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Body Triangle Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "Body Triangle siết chặt khi thế khóa đã đóng. Đòn thoát bắt đầu bằng việc hít thở đều, rồi xoay về phía bàn chân vắt qua bụng. Khi chân không còn ép sườn, thế khóa mở ra và bạn làm tiếp Back Escape cơ bản.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape",
+      "back-survival"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "calf-slicer-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Calf Slicer Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "Calf Slicer ép bắp chân giữa cẳng chân đối thủ và cẳng chân hoặc gân khoeo của bạn. Khóa cần đầu gối gập và bàn chân bị giữ. Phòng thủ bằng cách duỗi mũi bàn chân, duỗi thẳng chân, gỡ bàn chân và xoay hông ra khỏi đường ép. Nếu nêm đã chặt và lực tăng, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "compression-vs-strangle-recognition",
     "domain": "positional_awareness",
     "level": "intermediate",
@@ -122,6 +258,51 @@
     "prerequisiteSkillIds": [
       "heel-hook-safety",
       "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "crucifix-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Crucifix Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "Crucifix nguy hiểm vì một tay không dùng được để phòng thủ. Đòn thoát bắt đầu bằng việc tay rảnh che cổ, rồi gỡ thế nắm trên tay bị kẹp. Xoay về phía tay bị kẹp, không phải xoay ra xa, là hướng giúp gỡ tay.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "darce-anaconda-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "D'Arce / Anaconda Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "D'Arce và Anaconda đều kín khi đầu bạn thấp và một tay bị luồn qua. Phòng thủ bắt đầu bằng vị trí đầu và giữ khuỷu bị kẹp không trượt về cổ. Nếu thế khóa bắt đầu vào, lăn qua phía tay bị kẹp để giảm áp lực.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "front-headlock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -157,6 +338,29 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "positional-hierarchy"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "false-reap-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "False Reap Defense",
+    "tags": [
+      "tier:safety-critical",
+      "meta:modern-common",
+      "risk:safety-critical",
+      "family:escape",
+      "modern-no-gi",
+      "group:false_reap"
+    ],
+    "summary": "False Reap móc chân gần của bạn từ bên ngoài và xoay người vào góc backside. Phòng thủ bắt đầu từ đầu gối: hướng nó về phía họ và không để móc ngoài xoay chân đi. Giấu gót, đẩy hông ra sau, gỡ móc và ngồi dậy. Nếu góc backside đã vào và đầu gối xoay, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -265,6 +469,30 @@
     "relatedSkillIds": []
   },
   {
+    "id": "heel-hook-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Heel Hook Defense",
+    "tags": [
+      "tier:safety-critical",
+      "meta:modern-common",
+      "risk:safety-critical",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Heel Hook kết thúc bằng cách xoay đầu gối qua gót. Phòng thủ theo thứ tự: giấu gót, tách hông, gỡ chân phụ, rồi xoay về phía chân tự do. Khi khóa đã chặt và đầu gối bắt đầu xoay, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense",
+      "heel-hook-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "inside-position",
     "domain": "positional_awareness",
     "level": "beginner",
@@ -308,6 +536,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "kimura-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Kimura Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Kimura cần cổ tay bị giữ và khuỷu tay bạn gập góc vuông. Phòng thủ bắt đầu bằng việc giấu bàn tay và giữ khuỷu gần người. Nếu thế kẹp đã đóng, xoay vào đối thủ hoặc lăn qua đòn để giảm lực ép và gỡ tay.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "knee-line-escape",
     "domain": "survival_defense",
     "level": "intermediate",
@@ -326,6 +576,51 @@
     "prerequisiteSkillIds": [
       "leg-lock-safety-basics",
       "heel-hook-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "knee-on-belly-escape",
+    "domain": "escapes",
+    "level": "beginner",
+    "name": "Knee On Belly Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Đòn thoát này theo cùng nguyên lý với thoát side control: chặn lực ép, xoay sang một bên và dùng hông tạo khoảng trống. Nguy hiểm là nằm ngửa, vì đầu gối sẽ ghì ngực và hông không chuyển được.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "kneebar-defense",
+    "domain": "escapes",
+    "level": "advanced",
+    "name": "Kneebar Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Kneebar cần đầu gối bạn duỗi thẳng và hông họ nằm dưới đùi bạn. Phòng thủ bắt đầu bằng việc giấu bàn chân và xoay đầu gối ra khỏi chiều duỗi. Ngồi dậy lấy đi đòn bẩy. Nếu hông đã vào và đầu gối đã khóa, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -411,6 +706,29 @@
     "relatedSkillIds": []
   },
   {
+    "id": "mussolini-lock-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Mussolini Lock Defense",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:emerging",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Mussolini Lock là khóa cẳng chân bắt chéo Achilles từ 50/50. Đối thủ kéo bàn chân bạn vắt qua đường giữa, bắt chân chéo qua Achilles của bạn, đặt cẳng tay lên phần dưới cẳng chân rồi xoay người. Phòng thủ trước khi bắt chéo: giữ bàn chân phía bên bạn, rút về sớm, giữ Knee Line. Khi điểm neo đã vào, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "neck-crank-recognition",
     "domain": "positional_awareness",
     "level": "intermediate",
@@ -451,6 +769,28 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "omoplata-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Omoplata Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Omoplata cần vai bạn bị ghì xuống và hông đối thủ nằm trên cánh tay trên. Phòng thủ bắt đầu bằng thế đứng và khuỷu gập. Nếu thế đã vào, lăn tới qua vai bạn hoặc bước qua chân để gỡ tay.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "closed-guard-posture-control"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -515,6 +855,51 @@
     "prerequisiteSkillIds": [
       "positional-hierarchy",
       "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "rear-naked-choke-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Rear Naked Choke Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "Rear Naked Choke cần cẳng tay vắt qua cổ, ngực áp lưng và không còn khoảng hở. Phòng thủ theo thứ tự: cằm xuống, hai tay lên tay đang siết, đưa vai xuống thảm, hạ vai qua đường hông họ, gỡ một hook và xoay. Nếu choke đã khóa và lực siết đã vào, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-survival"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "s-mount-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "S Mount Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "S Mount là thế Armbar, nên đòn thoát kết hợp thoát mount và phòng thủ armbar. Giữ tay gập, làm elbow escape đưa hông ra, và gỡ tay bằng hitchhiker trước khi họ duỗi.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -598,6 +983,98 @@
     "prerequisiteSkillIds": [
       "mount-control",
       "side-control-pin"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "straight-ankle-lock-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Straight Ankle Lock Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Straight Ankle Lock hoạt động khi đối thủ kiểm soát Knee Line của bạn, đặt bàn chân bạn lên hông họ và ngửa ra sau để duỗi cổ chân. Phòng thủ từ sớm: duỗi mũi bàn chân, xoay bàn chân về phía hông xa của họ, gỡ tay họ trên cẳng chân và đưa đầu gối qua đường của họ. Nếu đường đã bị khóa và họ ngửa ra sau, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense",
+      "straight-ankle-lock-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "toe-hold-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Toe Hold Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Toe Hold cần đầu gối bị kiểm soát và bàn chân bị giữ trong tư thế duỗi xuống cộng xoay. Phòng thủ bắt đầu bằng việc gỡ đầu gối, vì đòn không ăn khi đầu gối đã lỏng. Nếu bàn chân bị giữ, duỗi thẳng chân và xoay bàn chân theo chiều giảm lực.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "triangle-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Triangle Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "Triangle siết chặt khi góc của đối thủ thẳng với cổ bạn và tay bạn bị kẹp bên trong. Phòng thủ bắt đầu bằng thế đứng và giữ tay đang siết không băng qua cổ. Khi chân đã khóa, stack hông họ và bước qua để mở tam giác.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "closed-guard-posture-control"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "truck-escape",
+    "domain": "escapes",
+    "level": "advanced",
+    "name": "Truck Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:medium",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "Truck xoay hông lệch khỏi vai, tạo áp lực lên lưng dưới và đầu gối. Chống lại chiều xoắn chỉ làm nặng thêm. Xoay theo chiều xoắn giúp gỡ chân và duỗi thẳng cột sống, sau đó bạn làm về thế trung tính.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -1369,6 +1846,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "butterfly-sweeps",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Butterfly Sweeps",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "Butterfly Sweep lật đối thủ qua một hook. Đòn không đến từ việc vung chân mạnh. Nó đến từ kết nối chặt phần trên cơ thể, đầu dưới đường cằm và lực nâng đưa hông họ qua hook. Khi họ chống tay, cùng thế nắm đó cho bạn bắt back hoặc arm drag.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "butterfly-guard-off-balance"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "electric-chair",
     "domain": "guard_offense",
     "level": "intermediate",
@@ -1442,6 +1941,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "old-school-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Old School Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "Old School Sweep bắt đầu từ Half Guard dưới với underhook. Tay còn lại giữ cổ chân xa của họ, đầu đặt dưới ngực họ, và bạn lăn về phía underhook để lên top. Từ Lockdown, bạn có thể Whip Up trước để đưa trọng lượng họ tới trước rồi kết thúc Old School.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "lockdown"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "reverse-closed-guard",
     "domain": "guard_offense",
     "level": "advanced",
@@ -1495,6 +2016,50 @@
     "relatedSkillIds": []
   },
   {
+    "id": "sickle-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Sickle Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "Sickle Sweep hoạt động từ open guard khi đối thủ đứng hoặc hơi gập. Bàn chân dưới móc sau gót họ, bàn chân trên kiểm soát hông hoặc đùi, bạn kéo gót ngang qua trong khi chân trên đẩy hông. Base họ bị cắt sang bên. Đi theo cú quật lên top hoặc vào khóa chân.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "seated-guard-retention"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "tripod-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Tripod Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "Tripod Sweep hoạt động khi đối thủ đứng trước open guard của bạn. Đặt một bàn chân trên hông và chân kia sau gót, kiểm soát một bàn tay hoặc cổ chân, rồi đẩy hông và kéo gót cùng lúc. Họ ngã qua bàn chân bạn đang giữ. Đi theo lên top hoặc vào khóa chân.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "seated-guard-retention"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "williams-guard",
     "domain": "guard_offense",
     "level": "intermediate",
@@ -1529,6 +2094,29 @@
     "hasMicroDetails": false,
     "hasChecklist": false,
     "prerequisiteSkillIds": [],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "butterfly-guard-passing",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Butterfly Guard Passing",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:passing",
+      "modern-no-gi"
+    ],
+    "summary": "Butterfly Guard cần hook ở mặt trong đùi và đầu bạn thấp. Cú pass lấy đi cả hai: giữ đầu cao và tách chân để hook mất mục tiêu. Khi chân đã tách, knee cut qua hoặc vòng ra ngoài.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "toreando-passing",
+      "headquarters-passing"
+    ],
     "nextSkillIds": [],
     "relatedSkillIds": []
   },
@@ -1581,6 +2169,53 @@
     "relatedSkillIds": []
   },
   {
+    "id": "de-la-riva-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "De La Riva Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:modern_passing"
+    ],
+    "summary": "De La Riva guard móc mặt trong chân gần của bạn và dùng tay nắm cổ chân hoặc cổ tay để làm mất thăng bằng, dẫn vào sweep và khóa chân. Phòng thủ bằng cách giữ trọng lượng khỏi móc, gỡ tay nắm và gỡ móc bằng bước ra sau hoặc backstep. Vượt ở phía đã gỡ bằng leg drag hoặc Knee Cut.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing",
+      "leg-drag-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "half-guard-top-passing",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Half Guard Top Passing",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:passing",
+      "modern-no-gi"
+    ],
+    "summary": "Pass Half Guard là thắng Knee Line và underhook cùng lúc. Nếu họ lấy được hông bạn, bạn đang phải chống sweep. Từ trên, kiểm soát đầu, giải phóng Knee Line và áp sát ngực-ngực hoặc pass vòng ra ngoài.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "knee-cut-passing",
+      "headquarters-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "headquarters-passing",
     "domain": "passing",
     "level": "intermediate",
@@ -1618,6 +2253,30 @@
     "prerequisiteSkillIds": [
       "bodylock-pass",
       "knee-cut-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "k-guard-defense",
+    "domain": "passing",
+    "level": "advanced",
+    "name": "K-Guard Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:passing",
+      "modern-no-gi",
+      "group:k_guard"
+    ],
+    "summary": "K-Guard đặt một bàn chân lên hông xa của bạn và móc chân gần để xoay xuống dưới, vào khóa chân và back take. Phòng thủ bằng cách gỡ bàn chân trên hông xa, gỡ móc chân gần và giữ Knee Line an toàn. Khi hai điểm kết nối đã mất, vào headquarters rồi vượt hoặc backstep ra.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "k-guard-entry",
+      "headquarters-passing"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -1729,6 +2388,52 @@
     "relatedSkillIds": []
   },
   {
+    "id": "reverse-de-la-riva-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Reverse De La Riva Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:modern_passing"
+    ],
+    "summary": "Reverse De La Riva móc mặt ngoài chân gần của bạn từ góc ngược và mở đường vào X-Guard, Single Leg X, Saddle và Kimura trap. Phòng thủ bằng cách giữ chân gần thẳng và bước ra sau để gỡ móc, gỡ tay nắm và giữ hông vuông. Rồi vượt từ headquarters hoặc bằng leg drag.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "de-la-riva-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "single-leg-x-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Single Leg X Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:single_leg_x"
+    ],
+    "summary": "Single Leg X kiểm soát một chân bạn bằng cả hai chân họ và mở đường vào Straight Ankle Lock và Heel Hook. Phòng thủ bằng cách giữ chân bị khóa thẳng và nặng, đẩy hông ra sau, gạt bàn chân trên hông ra và bước chân rời. Khi chân đã rời, vượt từ headquarters.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "toreando-passing",
     "domain": "passing",
     "level": "intermediate",
@@ -1797,6 +2502,30 @@
     "prerequisiteSkillIds": [
       "knee-cut-passing",
       "inside-position"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "x-guard-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "X-Guard Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:x_guard"
+    ],
+    "summary": "X-Guard dùng cả hai chân họ kiểm soát một chân bạn và lấy chính thăng bằng của bạn để quật. Phòng thủ bằng cách giữ base rộng, giữ chân bị khóa thẳng và nặng, đẩy hông ra sau để móc mất lực căng. Gạt bàn chân họ khỏi hông, gỡ chân ra rồi vượt từ headquarters.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing",
+      "outside-passing"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -2219,6 +2948,76 @@
     "relatedSkillIds": []
   },
   {
+    "id": "americana",
+    "domain": "submission_systems",
+    "level": "beginner",
+    "name": "Americana",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:submission",
+      "modern-no-gi",
+      "group:mount_attacks"
+    ],
+    "summary": "Americana tấn công vai bằng cách ghì cổ tay và bẻ khuỷu về phía đầu. Đây là đòn cơ bản dựa trên thế ghì. Kết thúc đòn phụ thuộc vào nền vững và lực nâng khuỷu có kiểm soát, không phải sức tay.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-pin"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "arm-in-guillotine",
+    "domain": "submission_systems",
+    "level": "intermediate",
+    "name": "Arm-In Guillotine",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:front-headlock",
+      "modern-no-gi",
+      "group:front_headlock"
+    ],
+    "summary": "Trong Arm-In Guillotine, một tay đối thủ nằm bên trong thế kẹp. Tay đó làm kín khoảng trống một bên cổ và giúp đòn siết chặt hơn. Kết thúc đòn đến từ vị trí ngực và khuỷu tay, không phải từ sức siết của hai cánh tay.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "front-headlock-system"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "bicep-slicer",
+    "domain": "submission_systems",
+    "level": "advanced",
+    "name": "Bicep Slicer",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:specialized",
+      "risk:high",
+      "family:compression",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "Bicep Slicer ép các cơ và khớp của cánh tay giống như Calf Slicer ép chân. Khuỷu tay vẫn gập và cẳng tay bị bẻ lại. Đây là đòn phụ, dùng được khi cánh tay bị khóa và Armbar thẳng bị chặn.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "armbar-system",
+      "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "body-triangle-control",
     "domain": "submission_systems",
     "level": "advanced",
@@ -2329,6 +3128,30 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "front-headlock-system"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "straight-ankle-lock",
+    "domain": "submission_systems",
+    "level": "intermediate",
+    "name": "Straight Ankle Lock",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:leg-lock",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "Straight Ankle Lock là nền của game leg lock. Đòn cần ba thứ: kiểm soát Knee Line, bàn chân kẹp sát sườn và duỗi hông. Khi ba thứ đó thẳng hàng, bàn chân không còn chỗ nào để thoát và khớp cổ chân bị ép duỗi quá tầm.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-safety-basics",
+      "straight-ankle-lock-safety"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -3485,6 +4308,29 @@
     ]
   },
   {
+    "id": "firemans-carry",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Fireman's Carry",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Fireman's Carry ăn khi tay đối thủ duỗi ra hoặc đầu họ cúi xuống. Bạn luồn dưới, đặt vai sau đường nách và dùng chân để nâng và lăn. Thiếu thế nắm chân xa, họ chỉ cần bước ra.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics",
+      "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "lateral-drop-headlock-throw",
     "domain": "wrestle_up_wrestling",
     "level": "intermediate",
@@ -3503,6 +4349,95 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "single-leg-finishes",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Single Leg Finishes",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Hầu hết single leg hỏng ở bước kết thúc chứ không phải bước vào. Khi đã giữ chân, lựa chọn phụ thuộc vào thăng bằng của họ. Nếu họ dồn nặng lên chân, run the pipe. Nếu họ giữ nhẹ, nâng và shelf. Nếu họ quay lưng, vòng ra sau.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "single-leg-bjj"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "sumi-gaeshi",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Sumi Gaeshi",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Sumi Gaeshi biến đà lao tới của đối thủ thành đòn quật. Không ép được với người đứng lùi. Đòn ăn khi họ dồn vào butterfly guard: bạn hạ người dưới nền của họ và nâng bằng hook để họ lăn qua vai bạn.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "butterfly-guard-off-balance"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "uchi-mata-hip-throws",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Uchi Mata / Hip Throws",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Hip throw ăn khi trọng lượng đối thủ đã nằm trên hông hoặc chân bạn và nền của họ bị phá. Uchi Mata dùng mặt trong đùi làm điểm tựa cho đòn quật phía xa. Bản no-gi dựa vào tiếp xúc thân và vị trí đầu thay vì nắm áo.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics",
+      "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "whizzer",
+    "domain": "wrestle_up_wrestling",
+    "level": "beginner",
+    "name": "Whizzer",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Whizzer là khung phòng thủ chống single leg. Nó không tự chặn đòn vật. Overhook cộng áp lực hông cộng một vòng xoay tạo góc để gỡ chân hoặc bắt back.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []

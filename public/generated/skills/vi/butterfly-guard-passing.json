@@ -1,0 +1,143 @@
+{
+  "id": "butterfly-guard-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Butterfly Guard Passing",
+  "aliases": [
+    "passing butterfly guard",
+    "butterfly pass",
+    "knee slice vs butterfly"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:passing",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "butterfly guard",
+    "passing",
+    "knee cut",
+    "split",
+    "headquarters"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "toreando-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "outside-passing",
+      "type": "chain"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard",
+    "headquarters-top"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "inside-position",
+    "knee-line",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "toreando-passing",
+    "headquarters-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Tư thế: đầu bạn cao hơn đầu họ, lưng dài, hông lùi.",
+    "Chân: bước một chân ra ngoài hook và tách hai đầu gối họ trước khi đi tới.",
+    "Kết thúc: knee cut qua chân đã tách, hạ hông xuống thảm và ổn định side control."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Butterfly Guard Passing là cách vượt qua hook từ thế ngồi của đối thủ mà không bị nâng hay sweep. Nó dựa trên thế đứng cao, kiểm soát đầu và tách chân để hook không còn chạm mặt trong đùi bạn.",
+  "shortInstruction": "Giữ người cao, kiểm soát đầu hoặc tay xa, rồi pass sang một bên bằng cách tách chân và cắt đầu gối qua trước khi hook kết nối.",
+  "summary": "Butterfly Guard cần hook ở mặt trong đùi và đầu bạn thấp. Cú pass lấy đi cả hai: giữ đầu cao và tách chân để hook mất mục tiêu. Khi chân đã tách, knee cut qua hoặc vòng ra ngoài.",
+  "whyItWorks": [
+    "Đứng cao giữ đầu ngoài tầm với, nên họ không phá được thế đứng",
+    "Tách chân kéo hook khỏi mặt trong đùi và bỏ lực nâng",
+    "Kiểm soát tay xa chặn họ chống tay và đổi góc",
+    "Knee cut qua chân đã tách ghì hông và giúp ổn định side control"
+  ],
+  "commonMistakes": [
+    "Cúi đầu về trước vào ngực đối thủ, tạo điều kiện cho sweep",
+    "Bước lên với hai chân song song, hook vẫn kết nối",
+    "Cố chạy vòng qua guard mà không kiểm soát tay xa",
+    "Đặt trọng lượng lên chân thay vì lên hông và vai"
+  ],
+  "coachingCues": [
+    "Đứng cao, đầu trên hông",
+    "Tách chân trước khi bước",
+    "Kiểm soát tay xa, rồi cắt đầu gối",
+    "Ngực thấp sau khi cắt"
+  ],
+  "safetySummary": [
+    "Kiểm soát trọng lượng khi tách chân, để đầu gối đối thủ không bị ép vào góc khó.",
+    "Nếu đối thủ bị nâng hoặc mất thăng bằng, đừng lao qua. Ổn định thế trước.",
+    "Tập knee cut chậm để quen vị trí bàn chân quanh hook."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Đứng cao, tách chân, kiểm soát tay xa, cắt đầu gối qua, rồi hạ ngực xuống thảm.",
+    "decisionTree": [
+      {
+        "condition": "Hook vẫn kết nối",
+        "action": "tách chân bằng cách bước một chân lùi ra ngoài"
+      },
+      {
+        "condition": "Họ nắm cổ tay hoặc tay áo",
+        "action": "phá thế nắm bằng thế đứng, rồi vòng ra ngoài"
+      },
+      {
+        "condition": "Họ ngả người với hook",
+        "action": "đi theo bằng knee cut và ổn định ở trên"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tách chân không được, tạo khoảng cách và về headquarters",
+      "Nếu họ ngả ra sau, chuyển sang outside pass",
+      "Nếu họ đứng lên, dùng wrestle-up hoặc single leg"
+    ]
+  },
+  "moneyDetails": [
+    "Người cao và chân tách. Thiếu một trong hai, hook vẫn nâng bạn.",
+    "Kiểm soát tay xa trước khi cắt đầu gối."
+  ],
+  "fixItFast": [
+    "Nếu cảm thấy bị nâng, đứng cao hơn và lùi nền trước tiên.",
+    "Nếu hook đi theo, tách chân trước rồi mới đi tới.",
+    "Nếu họ chống tay chặn pass, ghì tay xa và cắt đầu gối."
+  ]
+}

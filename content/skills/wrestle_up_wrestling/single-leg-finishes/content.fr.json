@@ -1,0 +1,67 @@
+{
+  "id": "single-leg-finishes",
+  "locale": "fr",
+  "name": "Single Leg Finishes",
+  "description": "Single Leg Finishes regroupe les options une fois la jambe tenue : run the pipe, le shelf, le back step et le passage derrière. La finition dépend de la position des hanches et de l’équilibre adverse, pas d’un tirage plus fort.",
+  "shortInstruction": "Gardez la jambe serrée contre la poitrine, engagez les hanches dans l’espace, puis choisissez la finition selon sa défense : run the pipe, shelf, ou passer derrière.",
+  "summary": "La plupart des single legs échouent à la finition, pas à l’entrée. Une fois la jambe tenue, le choix dépend de son équilibre. S’il charge la jambe, faites un run the pipe. S’il reste léger, levez et faites un shelf. S’il se retourne, passez derrière.",
+  "whyItWorks": [
+    "Garder la jambe contre la poitrine l’empêche de la ramener au sol",
+    "Engager les hanches dans sa ligne de hanches lui retire sa base",
+    "Le run the pipe coupe la jambe en travers et le force à sautiller, ce qui casse l’équilibre",
+    "Le shelf place son genou sur votre épaule, son poids quitte le sol et devient plus facile à déplacer"
+  ],
+  "commonMistakes": [
+    "Tirer la jambe avec les bras alors que les hanches restent en arrière",
+    "Rester grand avec la jambe, ce qui lui permet de s’équilibrer et de défendre",
+    "Garder la jambe loin de la poitrine, il se redresse",
+    "Choisir la finition avant de voir comment il défend"
+  ],
+  "coachingCues": [
+    "Jambe serrée contre la poitrine",
+    "Hanches à travers, tête basse",
+    "Run the pipe ou shelf, selon son équilibre",
+    "Passez derrière s’il se retourne"
+  ],
+  "safetySummary": [
+    "La finition du single leg peut provoquer une chute déséquilibrée. Contrôlez la jambe et accompagnez-le au sol au lieu de le lâcher.",
+    "Ne tordez pas la jambe piégée ni le genou pour forcer la finition.",
+    "Répétez la finition à résistance moyenne avec le partenaire avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Prise : la jambe reste serrée contre la poitrine, la tête côté intérieur du genou.",
+    "Hanches : elles avancent dans sa ligne de hanches, pas en arrière.",
+    "Choix : run the pipe quand il pèse sur la jambe, shelf quand il reste léger, passer derrière quand il se retourne."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Garder la jambe serrée, engager les hanches, puis choisir la finition selon l’équilibre adverse : run the pipe, shelf, ou passer derrière.",
+    "decisionTree": [
+      {
+        "condition": "Il garde son poids sur la jambe piégée",
+        "action": "run the pipe, coupez la jambe en travers pour le forcer à sautiller"
+      },
+      {
+        "condition": "Il retire son poids de la jambe",
+        "action": "shelf le genou sur votre épaule et poussez à travers"
+      },
+      {
+        "condition": "Il se retourne",
+        "action": "passez derrière et prenez le dos"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, revenez en stance et rentrez à nouveau",
+      "S’il sprawle, passez au front headlock",
+      "Si vous finissez au-dessus, stabilisez avant d’attaquer"
+    ]
+  },
+  "moneyDetails": [
+    "La finition commence contre votre poitrine. Si la jambe est loin, il n’y a plus de projection.",
+    "Choisissez la finition selon son équilibre, pas selon votre plan."
+  ],
+  "fixItFast": [
+    "S’il ramène la jambe, resserrez-la contre votre poitrine avant tout.",
+    "Si vous stagnez, engagez les hanches au lieu de rester debout avec la jambe.",
+    "S’il se retourne, arrêtez le run the pipe et passez derrière."
+  ]
+}

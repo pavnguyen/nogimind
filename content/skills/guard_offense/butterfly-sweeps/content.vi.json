@@ -1,0 +1,67 @@
+{
+  "id": "butterfly-sweeps",
+  "locale": "vi",
+  "name": "Butterfly Sweeps",
+  "description": "Butterfly Sweeps dùng hook từ thế ngồi đặt vào mặt trong đùi đối thủ để nâng và lật họ qua. Đòn ăn khi bạn giữ đầu dưới cằm họ và kết nối phần trên cơ thể trước khi nâng.",
+  "shortInstruction": "Đặt hook vào mỗi mặt trong đùi, áp sát bằng underhook hoặc vị trí đầu, rồi duỗi một chân và đẩy người tới để lật họ qua hook.",
+  "summary": "Butterfly Sweep lật đối thủ qua một hook. Đòn không đến từ việc vung chân mạnh. Nó đến từ kết nối chặt phần trên cơ thể, đầu dưới đường cằm và lực nâng đưa hông họ qua hook. Khi họ chống tay, cùng thế nắm đó cho bạn bắt back hoặc arm drag.",
+  "whyItWorks": [
+    "Hook nằm ở mặt trong đùi, duỗi chân sẽ nâng bên hông đó lên",
+    "Đầu dưới đường cằm phá thế đứng của họ và lấy đi nền",
+    "Underhook buộc phần trên người bạn vào họ, nên họ đi theo lực nâng thay vì bước ra",
+    "Nâng theo hướng hook lấy đi điểm thăng bằng, nên họ bị lật"
+  ],
+  "commonMistakes": [
+    "Vung chân mà không kết nối phần trên, họ chỉ cần lùi lại",
+    "Ngả người ra sau thay vì giữ ngực gần họ",
+    "Hook quá thấp ở cẳng chân, chỉ nâng bàn chân chứ không nâng hông",
+    "Cố sweep khi đầu và tay họ đang chống bên trong guard"
+  ],
+  "coachingCues": [
+    "Hook chặt vào mặt trong đùi",
+    "Đầu dưới cằm, ngực sát",
+    "Duỗi chân và đẩy vai",
+    "Lật họ qua hook, rồi lên trên"
+  ],
+  "safetySummary": [
+    "Cú ngã khi sweep có thể khó chịu nếu đối thủ rơi vào người bạn. Kiểm soát đòn và dẫn họ xuống thay vì thả.",
+    "Không dồn trọng lượng lên sườn hay đầu họ khi kết thúc.",
+    "Tập chậm để quen vị trí đầu trước khi nâng."
+  ],
+  "keyCorrections": [
+    "Hook: mu bàn chân đặt ở mặt trong đùi, đầu gối gập và sát ngực bạn.",
+    "Tư thế: trán bạn ở dưới cằm họ, không nằm sau hông họ.",
+    "Kết thúc: duỗi chân sweep, đẩy vai vào ngực họ và lên trên."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Đặt hook, kết nối phần trên, đưa đầu dưới đường cằm, rồi nâng và đẩy qua hook.",
+    "decisionTree": [
+      {
+        "condition": "Họ chống tay ở phía sweep",
+        "action": "giữ hook và chuyển sang arm drag hoặc bắt back"
+      },
+      {
+        "condition": "Họ đứng lên",
+        "action": "dùng hook để wrestle-up hoặc chuyển single leg"
+      },
+      {
+        "condition": "Họ dồn trọng lượng ra sau",
+        "action": "duỗi hook và lật họ qua"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu họ chống tay, bắt back hoặc arm drag",
+      "Nếu sweep bị kẹt, chuyển sang Sumi Gaeshi",
+      "Nếu họ đứng lên, lên theo bằng single leg hoặc butterfly wrestle-up"
+    ]
+  },
+  "moneyDetails": [
+    "Đầu dưới đường cằm, ngực sát ngực. Sweep đến từ vị trí, không từ tốc độ chân.",
+    "Hook mặt trong đùi, không phải cẳng chân."
+  ],
+  "fixItFast": [
+    "Nếu họ bước ra, áp sát bằng underhook trước khi nâng.",
+    "Nếu sweep yếu, đưa hook cao hơn lên mặt trong đùi.",
+    "Nếu họ chống tay, dừng sweep và bắt arm drag."
+  ]
+}

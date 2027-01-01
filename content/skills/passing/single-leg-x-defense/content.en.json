@@ -1,0 +1,67 @@
+{
+  "id": "single-leg-x-defense",
+  "locale": "en",
+  "name": "Single Leg X Defense",
+  "description": "Single Leg X Defense covers how to free your trapped leg, keep the attacker from turning it into a leg lock and pass. The position gives them one leg of yours, so the defense is about angle and distance.",
+  "shortInstruction": "Keep the trapped leg straight and heavy, back your hips away and knock their hip foot off. Step the leg free, settle in headquarters and pass. If they look for a leg lock, hide the heel and clear the Knee Line.",
+  "summary": "The Single Leg X controls one leg with both of theirs and gives them entries to the Straight Ankle Lock and the Heel Hook. Defend by keeping the trapped leg straight and heavy, backing the hips away, pushing their hip foot off and stepping the leg free. Once the leg is clear, pass from headquarters.",
+  "whyItWorks": [
+    "A straight, heavy leg is harder to bend and lock than a bent one",
+    "Backing the hips away stops them from stepping under your center of mass",
+    "Pushing their foot off your hip removes their distance control",
+    "Clearing the leg before you pass stops them from jumping to a leg lock mid-pass"
+  ],
+  "commonMistakes": [
+    "Bending the trapped knee, which gives them a better angle for a leg lock",
+    "Stepping forward into the Single Leg X and giving them your weight",
+    "Trying to pass with the hook still behind your knee",
+    "Ignoring the heel while you fight the hook"
+  ],
+  "coachingCues": [
+    "Leg straight and heavy",
+    "Hips away",
+    "Knock the hip foot off",
+    "Step the leg free",
+    "Heel hidden, then pass"
+  ],
+  "safetySummary": [
+    "The Single Leg X leads straight into the Straight Ankle Lock and the Heel Hook. Keep the Knee Line safe while you free your leg.",
+    "Hide the heel when they reach for it, and do not twist the knee out of the hook.",
+    "Drill the leg straightening and the hip retreat at low speed."
+  ],
+  "keyCorrections": [
+    "Leg: keep the trapped leg straight and heavy, do not bend it",
+    "Hips: back them away before you push on their foot",
+    "Knee Line: hide the heel and clear the line before you pass"
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the trapped leg straight and heavy, back the hips away, knock the hip foot off and step the leg free before passing.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the Single Leg X lock",
+        "action": "keep the trapped leg straight and your weight down, do not give them a bent knee"
+      },
+      {
+        "condition": "The lock is set and they push or pull your hip",
+        "action": "back your hips away, knock their hip foot off and step the leg free"
+      },
+      {
+        "condition": "The leg is free but they reach for a leg lock",
+        "action": "hide the heel, clear the Knee Line and settle in headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, settle in headquarters and pass",
+      "If they roll under into the Saddle, switch to Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "The leg stays straight and heavy. A bent knee is an invitation.",
+    "Free the leg before the pass, or the pass becomes a leg lock scramble."
+  ],
+  "fixItFast": [
+    "If they lock the Single Leg X, straighten the leg and push your weight down.",
+    "If they follow with a leg lock, hide the heel and clear the Knee Line first.",
+    "If the leg frees, step into headquarters before you pass."
+  ]
+}

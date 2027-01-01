@@ -1,0 +1,67 @@
+{
+  "id": "false-reap-defense",
+  "locale": "vi",
+  "name": "False Reap Defense",
+  "description": "False Reap Defense hướng dẫn cách giữ đầu gối an toàn khi đối thủ luồn chân ngoài để vào False Reap. Mục tiêu là gỡ móc ngoài và giữ Knee Line trước khi góc backside mở ra.",
+  "shortInstruction": "Giữ đầu gối hướng về phía họ, giấu gót và đẩy hông ra sau. Gỡ móc ngoài trước khi nó khép chặt. Nếu đầu gối bắt đầu xoay, tap.",
+  "summary": "False Reap móc chân gần của bạn từ bên ngoài và xoay người vào góc backside. Phòng thủ bắt đầu từ đầu gối: hướng nó về phía họ và không để móc ngoài xoay chân đi. Giấu gót, đẩy hông ra sau, gỡ móc và ngồi dậy. Nếu góc backside đã vào và đầu gối xoay, tap.",
+  "whyItWorks": [
+    "Hướng đầu gối về phía họ giữ nó ngoài đường xoay từ bên ngoài",
+    "Giấu gót lấy đi tay nắm mà đòn cần để xoay bàn chân",
+    "Đẩy hông ra sau mở khoảng trống để gỡ móc ngoài",
+    "Gỡ móc ngăn họ xoay vào góc backside"
+  ],
+  "commonMistakes": [
+    "Để móc ngoài xoay đầu gối ra xa họ",
+    "Xoay lưng lại, mở góc backside cho họ",
+    "Để gót lộ trong khi chỉ lo gỡ móc",
+    "Đợi tới khi họ đã xoay xuống dưới mới phản ứng"
+  ],
+  "coachingCues": [
+    "Đầu gối hướng về họ",
+    "Giấu gót",
+    "Đẩy hông ra sau",
+    "Gỡ móc ngoài",
+    "Đầu gối xoay? Tap"
+  ],
+  "safetySummary": [
+    "False Reap có thể tạo lực xoay lên đầu gối. Tập chậm và dừng tại tap.",
+    "Nếu thấy đầu gối bị xoay hoặc vặn, tap sớm.",
+    "Tập động tác gỡ móc và đẩy hông chậm trước khi đối kháng."
+  ],
+  "keyCorrections": [
+    "Đầu gối: giữ hướng về phía họ, ra khỏi đường móc ngoài.",
+    "Gót: giấu sát đùi trước khi gỡ móc.",
+    "Hông: đẩy ra sau để móc ngoài mất lực căng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ đầu gối hướng về phía họ, giấu gót, đẩy hông ra sau rồi gỡ móc ngoài.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang luồn móc ngoài",
+        "action": "xoay đầu gối về phía họ và giấu gót trước khi móc khép"
+      },
+      {
+        "condition": "Móc ngoài đã vào nhưng chưa có góc backside",
+        "action": "đẩy hông ra sau và gỡ móc"
+      },
+      {
+        "condition": "Họ đã có góc backside và đầu gối bắt đầu xoay",
+        "action": "tap, không chống lại lực xoay"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu gỡ được móc, lấy lại guard hoặc ngồi dậy",
+      "Nếu họ chuyển sang Heel Hook, giấu gót và gỡ Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Chặn móc ngoài trước cú xoay. Móc đã vào là họ có backside.",
+    "Đầu gối về phía họ, gót giấu, hông ra sau."
+  ],
+  "fixItFast": [
+    "Nếu họ luồn móc ngoài, xoay đầu gối về phía họ và giấu gót.",
+    "Nếu móc đã vào, đẩy hông ra sau và gỡ chân.",
+    "Nếu đầu gối vặn, tap."
+  ]
+}

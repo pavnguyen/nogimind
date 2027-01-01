@@ -1,0 +1,67 @@
+{
+  "id": "bicep-slicer-defense",
+  "locale": "vi",
+  "name": "Bicep Slicer Defense",
+  "description": "Bicep Slicer Defense hướng dẫn cách chặn cẳng tay gập vào cánh tay trên và cách gỡ tay khi nêm đã vào. Khóa cần khuỷu gập và cổ tay bị giữ với thân bạn.",
+  "shortInstruction": "Duỗi thẳng tay trước khi họ khép nêm, kéo khuỷu về đường đầu gối của họ và xoay cổ tay ra. Nếu cẳng tay bị khóa vào cánh tay trên, tap.",
+  "summary": "Bicep Slicer gập cẳng tay bạn vào cánh tay trên và dùng cẳng chân, đùi hoặc ngực họ làm nêm. Phòng thủ bắt đầu bằng việc giữ tay không gập: duỗi thẳng, gỡ cổ tay và đưa khuỷu vòng qua đầu gối trong của họ. Nếu thế gập đã khóa và lực tăng, tap.",
+  "whyItWorks": [
+    "Tay duỗi thẳng không gập vào nêm được",
+    "Gỡ cổ tay lấy đi tay nắm giữ cẳng tay bị kẹp",
+    "Xoay khuỷu vòng qua đầu gối trong của họ mở khoảng trống để kéo tay ra",
+    "Đưa người ra ngoài đầu gối của họ giúp bạn vào thế vượt guard sau khi tay thoát"
+  ],
+  "commonMistakes": [
+    "Kéo thẳng cổ tay ngược lại nêm",
+    "Để khuỷu gập và kẹp trong khi chỉ chống bằng bàn tay",
+    "Cố dùng sức bật tay ra khi khuỷu đã bị khóa",
+    "Đợi tới khi cẳng tay bị siết chặt mới phản ứng"
+  ],
+  "coachingCues": [
+    "Duỗi thẳng tay trước",
+    "Gỡ cổ tay",
+    "Xoay khuỷu ra",
+    "Ra ngoài đầu gối",
+    "Tay khóa? Tap"
+  ],
+  "safetySummary": [
+    "Bicep Slicer ép cơ, dây thần kinh và khớp khuỷu. Tập chậm và dừng tại tap.",
+    "Người thủ: tap khi thế gập đã chặt và lực tăng.",
+    "Tập duỗi tay và gỡ cổ tay thật chậm."
+  ],
+  "keyCorrections": [
+    "Tay: duỗi thẳng khuỷu trước khi nêm khép.",
+    "Cổ tay: gỡ cổ tay, rồi xoay bàn tay ra.",
+    "Khuỷu: đưa vòng qua đầu gối trong để mở đường thoát."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Duỗi thẳng tay, gỡ cổ tay, xoay khuỷu qua đầu gối của họ rồi vượt guard ra.",
+    "decisionTree": [
+      {
+        "condition": "Họ bắt đầu gập tay bạn",
+        "action": "duỗi thẳng khuỷu và gỡ cổ tay trước khi nêm khép"
+      },
+      {
+        "condition": "Cẳng tay đã gập nhưng tay nắm chưa chặt",
+        "action": "xoay khuỷu qua đầu gối trong của họ và kéo tay ra"
+      },
+      {
+        "condition": "Thế gập đã khóa và lực tăng",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Khi tay đã rời, ổn định side control ở ngoài đầu gối của họ",
+      "Nếu không gỡ được tay, tap và làm lại"
+    ]
+  },
+  "moneyDetails": [
+    "Khuỷu duỗi trước. Tay gập là đã nửa vào slicer.",
+    "Gỡ cổ tay, rồi đưa khuỷu ra."
+  ],
+  "fixItFast": [
+    "Nếu họ giữ cổ tay, duỗi thẳng tay và kéo khuỷu về phía đầu gối họ.",
+    "Nếu khuỷu đang gập, gỡ cổ tay trước khi đẩy.",
+    "Nếu nêm đã chặt, tap."
+  ]
+}

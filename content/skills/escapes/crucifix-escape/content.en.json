@@ -1,0 +1,67 @@
+{
+  "id": "crucifix-escape",
+  "locale": "en",
+  "name": "Crucifix Escape",
+  "description": "The Crucifix Escape addresses a control where one of your arms is trapped behind your back or across your body and the opponent controls your back. The goal is to free the trapped arm and return to a standard defensive position without exposing the neck.",
+  "shortInstruction": "Protect the neck with your free hand, address the grip on the trapped arm, then roll toward the trapped arm to free it and recover guard.",
+  "summary": "The Crucifix is dangerous because one arm is unavailable for defense. The escape begins with the free arm shielding the neck, then working the grip on the trapped arm. Rolling toward the trapped side, rather than away, is the direction that frees the arm.",
+  "whyItWorks": [
+    "Shielding the neck with the free hand buys time while you work the arm",
+    "Rolling toward the trapped arm changes the angle of the grip and creates slack",
+    "Freeing the arm returns you to a two-handed defense, which stops the finish",
+    "Recovering to guard or side control ends the control before the choke is set"
+  ],
+  "commonMistakes": [
+    "Pulling the trapped arm straight back against the grip instead of changing the angle",
+    "Rolling away from the trapped side, which tightens the control",
+    "Leaving the neck open while both hands fight the arm",
+    "Standing up with the arm still trapped"
+  ],
+  "coachingCues": [
+    "Free hand on the neck first",
+    "Roll toward the trapped arm",
+    "Free the arm, then recover guard",
+    "Do not roll away from it"
+  ],
+  "safetySummary": [
+    "For the person applying the control: do not crank the trapped arm or the neck while setting the position.",
+    "For the person escaping: tap if the arm or shoulder is attacked before you free it.",
+    "Keep the drill at low speed until the roll direction is automatic."
+  ],
+  "keyCorrections": [
+    "Neck: the free hand stays on the neck or the choking arm, not on the floor.",
+    "Angle: roll toward the side of the trapped arm so the grip loses tension.",
+    "Recovery: bring the knees in and recover guard immediately after the arm frees."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Shield the neck with the free hand, roll toward the trapped arm to slacken the grip, free the arm, then recover guard.",
+    "decisionTree": [
+      {
+        "condition": "They attack the neck immediately",
+        "action": "free hand to the neck first, then work the arm"
+      },
+      {
+        "condition": "They roll you onto your side",
+        "action": "use the momentum to roll toward the trapped arm"
+      },
+      {
+        "condition": "They switch to the back",
+        "action": "continue with the Back Survival frame"
+      }
+    ],
+    "exitStrategies": [
+      "If you free the arm, recover to guard and reset",
+      "If they take the back, switch to Back Survival",
+      "If you end on top, settle side control before attacking"
+    ]
+  },
+  "moneyDetails": [
+    "The free hand protects the neck first.",
+    "The roll goes toward the trapped arm, never away."
+  ],
+  "fixItFast": [
+    "If the neck is exposed, stop working the arm and fix the free hand.",
+    "If the grip stays tight, roll harder toward the trapped arm instead of pulling straight.",
+    "If they move to the back, switch to the Back Survival frame."
+  ]
+}

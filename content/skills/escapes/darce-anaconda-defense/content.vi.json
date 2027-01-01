@@ -1,0 +1,66 @@
+{
+  "id": "darce-anaconda-defense",
+  "locale": "vi",
+  "name": "D'Arce / Anaconda Defense",
+  "description": "Phòng thủ D'Arce và Anaconda xử lý hai đòn nghẹt đầu và tay từ front headlock. Cả hai đòn đều cần đầu bạn cúi và tay bị kẹp, nên phòng thủ bắt đầu bằng thế đứng và giữ khuỷu tay không băng qua cổ.",
+  "shortInstruction": "Ngồi cao, giữ khuỷu sát sườn, xoay vào đối thủ, rồi lăn qua để gỡ tay bị kẹp.",
+  "summary": "D'Arce và Anaconda đều kín khi đầu bạn thấp và một tay bị luồn qua. Phòng thủ bắt đầu bằng vị trí đầu và giữ khuỷu bị kẹp không trượt về cổ. Nếu thế khóa bắt đầu vào, lăn qua phía tay bị kẹp để giảm áp lực.",
+  "whyItWorks": [
+    "Ngồi cao chặn họ giữ đầu bạn thấp",
+    "Khuỷu sát sườn lấy đi khoảng trống quanh cổ mà đòn cần",
+    "Xoay vào đối thủ đổi góc trước khi hai tay khóa",
+    "Lăn qua phía tay bị kẹp làm nhẹ đòn nghẹt và mở đường thoát"
+  ],
+  "commonMistakes": [
+    "Chống tay đang siết với khuỷu duỗi gần cổ",
+    "Quay ra xa tay bị kẹp, làm đòn siết chặt hơn",
+    "Giữ đầu gối trong khi họ vòng sang góc tốt hơn",
+    "Đợi đến khi hai tay khóa mới phòng thủ"
+  ],
+  "coachingCues": [
+    "Ngồi cao, khuỷu vào sườn",
+    "Xoay vào, rồi lăn qua",
+    "Đừng để khuỷu băng qua cổ",
+    "Bảo vệ cổ trước"
+  ],
+  "safetySummary": [
+    "Cả hai đòn đều là nghẹt mạch máu và có thể làm bạn tập ngất nhanh. Ép chậm và nhả khi họ tap.",
+    "Người thủ: tap sớm nếu đòn siết chặt và thấy chóng mặt.",
+    "Tập cú lăn qua với bạn tập kiểm soát cú tiếp đất."
+  ],
+  "keyCorrections": [
+    "Đầu: nâng đầu và ngực ra xa trước khi họ kéo đầu bạn xuống.",
+    "Khuỷu: giữ khuỷu bị kẹp sát sườn, phía trước cổ.",
+    "Thoát: xoay vào đối thủ, rồi lăn qua phía tay bị kẹp."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Ngồi cao, bảo vệ cổ bằng khuỷu, xoay vào đối thủ, rồi lăn qua để gỡ tay.",
+    "decisionTree": [
+      {
+        "condition": "Đầu bạn bị kéo xuống",
+        "action": "ngồi cao và giữ khuỷu không băng qua cổ"
+      },
+      {
+        "condition": "Tay đã luồn và hai tay đang khóa",
+        "action": "xoay vào đối thủ và lăn qua phía tay bị kẹp"
+      },
+      {
+        "condition": "Đòn đã khóa và siết chặt",
+        "action": "tap, đừng liều bị ngất"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại guard hoặc đứng lên",
+      "Nếu họ chuyển sang front headlock, dùng Front Headlock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Đầu cao, khuỷu sát. Đòn cần cả hai mới kín.",
+    "Lăn qua phía tay bị kẹp, không lăn ra xa."
+  ],
+  "fixItFast": [
+    "Nếu đầu cúi xuống, ngồi cao và giữ khuỷu trước cổ.",
+    "Nếu đòn bắt đầu kín, lăn qua phía tay bị kẹp.",
+    "Nếu đòn đã khóa và chóng mặt, tap."
+  ]
+}

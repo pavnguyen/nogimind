@@ -1,0 +1,143 @@
+{
+  "id": "half-guard-top-passing",
+  "domain": "passing",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Half Guard Top Passing",
+  "aliases": [
+    "half guard pass",
+    "passing half guard",
+    "top half guard"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:passing",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "half guard",
+    "passing",
+    "knee cut",
+    "underhook",
+    "flatten"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "knee-cut-passing",
+      "type": "chain"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "supporting"
+    },
+    {
+      "id": "bodylock-pass",
+      "type": "alternative"
+    },
+    {
+      "id": "over-under-pass",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "headquarters-top",
+    "half-guard-bottom",
+    "knee-shield-half-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "knee-line",
+    "pressure-direction",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "knee-cut-passing",
+    "headquarters-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Đầu: đầu bạn qua vai xa của họ, và ngực vẫn đè lên ngực họ.",
+    "Knee Line: giải phóng đầu gối bị kẹp bằng cách ép đầu gối gần của họ xuống và bước đầu gối ra.",
+    "Ổn định: khi đã qua, giữ ngực-ngực và áp lực hông để họ không lấy lại guard."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Half Guard Top Passing là cách pass từ trên khi đối thủ giữ một chân của bạn. Bắt đầu bằng kiểm soát đầu và vai, rồi đi qua underhook, knee cut và back step.",
+  "shortInstruction": "Thắng đầu và far underhook, ép Knee Shield xuống thảm, rồi knee cut qua hoặc back step vòng qua chân trong khi giữ Knee Line.",
+  "summary": "Pass Half Guard là thắng Knee Line và underhook cùng lúc. Nếu họ lấy được hông bạn, bạn đang phải chống sweep. Từ trên, kiểm soát đầu, giải phóng Knee Line và áp sát ngực-ngực hoặc pass vòng ra ngoài.",
+  "whyItWorks": [
+    "Kiểm soát đầu chặn họ ngồi dậy và tạo underhook",
+    "Thắng far underhook biến khung của chính họ thành lực làm họ bẹp xuống",
+    "Giải phóng Knee Line lấy đi đòn bẩy họ cần để đẩy hông bạn lùi",
+    "Ngực-ngực, hông thấp chặn việc lấy lại guard và giữ vững thế pass"
+  ],
+  "commonMistakes": [
+    "Đuổi theo bàn chân hoặc cổ chân thay vì kiểm soát đầu và vai",
+    "Để hở far underhook, làm họ sweep được bạn",
+    "Đứng cao giữa cú pass, tạo khoảng trống để họ dựng guard",
+    "Áp sát một bên mà không ghì hông gần"
+  ],
+  "coachingCues": [
+    "Thắng đầu trước, rồi far underhook",
+    "Ép knee shield xuống thảm",
+    "Giải phóng đầu gối, rồi knee cut hoặc back step",
+    "Ngực-ngực, hông thấp"
+  ],
+  "safetySummary": [
+    "Giữ áp lực có kiểm soát khi băng qua Knee Line. Dồn đột ngột lên chân bị kẹp có thể làm đau đầu gối đối thủ.",
+    "Nếu đối thủ đang hồi phục đầu gối, tránh đè mạnh qua chân bị kẹp, dùng back step.",
+    "Tập back step chậm vì bước chân gần chân bị kẹp có thể khó kiểm soát."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Kiểm soát đầu, thắng far underhook, ép knee shield bẹp xuống, giải phóng Knee Line, rồi pass bằng knee cut hoặc back step.",
+    "decisionTree": [
+      {
+        "condition": "Họ giữ knee shield chắc",
+        "action": "ép shield xuống thảm bằng vai trước khi giải phóng đầu gối"
+      },
+      {
+        "condition": "Họ lấy được underhook",
+        "action": "chuyển sang back step và vòng ra xa underhook"
+      },
+      {
+        "condition": "Họ nằm bẹp",
+        "action": "đẩy knee cut qua và ổn định ngực-ngực"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu knee cut bị kẹt, chuyển sang back step",
+      "Nếu họ lấy lại knee shield, đưa về headquarters rồi làm lại",
+      "Nếu họ sweep, giữ thăng bằng và chuyển sang Bodylock Pass"
+    ]
+  },
+  "moneyDetails": [
+    "Thắng underhook trước, rồi pass. Pass mà thiếu underhook là cuộc chiến liên tục.",
+    "Giải phóng Knee Line trước khi đi tới."
+  ],
+  "fixItFast": [
+    "Nếu họ cứ ngồi dậy, đặt đầu qua vai xa và hạ ngực xuống.",
+    "Nếu họ lấy underhook, back step ra trước khi họ kết thúc sweep.",
+    "Nếu pass kẹt ở chân, về headquarters và nhắm lại."
+  ]
+}

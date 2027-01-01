@@ -1,0 +1,146 @@
+{
+  "id": "mussolini-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Mussolini Lock Defense",
+  "aliases": [
+    "mussolini lock escape",
+    "shin lock defense",
+    "defending the mussolini lock",
+    "50/50 shin lock defense"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:emerging",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "mussolini lock",
+    "defense",
+    "escape",
+    "shin lock",
+    "50/50",
+    "cross-achilles"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "mussolini-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "straight-ankle-lock-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "backside-50-50",
+    "single-leg-x",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bàn chân: giữ ở phía bên bạn, mũi bàn chân duỗi.",
+    "Đầu gối: giữ gập và kéo về qua đường giữa.",
+    "Thời điểm: rút bàn chân về trước khi họ bắt chân chéo qua Achilles."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Mussolini Lock Defense hướng dẫn cách chặn khóa cẳng chân trước khi điểm neo vào và cách kéo bàn chân về khi chân họ đã bắt qua Achilles. Khóa chỉ tồn tại khi bàn chân bạn còn nằm vắt qua đường giữa.",
+  "shortInstruction": "Giữ bàn chân ở phía bên bạn, duỗi mũi bàn chân và gập đầu gối. Nếu họ kéo bàn chân vắt qua, rút về trước khi họ bắt chân chéo. Nếu cẳng tay họ đặt lên cẳng chân bạn, tap.",
+  "summary": "Mussolini Lock là khóa cẳng chân bắt chéo Achilles từ 50/50. Đối thủ kéo bàn chân bạn vắt qua đường giữa, bắt chân chéo qua Achilles của bạn, đặt cẳng tay lên phần dưới cẳng chân rồi xoay người. Phòng thủ trước khi bắt chéo: giữ bàn chân phía bên bạn, rút về sớm, giữ Knee Line. Khi điểm neo đã vào, tap.",
+  "whyItWorks": [
+    "Bàn chân nằm phía bên bạn thì đòn bẩy của khóa không còn",
+    "Rút bàn chân về trước khi chân họ bắt chéo thì điểm neo không hình thành",
+    "Đầu gối gập khiến họ khó ép chặt phần dưới cẳng chân",
+    "Giữ Knee Line ngăn họ xoay đầu gối để kết thúc"
+  ],
+  "commonMistakes": [
+    "Để họ đẩy bàn chân vắt qua đường giữa",
+    "Với tới gót thay vì rút bàn chân về",
+    "Xoay lưng lại, mở đường cho backside",
+    "Đợi tới khi cẳng tay họ đặt lên cẳng chân mới phản ứng",
+    "Duỗi thẳng chân vào lực cắt"
+  ],
+  "coachingCues": [
+    "Bàn chân phía bên bạn",
+    "Rút về, đừng với gót",
+    "Giữ đầu gối gập",
+    "Knee Line hoặc tap",
+    "Cẳng tay vào? Tap"
+  ],
+  "safetySummary": [
+    "Mussolini Lock cắt phần dưới cẳng chân vào cổ chân. Tập chậm và dừng tại tap.",
+    "Nếu cẳng tay họ đặt lên cẳng chân bạn và lực xoay bắt đầu, tap sớm.",
+    "Đừng xoay mạnh bàn chân để thử khóa."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ bàn chân phía bên bạn, rút về sớm và giữ Knee Line. Nếu điểm neo đã vào, tap.",
+    "decisionTree": [
+      {
+        "condition": "Họ với tới để kéo bàn chân bạn vắt qua",
+        "action": "duỗi mũi bàn chân và kéo bàn chân về phía bạn trước khi họ bắt chéo"
+      },
+      {
+        "condition": "Bàn chân đã vắt qua nhưng điểm neo chưa vào",
+        "action": "gập đầu gối và rút bàn chân về, hoặc gỡ Knee Line của họ rồi ngồi dậy"
+      },
+      {
+        "condition": "Cẳng tay họ đặt trên cẳng chân và thân họ giữ chặt bàn chân",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Đứng lên hoặc lấy lại guard nếu rút được bàn chân về sớm",
+      "Nếu họ chuyển sang Heel Hook, giấu gót và gỡ Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Phòng thủ thắng trước cú bắt chéo: giữ bàn chân ở phía bạn.",
+    "Rút bàn chân, không phải rút gót."
+  ],
+  "fixItFast": [
+    "Nếu họ kéo bàn chân vắt qua, duỗi mũi bàn chân và giật về.",
+    "Nếu chân họ bắt chéo qua Achilles, tap.",
+    "Nếu lực cắt đã vào cẳng chân, tap."
+  ]
+}

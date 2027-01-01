@@ -1,0 +1,139 @@
+{
+  "id": "americana",
+  "domain": "submission_systems",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Americana",
+  "aliases": [
+    "keylock",
+    "figure-four keylock",
+    "v1"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:submission",
+    "modern-no-gi",
+    "group:mount_attacks"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "shoulder lock",
+    "mount",
+    "side control"
+  ],
+  "modernSystemGroup": "mount_attacks",
+  "relatedSkills": [
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-control",
+      "type": "supporting"
+    },
+    {
+      "id": "arm-triangle-mount",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-top",
+    "side-control-top",
+    "north-south"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "levers",
+    "control-before-submission",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-pin"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Poignet : à plat sur le sol et sous la ligne des épaules, pas vers l’extérieur.",
+    "Prise : votre avant-bras passe sous son coude, votre main attrape votre poignet en verrou.",
+    "Finition : montez son coude vers sa tête pendant que votre poitrine reste lourde sur son épaule."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "L’Americana, ou keylock, est une clé d’épaule : vous plaquez le poignet de l’adversaire au sol et levez le coude. Depuis le mount ou le side control, vous piégez le poignet, puis poussez le coude vers le haut et vers la tête.",
+  "shortInstruction": "Plaquez son poignet au sol, passez l’autre bras sous le coude, attrapez votre propre poignet, puis levez le coude et tournez l’épaule.",
+  "summary": "L’Americana attaque l’épaule en bloquant le poignet et en pliant le coude vers la tête. C’est une soumission de base appuyée sur le contrôle. La finition dépend d’une base large et d’une levée contrôlée du coude, pas de la force des bras.",
+  "whyItWorks": [
+    "Plaquer le poignet au sol sort la main de la lutte de prises",
+    "Lever le coude fait tourner l’humérus alors que l’épaule reste bloquée, ce qui charge l’articulation",
+    "Votre verrou relie le poignet piégé à votre bras, l’épaule n’a donc plus de place pour tourner",
+    "La base et la poitrine restent lourdes, l’adversaire ne peut pas rouler pendant la levée"
+  ],
+  "commonMistakes": [
+    "Lever le poignet et le coude ensemble, tout le bras bouge et l’épaule n’est pas isolée",
+    "Laisser un espace entre le poignet et le sol",
+    "Perdre la base et se faire rouler pendant la prise",
+    "Forcer la clé alors que son coude touche encore le sol"
+  ],
+  "coachingCues": [
+    "Poignet à plat sur le sol",
+    "Passez sous le coude, verrouillez votre poignet",
+    "Levez le coude, tournez l’épaule",
+    "Hanches lourdes, genoux larges"
+  ],
+  "safetySummary": [
+    "L’Americana attaque l’articulation de l’épaule. Appliquez lentement et arrêtez au tap, car une blessure d’épaule peut arrêter l’entraînement longtemps.",
+    "Ne secouez pas le coude et n’ajoutez pas de poids d’un coup une fois la prise en place.",
+    "Gardez votre base avant d’ajouter la pression, pour ne pas tomber dans votre propre clé."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Bloquer le poignet, passer sous le coude, fermer le verrou, puis lever le coude et tourner l’épaule vers la tête.",
+    "decisionTree": [
+      {
+        "condition": "Il tend le bras",
+        "action": "passez à l’Armbar, le bras est ouvert"
+      },
+      {
+        "condition": "Il roule vers vous",
+        "action": "élargissez la base et laissez-le rouler en gardant la prise"
+      },
+      {
+        "condition": "Il cache la main sous son corps",
+        "action": "utilisez la tête et l’épaule pour sortir le coude, ou passez au Kimura"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se tend, finissez à l’Armbar",
+      "S’il cache la main, passez au Kimura ou à l’arm triangle"
+    ]
+  },
+  "moneyDetails": [
+    "Poignet à plat, coude en haut. Si les deux bougent ensemble, rien ne se verrouille.",
+    "L’Americana et l’Armbar sont deux réponses au même bras piégé."
+  ],
+  "fixItFast": [
+    "Si rien ne se verrouille, vérifiez que le poignet est bien plaqué au sol.",
+    "S’il vous roule, élargissez les genoux et baissez les hanches avant de lever à nouveau.",
+    "Si le coude reste au sol, soulevez-le avec la tête puis refermez la prise."
+  ]
+}

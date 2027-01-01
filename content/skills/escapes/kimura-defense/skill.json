@@ -1,0 +1,66 @@
+{
+  "id": "kimura-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Kimura Defense",
+  "aliases": [
+    "kimura escape",
+    "defending the kimura",
+    "escape kimura"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "kimura",
+    "defense",
+    "escape",
+    "shoulder",
+    "grip"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "kimura-system",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "relatedPositions": [
+    "side-control-bottom",
+    "mount-bottom"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "levers"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

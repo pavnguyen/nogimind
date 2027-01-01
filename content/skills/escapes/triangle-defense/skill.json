@@ -1,0 +1,66 @@
+{
+  "id": "triangle-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Triangle Defense",
+  "aliases": [
+    "triangle escape",
+    "defending the triangle",
+    "escape triangle choke"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "triangle",
+    "defense",
+    "escape",
+    "posture",
+    "stack"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "triangle-system",
+      "type": "alternative"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "relatedPositions": [
+    "closed-guard",
+    "mount-bottom"
+  ],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "head-position",
+    "frames"
+  ],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

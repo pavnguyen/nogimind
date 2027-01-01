@@ -1,0 +1,138 @@
+{
+  "id": "toe-hold-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Toe Hold Defense",
+  "aliases": [
+    "toe hold escape",
+    "defending toe hold",
+    "estima lock defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "toe hold",
+    "defense",
+    "escape",
+    "ankle",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "toe-hold-system",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "outside-ashi",
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Knee: free the knee line before you work on the foot.",
+    "Foot: straighten the ankle and keep it moving to slip the grip.",
+    "Rotation: turn the foot in the direction of the pressure to reduce the load."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Toe Hold Defense covers how to stop the ankle rotation before the grip is set and how to escape once the foot is controlled. The key is to free the knee and straighten the foot before the rotation starts.",
+  "shortInstruction": "Free your knee line first, keep the foot straight and moving, then straighten the leg and pull the foot out of the grip.",
+  "summary": "The Toe Hold needs the knee controlled and the foot held in dorsiflexion plus rotation. Defense starts with freeing the knee, since the lock does not work once the knee is loose. If the foot is held, straighten the leg and rotate the foot away from the pressure.",
+  "whyItWorks": [
+    "A free knee removes the control the Toe Hold needs to rotate the foot",
+    "A straight ankle gives the foot room to slip out of the grip",
+    "Rotating the foot with their pressure instead of against it reduces the load",
+    "Standing up or pulling the knee free ends the attack before it tightens"
+  ],
+  "commonMistakes": [
+    "Letting the knee stay pinned while fighting only the foot",
+    "Bending the ankle into the lock instead of straightening it",
+    "Rotating the foot against the attacker rotation",
+    "Waiting until the grip is tight to react"
+  ],
+  "coachingCues": [
+    "Knee first, then the foot",
+    "Straighten the ankle",
+    "Turn the foot with the pressure, not against it",
+    "Pull the knee free and stand up"
+  ],
+  "safetySummary": [
+    "The Toe Hold is a high-risk ankle lock. Apply it slowly and stop at the tap.",
+    "As the defender, tap early if the foot is locked and the rotation has started.",
+    "Drill the knee escape and the foot rotation at low speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Free the knee line, straighten the ankle, then rotate the foot with the pressure and pull it free.",
+    "decisionTree": [
+      {
+        "condition": "The knee is controlled",
+        "action": "free the knee line first, the Toe Hold loses its base"
+      },
+      {
+        "condition": "The foot is held but the knee is free",
+        "action": "straighten the ankle and rotate the foot out of the grip"
+      },
+      {
+        "condition": "The foot is locked and the rotation has started",
+        "action": "tap, do not risk the ankle"
+      }
+    ],
+    "exitStrategies": [
+      "If the foot frees, stand up or recover guard",
+      "If they switch to the Straight Ankle Lock, use the Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "The knee comes first. A free knee makes the Toe Hold useless.",
+    "Straighten the ankle, do not bend into the lock."
+  ],
+  "fixItFast": [
+    "If the foot feels locked, stop fighting the foot and free the knee.",
+    "If the ankle bends, straighten it and turn the foot with the pressure.",
+    "If the rotation starts and the foot is locked, tap."
+  ]
+}

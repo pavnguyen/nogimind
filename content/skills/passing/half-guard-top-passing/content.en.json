@@ -1,0 +1,67 @@
+{
+  "id": "half-guard-top-passing",
+  "locale": "en",
+  "name": "Half Guard Top Passing",
+  "description": "Half Guard Top Passing covers how to pass from the top when the opponent has one of your legs. It starts with head and shoulder control, then moves through the underhook, the knee cut and the back step.",
+  "shortInstruction": "Win the head and the far underhook, flatten their knee shield, then either knee cut through or back step around the legs while keeping the knee line.",
+  "summary": "Passing the Half Guard means beating the knee line and the underhook at the same time. If they get under your hips, you are fighting a sweep. From the top, control the head, free your knee line, and settle chest to chest or pass around.",
+  "whyItWorks": [
+    "Head control stops the opponent from rising and building their underhook",
+    "Winning the far underhook turns their own frame against them and flattens them",
+    "Freeing the knee line removes the leverage they need to push your hips back",
+    "Chest to chest with hips low stops the re-guard and settles the pass"
+  ],
+  "commonMistakes": [
+    "Chasing the foot or the ankle instead of controlling the head and shoulder",
+    "Leaving the far underhook open, which lets them sweep you",
+    "Standing tall in the middle of the pass, which gives them space to build a guard",
+    "Settling side to side without pinning the near hip"
+  ],
+  "coachingCues": [
+    "Win the head first, then the far underhook",
+    "Flatten the knee shield to the mat",
+    "Free your knee, then cut through or back step",
+    "Chest to chest, hips low"
+  ],
+  "safetySummary": [
+    "Keep the pressure controlled when you cross the knee line. Sudden drops onto the trapped leg can strain the opponent knee.",
+    "If the opponent is recovering from a knee injury, avoid heavy pressure through the trapped leg and work the back step instead.",
+    "Drill the back step slowly, since the foot placement near the trapped leg can be uncontrolled."
+  ],
+  "keyCorrections": [
+    "Head: your head goes over their far shoulder, and your chest stays on their chest.",
+    "Knee line: free your trapped knee by pushing their near knee down and stepping your knee out.",
+    "Settle: once through, keep chest to chest and hip pressure so they do not re-guard."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Control the head, win the far underhook, flatten the knee shield, free the knee line, then pass with the knee cut or the back step.",
+    "decisionTree": [
+      {
+        "condition": "They keep a strong knee shield",
+        "action": "smash the shield to the mat with your shoulder before you free the knee"
+      },
+      {
+        "condition": "They get the underhook",
+        "action": "switch to the back step and circle away from the underhook"
+      },
+      {
+        "condition": "They stay flat",
+        "action": "drive the knee cut through and settle chest to chest"
+      }
+    ],
+    "exitStrategies": [
+      "If the knee cut stalls, switch to the back step",
+      "If they recover a knee shield, reset at headquarters before diving again",
+      "If they sweep, base and switch to the Bodylock Pass"
+    ]
+  },
+  "moneyDetails": [
+    "Beat the underhook first, then pass. Passing without the underhook is a constant fight.",
+    "Free the knee line before you move forward."
+  ],
+  "fixItFast": [
+    "If they keep rising, put your head over their far shoulder and drop your chest.",
+    "If they get the underhook, back step away before they finish the sweep.",
+    "If the pass stalls at the legs, reset to headquarters and re-aim."
+  ]
+}

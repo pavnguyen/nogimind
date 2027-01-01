@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-07T04:35:57.721Z",
-  "totalVideos": 617,
-  "okVideos": 616,
-  "brokenCount": 1,
-  "metadataMismatchCount": 3,
-  "broken": [
-    {
-      "skillId": "wiltse-knee-slice",
-      "youtubeId": "4VT-CyXLeQY",
-      "title": "Andrew Wiltse Knee Slice Entry",
-      "reason": "error"
-    }
-  ],
+  "generatedAt": "2027-01-01T18:26:43.877Z",
+  "totalVideos": 745,
+  "okVideos": 745,
+  "brokenCount": 0,
+  "metadataMismatchCount": 4,
+  "broken": [],
   "mismatches": [
     {
-      "skillId": "choi-bar",
-      "youtubeId": "htFa8H5lbT8",
+      "skillId": "false-reap-defense",
+      "youtubeId": "3LQiZjkfYwM",
+      "field": "title",
+      "stored": "How To Defend The Powerful & Dangerous False Reap",
+      "source": "How To Defend The Powerful & Dangerous False Reap | B-Team Technique"
+    },
+    {
+      "skillId": "false-reap-defense",
+      "youtubeId": "3LQiZjkfYwM",
       "field": "channel",
-      "stored": "Cobrinha Brazilian Jiu-Jitsu & Fitness",
-      "source": "Cobrinha Online"
+      "stored": "B-Team Technique",
+      "source": "The B-Team"
     },
     {
-      "skillId": "arm-drag-system",
-      "youtubeId": "dnIqh4cMfz8",
+      "skillId": "k-guard-defense",
+      "youtubeId": "VA_csQEmYXc",
       "field": "title",
-      "stored": "Armdrag TAKEDOWNS | Grappling BJJ",
-      "source": "Arm drag TAKEDOWNS | Grappling BJJ"
+      "stored": "How to pass K-Guard and not get leglocked",
+      "source": "How to pass K-Guard and not get leglocked | B-Team Technique"
     },
     {
-      "skillId": "stance-movement-basics",
-      "youtubeId": "navVO2rtovY",
-      "field": "title",
-      "stored": "BJJ Stance and Posture for Beginners | Jiu Jitsu Tutorial – Coach Nic Gregoriades",
-      "source": "BJJ Stance and Posture for Beginners | Jiu Jitsu Fundamentals"
+      "skillId": "k-guard-defense",
+      "youtubeId": "VA_csQEmYXc",
+      "field": "channel",
+      "stored": "B-Team Technique",
+      "source": "The B-Team"
     }
   ]
 }

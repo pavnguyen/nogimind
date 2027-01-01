@@ -1,0 +1,66 @@
+{
+  "id": "darce-anaconda-defense",
+  "locale": "fr",
+  "name": "D'Arce / Anaconda Defense",
+  "description": "La défense D'Arce et Anaconda traite les strangulations tête et bras depuis le front headlock. Les deux chokes demandent votre tête basse et un bras piégé, la défense commence donc par la posture et le coude qui ne doit pas traverser le cou.",
+  "shortInstruction": "Redressez-vous, gardez le coude contre les côtes, tournez-vous vers l’attaquant, puis roulez à travers pour libérer le bras piégé.",
+  "summary": "Le D'Arce et l'Anaconda se ferment quand votre tête est basse et qu’un bras est enfilé. La défense commence par la position de tête et par empêcher le coude piégé de glisser vers le cou. Si le verrou se ferme, roulez à travers vers le bras piégé pour relâcher la pression.",
+  "whyItWorks": [
+    "Se redresser empêche l’adversaire de garder votre tête basse",
+    "Un coude contre les côtes refuse l’espace autour du cou dont le choke a besoin",
+    "Se tourner vers l’attaquant change l’angle avant que les mains ne se ferment",
+    "Rouler à travers vers le bras piégé décharge le choke et ouvre la sortie"
+  ],
+  "commonMistakes": [
+    "Combattre les mains du choke avec un coude tendu près du cou",
+    "Tourner le dos au bras piégé, ce qui resserre le choke",
+    "Rester sur les genoux pendant qu’il tourne vers un meilleur angle",
+    "Attendre que les mains soient fermées pour défendre"
+  ],
+  "coachingCues": [
+    "Redressez-vous, coude aux côtes",
+    "Tournez-vous vers lui, puis roulez à travers",
+    "Ne laissez pas le coude traverser le cou",
+    "Protégez le cou d’abord"
+  ],
+  "safetySummary": [
+    "Les deux chokes sont des strangulations sanguines et peuvent endormir très vite. Appliquez lentement et relâchez au tap.",
+    "En défense, tapez tôt si la strangulation est serrée et que vous avez la tête qui tourne.",
+    "Répétez la roulade avec un partenaire qui contrôle la réception."
+  ],
+  "keyCorrections": [
+    "Tête : levez la tête et la poitrine avant qu’il ne tire votre tête vers le bas.",
+    "Coude : gardez le coude piégé contre les côtes, devant le cou.",
+    "Sortie : tournez-vous vers l’attaquant, puis roulez à travers vers le bras piégé."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Se redresser, protéger le cou avec le coude, se tourner vers l’attaquant, puis rouler à travers pour libérer le bras.",
+    "decisionTree": [
+      {
+        "condition": "Votre tête est tirée vers le bas",
+        "action": "redressez-vous et empêchez le coude de traverser le cou"
+      },
+      {
+        "condition": "Le bras est enfilé et les mains se ferment",
+        "action": "tournez-vous vers l’attaquant et roulez à travers vers le bras piégé"
+      },
+      {
+        "condition": "Le choke est verrouillé et serré",
+        "action": "tapez, ne risquez pas l’évanouissement"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez la garde ou levez-vous",
+      "S’il passe au front headlock, utilisez le Front Headlock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Tête haute, coude serré. Le choke a besoin des deux pour se fermer.",
+    "Roulez à travers le bras piégé, pas à l’opposé."
+  ],
+  "fixItFast": [
+    "Si votre tête descend, redressez-vous et gardez le coude devant le cou.",
+    "Si le choke commence à se fermer, roulez à travers vers le bras piégé.",
+    "Si le choke est verrouillé et que vous avez la tête qui tourne, tapez."
+  ]
+}

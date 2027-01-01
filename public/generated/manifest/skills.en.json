@@ -67,6 +67,72 @@
     "relatedSkillIds": []
   },
   {
+    "id": "americana-defense",
+    "domain": "escapes",
+    "level": "beginner",
+    "name": "Americana Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The Americana needs your wrist flat on the mat and your elbow lifted away from your body. Defense starts by keeping the wrist moving and the elbow tight. If the grip closes, turn into the attacker or bridge to change the angle and relieve the shoulder.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "arm-triangle-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Arm Triangle Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The Arm Triangle closes when the opponent chest is heavy and your trapped arm sits next to your neck. Defense starts with a frame on the choking arm and getting onto your side. Walking to your knees creates the space to pull the trapped arm out and recover.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "armbar-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Armbar Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "An Armbar is dangerous when your arm is straight and their hips are under your elbow. Defense works in order: keep the elbow bent, keep your hands locked, get your elbow to the mat, then stack or turn to escape. Do it early, before the hips are set.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "back-escape",
     "domain": "escapes",
     "level": "intermediate",
@@ -105,6 +171,76 @@
     "relatedSkillIds": []
   },
   {
+    "id": "bicep-slicer-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Bicep Slicer Defense",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:specialized",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "The Bicep Slicer folds your forearm onto your upper arm and uses their shin, thigh or chest as the wedge. Defense starts by keeping the arm from folding: straighten it, free the wrist, and move your elbow around their inside knee. If the fold is locked and the pressure rises, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "armbar-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "body-triangle-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Body Triangle Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "A Body Triangle is tight when the lock is closed. The escape starts with breath control, then turning to the side of the foot that crosses your belly. Once the leg is no longer across your ribs, the lock opens and you can work the standard Back Escape.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape",
+      "back-survival"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "calf-slicer-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Calf Slicer Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "The Calf Slicer compresses the calf between the attacker shin and your own shin or hamstring. It needs a bent knee and a trapped foot. Defend by pointing the toes, straightening the leg, freeing the foot and turning your hip out of the line. If the wedge is tight and pressure is rising, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "compression-vs-strangle-recognition",
     "domain": "positional_awareness",
     "level": "intermediate",
@@ -122,6 +258,51 @@
     "prerequisiteSkillIds": [
       "heel-hook-safety",
       "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "crucifix-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Crucifix Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "The Crucifix is dangerous because one arm is unavailable for defense. The escape begins with the free arm shielding the neck, then working the grip on the trapped arm. Rolling toward the trapped side, rather than away, is the direction that frees the arm.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "darce-anaconda-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "D'Arce / Anaconda Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The D'Arce and the Anaconda both close when your head is low and one arm is threaded through. Defense starts with head position and keeping the trapped elbow from sliding toward the neck. If the lock starts, roll through toward the trapped arm to take the pressure off.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "front-headlock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -157,6 +338,29 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "positional-hierarchy"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "false-reap-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "False Reap Defense",
+    "tags": [
+      "tier:safety-critical",
+      "meta:modern-common",
+      "risk:safety-critical",
+      "family:escape",
+      "modern-no-gi",
+      "group:false_reap"
+    ],
+    "summary": "The False Reap hooks your near leg from the outside and rolls the attacker to the backside angle. Defense starts with your knee: face it toward the attacker and do not let the outside hook turn the leg. Hide the heel, back the hips out, clear the hook and sit up. If the backside angle is set and the knee rotates, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -265,6 +469,30 @@
     "relatedSkillIds": []
   },
   {
+    "id": "heel-hook-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Heel Hook Defense",
+    "tags": [
+      "tier:safety-critical",
+      "meta:modern-common",
+      "risk:safety-critical",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "A Heel Hook finishes by rotating the knee through the heel. Defense runs in order: hide the heel, separate the hips, clear the second leg, then turn toward your free leg. When the grip is locked and rotation starts, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense",
+      "heel-hook-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "inside-position",
     "domain": "positional_awareness",
     "level": "beginner",
@@ -308,6 +536,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "kimura-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Kimura Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The Kimura needs the attacker wrist and your elbow bent at a right angle. Defense starts with hiding the hand and keeping the elbow close. If the grip closes, turn into the attacker or roll through the lock to relieve the pressure and free the arm.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "knee-line-escape",
     "domain": "survival_defense",
     "level": "intermediate",
@@ -326,6 +576,51 @@
     "prerequisiteSkillIds": [
       "leg-lock-safety-basics",
       "heel-hook-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "knee-on-belly-escape",
+    "domain": "escapes",
+    "level": "beginner",
+    "name": "Knee On Belly Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The escape works on the same principle as a side control escape: stop the pressure, get onto your side, make space with the hips. The danger is staying flat, where the knee pins your chest and your hips cannot move.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "kneebar-defense",
+    "domain": "escapes",
+    "level": "advanced",
+    "name": "Kneebar Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "The Kneebar needs your knee straight and their hips under your thigh. Defense starts with hiding the foot and turning the knee away from the extension. Sitting up takes the leverage away. If the hips are already set and the knee is locked, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -411,6 +706,29 @@
     "relatedSkillIds": []
   },
   {
+    "id": "mussolini-lock-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Mussolini Lock Defense",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:emerging",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "The Mussolini Lock is a Cross-Achilles shin lock from the 50/50. The attacker brings your foot across your centerline, crosses their legs over your Achilles, seats their forearm on your lower shin and rotates their torso. Defend before the cross: keep the foot on your side, retract it early, keep the Knee Line. Once the anchor is set, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "neck-crank-recognition",
     "domain": "positional_awareness",
     "level": "intermediate",
@@ -451,6 +769,28 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "side-control-escape"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "omoplata-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Omoplata Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The Omoplata needs your shoulder pinned down and the opponent hip over your upper arm. Defense starts with posture and a bent elbow. If the position is set, roll forward over your own shoulder or step over the leg to free the arm.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "closed-guard-posture-control"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -515,6 +855,51 @@
     "prerequisiteSkillIds": [
       "positional-hierarchy",
       "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "rear-naked-choke-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Rear Naked Choke Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "The Rear Naked Choke needs the forearm across the neck, chest to back and no slack. Defend in order: chin down, two hands on the choking arm, get your shoulders to the mat, drop the shoulder past their hip line, clear a hook and turn. If the choke is locked and the squeeze is on, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-survival"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "s-mount-escape",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "S Mount Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "S Mount is an Armbar position, so the escape is a mix of mount escape and armbar defense. Keep the arm bent, work the elbow escape to bring your hips out, and free the arm with the hitchhiker before they extend it.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "mount-escape"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -598,6 +983,98 @@
     "prerequisiteSkillIds": [
       "mount-control",
       "side-control-pin"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "straight-ankle-lock-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Straight Ankle Lock Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "The Straight Ankle Lock works when the attacker controls your Knee Line, puts your foot on their hip and leans back to extend the ankle. Defend early: point the toes, circle the foot toward their far hip, peel the grip on your shin and bring the knee past their line. If the line is locked and they lean back, tap.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense",
+      "straight-ankle-lock-safety"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "toe-hold-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Toe Hold Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:escape",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "The Toe Hold needs the knee controlled and the foot held in dorsiflexion plus rotation. Defense starts with freeing the knee, since the lock does not work once the knee is loose. If the foot is held, straighten the leg and rotate the foot away from the pressure.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "triangle-defense",
+    "domain": "escapes",
+    "level": "intermediate",
+    "name": "Triangle Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:escape",
+      "modern-no-gi"
+    ],
+    "summary": "The Triangle is tight when the opponent angle is square to your neck and your arm is trapped inside. Defense starts with posture and keeping the choking arm from crossing your neck. Once the legs lock, stack their hips and step over to open the triangle.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "closed-guard-posture-control"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "truck-escape",
+    "domain": "escapes",
+    "level": "advanced",
+    "name": "Truck Escape",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:medium",
+      "family:escape",
+      "modern-no-gi",
+      "group:back_control"
+    ],
+    "summary": "The Truck twists the hips away from the shoulders, which puts the lower back and knee under pressure. Fighting the twist directly makes it worse. Rolling in the direction of the twist frees the leg and lets you straighten the spine, after which you work back to a neutral position.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "back-escape"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -1369,6 +1846,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "butterfly-sweeps",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Butterfly Sweeps",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "The Butterfly Sweep tips the opponent over one of your hooks. The sweep does not come from swinging your legs hard. It comes from a tight upper body connection, your head under their chin line, and a lift that moves their hips over your hook. Once they post, the same grip gives you a back take or an arm drag.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "butterfly-guard-off-balance"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "electric-chair",
     "domain": "guard_offense",
     "level": "intermediate",
@@ -1442,6 +1941,28 @@
     "relatedSkillIds": []
   },
   {
+    "id": "old-school-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Old School Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "The Old School Sweep starts from bottom Half Guard with the underhook. Your free hand holds their far ankle, your head goes under their chest, and you roll toward the underhook side to take top position. From Lockdown you can Whip Up first to move their weight forward and then finish the Old School.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "lockdown"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "reverse-closed-guard",
     "domain": "guard_offense",
     "level": "advanced",
@@ -1495,6 +2016,50 @@
     "relatedSkillIds": []
   },
   {
+    "id": "sickle-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Sickle Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "The Sickle Sweep works from the open guard against a standing or crouching opponent. Your bottom foot hooks behind their heel, your top foot controls the hip or thigh, and you pull the heel across while your top leg pushes the hip. Their base gets cut to the side. Follow the sweep to top position or the leg.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "seated-guard-retention"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "tripod-sweep",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Tripod Sweep",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:guard",
+      "modern-no-gi"
+    ],
+    "summary": "The Tripod Sweep works when the opponent stands in your open guard. Put one foot on their hip and the other behind their heel, control a hand or ankle, then push the hip and pull the heel at the same time. They fall over the heel you are holding. Follow them up to top position or the leg.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "seated-guard-retention"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "williams-guard",
     "domain": "guard_offense",
     "level": "intermediate",
@@ -1529,6 +2094,29 @@
     "hasMicroDetails": false,
     "hasChecklist": false,
     "prerequisiteSkillIds": [],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "butterfly-guard-passing",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Butterfly Guard Passing",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:passing",
+      "modern-no-gi"
+    ],
+    "summary": "The Butterfly Guard needs the hooks on your inner thighs and your head low. The pass works by taking both away: keep your head high and split the legs so the hooks lose their target. Once the legs split, either knee cut or circle to the outside.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "toreando-passing",
+      "headquarters-passing"
+    ],
     "nextSkillIds": [],
     "relatedSkillIds": []
   },
@@ -1581,6 +2169,53 @@
     "relatedSkillIds": []
   },
   {
+    "id": "de-la-riva-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "De La Riva Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:modern_passing"
+    ],
+    "summary": "The De La Riva guard hooks the inside of your near leg and uses a grip on your ankle or wrist to off-balance you into sweeps and leg entries. Defend by keeping your weight off the hook, stripping the grip, and clearing the hook with a step back or a backstep. Pass on the cleared side with the leg drag or Knee Cut.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing",
+      "leg-drag-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "half-guard-top-passing",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Half Guard Top Passing",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:passing",
+      "modern-no-gi"
+    ],
+    "summary": "Passing the Half Guard means beating the knee line and the underhook at the same time. If they get under your hips, you are fighting a sweep. From the top, control the head, free your knee line, and settle chest to chest or pass around.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "knee-cut-passing",
+      "headquarters-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "headquarters-passing",
     "domain": "passing",
     "level": "intermediate",
@@ -1618,6 +2253,30 @@
     "prerequisiteSkillIds": [
       "bodylock-pass",
       "knee-cut-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "k-guard-defense",
+    "domain": "passing",
+    "level": "advanced",
+    "name": "K-Guard Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:high",
+      "family:passing",
+      "modern-no-gi",
+      "group:k_guard"
+    ],
+    "summary": "The K-Guard places a foot on your far hip and hooks your near leg to rotate under you into leg locks and back takes. Defend by stripping the far-hip foot, clearing the near-leg hook and keeping your Knee Line safe. Once the connections are gone, settle in headquarters and pass or backstep out.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "k-guard-entry",
+      "headquarters-passing"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -1729,6 +2388,52 @@
     "relatedSkillIds": []
   },
   {
+    "id": "reverse-de-la-riva-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Reverse De La Riva Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:modern_passing"
+    ],
+    "summary": "Reverse De La Riva hooks the outside of your near leg from a reverse angle and opens entries to X-Guard, Single Leg X, the Saddle and the Kimura trap. Defend by keeping the near leg straight and stepping it back to clear the hook, stripping the grip and keeping your hips square. Then pass from headquarters or with the leg drag.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "de-la-riva-defense"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "single-leg-x-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "Single Leg X Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:single_leg_x"
+    ],
+    "summary": "The Single Leg X controls one leg with both of theirs and gives them entries to the Straight Ankle Lock and the Heel Hook. Defend by keeping the trapped leg straight and heavy, backing the hips away, pushing their hip foot off and stepping the leg free. Once the leg is clear, pass from headquarters.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "toreando-passing",
     "domain": "passing",
     "level": "intermediate",
@@ -1797,6 +2502,30 @@
     "prerequisiteSkillIds": [
       "knee-cut-passing",
       "inside-position"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "x-guard-defense",
+    "domain": "passing",
+    "level": "intermediate",
+    "name": "X-Guard Defense",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:passing",
+      "modern-no-gi",
+      "group:x_guard"
+    ],
+    "summary": "The X-Guard controls one of your legs with both of theirs and uses your own balance against you. Defend by keeping a wide base, keeping your trapped leg straight and heavy, and backing your hips away so the hooks lose tension. Push the foot off your hip, step the leg free and pass from headquarters.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "headquarters-passing",
+      "outside-passing"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -2219,6 +2948,76 @@
     "relatedSkillIds": []
   },
   {
+    "id": "americana",
+    "domain": "submission_systems",
+    "level": "beginner",
+    "name": "Americana",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:submission",
+      "modern-no-gi",
+      "group:mount_attacks"
+    ],
+    "summary": "The Americana attacks the shoulder by pinning the wrist and bending the elbow toward the head. It is a basic pin-based submission. The finish depends on a wide base and a controlled elbow lift, not on arm strength.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "side-control-pin"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "arm-in-guillotine",
+    "domain": "submission_systems",
+    "level": "intermediate",
+    "name": "Arm-In Guillotine",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:front-headlock",
+      "modern-no-gi",
+      "group:front_headlock"
+    ],
+    "summary": "In the Arm-In Guillotine one of the opponent arms stays inside your grip. That arm closes the gap on the side of the neck and makes the choke tighter. The finish comes from chest and elbow position, not from squeezing with the arms.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "front-headlock-system"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "bicep-slicer",
+    "domain": "submission_systems",
+    "level": "advanced",
+    "name": "Bicep Slicer",
+    "tags": [
+      "tier:advanced-niche",
+      "meta:specialized",
+      "risk:high",
+      "family:compression",
+      "modern-no-gi",
+      "group:compression"
+    ],
+    "summary": "The Bicep Slicer compresses the muscles and joint of the arm like a Calf Slicer compresses the leg. The elbow stays bent and the forearm is folded back. It is a secondary attack, useful when the arm is trapped and the straight Armbar is blocked.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "armbar-system",
+      "leg-lock-safety-basics"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "body-triangle-control",
     "domain": "submission_systems",
     "level": "advanced",
@@ -2329,6 +3128,30 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "front-headlock-system"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "straight-ankle-lock",
+    "domain": "submission_systems",
+    "level": "intermediate",
+    "name": "Straight Ankle Lock",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:leg-lock",
+      "modern-no-gi",
+      "group:leg_lock"
+    ],
+    "summary": "The Straight Ankle Lock is the base of the leg lock game. It needs three things: knee line control, the foot tucked tight to your ribs, and hip extension. When those line up, the foot has nowhere to go and the ankle joint is forced to bend past its range.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "leg-lock-safety-basics",
+      "straight-ankle-lock-safety"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []
@@ -3485,6 +4308,29 @@
     ]
   },
   {
+    "id": "firemans-carry",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Fireman's Carry",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "The Fireman's Carry works off the opponent arm being extended or their head dipping. You duck under, get your shoulder behind their armpit line, and use your legs to lift and roll. Without the far leg grip, they simply step out of the carry.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics",
+      "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "lateral-drop-headlock-throw",
     "domain": "wrestle_up_wrestling",
     "level": "intermediate",
@@ -3503,6 +4349,95 @@
     "hasChecklist": false,
     "prerequisiteSkillIds": [
       "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "single-leg-finishes",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Single Leg Finishes",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Most single legs fail at the finish, not at the entry. Once you hold the leg, the choice comes down to their balance. If they are heavy on the leg, run the pipe. If they balance on it, lift and shelf it. If they turn away, circle behind.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "single-leg-bjj"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "sumi-gaeshi",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Sumi Gaeshi",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "Sumi Gaeshi turns the opponent forward momentum into a throw. You cannot force it against a standing opponent who stays back. It works when they drive into your butterfly guard: you drop under their base and lift with the hook so they roll over your shoulder.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "butterfly-guard-off-balance"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "uchi-mata-hip-throws",
+    "domain": "wrestle_up_wrestling",
+    "level": "intermediate",
+    "name": "Uchi Mata / Hip Throws",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "A hip throw works when the opponent weight is on your hip or your leg and their base is broken. Uchi Mata uses the inner thigh as the fulcrum for a far-side throw. The no-gi versions rely on body contact and head position instead of gi grips.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics",
+      "hand-fighting"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "whizzer",
+    "domain": "wrestle_up_wrestling",
+    "level": "beginner",
+    "name": "Whizzer",
+    "tags": [
+      "tier:modern-expansion",
+      "meta:fundamental",
+      "risk:low",
+      "family:wrestling",
+      "modern-no-gi"
+    ],
+    "summary": "The Whizzer is a defensive frame against a single leg. It does not stop the takedown by itself. The overhook plus hip pressure plus a circle creates the angle to free the leg or take the back.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "stance-movement-basics"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []

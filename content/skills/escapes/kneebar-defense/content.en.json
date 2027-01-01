@@ -1,0 +1,66 @@
+{
+  "id": "kneebar-defense",
+  "locale": "en",
+  "name": "Kneebar Defense",
+  "description": "Kneebar Defense covers how to stop the knee hyperextension before the leg is locked and how to escape once the grip is set. The key is to hide the knee line, turn the leg, and sit up before they extend.",
+  "shortInstruction": "Hide your foot, turn your knee toward their hip, sit up and take your weight forward, then pull the leg free before they extend.",
+  "summary": "The Kneebar needs your knee straight and their hips under your thigh. Defense starts with hiding the foot and turning the knee away from the extension. Sitting up takes the leverage away. If the hips are already set and the knee is locked, tap.",
+  "whyItWorks": [
+    "Hiding the foot removes the lever they need to extend the knee",
+    "Turning the knee changes the angle, so their hips push against the side of the joint",
+    "Sitting up moves your weight forward and takes the extension away",
+    "Pulling the leg out while their hips are flat frees the knee before they re-set"
+  ],
+  "commonMistakes": [
+    "Leaving the leg straight and extended while trying to pull it back",
+    "Lying back while they settle their hips under the knee",
+    "Turning the knee into the extension instead of away from it",
+    "Waiting until the leg is locked to sit up"
+  ],
+  "coachingCues": [
+    "Hide the foot, turn the knee",
+    "Sit up, weight forward",
+    "Pull the leg free",
+    "Do not stay flat"
+  ],
+  "safetySummary": [
+    "The Kneebar is a high-risk knee lock. Apply it slowly and stop at the tap.",
+    "As the defender, tap early if the leg is locked and the extension has started.",
+    "Drill the sit-up and the knee turn at low speed with a partner who controls the pressure."
+  ],
+  "keyCorrections": [
+    "Foot: hide it close to your hip so it cannot be pulled for the extension.",
+    "Knee: turn the knee toward the attacker hip, away from the extension.",
+    "Escape: sit up, bring your weight over your base, then pull the leg free."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hide the foot, turn the knee, sit up to take the leverage away, then pull the leg free.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the kneebar",
+        "action": "hide the foot and turn the knee before their hips settle"
+      },
+      {
+        "condition": "Their hips are under your thigh",
+        "action": "sit up and bring your weight forward"
+      },
+      {
+        "condition": "The leg is locked and the extension starts",
+        "action": "tap, do not risk the knee"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, recover guard or stand up",
+      "If they switch to the Heel Hook, use the Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "The sit-up takes the extension away. A flat defender gives the Kneebar everything.",
+    "Turn the knee away from the extension, not into it."
+  ],
+  "fixItFast": [
+    "If the leg straightens, sit up and bring your weight forward right away.",
+    "If they settle their hips, turn the knee toward their hip.",
+    "If the leg is locked and the knee is loading, tap."
+  ]
+}

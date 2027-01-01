@@ -1,0 +1,146 @@
+{
+  "id": "calf-slicer-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Calf Slicer Defense",
+  "aliases": [
+    "calf slicer escape",
+    "compression lock defense",
+    "defending calf slicer",
+    "leg compression escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "calf slicer",
+    "defense",
+    "escape",
+    "compression lock",
+    "leg lock",
+    "calf"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "calf-slicer-system",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "bicep-slicer-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Mũi bàn chân: duỗi để gỡ bàn chân khỏi thế giữ.",
+    "Đầu gối: duỗi thẳng chân để mở góc ép.",
+    "Hông: xoay ra để bắp chân rời đường cẳng chân và gân khoeo của họ."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Calf Slicer Defense hướng dẫn cách chặn lực ép trước khi bàn chân bị khóa và cách duỗi chân khi bắp chân đã bị bắt. Khóa cần đầu gối gập và bàn chân bị giữ.",
+  "shortInstruction": "Duỗi mũi bàn chân và duỗi thẳng chân để bắp chân trượt khỏi lực ép. Gỡ bàn chân bị giữ, kéo Knee Line ra và xoay hông. Nếu bắp chân đã khóa và lực tăng, tap.",
+  "summary": "Calf Slicer ép bắp chân giữa cẳng chân đối thủ và cẳng chân hoặc gân khoeo của bạn. Khóa cần đầu gối gập và bàn chân bị giữ. Phòng thủ bằng cách duỗi mũi bàn chân, duỗi thẳng chân, gỡ bàn chân và xoay hông ra khỏi đường ép. Nếu nêm đã chặt và lực tăng, tap.",
+  "whyItWorks": [
+    "Duỗi thẳng chân mở góc mà lực ép cần",
+    "Duỗi mũi bàn chân gỡ bàn chân khỏi thế giữ",
+    "Kéo Knee Line ra ngăn đối thủ giữ bắp chân bị cô lập",
+    "Xoay hông đưa bắp chân ra khỏi đường cẳng chân và gân khoeo của họ"
+  ],
+  "commonMistakes": [
+    "Giữ đầu gối gập và bàn chân bị khóa trong khi chỉ đẩy cẳng chân",
+    "Kéo bàn chân ngược thế giữ thay vì duỗi mũi bàn chân",
+    "Đợi tới khi đau mới tap",
+    "Chống lực ép bằng cú đẩy chậm thay vì duỗi thẳng chân nhanh"
+  ],
+  "coachingCues": [
+    "Duỗi mũi bàn chân",
+    "Duỗi thẳng chân",
+    "Gỡ bàn chân",
+    "Xoay hông ra",
+    "Đau tăng? Tap"
+  ],
+  "safetySummary": [
+    "Calf Slicer ép cơ và dây thần kinh. Tập chậm và dừng tại tap.",
+    "Người thủ: tap khi nêm đã chặt và lực tăng.",
+    "Tập động tác duỗi chân và gỡ bàn chân chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Duỗi mũi bàn chân, duỗi thẳng chân, gỡ bàn chân, rồi xoay hông ra khỏi lực ép.",
+    "decisionTree": [
+      {
+        "condition": "Họ đang đặt cẳng chân qua bắp chân bạn",
+        "action": "duỗi mũi bàn chân và duỗi thẳng chân trước khi họ giữ bàn chân"
+      },
+      {
+        "condition": "Bắp chân đã bị bắt nhưng bàn chân chưa bị giữ",
+        "action": "gỡ bàn chân và xoay hông ra"
+      },
+      {
+        "condition": "Nêm đã chặt và lực tăng",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu duỗi được chân, lấy lại guard hoặc đứng lên",
+      "Nếu họ chuyển sang Kneebar, đổi sang Kneebar Defense và ngồi dậy"
+    ]
+  },
+  "moneyDetails": [
+    "Phòng thủ bàn chân và góc: chân thẳng, mũi bàn chân duỗi.",
+    "Không đẩy chậm. Duỗi thẳng chân."
+  ],
+  "fixItFast": [
+    "Nếu cẳng chân họ đặt qua bắp chân, duỗi mũi bàn chân và duỗi thẳng chân.",
+    "Nếu bàn chân bị giữ, gỡ nó trước khi đẩy.",
+    "Nếu nêm đã chặt, tap."
+  ]
+}

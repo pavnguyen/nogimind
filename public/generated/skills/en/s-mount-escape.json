@@ -1,0 +1,139 @@
+{
+  "id": "s-mount-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "S Mount Escape",
+  "aliases": [
+    "s mount escape",
+    "escaping s mount",
+    "s-mount armbar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "s mount",
+    "escape",
+    "armbar defense",
+    "mount",
+    "hitchhiker"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "s-mount-control",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "early-vs-late-defense",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Arm: keep the elbow bent and the hand locked to your chest.",
+    "Hips: elbow escape your hips out from under the S Mount before anything else.",
+    "Head: turn your head to the free side to stop the leg from controlling it."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "S Mount Escape covers how to get out of the position where the opponent sits high on your chest with a leg under your head and the Armbar threat set. The escape uses the elbow escape and the hitchhiker to free the arm before the armbar finishes.",
+  "shortInstruction": "Keep the elbow bent, turn your head to the free side, then elbow escape your hips out and free the arm with the hitchhiker or the stack.",
+  "summary": "S Mount is an Armbar position, so the escape is a mix of mount escape and armbar defense. Keep the arm bent, work the elbow escape to bring your hips out, and free the arm with the hitchhiker before they extend it.",
+  "whyItWorks": [
+    "A bent elbow stops the armbar from reaching its end range",
+    "The elbow escape moves your hips out from under the S Mount",
+    "The hitchhiker turns the arm out of the grip and frees it",
+    "Turning your head to the free side stops the leg from controlling your head"
+  ],
+  "commonMistakes": [
+    "Pushing straight on the leg with a straight arm",
+    "Staying flat while the S Mount settles",
+    "Trying to sit up before freeing the arm",
+    "Ignoring the armbar threat while working the hip escape"
+  ],
+  "coachingCues": [
+    "Elbow bent, arm tight",
+    "Elbow escape the hips out",
+    "Hitchhiker the arm free",
+    "Then recover guard"
+  ],
+  "safetySummary": [
+    "The S Mount sets up the Armbar, so tap early if the arm is locked and the hips are set.",
+    "For the attacker, apply the armbar slowly and stop at the tap.",
+    "Drill the elbow escape and the hitchhiker at low speed."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the elbow bent, turn the head to the free side, elbow escape the hips out, then free the arm with the hitchhiker or the stack.",
+    "decisionTree": [
+      {
+        "condition": "They are still stepping into S Mount",
+        "action": "keep the elbow bent and start the elbow escape early"
+      },
+      {
+        "condition": "The S Mount is set and the arm is held",
+        "action": "hitchhiker the arm free or stack before they extend"
+      },
+      {
+        "condition": "The armbar is locked and the hips are set",
+        "action": "tap, do not risk the elbow"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover half guard or full guard",
+      "If they switch to mount, continue with the Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Free the arm before you sit up.",
+    "The elbow escape moves your hips; the hitchhiker moves your arm."
+  ],
+  "fixItFast": [
+    "If the arm straightens, lock the hands and keep the elbow bent.",
+    "If the hips are stuck, turn the head to the free side and elbow escape.",
+    "If the armbar is locked and the hips are set, tap."
+  ]
+}

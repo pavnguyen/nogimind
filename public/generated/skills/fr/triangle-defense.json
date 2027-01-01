@@ -1,0 +1,136 @@
+{
+  "id": "triangle-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Triangle Defense",
+  "aliases": [
+    "triangle escape",
+    "defending the triangle",
+    "escape triangle choke"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "triangle",
+    "defense",
+    "escape",
+    "posture",
+    "stack"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "triangle-system",
+      "type": "alternative"
+    },
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard",
+    "mount-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "head-position",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Posture : dos long, tête haute, poitrine éloignée de l’adversaire.",
+    "Bras : gardez le bras piégé à l’intérieur et tenez votre main pour protéger le cou.",
+    "Sortie : stackez les hanches, tournez la tête vers le côté ouvert, puis passez par-dessus la jambe."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Triangle Defense explique comment sortir avant que les jambes ne se verrouillent et comment survivre quand c’est fait. Le premier travail est la posture et un bras à l’intérieur du triangle, puis le stack ou le passage par-dessus.",
+  "shortInstruction": "Redressez-vous, gardez un bras à l’intérieur, stackez ses hanches hors du sol, puis tournez la tête vers le côté ouvert et passez par-dessus pour libérer la jambe.",
+  "summary": "Le Triangle serre quand l’angle de l’adversaire est face à votre cou et que votre bras est piégé dedans. La défense commence par la posture et par empêcher le bras qui étrangle de traverser le cou. Une fois les jambes verrouillées, stackez ses hanches et passez par-dessus pour ouvrir.",
+  "whyItWorks": [
+    "Se redresser empêche les jambes de se fermer derrière votre tête",
+    "Garder un bras à l’intérieur empêche le verrou de se fermer autour du cou",
+    "Stacker ses hanches met votre poids au-dessus et casse son angle",
+    "Passer du côté ouvert ouvre le triangle avant qu’il ne s’ajuste"
+  ],
+  "commonMistakes": [
+    "Se pencher vers l’avant dans le triangle au lieu de se redresser",
+    "Tirer le bras piégé droit pour le sortir, ce qui serre la strangulation",
+    "Rester face à l’adversaire, ce qui lui permet de verrouiller l’angle",
+    "Essayer de se lever sans ouvrir les jambes"
+  ],
+  "coachingCues": [
+    "Redressez-vous, bras à l’intérieur",
+    "Stackez les hanches, ne penchez pas",
+    "Tournez la tête vers le côté ouvert",
+    "Passez par-dessus pour ouvrir"
+  ],
+  "safetySummary": [
+    "Le Triangle est une strangulation sanguine qui peut endormir un partenaire très vite. Relâchez au tap.",
+    "En défense, tapez tôt si la strangulation est serrée et que vous avez la tête qui tourne, et ne sortez pas par une torsion soudaine.",
+    "Répétez le stack et le passage lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Se redresser, garder un bras à l’intérieur, stacker les hanches, puis tourner vers le côté ouvert et passer par-dessus pour ouvrir le triangle.",
+    "decisionTree": [
+      {
+        "condition": "Les jambes ne sont pas encore verrouillées",
+        "action": "redressez-vous et gardez le bras à l’intérieur avant la fermeture"
+      },
+      {
+        "condition": "Les jambes sont verrouillées",
+        "action": "stackez les hanches et passez par-dessus la jambe du côté ouvert"
+      },
+      {
+        "condition": "Il termine déjà la strangulation",
+        "action": "tapez, ne risquez pas l’évanouissement"
+      }
+    ],
+    "exitStrategies": [
+      "Si les jambes s’ouvrent, reprenez la posture ou remontez au-dessus",
+      "Si le triangle devient un armbar, passez à l’Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Posture et bras à l’intérieur d’abord. Le stack vient après.",
+    "Tournez vers le côté ouvert, pas dans le verrou."
+  ],
+  "fixItFast": [
+    "Si les jambes se referment, redressez-vous et gardez le bras à l’intérieur avant le verrou.",
+    "Si le stack n’ouvre pas, passez par-dessus la jambe du côté ouvert.",
+    "Si la strangulation est serrée et que vous avez la tête qui tourne, tapez."
+  ]
+}

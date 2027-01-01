@@ -1,0 +1,67 @@
+{
+  "id": "knee-on-belly-escape",
+  "locale": "vi",
+  "name": "Knee On Belly Escape",
+  "description": "Knee On Belly Escape giúp bạn thoát khỏi thế ghì khi đối thủ dồn đầu gối vào thân người. Bạn chặn đầu gối bằng tay, xoay nửa người sang một bên, rồi đưa hông ra hoặc lấy lại guard.",
+  "shortInstruction": "Chặn đầu gối bằng bàn tay và khuỷu, xoay sang một bên, đẩy hông ra xa, rồi đưa đầu gối vào trong để lấy guard.",
+  "summary": "Đòn thoát này theo cùng nguyên lý với thoát side control: chặn lực ép, xoay sang một bên và dùng hông tạo khoảng trống. Nguy hiểm là nằm ngửa, vì đầu gối sẽ ghì ngực và hông không chuyển được.",
+  "whyItWorks": [
+    "Tay hoặc cẳng tay làm nêm ở đầu gối chặn đầu gối trượt lên ngực",
+    "Xoay sang một bên giúp hông bạn chặn đầu gối thay vì để sườn phải chịu",
+    "Đẩy hông đẩy hông ra xa và mở chỗ để luồn đầu gối vào",
+    "Đưa đầu gối vào trong thay thế thế ghì bằng guard trước khi họ ổn lại"
+  ],
+  "commonMistakes": [
+    "Đẩy đầu gối bằng tay duỗi thẳng, tạo điểm tựa cho đối thủ đè",
+    "Nằm ngửa và cố đẩy đầu gối lên bằng sức tay",
+    "Quay lưng lại với đầu gối và cho họ cơ hội bắt back",
+    "Đẩy hông mà không chặn đầu gối, nên thế ghì đi theo bạn"
+  ],
+  "coachingCues": [
+    "Bàn tay cạnh dao chặn đầu gối",
+    "Xoay sang một bên, đừng nằm ngửa",
+    "Đẩy hông, rồi đưa đầu gối vào",
+    "Đừng đẩy đầu gối thẳng lên"
+  ],
+  "safetySummary": [
+    "Người ghì: đặt đầu gối lên bụng hoặc lồng ngực, không ấn vào xương sườn lửng hay cổ.",
+    "Người thoát: không bật bridge mạnh khi đầu gối nằm trên sườn dưới, và tap nếu thấy đau gắt.",
+    "Tập chậm trước khi dùng khi đang vật."
+  ],
+  "keyCorrections": [
+    "Chặn: cạnh bàn tay hoặc cẳng tay đặt lên đầu gối, gần phía trong chân.",
+    "Xoay: đưa hông về phía đầu gối để bạn nằm nghiêng, không nằm ngửa.",
+    "Lấy guard: đẩy hông trước, rồi đưa đầu gối trong vào giữa bạn và đối thủ."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Chặn đầu gối bằng nêm, xoay sang một bên, đẩy hông ra, rồi luồn đầu gối vào để lấy guard.",
+    "decisionTree": [
+      {
+        "condition": "Đầu gối nằm thấp trên bụng",
+        "action": "chặn đầu gối và đẩy hông khi lực còn nhẹ"
+      },
+      {
+        "condition": "Họ nắm cổ áo hoặc cổ tay để chặn nêm",
+        "action": "xoay sâu hơn sang một bên và dùng hông chặn đầu gối"
+      },
+      {
+        "condition": "Họ chuyển sang mount khi bạn xoay",
+        "action": "tiếp tục xoay và làm tiếp Mount Escape, đừng dừng lại"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu đầu gối rời bụng, lấy lại half guard hoặc seated guard",
+      "Nếu họ nhảy lên mount, làm tiếp Mount Escape",
+      "Nếu họ vòng qua north-south, dùng North-South Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Chặn đầu gối trước, rồi xoay. Không có nêm thì đầu gối đi theo bạn.",
+    "Đưa hông tới đầu gối, không phải kéo đầu gối tới hông."
+  ],
+  "fixItFast": [
+    "Nếu đầu gối trượt lên, đặt lại nêm tay dưới đầu gối.",
+    "Nếu không xoay được, đẩy hông trước rồi xoay theo khoảng trống.",
+    "Nếu họ nhảy lên mount, đừng dừng, làm tiếp Mount Escape."
+  ]
+}

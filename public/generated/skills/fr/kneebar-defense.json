@@ -1,0 +1,138 @@
+{
+  "id": "kneebar-defense",
+  "domain": "escapes",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Kneebar Defense",
+  "aliases": [
+    "kneebar escape",
+    "defending kneebar",
+    "knee bar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "kneebar",
+    "defense",
+    "escape",
+    "knee",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "knee-bar",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Pied : cachez-le près de votre hanche pour qu’il ne serve pas de levier.",
+    "Genou : tournez-le vers la hanche de l’attaquant, hors de l’extension.",
+    "Sortie : redressez-vous, portez le poids sur votre base, puis sortez la jambe."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Kneebar Defense explique comment arrêter l’hyperextension du genou avant que la jambe ne soit verrouillée et comment sortir quand la prise est installée. Le point clé est de cacher la Knee Line, tourner la jambe et se redresser avant qu’il n’étende.",
+  "shortInstruction": "Cachez le pied, tournez le genou vers sa hanche, redressez-vous et portez le poids vers l’avant, puis sortez la jambe avant l’extension.",
+  "summary": "Le Kneebar a besoin du genou tendu et de ses hanches sous votre cuisse. La défense commence en cachant le pied et en tournant le genou hors de l’extension. Se redresser enlève le levier. Si les hanches sont placées et le genou verrouillé, tapez.",
+  "whyItWorks": [
+    "Cacher le pied retire le levier nécessaire pour étendre le genou",
+    "Tourner le genou change l’angle, ses hanches poussent donc contre le côté de l’articulation",
+    "Se redresser porte le poids vers l’avant et enlève l’extension",
+    "Sortir la jambe pendant que ses hanches sont plates libère le genou avant qu’il ne se replace"
+  ],
+  "commonMistakes": [
+    "Laisser la jambe tendue en essayant de la ramener",
+    "Rester allongé pendant qu’il place ses hanches sous le genou",
+    "Tourner le genou dans l’extension au lieu de l’en sortir",
+    "Attendre que la jambe soit verrouillée pour se redresser"
+  ],
+  "coachingCues": [
+    "Cachez le pied, tournez le genou",
+    "Redressez-vous, poids vers l’avant",
+    "Sortez la jambe",
+    "Ne restez pas à plat"
+  ],
+  "safetySummary": [
+    "Le Kneebar est une clé de genou à haut risque. Appliquez lentement et arrêtez au tap.",
+    "En défense, tapez tôt si la jambe est verrouillée et que l’extension a commencé.",
+    "Répétez la montée et la rotation du genou lentement avec un partenaire qui contrôle la pression."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cacher le pied, tourner le genou, se redresser pour enlever le levier, puis sortir la jambe.",
+    "decisionTree": [
+      {
+        "condition": "Il installe encore le kneebar",
+        "action": "cachez le pied et tournez le genou avant que ses hanches ne se placent"
+      },
+      {
+        "condition": "Ses hanches sont sous votre cuisse",
+        "action": "redressez-vous et portez le poids vers l’avant"
+      },
+      {
+        "condition": "La jambe est verrouillée et l’extension commence",
+        "action": "tapez, ne risquez pas le genou"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, récupérez la garde ou levez-vous",
+      "S’il passe au Heel Hook, utilisez le Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "La montée enlève l’extension. Un défenseur à plat donne tout au Kneebar.",
+    "Tournez le genou hors de l’extension, pas dedans."
+  ],
+  "fixItFast": [
+    "Si la jambe se tend, redressez-vous et portez le poids vers l’avant tout de suite.",
+    "S’il place ses hanches, tournez le genou vers sa hanche.",
+    "Si la jambe est verrouillée et le genou chargé, tapez."
+  ]
+}

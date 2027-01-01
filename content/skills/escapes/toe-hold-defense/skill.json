@@ -1,0 +1,68 @@
+{
+  "id": "toe-hold-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Toe Hold Defense",
+  "aliases": [
+    "toe hold escape",
+    "defending toe hold",
+    "estima lock defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "toe hold",
+    "defense",
+    "escape",
+    "ankle",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "toe-hold-system",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "relatedPositions": [
+    "outside-ashi",
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

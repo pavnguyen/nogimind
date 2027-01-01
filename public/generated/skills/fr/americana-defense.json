@@ -1,0 +1,136 @@
+{
+  "id": "americana-defense",
+  "domain": "escapes",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Americana Defense",
+  "aliases": [
+    "americana escape",
+    "keylock defense",
+    "defending americana"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "americana",
+    "keylock",
+    "defense",
+    "escape",
+    "wrist"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "americana",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "levers"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Poignet : gardez-le hors du sol et mobile vers votre poitrine.",
+    "Coude : serré contre les côtes, pas vers l’extérieur.",
+    "Sortie : tournez-vous vers l’attaquant ou faites un pont, puis tendez le bras pour casser la prise."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Americana Defense explique comment arrêter la clé d’épaule avant que le poignet ne soit plaqué et comment sortir quand le verrou est fermé. Le premier travail est de garder le poignet hors du sol et le coude contre le corps.",
+  "shortInstruction": "Gardez le poignet hors du sol, le coude serré contre les côtes, tournez-vous vers l’attaquant, puis roulez ou faites un pont pour libérer le bras.",
+  "summary": "L’Americana a besoin de votre poignet à plat au sol et de votre coude levé loin du corps. La défense commence en gardant le poignet mobile et le coude serré. Si la prise se ferme, tournez-vous vers l’attaquant ou faites un pont pour changer l’angle et relâcher l’épaule.",
+  "whyItWorks": [
+    "Un poignet qui reste hors du sol ne peut pas être plaqué pour la clé",
+    "Un coude serré enlève l’espace dont l’attaquant a besoin pour le lever",
+    "Se tourner vers l’attaquant change l’angle avant que l’épaule ne soit chargée",
+    "Le pont soulève son poids et desserre la prise assez pour sortir le bras"
+  ],
+  "commonMistakes": [
+    "Laisser le poignet à plat au sol pendant qu’il installe la prise",
+    "Repousser son bras avec un bras tendu",
+    "Rouler à l’opposé avec la clé en place, ce qui charge l’épaule",
+    "Attendre que le verrou soit fermé pour réagir"
+  ],
+  "coachingCues": [
+    "Poignet hors du sol, coude serré",
+    "Tournez-vous vers lui, ne roulez pas à l’opposé",
+    "Pont pour desserrer la prise",
+    "Tendez le bras quand la prise glisse"
+  ],
+  "safetySummary": [
+    "L’Americana attaque l’épaule. Appliquez lentement et arrêtez au tap.",
+    "En défense, tapez tôt si l’épaule est chargée et que vous ne pouvez ni tourner ni faire de pont.",
+    "Répétez la rotation et le pont lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Garder le poignet hors du sol, garder le coude serré, puis se tourner ou faire un pont pour relâcher l’épaule et libérer le bras.",
+    "decisionTree": [
+      {
+        "condition": "Il plaque encore le poignet",
+        "action": "gardez le poignet hors du sol et le coude serré avant la fermeture"
+      },
+      {
+        "condition": "Le verrou est fermé",
+        "action": "tournez-vous vers l’attaquant et faites un pont pour desserrer la prise"
+      },
+      {
+        "condition": "L’épaule est chargée et verrouillée",
+        "action": "tapez, ne luttez pas contre la limite"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez la garde ou tournez-vous sur le côté",
+      "S’il passe à l’Armbar, utilisez l’Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Poignet hors du sol, coude serré. L’Americana a besoin de l’espace que vous lui donnez.",
+    "Tournez-vous ou faites un pont, jamais à l’opposé."
+  ],
+  "fixItFast": [
+    "S’il plaque le poignet, ramenez-le vers votre poitrine tout de suite.",
+    "Si la prise se ferme, tournez-vous vers l’attaquant et faites un pont.",
+    "Si l’épaule est déjà chargée, tapez."
+  ]
+}

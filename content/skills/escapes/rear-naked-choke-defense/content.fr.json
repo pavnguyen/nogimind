@@ -1,0 +1,67 @@
+{
+  "id": "rear-naked-choke-defense",
+  "locale": "fr",
+  "name": "Rear Naked Choke Defense",
+  "description": "Rear Naked Choke Defense explique l’ordre de défense depuis le dos : protéger le cou, gagner le combat des mains, glisser la ligne d’épaule et tourner. Le choke se perd ou se gagne dans les deux premières secondes après la ceinture.",
+  "shortInstruction": "Rentrez le menton, mettez vos deux mains sur le bras qui serre et empêchez la ligne du coude de passer sur votre cou. Faites passer votre épaule sous leur ligne de hanche, dégagez un crochet et tournez vers la garde. Si le choke est verrouillé, tapez.",
+  "summary": "Le Rear Naked Choke demande l’avant-bras en travers du cou, le ventre contre le dos et aucun jeu. Défendez dans l’ordre : menton rentré, deux mains sur le bras qui serre, épaules au tapis, épaule sous leur ligne de hanche, un crochet dégagé puis rotation. Si le choke est verrouillé et la pression lancée, tapez.",
+  "whyItWorks": [
+    "Un menton rentré et deux mains sur le bras qui serre gardent l’avant-bras loin du cou",
+    "Contrôler le poignet et le coude l’empêche de fermer le choke",
+    "Faire passer l’épaule sous leur ligne de hanche ouvre le premier crochet",
+    "Tourner vers le bras qui serre vous sort du dos avant que le deuxième crochet ne suive"
+  ],
+  "commonMistakes": [
+    "Combattre les crochets avant de contrôler la main qui serre",
+    "Pousser le bras qui serre vers le haut au lieu de le plaquer contre votre poitrine",
+    "Tourner à l’opposé du bras qui serre",
+    "Exposer le cou en essayant de se redresser"
+  ],
+  "coachingCues": [
+    "Menton rentré d’abord",
+    "Deux mains sur le bras qui serre",
+    "Épaule sous leur hanche",
+    "Dégagez un crochet",
+    "Choke verrouillé ? Tapez"
+  ],
+  "safetySummary": [
+    "Le Rear Naked Choke coupe l’afflux de sang au cerveau. Appliquez-le lentement et arrêtez au tap.",
+    "Si le choke est verrouillé, tapez tôt. Ne vous endormez pas en exercice.",
+    "Répétez le combat des mains et la rotation lentement avec un partenaire maîtrisé."
+  ],
+  "keyCorrections": [
+    "Menton : rentrez-le contre votre poitrine avant tout le reste.",
+    "Mains : deux mains sur le poignet et l’avant-bras du bras qui serre, collées à votre poitrine.",
+    "Rotation : glissez l’épaule sous leur ligne de hanche du côté du bras qui serre."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Rentrez le menton, contrôlez le bras qui serre avec les deux mains, faites passer l’épaule sous leur ligne de hanche, puis dégagez un crochet et tournez.",
+    "decisionTree": [
+      {
+        "condition": "La ceinture est posée mais le choke n’est pas fermé",
+        "action": "rentrez le menton et mettez les deux mains sur le bras qui serre"
+      },
+      {
+        "condition": "L’avant-bras est proche du cou",
+        "action": "plaquez-le contre votre poitrine, faites passer l’épaule sous leur ligne de hanche et dégagez un crochet"
+      },
+      {
+        "condition": "Le choke est verrouillé et la pression est lancée",
+        "action": "tapez"
+      }
+    ],
+    "exitStrategies": [
+      "Si un crochet se dégage, tournez vers la garde ou levez-vous",
+      "S’ils passent au Body Triangle, ouvrez le verrou à la cheville et tournez"
+    ]
+  },
+  "moneyDetails": [
+    "Contrôlez le bras qui serre avant de combattre les crochets.",
+    "Le glissement d’épaule est la rotation : leur ligne de hanche est la porte."
+  ],
+  "fixItFast": [
+    "Si le bras qui serre glisse sous votre menton, plaquez-le contre votre poitrine avec les deux mains.",
+    "Si vous ne tournez pas, faites d’abord passer l’épaule plus loin sous leur hanche.",
+    "Si le choke est verrouillé, tapez."
+  ]
+}

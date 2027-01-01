@@ -1,0 +1,139 @@
+{
+  "id": "knee-on-belly-escape",
+  "domain": "escapes",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Knee On Belly Escape",
+  "aliases": [
+    "knee on belly escape",
+    "escape knee on stomach",
+    "knee ride escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "knee on belly",
+    "escape",
+    "knee ride",
+    "frame",
+    "shrimp"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "knee-on-belly-control",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "knee-on-belly",
+    "side-control-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "positional-hierarchy",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "Guard-retention-specialist"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "side-control-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Frame: the edge of your hand or forearm goes on the knee, near the inside of the leg.",
+    "Turn: your hip comes toward the knee so you are on your side, not on your back.",
+    "Recovery: hip escape first, then bring your inside knee between you and the opponent."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Knee On Belly Escape frees you from a pin where the opponent drives a knee into your torso. You block the knee with your hands, turn onto your side, and recover a guard or get your hips out.",
+  "shortInstruction": "Frame the knee with your hands and elbow, turn to your side, shrimp your hips away, then bring your knee back inside to recover guard.",
+  "summary": "The escape works on the same principle as a side control escape: stop the pressure, get onto your side, make space with the hips. The danger is staying flat, where the knee pins your chest and your hips cannot move.",
+  "whyItWorks": [
+    "A hand or forearm wedge on the knee stops it from sliding up to your chest",
+    "Turning onto your side lets your hip frame the knee instead of your ribs",
+    "Shrimping pushes your hips away and opens the space to insert a knee",
+    "Bringing your knee inside replaces the pin with a guard before they settle back"
+  ],
+  "commonMistakes": [
+    "Pushing the knee with straight arms, which gives the opponent something to ride",
+    "Staying flat on your back while trying to bench press the knee off",
+    "Turning away from the knee and giving up the back",
+    "Shrimping without blocking the knee, so the pin follows you"
+  ],
+  "coachingCues": [
+    "Knife-edge hand on the knee",
+    "Turn to your side, not flat",
+    "Shrimp the hips, then bring the knee in",
+    "Do not push the knee straight up"
+  ],
+  "safetySummary": [
+    "For the person applying the pin: keep the knee placement on the belly or rib cage, never drive it into the floating ribs or the neck.",
+    "For the person escaping: do not bridge hard while the knee is on the lower ribs, and tap if the pressure becomes sharp.",
+    "Drill the escape slowly before you use it in live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Block the knee with a frame, turn to your side, shrimp the hips out, then insert the knee to recover guard.",
+    "decisionTree": [
+      {
+        "condition": "The knee is low on your belly",
+        "action": "frame it and shrimp while the pressure is still light"
+      },
+      {
+        "condition": "They grab your collar or wrist to stop the frame",
+        "action": "turn tighter onto your side and use your hip to block the knee instead"
+      },
+      {
+        "condition": "They switch to mount during your turn",
+        "action": "keep turning and continue the Mount Escape, do not pause"
+      }
+    ],
+    "exitStrategies": [
+      "If the knee leaves the belly, recover to half guard or seated guard",
+      "If they jump to mount, continue with the Mount Escape",
+      "If they circle to north-south, use the North-South Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Block the knee first, then turn. Without the frame, the knee follows you.",
+    "Bring your hip to the knee, not the other way around."
+  ],
+  "fixItFast": [
+    "If the knee slides up, re-place your hand frame under the knee.",
+    "If you cannot turn, shrimp first and turn with the space.",
+    "If they jump to mount, do not stop, continue the Mount Escape."
+  ]
+}

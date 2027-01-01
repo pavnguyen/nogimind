@@ -1,0 +1,67 @@
+{
+  "id": "butterfly-guard-passing",
+  "locale": "en",
+  "name": "Butterfly Guard Passing",
+  "description": "Butterfly Guard Passing covers how to get past the seated hooks without getting lifted or swept. It is built on posture, head control and splitting the legs so the hooks can no longer reach your inner thighs.",
+  "shortInstruction": "Keep your posture tall, control the head or the far arm, then pass to the side by splitting the legs and cutting the knee across before the hooks connect.",
+  "summary": "The Butterfly Guard needs the hooks on your inner thighs and your head low. The pass works by taking both away: keep your head high and split the legs so the hooks lose their target. Once the legs split, either knee cut or circle to the outside.",
+  "whyItWorks": [
+    "Standing tall keeps your head out of the opponent reach, so they cannot break your posture",
+    "Splitting the legs pulls the hooks off your inner thighs and removes the lift",
+    "Controlling the far arm stops the opponent from posting and re-angling",
+    "A knee cut across the split leg pins the hips and lets you settle into side control"
+  ],
+  "commonMistakes": [
+    "Leaning forward with your head down into the opponent chest, which feeds the sweep",
+    "Stepping up with both legs square, which keeps the hooks connected",
+    "Trying to run around the guard without controlling the far arm",
+    "Settling with your weight on the leg instead of the hip and shoulder"
+  ],
+  "coachingCues": [
+    "Stay tall, head over hips",
+    "Split the legs before you step",
+    "Control the far arm, then cut the knee",
+    "Chest down after the cut"
+  ],
+  "safetySummary": [
+    "Keep your weight controlled when you split the legs, so the opponent knees are not forced into an awkward angle.",
+    "If the opponent is lifted or off balance, do not drive through them. Reset the position first.",
+    "Drill the knee cut at low speed to learn the foot placement around the hooks."
+  ],
+  "keyCorrections": [
+    "Posture: your head stays above their head, spine long, hips back.",
+    "Legs: step one leg outside the hook and split their knees before moving forward.",
+    "Finish: knee cut across the split leg, lower your hip to the mat, and settle side control."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Stay tall, split the legs, control the far arm, cut the knee across, then settle chest to the mat.",
+    "decisionTree": [
+      {
+        "condition": "They keep the hooks connected",
+        "action": "split the legs by stepping one leg back and out"
+      },
+      {
+        "condition": "They grab your wrist or sleeve",
+        "action": "break the grip with your posture, then circle to the outside"
+      },
+      {
+        "condition": "They fall back with the hooks",
+        "action": "follow with the knee cut and settle on top"
+      }
+    ],
+    "exitStrategies": [
+      "If the split fails, disengage and reset at headquarters",
+      "If they drop back, switch to the outside pass",
+      "If they stand up, use the wrestle-up or the single leg"
+    ]
+  },
+  "moneyDetails": [
+    "Tall posture and split legs. Without both, the hooks keep lifting you.",
+    "Control the far arm before you cut the knee."
+  ],
+  "fixItFast": [
+    "If you feel lifted, stand taller and step your base back before anything else.",
+    "If the hooks follow you, split the legs first, then move forward.",
+    "If they post to stop the pass, pin the far arm and cut the knee."
+  ]
+}

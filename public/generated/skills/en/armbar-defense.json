@@ -1,0 +1,136 @@
+{
+  "id": "armbar-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Armbar Defense",
+  "aliases": [
+    "armbar escape",
+    "defending the armbar",
+    "escape armbar"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "armbar",
+    "defense",
+    "escape",
+    "arm",
+    "posture"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "armbar-system",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "frames",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hands: grip your own wrist or clasp your hands so the arm stays one unit.",
+    "Elbow: get the elbow to the mat before you stack or turn.",
+    "Stack: walk your feet in under their hips and drive your shoulder forward, not just your hips up."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Armbar Defense covers how to escape before the arm is fully extended. It starts with keeping the elbow bent and the hands together, then stacking or turning the angle to free the arm.",
+  "shortInstruction": "Keep the elbow bent and grip your own wrist, stack their hips off the mat, then step over or turn your elbow to the mat to free the arm.",
+  "summary": "An Armbar is dangerous when your arm is straight and their hips are under your elbow. Defense works in order: keep the elbow bent, keep your hands locked, get your elbow to the mat, then stack or turn to escape. Do it early, before the hips are set.",
+  "whyItWorks": [
+    "A bent elbow keeps the joint from reaching its end range",
+    "Locking your hands together makes one arm out of two, so they cannot isolate the wrist",
+    "Stacking their hips off the mat removes the lever they need to extend the arm",
+    "Turning your elbow to the mat changes the angle, so their hips push the wrong way"
+  ],
+  "commonMistakes": [
+    "Straightening the arm while trying to pull it out",
+    "Letting the hands separate, so the wrist is isolated",
+    "Staying flat while they settle their hips under the elbow",
+    "Stacking with straight legs instead of walking the feet in"
+  ],
+  "coachingCues": [
+    "Elbow bent, hands locked",
+    "Elbow to the mat, then turn",
+    "Stack their hips, walk your feet in",
+    "Do not pull straight"
+  ],
+  "safetySummary": [
+    "The Armbar attacks the elbow joint. For the attacker: apply it slowly and stop at the tap. For the defender: tap early if the arm is straight and the hips are set.",
+    "Do not yank the arm during drilling, and do not spin out of a locked armbar with a sudden twist.",
+    "Drill the stack and the turn at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the elbow bent, lock the hands, put the elbow on the mat, then stack or turn to free the arm.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the armbar",
+        "action": "lock your hands and pull the elbow to your ribs before they settle"
+      },
+      {
+        "condition": "Their hips are under your elbow",
+        "action": "stack their hips off the mat and turn your elbow to the mat"
+      },
+      {
+        "condition": "The arm is straight and the hips are set",
+        "action": "tap, do not risk the elbow"
+      }
+    ],
+    "exitStrategies": [
+      "If the stack works, come up into their guard or mount",
+      "If the arm frees, recover guard or posture up"
+    ]
+  },
+  "moneyDetails": [
+    "Bent elbow first. A straight arm is already halfway to a tap.",
+    "Stack the hips, not the shoulders."
+  ],
+  "fixItFast": [
+    "If they extend the arm, lock your hands and pull the elbow to your chest.",
+    "If you cannot stack, turn your elbow to the mat first.",
+    "If the arm is straight and locked, tap."
+  ]
+}

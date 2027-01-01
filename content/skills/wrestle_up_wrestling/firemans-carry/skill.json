@@ -1,0 +1,67 @@
+{
+  "id": "firemans-carry",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "name": "Fireman's Carry",
+  "aliases": [
+    "firemans carry",
+    "kata guruma",
+    "fireman carry takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "firemans carry",
+    "kata guruma",
+    "takedown",
+    "duck under",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "alternative"
+    },
+    {
+      "id": "double-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedConcepts": [
+    "inside-position",
+    "levers",
+    "base-balance"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

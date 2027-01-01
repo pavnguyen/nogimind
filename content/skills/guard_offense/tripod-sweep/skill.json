@@ -1,0 +1,71 @@
+{
+  "id": "tripod-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Tripod Sweep",
+  "aliases": [
+    "tripod sweep",
+    "tripod sweep no gi",
+    "seated guard tripod sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "tripod sweep",
+    "sweep",
+    "seated guard",
+    "open guard",
+    "off-balance"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "shin-to-shin-entry",
+      "type": "supporting"
+    },
+    {
+      "id": "de-la-riva-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "technical-stand-up",
+      "type": "chain"
+    },
+    {
+      "id": "seated-guard-retention",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "seated-guard-retention"
+  ],
+  "relatedPositions": [
+    "seated-guard",
+    "supine-guard"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "angle-creation"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "s-mount-escape",
+  "locale": "vi",
+  "name": "S Mount Escape",
+  "description": "S Mount Escape là cách thoát khỏi thế đối thủ ngồi cao trên ngực với một chân dưới đầu và đang chuẩn bị Armbar. Đòn thoát dùng elbow escape và hitchhiker để gỡ tay trước khi armbar kết thúc.",
+  "shortInstruction": "Giữ khuỷu gập, quay đầu về phía hở, rồi elbow escape đưa hông ra và gỡ tay bằng hitchhiker hoặc stack.",
+  "summary": "S Mount là thế Armbar, nên đòn thoát kết hợp thoát mount và phòng thủ armbar. Giữ tay gập, làm elbow escape đưa hông ra, và gỡ tay bằng hitchhiker trước khi họ duỗi.",
+  "whyItWorks": [
+    "Khuỷu gập chặn armbar chạm giới hạn cuối",
+    "Elbow escape đưa hông bạn ra khỏi dưới S Mount",
+    "Hitchhiker xoay tay ra khỏi thế kẹp và gỡ nó",
+    "Quay đầu về phía hở chặn chân kiểm soát đầu"
+  ],
+  "commonMistakes": [
+    "Đẩy thẳng lên chân bằng cánh tay duỗi",
+    "Nằm phẳng khi S Mount ổn định",
+    "Cố ngồi dậy trước khi gỡ tay",
+    "Bỏ qua nguy cơ armbar khi đang đẩy hông"
+  ],
+  "coachingCues": [
+    "Khuỷu gập, tay sát",
+    "Elbow escape đưa hông ra",
+    "Hitchhiker gỡ tay",
+    "Rồi lấy lại guard"
+  ],
+  "safetySummary": [
+    "S Mount dẫn tới Armbar, nên tap sớm nếu tay đã khóa và hông đã vào.",
+    "Người làm đòn: ép armbar chậm và dừng khi tap.",
+    "Tập elbow escape và hitchhiker chậm."
+  ],
+  "keyCorrections": [
+    "Tay: giữ khuỷu gập và bàn tay khóa vào ngực.",
+    "Hông: elbow escape đưa hông ra khỏi dưới S Mount trước tiên.",
+    "Đầu: quay đầu về phía hở để chân không kiểm soát được."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ khuỷu gập, quay đầu về phía hở, elbow escape đưa hông ra, rồi gỡ tay bằng hitchhiker hoặc stack.",
+    "decisionTree": [
+      {
+        "condition": "Họ đang bước vào S Mount",
+        "action": "giữ khuỷu gập và bắt đầu elbow escape sớm"
+      },
+      {
+        "condition": "S Mount đã vào và tay bị giữ",
+        "action": "hitchhiker gỡ tay hoặc stack trước khi họ duỗi"
+      },
+      {
+        "condition": "Armbar đã khóa và hông đã vào",
+        "action": "tap, đừng liều khuỷu tay"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu tay rời ra, lấy lại half guard hoặc full guard",
+      "Nếu họ chuyển sang mount, làm tiếp Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Gỡ tay trước khi ngồi dậy.",
+    "Elbow escape di chuyển hông; hitchhiker di chuyển tay."
+  ],
+  "fixItFast": [
+    "Nếu tay duỗi ra, khóa hai tay và giữ khuỷu gập.",
+    "Nếu hông bị kẹt, quay đầu về phía hở và elbow escape.",
+    "Nếu armbar đã khóa và hông đã vào, tap."
+  ]
+}

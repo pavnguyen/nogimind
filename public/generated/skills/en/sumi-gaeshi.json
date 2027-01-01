@@ -1,0 +1,138 @@
+{
+  "id": "sumi-gaeshi",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Sumi Gaeshi",
+  "aliases": [
+    "sumi gaeshi",
+    "butterfly throw",
+    "sacrifice throw",
+    "sumi gaeshi takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "sumi gaeshi",
+    "butterfly guard",
+    "throw",
+    "sacrifice",
+    "hook"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "supporting"
+    },
+    {
+      "id": "lateral-drop-headlock-throw",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard",
+    "neutral-standing"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "connection-before-control",
+    "posts"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hook: the instep sits high on the inner thigh, not the calf.",
+    "Roll: fall onto your hip and shoulder, so you can lift and roll instead of landing flat on your back.",
+    "Finish: pull the far arm across, lift the hook, and come up to the top position."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Sumi Gaeshi is a sacrifice throw from the butterfly guard. You use a hook on the inner thigh, fall back on purpose, and lift the opponent over your body as they come forward.",
+  "shortInstruction": "Get a high hook on the inner thigh and a grip on the far arm or the back, fall to your side, then lift the hook and extend your leg to take them over you.",
+  "summary": "Sumi Gaeshi turns the opponent forward momentum into a throw. You cannot force it against a standing opponent who stays back. It works when they drive into your butterfly guard: you drop under their base and lift with the hook so they roll over your shoulder.",
+  "whyItWorks": [
+    "Falling to your side puts your body under their center of mass instead of in front of it",
+    "The hook lifts the inner thigh while your grip on the far arm stops them from posting",
+    "Their forward step supplies the momentum you need to roll them over",
+    "Rolling over your shoulder keeps your back off the mat and lets you come up on top"
+  ],
+  "commonMistakes": [
+    "Falling straight back instead of rolling onto the shoulder",
+    "Lifting with the hook but letting the far arm go, so they post and stop the throw",
+    "Trying the throw when they are standing still and leaning back",
+    "Keeping the hook too low on the calf instead of the inner thigh"
+  ],
+  "coachingCues": [
+    "Hook high on the inner thigh",
+    "Grip the far arm, then fall to the side",
+    "Lift the leg, roll over the shoulder",
+    "Come up on top"
+  ],
+  "safetySummary": [
+    "Sumi Gaeshi rolls the partner over your body. Control the roll and land them on their side, not on their head or neck.",
+    "Do not use the throw on a partner who is not ready to fall.",
+    "Practice the roll with the partner in control first, then slowly add the lift."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hook the inner thigh, grip the far arm, fall onto the shoulder, lift the hook and roll the opponent over you.",
+    "decisionTree": [
+      {
+        "condition": "They drive forward into the butterfly guard",
+        "action": "fall to the side and lift the hook through them"
+      },
+      {
+        "condition": "They stay back and post",
+        "action": "do not fall, keep the hooks and return to Butterfly Sweeps"
+      },
+      {
+        "condition": "They step their far leg out",
+        "action": "use the moment to change the angle and go for the sweep"
+      }
+    ],
+    "exitStrategies": [
+      "If the throw fails, come back to the butterfly guard position",
+      "When you come up, settle on top or take the back"
+    ]
+  },
+  "moneyDetails": [
+    "It is a reaction to their forward pressure, not a force move.",
+    "Roll over the shoulder, never flat on your back."
+  ],
+  "fixItFast": [
+    "If they post and stop the throw, keep the far arm pinned and lift higher.",
+    "If you land flat on your back, fall onto your shoulder instead.",
+    "If the hook slips, move it higher on the inner thigh before you fall."
+  ]
+}

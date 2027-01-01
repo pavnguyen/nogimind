@@ -1,0 +1,139 @@
+{
+  "id": "s-mount-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "S Mount Escape",
+  "aliases": [
+    "s mount escape",
+    "escaping s mount",
+    "s-mount armbar defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "s mount",
+    "escape",
+    "armbar defense",
+    "mount",
+    "hitchhiker"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "s-mount-control",
+      "type": "alternative"
+    },
+    {
+      "id": "s-mount-armbar",
+      "type": "alternative"
+    },
+    {
+      "id": "mount-escape",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "mount-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "frames",
+    "early-vs-late-defense",
+    "elbow-knee-connection"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "mount-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bras : gardez le coude fléchi et la main verrouillée contre la poitrine.",
+    "Hanches : faites l’elbow escape pour sortir les hanches de sous le S Mount d’abord.",
+    "Tête : tournez-la vers le côté libre pour que la jambe ne la contrôle plus."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "S Mount Escape explique comment sortir de la position où l’adversaire est assis haut sur votre poitrine avec une jambe sous votre tête et la menace d’Armbar en place. L’échappée utilise l’elbow escape et le hitchhiker pour libérer le bras avant que l’armbar ne se termine.",
+  "shortInstruction": "Gardez le coude fléchi, tournez la tête vers le côté libre, puis faites un elbow escape pour sortir les hanches et libérez le bras avec le hitchhiker ou le stack.",
+  "summary": "Le S Mount est une position d’Armbar, l’échappée mélange donc la sortie de mount et la défense d’armbar. Gardez le bras fléchi, faites l’elbow escape pour sortir les hanches et libérez le bras avec le hitchhiker avant qu’il ne l’étende.",
+  "whyItWorks": [
+    "Un coude fléchi empêche l’armbar d’atteindre sa limite",
+    "L’elbow escape sort les hanches de sous le S Mount",
+    "Le hitchhiker fait tourner le bras hors de la prise et le libère",
+    "Tourner la tête vers le côté libre empêche la jambe de la contrôler"
+  ],
+  "commonMistakes": [
+    "Pousser la jambe avec un bras tendu",
+    "Rester à plat pendant que le S Mount se stabilise",
+    "Essayer de se redresser avant de libérer le bras",
+    "Ignorer la menace d’armbar en travaillant les hanches"
+  ],
+  "coachingCues": [
+    "Coude fléchi, bras serré",
+    "Elbow escape pour sortir les hanches",
+    "Hitchhiker pour libérer le bras",
+    "Puis récupérez la garde"
+  ],
+  "safetySummary": [
+    "Le S Mount prépare l’Armbar, tapez donc tôt si le bras est verrouillé et les hanches placées.",
+    "Pour l’attaquant, appliquez l’armbar lentement et arrêtez au tap.",
+    "Répétez l’elbow escape et le hitchhiker lentement."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Garder le coude fléchi, tourner la tête vers le côté libre, faire l’elbow escape, puis libérer le bras avec le hitchhiker ou le stack.",
+    "decisionTree": [
+      {
+        "condition": "Il entre encore en S Mount",
+        "action": "gardez le coude fléchi et commencez l’elbow escape tôt"
+      },
+      {
+        "condition": "Le S Mount est installé et le bras tenu",
+        "action": "hitchhiker le bras ou stackez avant qu’il n’étende"
+      },
+      {
+        "condition": "L’armbar est verrouillé et les hanches placées",
+        "action": "tapez, ne risquez pas le coude"
+      }
+    ],
+    "exitStrategies": [
+      "Si le bras se libère, récupérez half guard ou full guard",
+      "S’il passe en mount, enchaînez le Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Libérez le bras avant de vous redresser.",
+    "L’elbow escape bouge les hanches, le hitchhiker bouge le bras."
+  ],
+  "fixItFast": [
+    "Si le bras se tend, verrouillez les mains et gardez le coude fléchi.",
+    "Si les hanches sont bloquées, tournez la tête vers le côté libre et faites l’elbow escape.",
+    "Si l’armbar est verrouillé et les hanches placées, tapez."
+  ]
+}

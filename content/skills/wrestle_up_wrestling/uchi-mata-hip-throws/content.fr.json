@@ -1,0 +1,66 @@
+{
+  "id": "uchi-mata-hip-throws",
+  "locale": "fr",
+  "name": "Uchi Mata / Hip Throws",
+  "description": "L’Uchi Mata et les Hip Throws sont des projections debout qui utilisent la hanche ou l’intérieur de la cuisse comme pivot. En no-gi, elles partent d’un underhook ou d’un overhook et d’un body lock solide, puis font basculer l’adversaire par-dessus la jambe ou la hanche.",
+  "shortInstruction": "Gagnez un underhook ou un body lock, avancez près, placez la hanche ou l’intérieur de la cuisse dans sa base, puis tournez et levez pour le projeter par-dessus.",
+  "summary": "Un hip throw fonctionne quand le poids de l’adversaire est sur votre hanche ou votre jambe et que sa base est cassée. L’Uchi Mata utilise l’intérieur de la cuisse comme pivot pour une projection du côté éloigné. Les versions no-gi reposent sur le contact du corps et la position de la tête, pas sur les prises de gi.",
+  "whyItWorks": [
+    "Avancer près supprime l’espace dont il a besoin pour sprawler ou sortir",
+    "Placer la hanche ou l’intérieur de la cuisse dans sa base fait de votre corps le point de rotation",
+    "Casser la posture avec l’underhook ou la tête l’empêche de retirer son poids de votre hanche",
+    "Tourner les hanches fait passer son centre de gravité de l’autre côté de votre jambe, d’où la chute"
+  ],
+  "commonMistakes": [
+    "Rester trop loin, la projection devient un tirage de bras",
+    "Tourner le dos sans contrôler le haut de son corps",
+    "Tenter la projection alors qu’il est grand et que ses hanches sont en arrière",
+    "Projeter de côté au lieu de tourner les hanches à travers"
+  ],
+  "coachingCues": [
+    "Gagnez l’underhook ou le body lock d’abord",
+    "Poitrine contre poitrine, avancez près",
+    "Hanche ou intérieur de cuisse dedans, tournez à travers",
+    "Tête basse, hanches en rotation"
+  ],
+  "safetySummary": [
+    "Les projections debout peuvent provoquer des chutes dures. Contrôlez la réception et accompagnez le partenaire au sol, surtout la tête et le cou.",
+    "Ne projetez pas un partenaire déséquilibré ou inattentif en exercice.",
+    "Répétez l’entrée, la rotation et la réception lentement avant l’opposition."
+  ],
+  "keyCorrections": [
+    "Entrée : votre poitrine reste contre la sienne et vos hanches sont dans sa base.",
+    "Pivot : la hanche passe en travers de sa cuisse proche, ou l’intérieur de la cuisse monte haut entre ses jambes pour l’Uchi Mata.",
+    "Finition : tournez les hanches à travers, gardez la tête basse et guidez-le par-dessus votre jambe."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gagner le contrôle du haut du corps, avancer près, placer la hanche ou la cuisse comme pivot, puis tourner les hanches pour projeter.",
+    "decisionTree": [
+      {
+        "condition": "Il garde la distance et reste grand",
+        "action": "continuez la lutte pour l’underhook avant de vous engager"
+      },
+      {
+        "condition": "Il sprawle ou recule",
+        "action": "abandonnez la projection et revenez au hand fighting ou passez au single leg"
+      },
+      {
+        "condition": "Son poids est sur votre hanche",
+        "action": "tournez à travers et guidez-le par-dessus"
+      }
+    ],
+    "exitStrategies": [
+      "Si la projection échoue, passez au single leg ou au body lock takedown",
+      "S’il prend le dos, tournez pour sortir et retrouvez la stance"
+    ]
+  },
+  "moneyDetails": [
+    "Engagez les hanches d’abord, les épaules suivent.",
+    "Contrôlez le haut du corps avant de tourner le dos."
+  ],
+  "fixItFast": [
+    "S’il sort, gagnez l’underhook et fermez la distance avant la tentative suivante.",
+    "S’il reste grand, cassez la posture avec la tête et l’épaule d’abord.",
+    "Si la projection stagne, arrêtez la rotation et passez au single leg ou au body lock."
+  ]
+}

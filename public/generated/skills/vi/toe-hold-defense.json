@@ -1,0 +1,138 @@
+{
+  "id": "toe-hold-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Toe Hold Defense",
+  "aliases": [
+    "toe hold escape",
+    "defending toe hold",
+    "estima lock defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "toe hold",
+    "defense",
+    "escape",
+    "ankle",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "toe-hold-system",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "outside-ashi",
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Đầu gối: gỡ Knee Line trước khi xử lý bàn chân.",
+    "Bàn chân: duỗi thẳng cổ chân và giữ nó di chuyển để tuột thế kẹp.",
+    "Xoay: xoay bàn chân theo chiều lực ép để giảm tải."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Toe Hold Defense là cách chặn đòn xoay cổ chân trước khi thế kẹp vào và cách thoát khi bàn chân bị giữ. Mấu chốt là gỡ đầu gối và duỗi thẳng bàn chân trước khi lực xoay bắt đầu.",
+  "shortInstruction": "Gỡ Knee Line trước, giữ bàn chân thẳng và di chuyển, rồi duỗi chân và kéo bàn chân ra khỏi thế kẹp.",
+  "summary": "Toe Hold cần đầu gối bị kiểm soát và bàn chân bị giữ trong tư thế duỗi xuống cộng xoay. Phòng thủ bắt đầu bằng việc gỡ đầu gối, vì đòn không ăn khi đầu gối đã lỏng. Nếu bàn chân bị giữ, duỗi thẳng chân và xoay bàn chân theo chiều giảm lực.",
+  "whyItWorks": [
+    "Đầu gối rảnh lấy đi kiểm soát mà Toe Hold cần để xoay bàn chân",
+    "Cổ chân duỗi thẳng cho bàn chân chỗ để tuột khỏi thế kẹp",
+    "Xoay bàn chân theo lực ép thay vì chống lại làm giảm tải",
+    "Đứng lên hoặc kéo đầu gối ra kết thúc đòn trước khi nó siết"
+  ],
+  "commonMistakes": [
+    "Để đầu gối bị ghì trong khi chỉ chống bàn chân",
+    "Gập cổ chân vào thế khóa thay vì duỗi thẳng",
+    "Xoay bàn chân ngược chiều xoay của đối thủ",
+    "Đợi đến khi thế kẹp chặt mới phản ứng"
+  ],
+  "coachingCues": [
+    "Đầu gối trước, rồi bàn chân",
+    "Duỗi thẳng cổ chân",
+    "Xoay bàn chân theo lực ép, không chống lại",
+    "Kéo đầu gối ra và đứng lên"
+  ],
+  "safetySummary": [
+    "Toe Hold là đòn khóa cổ chân rủi ro cao. Ép chậm và dừng khi tap.",
+    "Người thủ: tap sớm nếu bàn chân bị khóa và lực xoay đã bắt đầu.",
+    "Tập thoát đầu gối và xoay bàn chân chậm."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gỡ Knee Line, duỗi thẳng cổ chân, rồi xoay bàn chân theo lực ép và kéo nó ra.",
+    "decisionTree": [
+      {
+        "condition": "Đầu gối bị kiểm soát",
+        "action": "gỡ Knee Line trước, Toe Hold mất nền"
+      },
+      {
+        "condition": "Bàn chân bị giữ nhưng đầu gối rảnh",
+        "action": "duỗi thẳng cổ chân và xoay bàn chân ra khỏi thế kẹp"
+      },
+      {
+        "condition": "Bàn chân bị khóa và lực xoay đã bắt đầu",
+        "action": "tap, đừng liều cổ chân"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu bàn chân rời ra, đứng lên hoặc lấy lại guard",
+      "Nếu họ chuyển sang Straight Ankle Lock, dùng Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Đầu gối trước. Đầu gối rảnh làm Toe Hold vô dụng.",
+    "Duỗi thẳng cổ chân, đừng gập vào thế khóa."
+  ],
+  "fixItFast": [
+    "Nếu bàn chân bị khóa, ngừng chống bàn chân và gỡ đầu gối.",
+    "Nếu cổ chân bị gập, duỗi thẳng và xoay bàn chân theo lực ép.",
+    "Nếu lực xoay bắt đầu và bàn chân đã khóa, tap."
+  ]
+}

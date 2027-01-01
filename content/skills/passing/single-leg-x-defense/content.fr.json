@@ -1,0 +1,67 @@
+{
+  "id": "single-leg-x-defense",
+  "locale": "fr",
+  "name": "Single Leg X Defense",
+  "description": "Single Leg X Defense explique comment libérer votre jambe prise, empêcher l’attaquant de la transformer en clé de jambe et passer la garde. La position leur donne une de vos jambes, la défense tourne donc autour de l’angle et de la distance.",
+  "shortInstruction": "Gardez la jambe prise tendue et lourde, reculez les hanches et chassez leur pied de votre hanche. Reculez la jambe pour la libérer, installez-vous en headquarters et passez. S’ils cherchent une clé de jambe, cachez le talon et dégagez la Knee Line.",
+  "summary": "La Single Leg X contrôle une jambe avec les deux leurs et ouvre des entrées vers le Straight Ankle Lock et le Heel Hook. Défendez en gardant la jambe prise tendue et lourde, en reculant les hanches, en chassant leur pied de votre hanche et en reculant la jambe pour la libérer. Une fois la jambe libre, passez depuis headquarters.",
+  "whyItWorks": [
+    "Une jambe tendue et lourde est plus difficile à plier et à verrouiller qu’une jambe fléchie",
+    "Reculer les hanches les empêche de se glisser sous votre centre de masse",
+    "Chasser leur pied de votre hanche retire leur contrôle de la distance",
+    "Libérer la jambe avant de passer les empêche de sauter sur une clé de jambe pendant le passage"
+  ],
+  "commonMistakes": [
+    "Fléchir le genou pris, ce qui leur donne un meilleur angle pour une clé de jambe",
+    "Avancer dans la Single Leg X et leur donner votre poids",
+    "Essayer de passer avec le crochet encore derrière votre genou",
+    "Ignorer le talon pendant qu’on se bat contre le crochet"
+  ],
+  "coachingCues": [
+    "Jambe tendue et lourde",
+    "Hanches en arrière",
+    "Chassez le pied de la hanche",
+    "Reculez la jambe pour la libérer",
+    "Talon caché, puis passez"
+  ],
+  "safetySummary": [
+    "La Single Leg X mène directement au Straight Ankle Lock et au Heel Hook. Gardez la Knee Line sûre pendant que vous libérez la jambe.",
+    "Cachez le talon quand ils le cherchent, et ne tordez pas le genou pour sortir du crochet.",
+    "Répétez l’extension de la jambe et le recul des hanches lentement."
+  ],
+  "keyCorrections": [
+    "Jambe : gardez la jambe prise tendue et lourde, ne la fléchissez pas.",
+    "Hanches : reculez-les avant de pousser sur leur pied.",
+    "Knee Line : cachez le talon et dégagez la ligne avant de passer."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gardez la jambe prise tendue et lourde, reculez les hanches, chassez le pied de la hanche et reculez la jambe pour la libérer avant de passer.",
+    "decisionTree": [
+      {
+        "condition": "Ils placent encore le verrou de Single Leg X",
+        "action": "gardez la jambe prise tendue et le poids bas, ne leur donnez pas un genou fléchi"
+      },
+      {
+        "condition": "Le verrou est posé et ils poussent ou tirent votre hanche",
+        "action": "reculez les hanches, chassez leur pied de votre hanche et reculez la jambe pour la libérer"
+      },
+      {
+        "condition": "La jambe est libre mais ils cherchent une clé de jambe",
+        "action": "cachez le talon, dégagez la Knee Line et installez-vous en headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, installez-vous en headquarters et passez",
+      "S’ils roulent dessous vers la Saddle, passez à la Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "La jambe reste tendue et lourde. Un genou fléchi est une invitation.",
+    "Libérez la jambe avant le passage, sinon le passage devient un scramble de clés de jambe."
+  ],
+  "fixItFast": [
+    "S’ils verrouillent la Single Leg X, tendez la jambe et poussez le poids vers le bas.",
+    "S’ils enchaînent sur une clé de jambe, cachez le talon et dégagez la Knee Line d’abord.",
+    "Si la jambe se libère, entrez en headquarters avant de passer."
+  ]
+}

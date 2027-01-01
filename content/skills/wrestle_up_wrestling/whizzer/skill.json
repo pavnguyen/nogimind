@@ -1,0 +1,73 @@
+{
+  "id": "whizzer",
+  "domain": "wrestle_up_wrestling",
+  "level": "beginner",
+  "name": "Whizzer",
+  "aliases": [
+    "whizzer",
+    "whizzer defense",
+    "overhook defense",
+    "single leg defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "whizzer",
+    "single leg defense",
+    "overhook",
+    "sprawl",
+    "takedown defense"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "supporting"
+    },
+    {
+      "id": "sprawl-go-behind",
+      "type": "chain"
+    },
+    {
+      "id": "front-headlock-system",
+      "type": "chain"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics"
+  ],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position",
+    "front-headlock-top"
+  ],
+  "relatedConcepts": [
+    "frames",
+    "inside-position",
+    "head-position"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

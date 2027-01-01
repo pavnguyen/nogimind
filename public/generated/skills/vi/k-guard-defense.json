@@ -1,0 +1,148 @@
+{
+  "id": "k-guard-defense",
+  "domain": "passing",
+  "level": "advanced",
+  "status": "draft",
+  "name": "K-Guard Defense",
+  "aliases": [
+    "k guard defense",
+    "k-guard escape",
+    "defending k guard",
+    "passing k guard",
+    "k guard counter"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:passing",
+    "modern-no-gi",
+    "group:k_guard"
+  ],
+  "keywords": [
+    "k-guard",
+    "defense",
+    "escape",
+    "passing",
+    "leg lock",
+    "heel hook"
+  ],
+  "modernSystemGroup": "k_guard",
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "k-guard-position",
+    "headquarters-top",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "knee-line",
+    "leg-lock-safety-hierarchy",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "headquarters-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hông xa: gỡ bàn chân họ khỏi hông trước.",
+    "Chân gần: duỗi thẳng và bước ra sau để gỡ móc.",
+    "Knee Line: giấu gót và giữ đường thông trước khi vượt."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "K-Guard Defense hướng dẫn cách chặn bàn chân trên hông xa, gỡ móc trên chân gần và vượt guard mà không để lộ chân. K-Guard cần cả hai điểm kết nối để xoay xuống dưới bạn, lấy đi một điểm là chặn được đường vào.",
+  "shortInstruction": "Gạt bàn chân họ khỏi hông xa, duỗi thẳng chân gần và bước ra sau để gỡ móc. Giữ Knee Line an toàn, vào headquarters rồi vượt. Nếu họ với tới gót, giấu gót và gỡ đường.",
+  "summary": "K-Guard đặt một bàn chân lên hông xa của bạn và móc chân gần để xoay xuống dưới, vào khóa chân và back take. Phòng thủ bằng cách gỡ bàn chân trên hông xa, gỡ móc chân gần và giữ Knee Line an toàn. Khi hai điểm kết nối đã mất, vào headquarters rồi vượt hoặc backstep ra.",
+  "whyItWorks": [
+    "Gỡ bàn chân trên hông xa ngăn họ xoay xuống dưới hông bạn",
+    "Bước chân gần ra sau gỡ móc và đưa chân ra khỏi đòn",
+    "Giữ Knee Line an toàn lấy đi đường vào Heel Hook và Saddle",
+    "Giữ hông vuông ngăn bạn xoay vào góc K-Guard"
+  ],
+  "commonMistakes": [
+    "Để bàn chân trên hông xa trong khi chỉ chống móc chân gần",
+    "Gập đầu gối gần vào móc",
+    "Bước tới trước và cho họ cú xoay",
+    "Bỏ qua gót trong khi chỉ chống móc"
+  ],
+  "coachingCues": [
+    "Gỡ hông xa trước",
+    "Chân gần thẳng, bước ra sau",
+    "Knee Line an toàn",
+    "Hông vuông",
+    "Gỡ cả hai, rồi vượt"
+  ],
+  "safetySummary": [
+    "K-Guard là cửa vào Heel Hook, khóa chân và back take. Giữ Knee Line an toàn khi gỡ các điểm kết nối.",
+    "Giấu gót khi họ với tới. Đừng vặn đầu gối ra khỏi móc.",
+    "Tập gỡ bàn chân và bước ra sau thật chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gỡ bàn chân trên hông xa, gỡ móc chân gần bằng bước ra sau, giữ Knee Line an toàn rồi vượt.",
+    "decisionTree": [
+      {
+        "condition": "Họ còn đang vào K-Guard",
+        "action": "giữ bàn chân khỏi hông xa và hông vuông"
+      },
+      {
+        "condition": "Bàn chân và móc đã vào",
+        "action": "gỡ bàn chân, duỗi thẳng chân gần và bước ra sau để gỡ móc"
+      },
+      {
+        "condition": "Họ với tới gót trong lúc bạn vượt",
+        "action": "giấu gót, gỡ Knee Line và vào headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu cả hai điểm kết nối đã gỡ, vượt từ headquarters hoặc backstep ra",
+      "Nếu họ xoay xuống Saddle, đổi sang Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Gỡ bàn chân trên hông xa trước. Không có nó, họ không xoay xuống dưới được.",
+    "Chân gần thẳng và ra sau. Chân gập vẫn bị móc."
+  ],
+  "fixItFast": [
+    "Nếu bàn chân họ trên hông xa, dùng tay gạt ra.",
+    "Nếu chân gần bị móc, duỗi thẳng và bước ra sau.",
+    "Nếu họ với tới gót, giấu gót và gỡ Knee Line trước khi vượt."
+  ]
+}

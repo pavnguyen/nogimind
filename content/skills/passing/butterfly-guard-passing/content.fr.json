@@ -1,0 +1,67 @@
+{
+  "id": "butterfly-guard-passing",
+  "locale": "fr",
+  "name": "Butterfly Guard Passing",
+  "description": "Le Butterfly Guard Passing explique comment dépasser les hooks en position assise sans se faire soulever ni balayer. Il repose sur la posture, le contrôle de la tête et le fait d’écarter les jambes pour que les hooks n’atteignent plus l’intérieur de vos cuisses.",
+  "shortInstruction": "Gardez une posture haute, contrôlez la tête ou le bras éloigné, puis passez sur le côté en écartant les jambes et en coupant le genou avant que les hooks ne se connectent.",
+  "summary": "La Butterfly Guard a besoin des hooks sur l’intérieur des cuisses et d’une tête basse. Le passage enlève les deux : tête haute et jambes écartées, les hooks perdent leur cible. Une fois les jambes écartées, coupez au genou ou tournez par l’extérieur.",
+  "whyItWorks": [
+    "Rester grand garde votre tête hors de portée, il ne peut pas casser votre posture",
+    "Écarter les jambes retire les hooks de l’intérieur des cuisses et supprime la levée",
+    "Contrôler le bras éloigné l’empêche de poser la main et de changer d’angle",
+    "Un knee cut sur la jambe écartée bloque les hanches et permet de stabiliser le side control"
+  ],
+  "commonMistakes": [
+    "Pencher la tête vers l’avant dans sa poitrine, ce qui nourrit le balayage",
+    "Avancer avec les deux jambes de face, les hooks restent connectés",
+    "Contourner la garde sans contrôler le bras éloigné",
+    "Se poser avec le poids sur la jambe au lieu de la hanche et de l’épaule"
+  ],
+  "coachingCues": [
+    "Restez grand, tête au-dessus des hanches",
+    "Écartez les jambes avant d’avancer",
+    "Contrôlez le bras éloigné, puis coupez le genou",
+    "Poitrine basse après la coupe"
+  ],
+  "safetySummary": [
+    "Contrôlez votre poids quand vous écartez les jambes, pour ne pas forcer les genoux adverses dans un angle inconfortable.",
+    "Si l’adversaire est soulevé ou déséquilibré, ne poussez pas à travers. Réinitialisez d’abord.",
+    "Répétez le knee cut lentement pour apprendre le placement du pied autour des hooks."
+  ],
+  "keyCorrections": [
+    "Posture : votre tête reste au-dessus de la sienne, dos long, hanches en arrière.",
+    "Jambes : sortez une jambe du hook et écartez ses genoux avant d’avancer.",
+    "Finition : knee cut sur la jambe écartée, baissez la hanche au sol et stabilisez le side control."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Rester grand, écarter les jambes, contrôler le bras éloigné, couper au genou, puis baisser la poitrine au sol.",
+    "decisionTree": [
+      {
+        "condition": "Les hooks restent connectés",
+        "action": "écartez les jambes en reculant une jambe vers l’extérieur"
+      },
+      {
+        "condition": "Il attrape votre poignet ou votre manche",
+        "action": "cassez la prise par la posture, puis tournez par l’extérieur"
+      },
+      {
+        "condition": "Il se laisse tomber en arrière avec les hooks",
+        "action": "suivez avec le knee cut et stabilisez au-dessus"
+      }
+    ],
+    "exitStrategies": [
+      "Si l’écartement échoue, créez de la distance et revenez à headquarters",
+      "S’il se couche en arrière, passez à l’outside pass",
+      "S’il se relève, utilisez le wrestle-up ou le single leg"
+    ]
+  },
+  "moneyDetails": [
+    "Posture haute et jambes écartées. Sans les deux, les hooks continuent de vous soulever.",
+    "Contrôlez le bras éloigné avant de couper le genou."
+  ],
+  "fixItFast": [
+    "Si vous vous sentez soulevé, grandissez et reculez la base avant tout.",
+    "Si les hooks vous suivent, écartez les jambes d’abord, puis avancez.",
+    "S’il pose la main pour bloquer, bloquez le bras éloigné et coupez le genou."
+  ]
+}

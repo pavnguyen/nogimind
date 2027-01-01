@@ -1,0 +1,140 @@
+{
+  "id": "truck-escape",
+  "domain": "escapes",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Truck Escape",
+  "aliases": [
+    "truck escape",
+    "escaping the truck",
+    "truck defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "truck",
+    "escape",
+    "back control",
+    "twister",
+    "leg"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "truck-twister",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "turtle-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Chiều: xoay theo chiều xoắn, về phía hông đang bị quay, không chống lại.",
+    "Chân: xoay đầu gối bị kẹp theo chiều xoay để mở thế nắm.",
+    "Cột sống: duỗi thẳng người ngay khi chân rời ra, rồi lấy lại guard."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Truck Escape xử lý thế đối thủ xoay phần dưới cơ thể bạn và kẹp một chân trong khi kiểm soát lưng bạn. Mục tiêu là tháo xoắn cột sống, gỡ chân bị kẹp và trở về thế trung tính hoặc guard.",
+  "shortInstruction": "Xoay theo chiều xoắn thay vì chống lại, gỡ chân bị kẹp, rồi duỗi thẳng người và lấy lại guard hoặc đứng lên trên.",
+  "summary": "Truck xoay hông lệch khỏi vai, tạo áp lực lên lưng dưới và đầu gối. Chống lại chiều xoắn chỉ làm nặng thêm. Xoay theo chiều xoắn giúp gỡ chân và duỗi thẳng cột sống, sau đó bạn làm về thế trung tính.",
+  "whyItWorks": [
+    "Xoay theo chiều xoắn bỏ lực xoay khỏi lưng dưới thay vì cộng thêm",
+    "Xoay đầu gối bị kẹp theo chiều xoay mở thế nắm trên chân",
+    "Duỗi thẳng người khi chân rời ra làm giảm áp lực lên cột sống",
+    "Lấy lại guard hoặc lên trên kết thúc việc lộ lưng"
+  ],
+  "commonMistakes": [
+    "Xoắn thân ngược lại chiều xoay, làm nặng lưng dưới",
+    "Kéo chân bị kẹp thẳng ra chống lại thế nắm",
+    "Nằm phẳng khi đối thủ đang đặt thế",
+    "Bỏ qua cổ khi đang xử lý chân"
+  ],
+  "coachingCues": [
+    "Xoay theo chiều xoắn",
+    "Gỡ chân bị kẹp, rồi duỗi thẳng",
+    "Bảo vệ cổ khi xoay",
+    "Lên trên được thì lên"
+  ],
+  "safetySummary": [
+    "Người giữ Truck: không bẻ xoắn hay tấn công đầu gối đột ngột. Lưng dưới chịu lực trước.",
+    "Người thoát: tap nếu lưng dưới hoặc đầu gối đau gắt, và đừng chống xoắn bằng cách xoắn ngược.",
+    "Tập chậm chiều xoay với bạn tập trước khi dùng khi đang vật."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Xoay theo chiều xoắn để giảm tải lưng dưới, gỡ chân bị kẹp, duỗi thẳng cột sống, rồi lấy lại guard hoặc lên trên.",
+    "decisionTree": [
+      {
+        "condition": "Họ giữ chiều xoắn nhưng chưa kẹp chân",
+        "action": "xoay theo chiều xoắn và duỗi thẳng ngay"
+      },
+      {
+        "condition": "Họ kẹp chân và vào Truck",
+        "action": "xoay đầu gối vào chiều xoay để mở thế nắm"
+      },
+      {
+        "condition": "Họ tấn công cổ khi bạn xoay",
+        "action": "giữ cằm thấp và gỡ tay đang siết trước"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân rời ra, lấy lại half guard hoặc single leg x",
+      "Nếu họ bỏ Truck, làm tiếp Back Escape",
+      "Nếu bạn lên trên, ổn định trước khi tấn công"
+    ]
+  },
+  "moneyDetails": [
+    "Xoay theo chiều xoắn, không bao giờ chống lại.",
+    "Gỡ chân trước, rồi duỗi thẳng cột sống."
+  ],
+  "fixItFast": [
+    "Nếu lưng dưới bị đè nặng, đừng xoắn ngược, xoay theo chiều xoắn.",
+    "Nếu chân vẫn bị kẹp, xoay đầu gối theo chiều xoay.",
+    "Nếu họ tấn công cổ, giữ cằm thấp và gỡ tay trước khi xử lý chân."
+  ]
+}

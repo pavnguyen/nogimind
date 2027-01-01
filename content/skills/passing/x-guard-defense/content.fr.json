@@ -1,0 +1,67 @@
+{
+  "id": "x-guard-defense",
+  "locale": "fr",
+  "name": "X-Guard Defense",
+  "description": "X-Guard Defense explique comment casser la X-Guard, libérer la jambe prise et passer la garde. La X-Guard a besoin de votre poids vers l’avant et de votre genou près d’eux, la défense commence donc par la base et la distance.",
+  "shortInstruction": "Élargissez votre base et gardez le poids bas, ne les laissez pas soulever la jambe prise. Poussez leur pied hors de votre hanche, reculez la jambe et libérez-la. Installez-vous ensuite en headquarters et passez.",
+  "summary": "La X-Guard contrôle une de vos jambes avec les deux leurs et utilise votre propre équilibre contre vous. Défendez en gardant une base large, la jambe prise tendue et lourde, et en reculant les hanches pour que les crochets perdent leur tension. Poussez le pied hors de votre hanche, libérez la jambe et passez depuis headquarters.",
+  "whyItWorks": [
+    "Une base large empêche de soulever la jambe prise et de prendre votre équilibre",
+    "Reculer les hanches relâche le crochet de la X-Guard derrière votre genou",
+    "Une jambe prise tendue et lourde est plus difficile à soulever qu’une jambe fléchie",
+    "Enlever le pied sur votre hanche retire leur contrôle de la distance"
+  ],
+  "commonMistakes": [
+    "Se pencher vers l’avant dans la X-Guard, ce qui leur donne votre poids à soulever",
+    "Les laisser crocheter la deuxième jambe derrière votre genou",
+    "Reculer avec un genou fléchi au lieu de faire une jambe longue et lourde",
+    "Essayer de passer avant d’avoir dégagé les crochets"
+  ],
+  "coachingCues": [
+    "Base large, poids bas",
+    "Ne les laissez pas soulever",
+    "Poussez le pied hors de la hanche",
+    "Reculez la jambe et libérez",
+    "Dégagez les crochets, puis passez"
+  ],
+  "safetySummary": [
+    "La X-Guard attaque votre équilibre et peut mener à des clés de jambe. Protégez le genou quand vous libérez la jambe.",
+    "Ne tordez pas le genou pris pour sortir la jambe.",
+    "Répétez la base, la poussée du pied sur la hanche et le recul lentement."
+  ],
+  "keyCorrections": [
+    "Base : gardez-la large et le poids bas, jamais penché au-dessus de la X.",
+    "Jambe : rendez la jambe prise tendue et lourde, puis reculez-la.",
+    "Pied : poussez leur pied hors de votre hanche avant d’essayer de passer."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Base large, jambe lourde, pousser le pied hors de la hanche, libérer la jambe puis passer depuis headquarters.",
+    "decisionTree": [
+      {
+        "condition": "Ils placent encore la X-Guard",
+        "action": "élargissez la base et gardez le poids bas pour qu’ils ne soulèvent pas la jambe prise"
+      },
+      {
+        "condition": "Les deux jambes sont sur vous et le balayage démarre",
+        "action": "reculez les hanches, rendez la jambe tendue et lourde, et poussez le pied hors de votre hanche"
+      },
+      {
+        "condition": "Les crochets sont dégagés mais leur garde s’ouvre",
+        "action": "installez-vous en headquarters et choisissez le Knee Cut ou le leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "Si la jambe se libère, installez-vous en headquarters et passez",
+      "S’ils passent en Single Leg X, passez à la défense du Single Leg X"
+    ]
+  },
+  "moneyDetails": [
+    "Ne vous penchez pas dans la X. Base large, hanches en arrière.",
+    "Libérez la jambe avant de passer. Passer avec les crochets encore en place, c’est un scramble."
+  ],
+  "fixItFast": [
+    "S’ils soulèvent votre jambe, élargissez la base et poussez le poids vers le bas.",
+    "Si le pied sur votre hanche pousse, chassez-le avec la main.",
+    "Si le crochet est profond, reculez la jambe pour la libérer avant de passer."
+  ]
+}

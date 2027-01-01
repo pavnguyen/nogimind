@@ -1,0 +1,142 @@
+{
+  "id": "old-school-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Old School Sweep",
+  "aliases": [
+    "old school sweep",
+    "old school half guard sweep",
+    "lockdown old school sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "old school sweep",
+    "sweep",
+    "half guard",
+    "lockdown",
+    "underhook",
+    "dogfight"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "lockdown",
+      "type": "supporting"
+    },
+    {
+      "id": "half-guard-bottom-escape",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "deep-half-guard",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "dogfight"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "connection-before-control"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Underhook: vào sâu tới hông xa của họ trước khi lăn.",
+    "Đầu: đặt dưới ngực họ, không ở ngoài.",
+    "Lăn: về phía underhook và gỡ chân bị kẹp trên đường lên."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Old School Sweep đi từ Half Guard dưới với underhook sâu. Bạn giữ cổ chân xa của họ, đặt đầu dưới ngực và lăn họ qua chân đang bị kẹp lên top.",
+  "shortInstruction": "Thắng underhook sâu, nắm cổ chân xa của họ bằng tay còn lại, đặt đầu dưới ngực và lăn họ qua chân bị kẹp lên top.",
+  "summary": "Old School Sweep bắt đầu từ Half Guard dưới với underhook. Tay còn lại giữ cổ chân xa của họ, đầu đặt dưới ngực họ, và bạn lăn về phía underhook để lên top. Từ Lockdown, bạn có thể Whip Up trước để đưa trọng lượng họ tới trước rồi kết thúc Old School.",
+  "whyItWorks": [
+    "Underhook sâu kiểm soát thân trên và chặn crossface",
+    "Giữ cổ chân xa lấy đi chân họ cần để chống",
+    "Đầu dưới ngực họ nhấc trọng tâm họ khỏi hông bạn",
+    "Lăn về phía underhook đưa họ qua chân đang bị kẹp"
+  ],
+  "commonMistakes": [
+    "Vào underhook mà không kiểm soát cổ chân xa",
+    "Để đầu ở ngoài nên họ crossface được",
+    "Lăn ra xa phía underhook",
+    "Quên gỡ chân bị kẹp khi lên top"
+  ],
+  "coachingCues": [
+    "Underhook sâu",
+    "Nắm cổ chân xa",
+    "Đầu dưới ngực",
+    "Lăn về phía underhook",
+    "Gỡ chân, ổn định trên top"
+  ],
+  "safetySummary": [
+    "Old School Sweep rủi ro thấp. Giữ cổ an toàn khi lăn.",
+    "Đừng vặn cổ chân hoặc đầu gối xa trong cú lăn.",
+    "Tập Whip Up và cú lăn thật chậm trước khi đối kháng."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Thắng underhook sâu, nắm cổ chân xa, đặt đầu dưới ngực và lăn họ qua chân đang bị kẹp.",
+    "decisionTree": [
+      {
+        "condition": "Họ crossface và ép bạn phẳng",
+        "action": "whip chân để đưa trọng lượng họ tới trước, rồi vào underhook sâu"
+      },
+      {
+        "condition": "Bạn đã có underhook và cổ chân xa",
+        "action": "đặt đầu dưới ngực họ và lăn về phía underhook"
+      },
+      {
+        "condition": "Họ đặt chân xa rộng ra để chống",
+        "action": "chuyển sang Dogfight và vật họ xuống"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu cú lăn xong, ổn định Half Guard trên hoặc side control",
+      "Nếu họ đặt chân rộng, lên Dogfight"
+    ]
+  },
+  "moneyDetails": [
+    "Underhook và cổ chân xa đi cùng nhau. Thiếu một là thành pha vật lộn.",
+    "Đầu dưới ngực, lăn về phía underhook."
+  ],
+  "fixItFast": [
+    "Nếu underhook nông, Whip Up trước rồi vào lại.",
+    "Nếu họ crossface, đưa đầu dưới ngực họ trước khi lăn.",
+    "Nếu cổ chân xa ngoài tầm, chuyển sang Dogfight."
+  ]
+}

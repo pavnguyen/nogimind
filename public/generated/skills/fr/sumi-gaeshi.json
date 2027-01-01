@@ -1,0 +1,138 @@
+{
+  "id": "sumi-gaeshi",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Sumi Gaeshi",
+  "aliases": [
+    "sumi gaeshi",
+    "butterfly throw",
+    "sacrifice throw",
+    "sumi gaeshi takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "sumi gaeshi",
+    "butterfly guard",
+    "throw",
+    "sacrifice",
+    "hook"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "butterfly-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "butterfly-guard-off-balance",
+      "type": "supporting"
+    },
+    {
+      "id": "lateral-drop-headlock-throw",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "butterfly-guard",
+    "seated-guard",
+    "neutral-standing"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "base-balance",
+    "connection-before-control",
+    "posts"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "butterfly-guard-off-balance"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Hook : le cou-de-pied haut sur l’intérieur de la cuisse, pas sur le mollet.",
+    "Roulade : tombez sur la hanche et l’épaule pour lever et rouler au lieu de finir à plat sur le dos.",
+    "Finition : tirez le bras éloigné en travers, levez le hook et remontez au-dessus."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Sumi Gaeshi est un sacrifice depuis la butterfly guard. Vous utilisez un hook sur l’intérieur de la cuisse, vous tombez volontairement en arrière et soulevez l’adversaire par-dessus votre corps quand il avance.",
+  "shortInstruction": "Placez un hook haut sur l’intérieur de la cuisse et une prise sur le bras éloigné ou le dos, tombez sur le côté, puis levez le hook et étendez la jambe pour le faire passer par-dessus vous.",
+  "summary": "Le Sumi Gaeshi transforme l’élan vers l’avant en projection. Il ne se force pas contre un adversaire qui reste en arrière. Il fonctionne quand il pousse dans votre butterfly guard : vous passez sous sa base et levez avec le hook pour le faire rouler par-dessus votre épaule.",
+  "whyItWorks": [
+    "Tomber sur le côté place votre corps sous son centre de gravité au lieu de devant lui",
+    "Le hook lève l’intérieur de la cuisse pendant que la prise sur le bras éloigné l’empêche de poser la main",
+    "Son pas vers l’avant fournit l’élan nécessaire pour le faire rouler",
+    "Rouler par-dessus l’épaule garde votre dos hors du sol et permet de remonter au-dessus"
+  ],
+  "commonMistakes": [
+    "Tomber droit en arrière au lieu de rouler sur l’épaule",
+    "Lever avec le hook mais lâcher le bras éloigné, il pose la main et stoppe",
+    "Tenter la projection quand il reste debout et penché en arrière",
+    "Hook trop bas sur le mollet au lieu de l’intérieur de la cuisse"
+  ],
+  "coachingCues": [
+    "Hook haut sur l’intérieur de la cuisse",
+    "Tenez le bras éloigné, puis tombez sur le côté",
+    "Levez la jambe, roulez par-dessus l’épaule",
+    "Remontez au-dessus"
+  ],
+  "safetySummary": [
+    "Le Sumi Gaeshi fait rouler le partenaire par-dessus votre corps. Contrôlez la roulade et faites-le atterrir sur le côté, pas sur la tête ni le cou.",
+    "N’utilisez pas la projection sur un partenaire qui n’est pas prêt à tomber.",
+    "Répétez la roulade avec le partenaire qui contrôle d’abord, puis ajoutez lentement la levée."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Hooker l’intérieur de la cuisse, tenir le bras éloigné, tomber sur l’épaule, lever le hook et faire rouler l’adversaire par-dessus vous.",
+    "decisionTree": [
+      {
+        "condition": "Il pousse vers l’avant dans la butterfly guard",
+        "action": "tombez sur le côté et levez le hook à travers lui"
+      },
+      {
+        "condition": "Il reste en arrière et pose la main",
+        "action": "ne tombez pas, gardez les hooks et revenez aux Butterfly Sweeps"
+      },
+      {
+        "condition": "Il sort sa jambe éloignée",
+        "action": "changez d’angle et tentez le balayage"
+      }
+    ],
+    "exitStrategies": [
+      "Si la projection échoue, revenez en butterfly guard",
+      "Quand vous remontez, stabilisez au-dessus ou prenez le dos"
+    ]
+  },
+  "moneyDetails": [
+    "C’est une réaction à sa poussée, pas un mouvement de force.",
+    "Roulez par-dessus l’épaule, jamais à plat sur le dos."
+  ],
+  "fixItFast": [
+    "S’il pose la main et stoppe, bloquez le bras éloigné et levez plus haut.",
+    "Si vous finissez à plat sur le dos, tombez sur l’épaule.",
+    "Si le hook glisse, montez-le sur l’intérieur de la cuisse avant de tomber."
+  ]
+}

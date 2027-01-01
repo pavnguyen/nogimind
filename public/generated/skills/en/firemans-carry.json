@@ -1,0 +1,137 @@
+{
+  "id": "firemans-carry",
+  "domain": "wrestle_up_wrestling",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Fireman's Carry",
+  "aliases": [
+    "firemans carry",
+    "kata guruma",
+    "fireman carry takedown"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:wrestling",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "firemans carry",
+    "kata guruma",
+    "takedown",
+    "duck under",
+    "wrestling"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "single-leg-bjj",
+      "type": "alternative"
+    },
+    {
+      "id": "double-leg-bjj",
+      "type": "chain"
+    },
+    {
+      "id": "duck-under",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "neutral-standing",
+    "hand-fighting-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "inside-position",
+    "levers",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "wrestle-up-player"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "stance-movement-basics",
+    "hand-fighting"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Duck: your head passes under the arm, close to their ribs, not out to the side.",
+    "Grip: your far hand grabs the far leg above the knee, and your near arm controls the wrist.",
+    "Finish: squat and lift with the legs, roll them across your shoulder, then settle on top."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Fireman's Carry, or Kata Guruma, is a takedown where you duck under one of the opponent arms, load their body across your shoulders, and roll them over to the mat.",
+  "shortInstruction": "Control one wrist, duck your head under that arm, put your shoulder in their armpit, grab the far leg, then lift and roll them over your back.",
+  "summary": "The Fireman's Carry works off the opponent arm being extended or their head dipping. You duck under, get your shoulder behind their armpit line, and use your legs to lift and roll. Without the far leg grip, they simply step out of the carry.",
+  "whyItWorks": [
+    "Ducking under the arm puts your shoulder under their center of mass",
+    "Gripping the far leg stops them from stepping away from the carry",
+    "Lifting with the legs, not the back, makes the load manageable",
+    "Rolling them over your shoulder takes their base away and lands them on their back"
+  ],
+  "commonMistakes": [
+    "Trying the carry while they keep a tight overhook on your ducking arm",
+    "Forgetting the far leg grip, so they step out",
+    "Lifting with the back instead of the legs",
+    "Ducking too high, head up instead of under their arm"
+  ],
+  "coachingCues": [
+    "Control the wrist, duck under the arm",
+    "Shoulder in the armpit, far leg in your hand",
+    "Squat, lift with the legs",
+    "Roll them over, come on top"
+  ],
+  "safetySummary": [
+    "The Fireman's Carry loads the opponent across your shoulders before they land. Keep control of the roll and do not drop them on the head or neck.",
+    "Do not use the carry on a partner who is not ready to be lifted and rolled.",
+    "Drill the duck under and the far leg grip at low speed before the lift."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Control a wrist, duck under the arm, place the shoulder in the armpit, grip the far leg, then lift and roll them over.",
+    "decisionTree": [
+      {
+        "condition": "They keep a tight overhook",
+        "action": "do not force the carry, use the duck under or single leg instead"
+      },
+      {
+        "condition": "They pull the far leg away",
+        "action": "switch to the double leg or the body lock"
+      },
+      {
+        "condition": "The carry is loaded",
+        "action": "lift with the legs and roll them over your shoulder"
+      }
+    ],
+    "exitStrategies": [
+      "If the carry stalls, switch to the single leg",
+      "If you end on top, settle the position before attacking"
+    ]
+  },
+  "moneyDetails": [
+    "The far leg grip is the takedown. Without it, they step out.",
+    "Squat down, lift with the legs, not the back."
+  ],
+  "fixItFast": [
+    "If they feel too heavy, check that your shoulder is under the armpit and not at the chest.",
+    "If they step out, you did not have the far leg. Re-grip and try again.",
+    "If they overhook your duck, switch to the single leg."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "straight-ankle-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Straight Ankle Lock Defense",
+  "aliases": [
+    "ankle lock defense",
+    "ankle lock escape",
+    "straight foot lock defense",
+    "defending the ankle lock"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "ankle lock",
+    "defense",
+    "escape",
+    "foot lock",
+    "knee line"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "straight-ankle-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "toe-hold-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "single-leg-x",
+    "outside-ashi",
+    "backside-50-50"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "straight-ankle-lock-safety"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Pied : pointez le pied et faites-le tourner vers sa hanche la plus éloignée.",
+    "Genou : gardez-le fléchi et passez-le au-delà de sa ligne avant de tendre la jambe.",
+    "Mains : enlevez sa prise sur votre tibia pour sortir le pied de sa hanche."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Straight Ankle Lock Defense explique comment arrêter la clé de cheville avant l’extension et comment sortir le pied quand la prise est déjà posée. Le combat se joue sur la Knee Line et l’angle du pied.",
+  "shortInstruction": "Pointez le pied, gardez le genou fléchi et tirez votre pied vers sa hanche la plus éloignée. Dégagez sa prise sur votre tibia et passez le genou au-delà de sa Knee Line. S’il verrouille la ligne et se penche en arrière, tapez.",
+  "summary": "Le Straight Ankle Lock fonctionne quand l’attaquant contrôle votre Knee Line, place votre pied sur sa hanche et se penche en arrière pour étendre la cheville. Défendez tôt : pointez le pied, faites tourner le pied vers sa hanche la plus éloignée, enlevez sa prise sur le tibia et passez le genou au-delà de sa ligne. Si la ligne est verrouillée et qu’il se penche en arrière, tapez.",
+  "whyItWorks": [
+    "Pointez le pied garde la cheville alignée, l’extension a donc moins de levier",
+    "Faire tourner le pied vers sa hanche la plus éloignée fait glisser la prise hors du talon",
+    "Enlever sa prise sur le tibia retire l’ancre qui tient le pied contre sa hanche",
+    "Passer le genou au-delà de sa ligne enlève l’angle nécessaire à la clé"
+  ],
+  "commonMistakes": [
+    "Tirer le pied tout droit en arrière au lieu de le faire tourner vers la hanche éloignée",
+    "Laisser le genou tendu et pincé sous son aisselle",
+    "Cacher le talon comme pour un Heel Hook, ce qui expose la cheville",
+    "Attendre qu’il se penche en arrière pour défendre"
+  ],
+  "coachingCues": [
+    "Pied pointé",
+    "Genou fléchi",
+    "Faites tourner le pied",
+    "Dégagez la prise sur le tibia",
+    "Genou au-delà de la ligne"
+  ],
+  "safetySummary": [
+    "Le Straight Ankle Lock attaque la cheville et ses ligaments. Appliquez-le lentement en exercice et arrêtez au tap.",
+    "Si la cheville est verrouillée et l’extension lancée, tapez tôt.",
+    "Répétez le pointement du pied et la rotation très lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Pointez le pied, faites-le tourner vers sa hanche la plus éloignée, enlevez sa prise sur le tibia et passez le genou au-delà de sa ligne.",
+    "decisionTree": [
+      {
+        "condition": "Il place encore la clé",
+        "action": "pointez le pied, gardez le genou fléchi et tirez le pied vers sa hanche la plus éloignée"
+      },
+      {
+        "condition": "Votre pied est sur sa hanche mais il ne se penche pas encore",
+        "action": "enlevez sa prise sur votre tibia, puis faites sortir le pied et le genou de sa ligne"
+      },
+      {
+        "condition": "La Knee Line est verrouillée et il commence à se pencher en arrière",
+        "action": "tapez, ne prenez pas de risque avec la cheville"
+      }
+    ],
+    "exitStrategies": [
+      "Si le pied sort, récupérez la garde ou levez-vous",
+      "S’il passe au Heel Hook, cachez le talon et dégagez la Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Sortez le pied avant qu’il se penche en arrière. Un pied sur sa hanche garde la clé en vie.",
+    "Dégagez la prise sur le tibia d’abord, faites tourner le pied ensuite."
+  ],
+  "fixItFast": [
+    "S’il tient le pied fermement, pointez le pied et faites-le tourner vers sa hanche la plus éloignée.",
+    "Si le genou est tendu, fléchissez-le puis passez-le au-delà de la ligne.",
+    "S’il se penche en arrière et verrouille, tapez."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mussolini-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Mussolini Lock Defense",
+  "aliases": [
+    "mussolini lock escape",
+    "shin lock defense",
+    "defending the mussolini lock",
+    "50/50 shin lock defense"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:emerging",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "mussolini lock",
+    "defense",
+    "escape",
+    "shin lock",
+    "50/50",
+    "cross-achilles"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "mussolini-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "chain"
+    },
+    {
+      "id": "straight-ankle-lock-defense",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "relatedPositions": [
+    "backside-50-50",
+    "single-leg-x",
+    "outside-ashi"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "inside-position"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

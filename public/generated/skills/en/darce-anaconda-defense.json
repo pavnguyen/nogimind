@@ -1,0 +1,141 @@
+{
+  "id": "darce-anaconda-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "D'Arce / Anaconda Defense",
+  "aliases": [
+    "darce defense",
+    "anaconda escape",
+    "head and arm choke escape",
+    "darce escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "darce",
+    "anaconda",
+    "defense",
+    "front headlock",
+    "escape"
+  ],
+  "modernSystemGroup": "front_headlock",
+  "relatedSkills": [
+    {
+      "id": "darce-choke",
+      "type": "alternative"
+    },
+    {
+      "id": "anaconda-choke",
+      "type": "alternative"
+    },
+    {
+      "id": "front-headlock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "guillotine-defense-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "front-headlock-bottom",
+    "side-control-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "head-position",
+    "frames",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "front-headlock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Head: lift the head and chest away before they can pull your head down.",
+    "Elbow: keep the trapped elbow tight to your ribs, in front of the neck.",
+    "Escape: turn into the attacker, then roll through toward the trapped arm."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "D'Arce and Anaconda defense covers the head-and-arm chokes from the front headlock. Both chokes need your head down and your arm trapped, so the defense starts with posture and keeping the elbow from crossing your neck.",
+  "shortInstruction": "Posture up, keep your elbow tight to your ribs, turn into the attacker, then roll through to free the trapped arm.",
+  "summary": "The D'Arce and the Anaconda both close when your head is low and one arm is threaded through. Defense starts with head position and keeping the trapped elbow from sliding toward the neck. If the lock starts, roll through toward the trapped arm to take the pressure off.",
+  "whyItWorks": [
+    "Posture up stops the opponent from getting your head down",
+    "An elbow tight to the ribs denies the space the choke needs around the neck",
+    "Turning into the attacker changes the angle before the hands lock",
+    "Rolling through toward the trapped arm unloads the choke and opens the exit"
+  ],
+  "commonMistakes": [
+    "Fighting the choke hands with a straight elbow close to the neck",
+    "Turning away from the trapped arm, which tightens the choke",
+    "Staying on your knees while they circle to the better angle",
+    "Waiting until the hands are locked to defend"
+  ],
+  "coachingCues": [
+    "Posture up, elbow to the ribs",
+    "Turn in, then roll through",
+    "Do not let the elbow cross the neck",
+    "Protect the neck first"
+  ],
+  "safetySummary": [
+    "Both chokes are blood chokes and can put a partner out quickly. Apply them slowly and release at the tap.",
+    "As the defender, tap early if the choke is tight and you feel dizzy.",
+    "Drill the roll through with a partner who controls the landing."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Posture up, protect the neck with the elbow, turn into the attacker, then roll through to free the arm.",
+    "decisionTree": [
+      {
+        "condition": "Your head is being pulled down",
+        "action": "posture up and keep the elbow from crossing the neck"
+      },
+      {
+        "condition": "The arm is threaded and the hands are locking",
+        "action": "turn into the attacker and roll through toward the trapped arm"
+      },
+      {
+        "condition": "The choke is locked and tight",
+        "action": "tap, do not risk going out"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover guard or stand up",
+      "If they switch to the front headlock, use the Front Headlock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Head up, elbow tight. The choke needs both to close.",
+    "Roll through the trapped arm, not away from it."
+  ],
+  "fixItFast": [
+    "If your head dips, posture up and keep the elbow in front of the neck.",
+    "If the choke starts to close, roll through toward the trapped arm.",
+    "If the choke is locked and you feel dizzy, tap."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "armbar-defense",
+  "locale": "vi",
+  "name": "Armbar Defense",
+  "description": "Armbar Defense là cách thoát trước khi cánh tay bị duỗi hẳn. Bắt đầu bằng việc giữ khuỷu gập và hai tay khóa nhau, rồi stack hoặc xoay góc để gỡ tay.",
+  "shortInstruction": "Giữ khuỷu gập và nắm cổ tay mình, stack hông họ lên khỏi thảm, rồi bước qua hoặc xoay khuỷu xuống thảm để gỡ tay.",
+  "summary": "Armbar nguy hiểm khi tay bạn duỗi thẳng và hông họ nằm dưới khuỷu tay. Phòng thủ theo thứ tự: giữ khuỷu gập, khóa hai tay, đưa khuỷu xuống thảm, rồi stack hoặc xoay để thoát. Làm sớm, trước khi họ ổn định hông.",
+  "whyItWorks": [
+    "Khuỷu gập chặn khớp chạm giới hạn cuối",
+    "Khóa hai tay biến hai tay thành một, họ không cô lập được cổ tay",
+    "Stack hông họ lên khỏi thảm lấy đi đòn bẩy họ cần để duỗi tay",
+    "Xoay khuỷu xuống thảm đổi góc, nên hông họ đẩy sai hướng"
+  ],
+  "commonMistakes": [
+    "Duỗi tay ra khi cố kéo tay về",
+    "Để hai tay rời nhau, cổ tay bị cô lập",
+    "Nằm phẳng khi họ đặt hông dưới khuỷu tay",
+    "Stack bằng chân duỗi thay vì bước chân vào"
+  ],
+  "coachingCues": [
+    "Khuỷu gập, hai tay khóa",
+    "Khuỷu xuống thảm, rồi xoay",
+    "Stack hông họ, bước chân vào",
+    "Đừng kéo thẳng"
+  ],
+  "safetySummary": [
+    "Armbar tấn công khớp khuỷu. Người làm đòn: ép chậm và dừng khi tap. Người thủ: tap sớm nếu tay đã duỗi và hông đã vào.",
+    "Không giật tay khi tập, và không xoay người đột ngột thoát khỏi armbar đã khóa.",
+    "Tập stack và xoay chậm trước khi đối kháng."
+  ],
+  "keyCorrections": [
+    "Tay: nắm cổ tay mình hoặc khóa hai tay để cánh tay là một khối.",
+    "Khuỷu: đưa khuỷu xuống thảm trước khi stack hoặc xoay.",
+    "Stack: bước chân vào dưới hông họ và đẩy vai tới trước, không chỉ nâng hông lên."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Giữ khuỷu gập, khóa tay, đưa khuỷu xuống thảm, rồi stack hoặc xoay để gỡ tay.",
+    "decisionTree": [
+      {
+        "condition": "Họ đang đặt thế armbar",
+        "action": "khóa tay và kéo khuỷu về sườn trước khi họ ổn định"
+      },
+      {
+        "condition": "Hông họ nằm dưới khuỷu tay",
+        "action": "stack hông họ lên và xoay khuỷu xuống thảm"
+      },
+      {
+        "condition": "Tay đã duỗi và hông đã vào",
+        "action": "tap, đừng liều khuỷu tay"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu stack được, lên guard hoặc mount của họ",
+      "Nếu tay rời ra, lấy lại guard hoặc ngồi dậy"
+    ]
+  },
+  "moneyDetails": [
+    "Khuỷu gập trước. Tay duỗi là đã nửa đường tới tap.",
+    "Stack hông, không phải vai."
+  ],
+  "fixItFast": [
+    "Nếu họ duỗi tay, khóa hai tay và kéo khuỷu vào ngực.",
+    "Nếu không stack được, xoay khuỷu xuống thảm trước.",
+    "Nếu tay đã duỗi và khóa, tap."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "triangle-defense",
+  "locale": "vi",
+  "name": "Triangle Defense",
+  "description": "Triangle Defense là cách thoát trước khi chân khóa lại và cách sống sót khi đã khóa. Việc đầu tiên là giữ thế đứng và một tay bên trong tam giác, rồi stack hoặc bước qua.",
+  "shortInstruction": "Ngồi cao lên, giữ một tay bên trong, stack hông họ lên khỏi thảm, rồi quay đầu về phía hở và bước qua để gỡ chân.",
+  "summary": "Triangle siết chặt khi góc của đối thủ thẳng với cổ bạn và tay bạn bị kẹp bên trong. Phòng thủ bắt đầu bằng thế đứng và giữ tay đang siết không băng qua cổ. Khi chân đã khóa, stack hông họ và bước qua để mở tam giác.",
+  "whyItWorks": [
+    "Ngồi cao lên chặn chân khóa sau đầu",
+    "Giữ một tay bên trong chặn thế khóa quanh cổ",
+    "Stack hông họ đặt trọng lượng bạn lên trên và phá góc của họ",
+    "Bước qua phía hở mở tam giác trước khi họ chỉnh lại"
+  ],
+  "commonMistakes": [
+    "Cúi tới trước vào tam giác thay vì ngồi cao",
+    "Kéo tay bị kẹp thẳng ra, làm đòn siết chặt hơn",
+    "Đối diện thẳng với đối thủ, để họ khóa góc",
+    "Cố đứng lên mà chưa mở chân"
+  ],
+  "coachingCues": [
+    "Ngồi cao, tay bên trong",
+    "Stack hông, đừng cúi vào",
+    "Quay đầu về phía hở",
+    "Bước qua để mở chân"
+  ],
+  "safetySummary": [
+    "Triangle là đòn nghẹt mạch máu và có thể làm bạn tập ngất nhanh. Nhả ngay khi họ tap.",
+    "Người thủ: tap sớm nếu đòn siết chặt và thấy chóng mặt, và đừng xoay người đột ngột thoát khỏi tam giác đã khóa.",
+    "Tập stack và bước qua chậm trước khi đối kháng."
+  ],
+  "keyCorrections": [
+    "Tư thế: lưng dài, đầu cao, ngực xa đối thủ.",
+    "Tay: giữ tay bị kẹp bên trong và nắm tay mình để bảo vệ cổ.",
+    "Thoát: stack hông, quay đầu về phía hở, rồi bước qua chân."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Ngồi cao, giữ tay bên trong, stack hông, rồi quay về phía hở và bước qua để mở tam giác.",
+    "decisionTree": [
+      {
+        "condition": "Chân chưa khóa",
+        "action": "ngồi cao và giữ tay bên trong trước khi khóa đóng"
+      },
+      {
+        "condition": "Chân đã khóa",
+        "action": "stack hông và bước qua chân ở phía hở"
+      },
+      {
+        "condition": "Họ đang kết thúc đòn",
+        "action": "tap, đừng liều bị ngất"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu chân mở, lấy lại thế đứng hoặc lên trên",
+      "Nếu tam giác mở thành armbar, chuyển sang Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Thế đứng và tay bên trong trước. Stack đến sau.",
+    "Quay về phía hở, không quay vào thế khóa."
+  ],
+  "fixItFast": [
+    "Nếu chân cứ khóa lại, ngồi cao và giữ tay bên trong trước khi họ khóa.",
+    "Nếu stack không mở, bước qua chân ở phía hở.",
+    "Nếu đòn siết chặt và chóng mặt, tap."
+  ]
+}

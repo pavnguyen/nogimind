@@ -1,0 +1,77 @@
+{
+  "id": "heel-hook-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Heel Hook Defense",
+  "aliases": [
+    "heel hook escape",
+    "defending the heel hook",
+    "heel hook counter",
+    "hide the heel"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "heel hook",
+    "defense",
+    "escape",
+    "heel hide",
+    "knee line",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "heel-hook-finishing-system",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "heel-hook-safety"
+  ],
+  "relatedPositions": [
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

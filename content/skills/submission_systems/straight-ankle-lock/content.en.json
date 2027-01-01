@@ -1,0 +1,66 @@
+{
+  "id": "straight-ankle-lock",
+  "locale": "en",
+  "name": "Straight Ankle Lock",
+  "description": "The Straight Ankle Lock, also called the Achilles lock or straight foot lock, bends the foot into plantarflexion (toes pointed) while you clamp the Achilles tendon and the ankle joint. You finish it from a leg entanglement where the knee line is controlled and the foot is on the outside.",
+  "shortInstruction": "Hide the foot under your armpit, place the blade of your forearm or wrist under the Achilles, lean your chest over the shin, and extend your hips to point the toes.",
+  "summary": "The Straight Ankle Lock is the base of the leg lock game. It needs three things: knee line control, the foot tucked tight to your ribs, and hip extension. When those line up, the foot has nowhere to go and the ankle joint is forced to bend past its range.",
+  "whyItWorks": [
+    "Plantarflexion drives the talus against the ankle joint and the Achilles tendon, a direction with very little slack",
+    "Tucking the foot under the armpit removes the space the opponent needs to pull the leg free",
+    "Hip extension turns your body weight into the lock, so the grip does not fade when they push",
+    "The grip is simple and works when Heel Hooks are not allowed"
+  ],
+  "commonMistakes": [
+    "Finishing with arm strength while the hips stay still, so the lock leaks and they pull the foot out",
+    "Leaving space between the foot and your ribs, which gives them room to rotate and clear the knee line",
+    "Attacking before the knee line is controlled, so they spin or step over and escape",
+    "Holding a bad grip for a long time instead of resetting the position"
+  ],
+  "coachingCues": [
+    "Foot to the ribs, no gap",
+    "Blade of the forearm under the Achilles",
+    "Chest over the shin, then extend the hips",
+    "Toes point to the floor, slowly"
+  ],
+  "safetySummary": [
+    "The Straight Ankle Lock can tear the Achilles tendon and ankle ligaments, and the injury can come before clear pain. Apply it slowly and stop when the partner taps.",
+    "Do not use explosive hip extension or a sudden twist to finish.",
+    "Be extra careful with partners who have old ankle injuries."
+  ],
+  "keyCorrections": [
+    "Grip: the foot sits under your armpit, the blade of your forearm or wrist goes under the Achilles, and your hands lock on your chest.",
+    "Control: the opponent knee stays on one side of your body, never over the top of your chest.",
+    "Finish: lean your chest over the shin and push the hips forward, keep your grip tight."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Isolate the foot, control the knee line, clamp the ankle, then extend the hips to point the toes.",
+    "decisionTree": [
+      {
+        "condition": "They pull the foot toward their body",
+        "action": "re-tighten the foot to your ribs, then extend again"
+      },
+      {
+        "condition": "They turn their knee toward you to escape",
+        "action": "follow the knee and keep your hips aligned with the shin"
+      },
+      {
+        "condition": "They spin out to their knee",
+        "action": "release cleanly and re-enter, do not chase a loose foot"
+      }
+    ],
+    "exitStrategies": [
+      "If the foot slips, switch to the Toe Hold on the same leg",
+      "If they clear the leg, stand back up and re-enter the entanglement"
+    ]
+  },
+  "moneyDetails": [
+    "A tight foot under the ribs with slow hip extension beats a big pull every time.",
+    "The Straight Ankle Lock pairs with the Toe Hold: one attacks flexion, the other rotation."
+  ],
+  "fixItFast": [
+    "If the lock does not bite, close the gap between the foot and your ribs.",
+    "If they turn the knee toward you, move your whole body with the leg instead of pulling with the arms.",
+    "If the position collapses, let go and re-establish before they start their own attack."
+  ]
+}

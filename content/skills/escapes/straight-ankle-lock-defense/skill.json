@@ -1,0 +1,75 @@
+{
+  "id": "straight-ankle-lock-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "name": "Straight Ankle Lock Defense",
+  "aliases": [
+    "ankle lock defense",
+    "ankle lock escape",
+    "straight foot lock defense",
+    "defending the ankle lock"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "ankle lock",
+    "defense",
+    "escape",
+    "foot lock",
+    "knee line"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "straight-ankle-lock",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock-safety",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "toe-hold-defense",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "straight-ankle-lock-safety"
+  ],
+  "relatedPositions": [
+    "single-leg-x",
+    "outside-ashi",
+    "backside-50-50"
+  ],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "early-vs-late-defense"
+  ],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

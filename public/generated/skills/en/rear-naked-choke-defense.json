@@ -1,0 +1,144 @@
+{
+  "id": "rear-naked-choke-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Rear Naked Choke Defense",
+  "aliases": [
+    "RNC defense",
+    "rear naked choke escape",
+    "defending the back choke",
+    "choke defense from the back"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:fundamental",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "rear naked choke",
+    "defense",
+    "escape",
+    "back control",
+    "hand fight",
+    "chin tuck"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "rear-naked-choke-system",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "back-survival",
+      "type": "chain"
+    },
+    {
+      "id": "body-triangle-escape",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "hip-line-shoulder-line",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-survival"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Chin: tuck it to your chest before anything else",
+    "Hands: two hands on the wrist and forearm of the choking arm, tight to your chest",
+    "Turn: slip the shoulder past their hip line toward the choking arm side"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "Rear Naked Choke Defense covers the order of defense from the back: protect the neck, win the hand fight, slip the shoulder line and turn out. The choke is lost or won in the first two seconds after the seatbelt lands.",
+  "shortInstruction": "Tuck the chin, put both hands on the choking arm, and keep the elbow line from crossing your neck. Drop your shoulder past their hip line, clear one hook, and turn into guard. If the choke is locked, tap.",
+  "summary": "The Rear Naked Choke needs the forearm across the neck, chest to back and no slack. Defend in order: chin down, two hands on the choking arm, get your shoulders to the mat, drop the shoulder past their hip line, clear a hook and turn. If the choke is locked and the squeeze is on, tap.",
+  "whyItWorks": [
+    "A tucked chin and both hands on the choking arm keep the forearm off the neck",
+    "Controlling the wrist and elbow stops them from connecting the choke",
+    "Dropping the shoulder past their hip line opens the first hook",
+    "Turning toward the choking arm takes you out of the back before the second hook follows"
+  ],
+  "commonMistakes": [
+    "Fighting the hooks before the choking hand is controlled",
+    "Pushing the choking arm up instead of holding it to your chest",
+    "Turning away from the choking arm",
+    "Exposing the neck while trying to sit up"
+  ],
+  "coachingCues": [
+    "Chin down first",
+    "Two hands on the choking arm",
+    "Shoulder past their hip",
+    "Clear one hook",
+    "Choke locked? Tap"
+  ],
+  "safetySummary": [
+    "The Rear Naked Choke cuts blood flow to the brain. Apply it slowly and stop at the tap.",
+    "If the choke is locked, tap early. Do not go to sleep in a drill.",
+    "Drill the hand fight and the turn at low speed with a controlled partner."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Tuck the chin, control the choking arm with both hands, drop the shoulder past their hip line, then clear a hook and turn.",
+    "decisionTree": [
+      {
+        "condition": "The seatbelt is on but the choke is not set",
+        "action": "tuck the chin and put both hands on the choking arm"
+      },
+      {
+        "condition": "The forearm is close to the neck",
+        "action": "pin it to your chest, drop the shoulder past their hip line and clear a hook"
+      },
+      {
+        "condition": "The choke is locked and the squeeze is on",
+        "action": "tap"
+      }
+    ],
+    "exitStrategies": [
+      "If a hook clears, turn into guard or stand up",
+      "If they switch to a Body Triangle, open the lock at the ankle and turn"
+    ]
+  },
+  "moneyDetails": [
+    "Control the choking arm before you fight the hooks.",
+    "The shoulder slip is the turn: their hip line is the gate."
+  ],
+  "fixItFast": [
+    "If the choking arm slides under your chin, pin it to your chest with both hands.",
+    "If you cannot turn, drop the shoulder further past their hip first.",
+    "If the choke is locked, tap."
+  ]
+}

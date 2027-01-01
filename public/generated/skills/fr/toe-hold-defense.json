@@ -1,0 +1,138 @@
+{
+  "id": "toe-hold-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Toe Hold Defense",
+  "aliases": [
+    "toe hold escape",
+    "defending toe hold",
+    "estima lock defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "toe hold",
+    "defense",
+    "escape",
+    "ankle",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "toe-hold-system",
+      "type": "alternative"
+    },
+    {
+      "id": "straight-ankle-lock",
+      "type": "chain"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "outside-ashi",
+    "single-leg-x",
+    "saddle-inside-sankaku"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Genou : libérez la Knee Line avant de travailler le pied.",
+    "Pied : tendez la cheville et gardez-la mobile pour glisser hors de la prise.",
+    "Rotation : tournez le pied dans le sens de la pression pour réduire la charge."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Toe Hold Defense explique comment arrêter la rotation de la cheville avant que la prise ne se ferme et comment sortir quand le pied est contrôlé. Le point clé est de libérer le genou et de redresser le pied avant que la rotation ne commence.",
+  "shortInstruction": "Libérez la Knee Line d’abord, gardez le pied droit et mobile, puis tendez la jambe et sortez le pied de la prise.",
+  "summary": "Le Toe Hold a besoin du genou contrôlé et du pied tenu en dorsiflexion avec rotation. La défense commence par libérer le genou, car la clé ne fonctionne plus quand le genou est libre. Si le pied est tenu, tendez la jambe et tournez le pied dans le sens qui réduit la pression.",
+  "whyItWorks": [
+    "Un genou libre enlève le contrôle nécessaire pour tourner le pied",
+    "Une cheville tendue donne au pied la place de glisser hors de la prise",
+    "Tourner le pied avec la pression au lieu de contre elle réduit la charge",
+    "Se relever ou libérer le genou met fin à l’attaque avant qu’elle ne se resserre"
+  ],
+  "commonMistakes": [
+    "Laisser le genou plaqué en ne combattant que le pied",
+    "Plier la cheville dans la clé au lieu de la tendre",
+    "Tourner le pied contre la rotation de l’attaquant",
+    "Attendre que la prise soit serrée pour réagir"
+  ],
+  "coachingCues": [
+    "Genou d’abord, puis le pied",
+    "Tendez la cheville",
+    "Tournez le pied avec la pression, pas contre",
+    "Libérez le genou et levez-vous"
+  ],
+  "safetySummary": [
+    "Le Toe Hold est une clé de cheville à haut risque. Appliquez lentement et arrêtez au tap.",
+    "En défense, tapez tôt si le pied est verrouillé et que la rotation a commencé.",
+    "Répétez la libération du genou et la rotation du pied lentement."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Libérer la Knee Line, tendre la cheville, puis tourner le pied avec la pression et le sortir.",
+    "decisionTree": [
+      {
+        "condition": "Le genou est contrôlé",
+        "action": "libérez la Knee Line d’abord, le Toe Hold perd sa base"
+      },
+      {
+        "condition": "Le pied est tenu mais le genou est libre",
+        "action": "tendez la cheville et tournez le pied hors de la prise"
+      },
+      {
+        "condition": "Le pied est verrouillé et la rotation a commencé",
+        "action": "tapez, ne risquez pas la cheville"
+      }
+    ],
+    "exitStrategies": [
+      "Si le pied se libère, levez-vous ou récupérez la garde",
+      "S’il passe au Straight Ankle Lock, utilisez le Leg Lock Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Le genou d’abord. Un genou libre rend le Toe Hold inutile.",
+    "Tendez la cheville, ne la pliez pas dans la clé."
+  ],
+  "fixItFast": [
+    "Si le pied semble verrouillé, arrêtez de le combattre et libérez le genou.",
+    "Si la cheville se plie, tendez-la et tournez le pied avec la pression.",
+    "Si la rotation commence et le pied est verrouillé, tapez."
+  ]
+}

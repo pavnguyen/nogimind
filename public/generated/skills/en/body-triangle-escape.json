@@ -1,0 +1,138 @@
+{
+  "id": "body-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Body Triangle Escape",
+  "aliases": [
+    "body triangle escape",
+    "back triangle escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "body triangle",
+    "escape",
+    "back control",
+    "ribs",
+    "lock"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "body-triangle-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape",
+    "back-survival"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Side: turn toward the side where the foot crosses your belly, not away from it.",
+    "Push: push the crossing leg down toward your feet with your hands and hip.",
+    "Timing: straighten the body as soon as the leg clears, before they re-lock the triangle."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Body Triangle Escape frees you from the locked leg configuration around your torso. The opponent has one leg over your belly and the other behind your back, choking your ribs. You open the lock by turning to the foot side and clearing the leg.",
+  "shortInstruction": "Address the lock at the ankle, turn your torso toward the foot that crosses your belly, then push the leg down and straighten your body.",
+  "summary": "A Body Triangle is tight when the lock is closed. The escape starts with breath control, then turning to the side of the foot that crosses your belly. Once the leg is no longer across your ribs, the lock opens and you can work the standard Back Escape.",
+  "whyItWorks": [
+    "Turning toward the foot side creates a gap at the lock instead of pulling against the strongest angle",
+    "Pushing the crossing leg down removes the pressure from the ribs",
+    "Straightening your body opens the triangle before the opponent can re-lock it",
+    "The escape returns you to the standard Back Escape position where your other tools apply"
+  ],
+  "commonMistakes": [
+    "Pulling straight forward on the leg instead of turning with the hips",
+    "Panicking and burning air while trying to bench press the leg off",
+    "Turning to the wrong side, into the choking arm",
+    "Standing up without clearing the leg, which keeps the lock tight"
+  ],
+  "coachingCues": [
+    "Breathe, then turn to the foot side",
+    "Push the crossing leg down",
+    "Straighten your body, clear the leg",
+    "Then start the Back Escape"
+  ],
+  "safetySummary": [
+    "For the person applying the lock: do not crank the triangle suddenly, as the ribs and lower back take the load.",
+    "For the person escaping: tap if the rib pressure becomes sharp or breathing stops.",
+    "As the defender, protect your neck at the same time as you address the leg lock."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Turn to the foot side, push the crossing leg down, straighten the body to open the lock, then continue with the Back Escape.",
+    "decisionTree": [
+      {
+        "condition": "They lock the triangle around your ribs",
+        "action": "breathe, control the wrists, start turning to the foot side"
+      },
+      {
+        "condition": "They re-lock as you turn",
+        "action": "keep the crossing leg down with your hip and turn again"
+      },
+      {
+        "condition": "They move the lock up toward your chest",
+        "action": "your neck is now at risk, protect the choking arm first, then free the leg"
+      }
+    ],
+    "exitStrategies": [
+      "When the leg clears, continue with the Back Escape",
+      "If they abandon the triangle to attack the neck, switch to the Back Survival frame",
+      "If you end on top, do not chase the finish, settle the position first"
+    ]
+  },
+  "moneyDetails": [
+    "Turn to the foot side, not away from it.",
+    "Open the lock at the ankle, not at the knee."
+  ],
+  "fixItFast": [
+    "If the lock stays tight, stop pulling and turn harder onto the foot side.",
+    "If you run out of air, tap, reset and work the frame earlier next round.",
+    "If they switch to the neck, clear the choking arm first, then address the leg."
+  ]
+}

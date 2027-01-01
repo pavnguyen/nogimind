@@ -1,0 +1,73 @@
+{
+  "id": "sickle-sweep",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Sickle Sweep",
+  "aliases": [
+    "sickle sweep",
+    "sickle sweep no gi",
+    "open guard sickle sweep"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:guard",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "sickle sweep",
+    "sweep",
+    "open guard",
+    "de la riva",
+    "off-balance",
+    "hook"
+  ],
+  "modernSystemGroup": "safety",
+  "relatedSkills": [
+    {
+      "id": "de-la-riva-sweeps",
+      "type": "chain"
+    },
+    {
+      "id": "tripod-sweep",
+      "type": "chain"
+    },
+    {
+      "id": "seated-guard-retention",
+      "type": "supporting"
+    },
+    {
+      "id": "technical-stand-up",
+      "type": "chain"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "seated-guard-retention"
+  ],
+  "relatedPositions": [
+    "seated-guard",
+    "de-la-riva-guard",
+    "supine-guard"
+  ],
+  "relatedConcepts": [
+    "base-balance",
+    "levers",
+    "angle-creation"
+  ],
+  "archetypeIds": [
+    "wrestle-up-player",
+    "scramble-controller"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

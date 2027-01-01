@@ -1,0 +1,144 @@
+{
+  "id": "bicep-slicer-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Bicep Slicer Defense",
+  "aliases": [
+    "bicep slicer escape",
+    "arm compression lock defense",
+    "defending bicep slicer",
+    "arm slicer defense"
+  ],
+  "tags": [
+    "tier:advanced-niche",
+    "meta:specialized",
+    "risk:high",
+    "family:escape",
+    "modern-no-gi",
+    "group:compression"
+  ],
+  "keywords": [
+    "bicep slicer",
+    "defense",
+    "escape",
+    "compression lock",
+    "arm"
+  ],
+  "modernSystemGroup": "compression",
+  "relatedSkills": [
+    {
+      "id": "bicep-slicer",
+      "type": "alternative"
+    },
+    {
+      "id": "armbar-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "calf-slicer-defense",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-bottom",
+    "mount-bottom",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "early-vs-late-defense",
+    "elbow-knee-connection",
+    "frames"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "armbar-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Bras : tendez le coude avant que le coin ne se ferme.",
+    "Poignet : libérez le poignet, puis faites sortir la main.",
+    "Coude : passez-le autour du genou intérieur pour ouvrir la sortie."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Bicep Slicer Defense explique comment empêcher l’avant-bras de se replier sur le bras et comment libérer le bras quand le coin est posé. La clé demande un coude fléchi et un poignet piégé contre votre corps.",
+  "shortInstruction": "Tendez le bras avant qu’ils ne ferment le coin, tirez le coude vers leur ligne de genou et faites sortir le poignet. Si l’avant-bras est verrouillé contre votre bras, tapez.",
+  "summary": "Le Bicep Slicer replie votre avant-bras contre votre bras et utilise leur tibia, leur cuisse ou leur poitrine comme coin. La défense commence en empêchant le bras de se plier : tendez-le, libérez le poignet et passez le coude autour de leur genou intérieur. Si le pli est verrouillé et la pression monte, tapez.",
+  "whyItWorks": [
+    "Un bras tendu ne se replie pas dans le coin",
+    "Libérer le poignet retire la prise qui garde l’avant-bras piégé",
+    "Faire passer le coude autour de leur genou intérieur ouvre l’espace pour sortir le bras",
+    "Passer à l’extérieur de leur genou permet de passer la garde une fois le bras libre"
+  ],
+  "commonMistakes": [
+    "Tirer le poignet tout droit contre le coin",
+    "Laisser le coude plié et coincé pendant qu’on se bat avec la main",
+    "Essayer de sortir le bras en force avec le coude verrouillé",
+    "Attendre que l’avant-bras soit serré pour réagir"
+  ],
+  "coachingCues": [
+    "Tendez le bras d’abord",
+    "Libérez le poignet",
+    "Passez le coude au dehors",
+    "Sortez du genou",
+    "Bras verrouillé ? Tapez"
+  ],
+  "safetySummary": [
+    "Le Bicep Slicer comprime muscles, nerfs et articulation du coude. Appliquez-le lentement et arrêtez au tap.",
+    "Défenseur : tapez quand le pli est serré et la pression monte.",
+    "Répétez l’extension du bras et la sortie du poignet lentement."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Tendez le bras, libérez le poignet, passez le coude autour de leur genou et sortez de la garde.",
+    "decisionTree": [
+      {
+        "condition": "Il commence à plier votre bras",
+        "action": "tendez le coude et libérez le poignet avant que le coin ne se ferme"
+      },
+      {
+        "condition": "L’avant-bras est plié mais la prise n’est pas serrée",
+        "action": "passez le coude autour de leur genou intérieur et sortez le bras"
+      },
+      {
+        "condition": "Le pli est verrouillé et la pression monte",
+        "action": "tapez"
+      }
+    ],
+    "exitStrategies": [
+      "Une fois le bras libre, stabilisez le side control à l’extérieur de leur genou",
+      "Si le bras ne sort pas, tapez et recommencez"
+    ]
+  },
+  "moneyDetails": [
+    "Le coude se tend d’abord. Un bras plié est déjà à moitié dans le slicer.",
+    "Libérez le poignet, puis sortez le coude."
+  ],
+  "fixItFast": [
+    "S’ils piègent votre poignet, tendez le bras et tirez le coude vers leur genou.",
+    "Si le coude se plie, libérez le poignet avant de pousser.",
+    "Si le coin est serré, tapez."
+  ]
+}

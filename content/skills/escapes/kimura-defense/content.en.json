@@ -1,0 +1,66 @@
+{
+  "id": "kimura-defense",
+  "locale": "en",
+  "name": "Kimura Defense",
+  "description": "Kimura Defense covers how to stop the shoulder lock before the figure-four is set and how to escape once the grip is closed. The key is to keep the elbow tight to your body and not let the arm get away from you.",
+  "shortInstruction": "Keep the elbow tight to your ribs, hide the hand, and turn into the attacker or roll with the pressure instead of pulling away from it.",
+  "summary": "The Kimura needs the attacker wrist and your elbow bent at a right angle. Defense starts with hiding the hand and keeping the elbow close. If the grip closes, turn into the attacker or roll through the lock to relieve the pressure and free the arm.",
+  "whyItWorks": [
+    "A tight elbow removes the right angle the Kimura needs",
+    "Hiding the hand keeps the wrist from being isolated",
+    "Turning into the attacker shortens the lever arm the lock requires",
+    "Rolling with the pressure keeps the shoulder in a safe range while you free the grip"
+  ],
+  "commonMistakes": [
+    "Pulling the arm straight away from the attacker, which gives them the angle",
+    "Leaving the hand out where it can be grabbed",
+    "Rolling away with the lock in place, which loads the shoulder",
+    "Waiting until the figure-four is set before reacting"
+  ],
+  "coachingCues": [
+    "Elbow to the ribs, hide the hand",
+    "Turn in, do not pull away",
+    "Roll with the pressure",
+    "Grip your own wrist to stop the four"
+  ],
+  "safetySummary": [
+    "The Kimura attacks the shoulder joint. Apply it slowly and stop at the tap, since shoulder injuries take a long time to heal.",
+    "Do not crank the arm behind the back once the shoulder is already rotated.",
+    "Drill the turn and the roll at low speed so the shoulder stays in a safe range."
+  ],
+  "keyCorrections": [
+    "Elbow: keep it tucked to your ribs, in front of your torso.",
+    "Hand: hide it near your chest or between your legs so it cannot be isolated.",
+    "Escape: turn into the attacker or roll through, then pull the elbow free."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Keep the elbow tight, hide the hand, then turn into the attacker or roll with the pressure to free the arm.",
+    "decisionTree": [
+      {
+        "condition": "The grip is not set yet",
+        "action": "tuck the elbow and hide the hand before they close the figure-four"
+      },
+      {
+        "condition": "The figure-four is set",
+        "action": "roll with the pressure and turn into the attacker"
+      },
+      {
+        "condition": "They are finishing and the shoulder is rotated",
+        "action": "tap, do not fight the end range"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover guard or turn to your side",
+      "If they switch to the Armbar, use the Armbar Defense"
+    ]
+  },
+  "moneyDetails": [
+    "Elbow tight, hand hidden. The Kimura needs the space you give it.",
+    "Turn in or roll with it, never pull away."
+  ],
+  "fixItFast": [
+    "If they get the wrist, tuck the elbow to your ribs right away.",
+    "If the lock is set, roll with the pressure and turn into them.",
+    "If the shoulder is already rotated and locked, tap."
+  ]
+}

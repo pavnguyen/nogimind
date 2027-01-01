@@ -1,0 +1,138 @@
+{
+  "id": "body-triangle-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Body Triangle Escape",
+  "aliases": [
+    "body triangle escape",
+    "back triangle escape"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "body triangle",
+    "escape",
+    "back control",
+    "ribs",
+    "lock"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "body-triangle-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "back-escape-position"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "exposure-before-finish"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape",
+    "back-survival"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Côté : tournez vers le pied qui passe sur le ventre, pas à l’opposé.",
+    "Poussée : poussez la jambe vers le bas avec la main et la hanche.",
+    "Timing : allongez le corps dès que la jambe se dégage, avant qu’il ne referme."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Le Body Triangle Escape vous libère du verrou de jambes autour du tronc. L’adversaire place une jambe sur votre ventre et l’autre dans votre dos, serrant vos côtes. Vous ouvrez le verrou en tournant du côté du pied qui passe sur le ventre, puis vous dégagez la jambe.",
+  "shortInstruction": "Travaillez le verrou à la cheville, tournez le tronc vers le pied qui traverse le ventre, puis poussez la jambe vers le bas et allongez le corps.",
+  "summary": "Le Body Triangle serre quand le verrou est fermé. L’échappée commence par la respiration, puis par une rotation vers le côté du pied qui passe sur le ventre. Quand la jambe ne comprime plus les côtes, le verrou s’ouvre et vous reprenez le Back Escape classique.",
+  "whyItWorks": [
+    "Tourner vers le côté du pied ouvre un espace au verrou au lieu de tirer contre l’angle le plus fort",
+    "Pousser la jambe vers le bas enlève la pression sur les côtes",
+    "Allonger le corps ouvre le triangle avant qu’il ne se referme",
+    "L’échappée ramène à la position de Back Escape où les autres outils s’appliquent"
+  ],
+  "commonMistakes": [
+    "Tirer la jambe droit devant au lieu de tourner avec les hanches",
+    "Paniquer et manquer d’air en poussant la jambe à la force des bras",
+    "Tourner du mauvais côté, vers le bras qui étrangle",
+    "Se relever sans dégager la jambe, le verrou reste serré"
+  ],
+  "coachingCues": [
+    "Respirez, puis tournez vers le côté du pied",
+    "Poussez la jambe vers le bas",
+    "Allongez le corps, dégagez la jambe",
+    "Ensuite, faites le Back Escape"
+  ],
+  "safetySummary": [
+    "Pour celui qui serre : ne forcez pas le triangle d’un coup, les côtes et le bas du dos encaissent.",
+    "Pour celui qui sort : tapez si la pression des côtes devient vive ou si la respiration s’arrête.",
+    "En défense, protégez le cou en même temps que vous traitez le verrou."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Tourner vers le côté du pied, pousser la jambe vers le bas, allonger le corps pour ouvrir le verrou, puis enchaîner le Back Escape.",
+    "decisionTree": [
+      {
+        "condition": "Il verrouille le triangle autour des côtes",
+        "action": "respirez, contrôlez les poignets, commencez la rotation vers le côté du pied"
+      },
+      {
+        "condition": "Il referme pendant la rotation",
+        "action": "maintenez la jambe vers le bas avec la hanche et tournez encore"
+      },
+      {
+        "condition": "Il remonte le verrou vers la poitrine",
+        "action": "votre cou est exposé, protégez le bras qui étrangle, puis libérez la jambe"
+      }
+    ],
+    "exitStrategies": [
+      "Quand la jambe se dégage, enchaînez le Back Escape",
+      "S’il abandonne le triangle pour attaquer le cou, passez au cadre de Back Survival",
+      "Si vous finissez au-dessus, ne poursuivez pas la finition, stabilisez la position"
+    ]
+  },
+  "moneyDetails": [
+    "Tournez vers le côté du pied, pas à l’opposé.",
+    "Ouvrez le verrou à la cheville, pas au genou."
+  ],
+  "fixItFast": [
+    "Si le verrou reste serré, arrêtez de tirer et tournez plus fort vers le côté du pied.",
+    "Si vous manquez d’air, tapez, réinitialisez et travaillez le cadre plus tôt au tour suivant.",
+    "S’il passe au cou, dégagez d’abord le bras qui étrangle, puis la jambe."
+  ]
+}

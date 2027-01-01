@@ -1,0 +1,148 @@
+{
+  "id": "heel-hook-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Heel Hook Defense",
+  "aliases": [
+    "heel hook escape",
+    "defending the heel hook",
+    "heel hook counter",
+    "hide the heel"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:leg_lock"
+  ],
+  "keywords": [
+    "heel hook",
+    "defense",
+    "escape",
+    "heel hide",
+    "knee line",
+    "leg lock"
+  ],
+  "modernSystemGroup": "leg_lock",
+  "relatedSkills": [
+    {
+      "id": "heel-hook-finishing-system",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "chain"
+    },
+    {
+      "id": "inside-outside-heel-hook",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "backside-50-50",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense",
+    "heel-hook-safety"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Talon : gardez-le collé à la fesse, jamais posé sur le tapis.",
+    "Hanches : éloignez-les des siennes avant de tourner.",
+    "Rotation : tournez vers la jambe libre, pas à l’opposé de la jambe piégée."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Heel Hook Defense explique comment cacher le talon, sortir de la Knee Line et tourner avant que la force de rotation n’atteigne le genou. C’est la moitié défensive de tout échange de Heel Hook.",
+  "shortInstruction": "Cachez le talon contre votre cuisse, éloignez vos hanches des siennes, dégagez la jambe secondaire, puis tournez vers la jambe libre. Si le genou commence à tourner, tapez.",
+  "summary": "Le Heel Hook finit en faisant tourner le genou par le talon. La défense suit un ordre : cacher le talon, séparer les hanches, dégager la deuxième jambe, puis tourner vers la jambe libre. Quand la prise est verrouillée et la rotation lancée, tapez.",
+  "whyItWorks": [
+    "Un talon caché ne donne aucune poignée pour faire tourner le genou",
+    "Séparer les hanches casse l’angle entre ses hanches et votre genou, le levier de rotation se raccourcit",
+    "Dégager la jambe secondaire l’empêche de suivre votre rotation",
+    "Tourner vers la jambe libre fait partir le genou dans le sens de la rotation au lieu de le bloquer"
+  ],
+  "commonMistakes": [
+    "Tourner à l’opposé de la jambe piégée, ce qui serre le verrou",
+    "Tirer la jambe tout droit au lieu de cacher le talon d’abord",
+    "Laisser le crochet secondaire en place, il suit votre rotation",
+    "Attendre que le talon soit pris pour commencer à défendre"
+  ],
+  "coachingCues": [
+    "Talon contre la fesse d’abord",
+    "Hanches loin, pas la jambe",
+    "Dégagez la deuxième jambe",
+    "Tournez vers la jambe libre",
+    "Le genou tourne ? Tapez"
+  ],
+  "safetySummary": [
+    "Le Heel Hook attaque les ligaments du genou. Appliquez-le lentement en exercice et arrêtez au tap.",
+    "Si vous sentez une rotation du genou, tapez tout de suite. N’attendez pas la douleur.",
+    "Répétez la cache du talon et la rotation très lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Cacher le talon, séparer les hanches, dégager la jambe secondaire, puis tourner vers la jambe libre.",
+    "decisionTree": [
+      {
+        "condition": "Il cherche encore le talon",
+        "action": "collez le talon à votre cuisse et éloignez vos hanches des siennes"
+      },
+      {
+        "condition": "Le talon est pris mais le verrou n’est pas fermé",
+        "action": "dégagez la deuxième jambe et tournez vers votre jambe libre"
+      },
+      {
+        "condition": "Le verrou est fermé et le genou commence à tourner",
+        "action": "tapez, ne luttez pas contre la rotation"
+      }
+    ],
+    "exitStrategies": [
+      "Si le talon se cache et la Knee Line se dégage, récupérez la garde ou levez-vous",
+      "S’il passe au Kneebar, gardez le genou fléchi et redressez-vous"
+    ]
+  },
+  "moneyDetails": [
+    "Cachez le talon avant de tourner. Un talon exposé qui tourne nourrit le verrou.",
+    "Hanches d’abord, puis la deuxième jambe, puis la rotation."
+  ],
+  "fixItFast": [
+    "S’il attrape le talon, collez-le à la fesse et reculez les hanches.",
+    "Si la deuxième jambe crochète encore, dégagez-la avant de tourner.",
+    "Si le genou tourne, tapez."
+  ]
+}

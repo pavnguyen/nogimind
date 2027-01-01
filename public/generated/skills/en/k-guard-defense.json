@@ -1,0 +1,148 @@
+{
+  "id": "k-guard-defense",
+  "domain": "passing",
+  "level": "advanced",
+  "status": "draft",
+  "name": "K-Guard Defense",
+  "aliases": [
+    "k guard defense",
+    "k-guard escape",
+    "defending k guard",
+    "passing k guard",
+    "k guard counter"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:high",
+    "family:passing",
+    "modern-no-gi",
+    "group:k_guard"
+  ],
+  "keywords": [
+    "k-guard",
+    "defense",
+    "escape",
+    "passing",
+    "leg lock",
+    "heel hook"
+  ],
+  "modernSystemGroup": "k_guard",
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "k-guard-matrix",
+      "type": "alternative"
+    },
+    {
+      "id": "leg-lock-defense",
+      "type": "supporting"
+    },
+    {
+      "id": "headquarters-passing",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "k-guard-position",
+    "headquarters-top",
+    "outside-ashi"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "knee-line",
+    "leg-lock-safety-hierarchy",
+    "inside-position"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "k-guard-entry",
+    "headquarters-passing"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Far hip: knock their foot off your hip first",
+    "Near leg: straighten it and step it back to clear the hook",
+    "Knee Line: hide the heel and keep the line clear before you pass"
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "K-Guard Defense covers how to stop the foot on your far hip, clear the hook on your near leg and pass without exposing your leg. The K-Guard needs both connections to rotate under you, so taking one away kills the entry.",
+  "shortInstruction": "Knock their foot off your far hip, straighten your near leg and step it back to clear the hook. Keep your Knee Line safe, settle in headquarters and pass. If they reach for the heel, hide it and clear the line.",
+  "summary": "The K-Guard places a foot on your far hip and hooks your near leg to rotate under you into leg locks and back takes. Defend by stripping the far-hip foot, clearing the near-leg hook and keeping your Knee Line safe. Once the connections are gone, settle in headquarters and pass or backstep out.",
+  "whyItWorks": [
+    "Removing the foot on your far hip stops them from rotating under your hips",
+    "Stepping the near leg back clears the hook and brings the leg out of the attack",
+    "Keeping the Knee Line safe takes away the Heel Hook and Saddle entries",
+    "Squaring your hips stops you from turning into the K-Guard angle"
+  ],
+  "commonMistakes": [
+    "Letting the foot stay on your far hip while you fight the near-leg hook",
+    "Bending the near knee into the hook",
+    "Stepping forward and giving them the rotation",
+    "Ignoring the heel while you fight the hook"
+  ],
+  "coachingCues": [
+    "Off the far hip first",
+    "Near leg straight, step back",
+    "Knee Line safe",
+    "Hips square",
+    "Clear both, then pass"
+  ],
+  "safetySummary": [
+    "The K-Guard is an entry to Heel Hooks, leg locks and back takes. Keep the Knee Line safe while you clear the grips.",
+    "Hide the heel when they reach for it. Do not twist the knee out of the hook.",
+    "Drill the foot strip and the step back at low speed before live rounds."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Knock the far-hip foot off, clear the near-leg hook with a step back, keep the Knee Line safe, then pass.",
+    "decisionTree": [
+      {
+        "condition": "They are still setting the K-Guard",
+        "action": "keep the foot off your far hip and your hips square"
+      },
+      {
+        "condition": "The foot and hook are set",
+        "action": "knock the foot off, straighten the near leg and step it back to clear the hook"
+      },
+      {
+        "condition": "They reach for the heel during the pass",
+        "action": "hide the heel, clear the Knee Line and settle in headquarters"
+      }
+    ],
+    "exitStrategies": [
+      "If both connections clear, pass from headquarters or backstep out",
+      "If they roll under into the Saddle, switch to Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Kill the far-hip foot first. Without it they cannot rotate under you.",
+    "Near leg straight and back. A bent leg stays hooked."
+  ],
+  "fixItFast": [
+    "If their foot is on your far hip, knock it off with your hand.",
+    "If the near leg is hooked, straighten it and step back.",
+    "If they reach for the heel, hide it and clear the Knee Line before you pass."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "false-reap-defense",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "False Reap Defense",
+  "aliases": [
+    "false reap escape",
+    "defending false reap",
+    "false reap counter",
+    "backside leg lock defense"
+  ],
+  "tags": [
+    "tier:safety-critical",
+    "meta:modern-common",
+    "risk:safety-critical",
+    "family:escape",
+    "modern-no-gi",
+    "group:false_reap"
+  ],
+  "keywords": [
+    "false reap",
+    "defense",
+    "escape",
+    "knee line",
+    "backside",
+    "leg lock"
+  ],
+  "modernSystemGroup": "false_reap",
+  "relatedSkills": [
+    {
+      "id": "false-reap-entry",
+      "type": "alternative"
+    },
+    {
+      "id": "knee-line-escape",
+      "type": "supporting"
+    },
+    {
+      "id": "heel-hook-defense",
+      "type": "chain"
+    },
+    {
+      "id": "reverse-de-la-riva-defense",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "reverse-de-la-riva-guard",
+    "outside-ashi",
+    "saddle-inside-sankaku",
+    "single-leg-x"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "leg-lock-safety-hierarchy",
+    "knee-line",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "leg-lock-safety-first",
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "leg-lock-defense"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Genou : gardez-le tourné vers l’attaquant, hors de la ligne du crochet extérieur.",
+    "Talon : cachez-le contre votre cuisse avant de lutter contre le crochet.",
+    "Hanches : reculez-les pour que le crochet extérieur perde sa tension."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "False Reap Defense explique comment protéger le genou quand l’attaquant passe sa jambe extérieure dans le False Reap. Le but est de dégager le crochet extérieur et de garder votre Knee Line avant que l’angle backside ne s’ouvre.",
+  "shortInstruction": "Gardez le genou tourné vers l’attaquant, cachez le talon et reculez les hanches. Dégagez le crochet extérieur avant qu’il ne se ferme. Si le genou commence à tourner, tapez.",
+  "summary": "Le False Reap crochète votre jambe la plus proche par l’extérieur et fait rouler l’attaquant vers l’angle backside. La défense commence par le genou : tournez-le vers l’attaquant et ne laissez pas le crochet extérieur faire tourner la jambe. Cachez le talon, reculez les hanches, dégagez le crochet et redressez-vous. Si l’angle backside est posé et le genou tourne, tapez.",
+  "whyItWorks": [
+    "Tourner le genou vers l’attaquant le sort de la ligne de rotation extérieure",
+    "Un talon caché retire la prise nécessaire pour faire tourner le pied",
+    "Reculer les hanches ouvre l’espace pour dégager le crochet extérieur",
+    "Dégager le crochet empêche l’attaquant de rouler vers l’angle backside"
+  ],
+  "commonMistakes": [
+    "Laisser le crochet extérieur tourner le genou loin de l’attaquant",
+    "Tourner le dos, ce qui donne l’angle backside à l’attaquant",
+    "Laisser le talon exposé pendant qu’on se bat contre le crochet",
+    "Attendre que l’attaquant ait roulé dessous pour réagir"
+  ],
+  "coachingCues": [
+    "Genou vers l’attaquant",
+    "Cachez le talon",
+    "Reculez les hanches",
+    "Dégagez le crochet extérieur",
+    "Le genou tourne ? Tapez"
+  ],
+  "safetySummary": [
+    "Le False Reap peut charger le genou en rotation. Travaillez lentement et arrêtez au tap.",
+    "Si vous sentez le genou tourner ou se vriller, tapez tôt.",
+    "Répétez le dégagement et le recul des hanches lentement avant l’opposition."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gardez le genou vers l’attaquant, cachez le talon, reculez les hanches puis dégagez le crochet extérieur.",
+    "decisionTree": [
+      {
+        "condition": "Il passe encore le crochet extérieur",
+        "action": "tournez le genou vers lui et cachez le talon avant que le crochet ne se ferme"
+      },
+      {
+        "condition": "Le crochet extérieur est posé mais l’angle backside n’est pas là",
+        "action": "reculez les hanches et dégagez le crochet"
+      },
+      {
+        "condition": "Il a l’angle backside et le genou commence à tourner",
+        "action": "tapez, ne luttez pas contre la rotation"
+      }
+    ],
+    "exitStrategies": [
+      "Si le crochet se dégage, récupérez la garde ou redressez-vous",
+      "S’il passe au Heel Hook, cachez le talon et dégagez la Knee Line"
+    ]
+  },
+  "moneyDetails": [
+    "Arrêtez le crochet extérieur avant la roulade. Un crochet posé donne le backside.",
+    "Genou vers l’attaquant, talon caché, hanches en arrière."
+  ],
+  "fixItFast": [
+    "S’il passe le crochet extérieur, tournez le genou vers lui et cachez le talon.",
+    "Si le crochet est posé, reculez les hanches et dégagez la jambe.",
+    "Si le genou se vrille, tapez."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "reverse-de-la-riva-defense",
+  "locale": "fr",
+  "name": "Reverse De La Riva Defense",
+  "description": "Reverse De La Riva Defense explique comment dégager le crochet extérieur, empêcher l’attaquant de rouler sous vous vers la X-Guard ou la Single Leg X et passer la garde. Le crochet enveloppe l’extérieur de votre jambe proche, la défense tourne donc autour de l’angle de cette jambe.",
+  "shortInstruction": "Gardez la jambe proche tendue, reculez-la et enlevez la prise. Dégagez le crochet extérieur, gardez les hanches carrées, puis passez depuis headquarters ou au leg drag. S’ils roulent dessous, reculez les hanches.",
+  "summary": "La Reverse De La Riva crochète l’extérieur de votre jambe proche depuis un angle inversé et ouvre des entrées vers la X-Guard, la Single Leg X, la Saddle et le Kimura trap. Défendez en gardant la jambe proche tendue et en la reculant pour dégager le crochet, en enlevant la prise et en gardant les hanches carrées. Passez ensuite depuis headquarters ou au leg drag.",
+  "whyItWorks": [
+    "Une jambe proche tendue fait glisser le crochet extérieur",
+    "Reculer la jambe casse l’angle nécessaire pour rouler sous vous",
+    "Enlever la prise retire le contrôle qui prépare la rotation",
+    "Garder les hanches carrées les empêche d’entrer dans les clés de jambe sous vous"
+  ],
+  "commonMistakes": [
+    "Fléchir le genou proche, ce qui laisse le crochet extérieur s’enfoncer",
+    "Avancer dans le crochet et leur donner l’angle",
+    "Laisser les hanches tourner avec le crochet",
+    "Courir après le passage avant d’avoir dégagé le crochet"
+  ],
+  "coachingCues": [
+    "Jambe proche tendue",
+    "Reculez, cassez l’angle",
+    "Enlevez la prise",
+    "Hanches carrées",
+    "Dégagez le crochet, puis passez"
+  ],
+  "safetySummary": [
+    "La Reverse De La Riva mène à la X-Guard, la Single Leg X, la Saddle et les clés de jambe. Protégez le genou quand vous dégagez le crochet.",
+    "Ne tordez pas le genou pour sortir la jambe.",
+    "Répétez le recul, l’enlèvement de prise et les hanches carrées lentement."
+  ],
+  "keyCorrections": [
+    "Jambe : gardez la jambe proche tendue et reculez-la pour dégager le crochet extérieur.",
+    "Hanches : gardez-les carrées pour ne pas tourner dans le crochet.",
+    "Prise : enlevez leur prise sur votre jambe avant de passer."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Gardez la jambe proche tendue, reculez-la, enlevez la prise, dégagez le crochet extérieur et passez.",
+    "decisionTree": [
+      {
+        "condition": "Ils passent encore le crochet extérieur",
+        "action": "gardez la jambe proche tendue et les hanches carrées pour que le crochet ne s’enfonce pas"
+      },
+      {
+        "condition": "Le crochet est posé et ils roulent sous vous",
+        "action": "reculez la jambe, enlevez la prise et gardez les hanches carrées"
+      },
+      {
+        "condition": "Le crochet se dégage et leur garde s’ouvre",
+        "action": "passez depuis headquarters ou au leg drag"
+      }
+    ],
+    "exitStrategies": [
+      "Si le crochet se dégage, installez-vous en headquarters et passez",
+      "S’ils roulent dessous vers la Saddle, passez à la Knee Line Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Ne tournez pas les hanches avec le crochet. Hanches carrées, jambe tendue.",
+    "Reculez pour casser l’angle avant de passer."
+  ],
+  "fixItFast": [
+    "Si le crochet extérieur mord, tendez la jambe et reculez-la.",
+    "S’ils roulent sous vous, enlevez la prise et gardez les hanches carrées.",
+    "Si le crochet se dégage, entrez en headquarters et passez."
+  ]
+}

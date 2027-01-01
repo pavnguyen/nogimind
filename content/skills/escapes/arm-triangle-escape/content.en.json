@@ -1,0 +1,66 @@
+{
+  "id": "arm-triangle-escape",
+  "locale": "en",
+  "name": "Arm Triangle Escape",
+  "description": "Arm Triangle Escape frees you from the head-and-arm choke. The escape starts before the hands lock: frame on the neck, turn to your knees, and take the space back.",
+  "shortInstruction": "Frame on the choking arm, stay on your side, get to your knees to stack, then free the trapped arm and recover guard or top.",
+  "summary": "The Arm Triangle closes when the opponent chest is heavy and your trapped arm sits next to your neck. Defense starts with a frame on the choking arm and getting onto your side. Walking to your knees creates the space to pull the trapped arm out and recover.",
+  "whyItWorks": [
+    "A frame on the choking arm keeps it from sliding under the neck",
+    "Getting onto your side makes the trapped arm easier to free",
+    "Coming up to your knees puts your weight over their hips and breaks their pressure",
+    "Freeing the trapped arm returns you to two-handed defense"
+  ],
+  "commonMistakes": [
+    "Pushing on the opponent head instead of the choking arm",
+    "Staying flat on your back while the chest pressure builds",
+    "Trying to pull the trapped arm straight out before creating space",
+    "Turning away from the trapped arm, which tightens the choke"
+  ],
+  "coachingCues": [
+    "Frame the choking arm, stay on your side",
+    "Walk your knees in, stack them",
+    "Free the arm, recover guard",
+    "Turn toward the trapped arm"
+  ],
+  "safetySummary": [
+    "The Arm Triangle is a blood choke. Apply it slowly and release at the tap.",
+    "As the defender, tap early if the choke is tight and you feel dizzy.",
+    "Drill the frame and the walk to the knees slowly before live rounds."
+  ],
+  "keyCorrections": [
+    "Frame: hand or forearm on the choking arm, close to your neck.",
+    "Side: turn onto your side toward the trapped arm, not away from it.",
+    "Escape: walk the knees in, stack, then pull the trapped arm free."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Frame the choking arm, turn onto your side, stack from your knees, then free the trapped arm and recover.",
+    "decisionTree": [
+      {
+        "condition": "The hands are not locked yet",
+        "action": "frame the choking arm and turn onto your side before the lock closes"
+      },
+      {
+        "condition": "The lock is set",
+        "action": "walk your knees in and stack to take the pressure off"
+      },
+      {
+        "condition": "They have the angle and the choke is tight",
+        "action": "tap, do not risk going to sleep"
+      }
+    ],
+    "exitStrategies": [
+      "If the arm frees, recover guard or come up on top",
+      "If they mount during the escape, use the Mount Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Frame the arm, not the head.",
+    "Get on your side before you try to pull the arm out."
+  ],
+  "fixItFast": [
+    "If the choke tightens, put your frame on the choking arm instead of pushing the head.",
+    "If you cannot pull the arm, walk your knees in and stack first.",
+    "If the lock is set and you feel dizzy, tap."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "sickle-sweep",
+  "locale": "vi",
+  "name": "Sickle Sweep",
+  "description": "Sickle Sweep cắt một chân ngang qua base của đối thủ từ open guard. Một móc sau gót kéo chân ra trong khi chân kia đánh lái hông, và họ ngã sang bên.",
+  "shortInstruction": "Đặt một bàn chân sau gót họ như lưỡi liềm và chân kia trên hông hoặc đùi. Kéo gót đã móc ngang qua và đẩy hông để cắt base, rồi lên top hoặc lấy chân.",
+  "summary": "Sickle Sweep hoạt động từ open guard khi đối thủ đứng hoặc hơi gập. Bàn chân dưới móc sau gót họ, bàn chân trên kiểm soát hông hoặc đùi, bạn kéo gót ngang qua trong khi chân trên đẩy hông. Base họ bị cắt sang bên. Đi theo cú quật lên top hoặc vào khóa chân.",
+  "whyItWorks": [
+    "Móc sau gót kéo chân trụ của họ ngang qua đường giữa",
+    "Bàn chân trên hông đánh lái base họ ngược với cú kéo",
+    "Kéo và đánh lái cùng lúc cắt base sang bên",
+    "Kiểm soát bàn tay gần ngăn họ chống tay khi ngã"
+  ],
+  "commonMistakes": [
+    "Kéo gót mà không đánh lái hông",
+    "Để tay chống của họ tự do",
+    "Móc quá nông, gót tuột ra",
+    "Dừng sau cú quật thay vì lên top hoặc lấy chân"
+  ],
+  "coachingCues": [
+    "Móc sau gót",
+    "Đánh lái hông",
+    "Kéo gót, đẩy hông",
+    "Cắt base sang bên",
+    "Lên top hoặc lấy chân"
+  ],
+  "safetySummary": [
+    "Sickle Sweep rủi ro thấp. Giữ kiểm soát bạn tập khi họ ngã sang bên.",
+    "Dọn khoảng trống quanh bạn trước khi đối kháng.",
+    "Tập móc và đánh lái hông chậm trước khi tăng tốc."
+  ],
+  "keyCorrections": [
+    "Móc: đặt bàn chân sâu sau gót.",
+    "Chân trên: đánh lái hông hoặc đùi để cắt base.",
+    "Tay: kiểm soát bàn tay gần để họ không chống được."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Móc sau gót, đánh lái hông, kéo gót và đẩy hông để cắt base, rồi lên top.",
+    "decisionTree": [
+      {
+        "condition": "Họ đứng trong open guard của bạn",
+        "action": "đặt bàn chân dưới sau gót họ và bàn chân trên lên hông hoặc đùi"
+      },
+      {
+        "condition": "Họ bước chân ra sau để tránh móc",
+        "action": "đi theo chân với móc và đánh lái hông bằng bàn chân trên"
+      },
+      {
+        "condition": "Họ chống tay để ngăn cú ngã",
+        "action": "kiểm soát bàn tay gần trước khi kéo gót ngang qua"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu họ ngã, lên top hoặc lấy chân",
+      "Nếu họ bước ra, đặt lại open guard hoặc đứng lên"
+    ]
+  },
+  "moneyDetails": [
+    "Cú quật cắt base sang bên: kéo gót, đẩy hông.",
+    "Móc sâu và kiểm soát bàn tay làm phần lớn việc."
+  ],
+  "fixItFast": [
+    "Nếu gót tuột ra, móc sâu hơn sau gót.",
+    "Nếu họ không ngã, đánh lái hông nhiều hơn trước khi kéo.",
+    "Nếu họ chống tay, kiểm soát bàn tay trước."
+  ]
+}

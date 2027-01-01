@@ -1,0 +1,67 @@
+{
+  "id": "knee-on-belly-escape",
+  "locale": "fr",
+  "name": "Knee On Belly Escape",
+  "description": "Le Knee On Belly Escape vous libère d’un contrôle où l’adversaire enfonce un genou dans votre tronc. Vous bloquez le genou avec les mains, vous passez sur le côté, puis vous récupérez une garde ou sortez les hanches.",
+  "shortInstruction": "Faites barrage avec la main et le coude sur le genou, tournez-vous sur le côté, reculez les hanches, puis ramenez le genou vers l’intérieur pour récupérer la garde.",
+  "summary": "L’échappée reprend le principe de l’échappée de side control : arrêter la pression, se tourner sur le côté, créer de l’espace avec les hanches. Le danger est de rester à plat, où le genou bloque la poitrine et les hanches ne bougent plus.",
+  "whyItWorks": [
+    "Un coin de main ou d’avant-bras sur le genou l’empêche de glisser vers la poitrine",
+    "Passer sur le côté fait que votre hanche bloque le genou, pas vos côtes",
+    "Reculer les hanches ouvre l’espace pour insérer un genou",
+    "Ramener le genou à l’intérieur remplace le contrôle par une garde avant qu’il se stabilise"
+  ],
+  "commonMistakes": [
+    "Pousser le genou avec des bras tendus, ce qui donne une prise à l’adversaire",
+    "Rester à plat en essayant de soulever le genou à la force des bras",
+    "Tourner le dos au genou et offrir le back",
+    "Reculer les hanches sans bloquer le genou, le contrôle suit le mouvement"
+  ],
+  "coachingCues": [
+    "Tranche de la main sur le genou",
+    "Sur le côté, pas à plat",
+    "Reculez les hanches, puis entrez le genou",
+    "Ne poussez pas le genou vers le haut"
+  ],
+  "safetySummary": [
+    "Pour celui qui contrôle : posez le genou sur le ventre ou la cage thoracique, jamais sur les côtes flottantes ou le cou.",
+    "Pour celui qui sort : pas de pont violent quand le genou est sur les côtes basses, et tapez si la pression devient vive.",
+    "Répétez lentement avant de l’utiliser en opposition."
+  ],
+  "keyCorrections": [
+    "Barrage : le tranchant de la main ou l’avant-bras se place sur le genou, près de l’intérieur de la jambe.",
+    "Rotation : amenez la hanche vers le genou pour être sur le côté, pas sur le dos.",
+    "Récupération : reculez les hanches d’abord, puis ramenez le genou intérieur entre vous et l’adversaire."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Bloquer le genou par un barrage, passer sur le côté, reculer les hanches, puis insérer le genou pour récupérer la garde.",
+    "decisionTree": [
+      {
+        "condition": "Le genou est bas sur le ventre",
+        "action": "bloquez-le et reculez les hanches tant que la pression est légère"
+      },
+      {
+        "condition": "Il attrape votre poignet pour casser le barrage",
+        "action": "tournez plus fort sur le côté et bloquez le genou avec la hanche"
+      },
+      {
+        "condition": "Il passe en mount pendant votre rotation",
+        "action": "continuez la rotation et enchaînez le Mount Escape, ne vous arrêtez pas"
+      }
+    ],
+    "exitStrategies": [
+      "Si le genou quitte le ventre, récupérez half guard ou seated guard",
+      "S’il saute en mount, enchaînez le Mount Escape",
+      "S’il pivote vers north-south, utilisez le North-South Escape"
+    ]
+  },
+  "moneyDetails": [
+    "Bloquez le genou d’abord, tournez ensuite. Sans barrage, le genou vous suit.",
+    "Amenez la hanche vers le genou, pas l’inverse."
+  ],
+  "fixItFast": [
+    "Si le genou remonte, replacez le barrage de la main sous le genou.",
+    "Si vous ne tournez pas, reculez d’abord les hanches puis tournez dans l’espace.",
+    "S’il saute en mount, ne vous arrêtez pas, continuez le Mount Escape."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "crucifix-escape",
+  "domain": "escapes",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Crucifix Escape",
+  "aliases": [
+    "crucifix escape",
+    "escape from crucifix"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "crucifix",
+    "escape",
+    "arm trapped",
+    "back control",
+    "position"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "crucifix-control",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "side-control-bottom",
+    "turtle-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "early-vs-late-defense"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Cổ: tay rảnh ở trên cổ hoặc trên cánh tay siết, không đặt xuống thảm.",
+    "Góc: xoay về phía tay bị kẹp để thế nắm mất lực căng.",
+    "Lấy lại: co đầu gối vào và lấy guard ngay khi tay rời ra."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Crucifix Escape xử lý thế mà một tay bạn bị kẹp sau lưng hoặc vắt qua người và đối thủ kiểm soát lưng bạn. Mục tiêu là gỡ tay bị kẹp và trở lại thế phòng thủ bình thường mà không để hở cổ.",
+  "shortInstruction": "Bảo vệ cổ bằng tay rảnh, xử lý thế nắm trên tay bị kẹp, rồi xoay về phía tay bị kẹp để gỡ nó và lấy lại guard.",
+  "summary": "Crucifix nguy hiểm vì một tay không dùng được để phòng thủ. Đòn thoát bắt đầu bằng việc tay rảnh che cổ, rồi gỡ thế nắm trên tay bị kẹp. Xoay về phía tay bị kẹp, không phải xoay ra xa, là hướng giúp gỡ tay.",
+  "whyItWorks": [
+    "Tay rảnh che cổ giúp bạn có thời gian xử lý cánh tay",
+    "Xoay về phía tay bị kẹp đổi góc thế nắm và tạo độ lỏng",
+    "Gỡ được tay đưa bạn về phòng thủ hai tay, làm dừng đòn kết thúc",
+    "Lấy lại guard hoặc side control kết thúc thế kiểm soát trước khi đòn nghẹt vào"
+  ],
+  "commonMistakes": [
+    "Kéo thẳng tay bị kẹp về sau thay vì đổi góc",
+    "Xoay ra xa phía tay bị kẹp, làm thế kiểm soát siết hơn",
+    "Để hở cổ khi cả hai tay đang vùng vẫy gỡ tay",
+    "Đứng lên khi tay vẫn bị kẹp"
+  ],
+  "coachingCues": [
+    "Tay rảnh lên cổ trước",
+    "Xoay về phía tay bị kẹp",
+    "Gỡ tay, rồi lấy lại guard",
+    "Đừng xoay ra xa"
+  ],
+  "safetySummary": [
+    "Người giữ thế: không bẻ tay bị kẹp hay cổ khi đang đặt thế.",
+    "Người thoát: tap nếu vai hoặc tay bị tấn công trước khi gỡ được.",
+    "Tập chậm cho đến khi hướng xoay thành phản xạ."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Che cổ bằng tay rảnh, xoay về phía tay bị kẹp để làm lỏng thế nắm, gỡ tay, rồi lấy lại guard.",
+    "decisionTree": [
+      {
+        "condition": "Họ tấn công cổ ngay",
+        "action": "tay rảnh lên cổ trước, rồi xử lý cánh tay"
+      },
+      {
+        "condition": "Họ xoay bạn nằm nghiêng",
+        "action": "dùng đà đó xoay về phía tay bị kẹp"
+      },
+      {
+        "condition": "Họ chuyển ra sau lưng",
+        "action": "làm tiếp khung của Back Survival"
+      }
+    ],
+    "exitStrategies": [
+      "Nếu gỡ được tay, lấy lại guard và ổn định",
+      "Nếu họ lấy back, chuyển sang Back Survival",
+      "Nếu bạn ở trên, ổn định side control trước khi tấn công"
+    ]
+  },
+  "moneyDetails": [
+    "Tay rảnh bảo vệ cổ trước.",
+    "Hướng xoay là về phía tay bị kẹp, không bao giờ ra xa."
+  ],
+  "fixItFast": [
+    "Nếu cổ hở, dừng gỡ tay và đưa tay rảnh về che cổ.",
+    "Nếu thế nắm vẫn chặt, xoay mạnh hơn về phía tay bị kẹp thay vì kéo thẳng.",
+    "Nếu họ chuyển ra sau lưng, dùng khung của Back Survival."
+  ]
+}

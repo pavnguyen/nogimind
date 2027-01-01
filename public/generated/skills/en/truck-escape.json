@@ -1,0 +1,140 @@
+{
+  "id": "truck-escape",
+  "domain": "escapes",
+  "level": "advanced",
+  "status": "draft",
+  "name": "Truck Escape",
+  "aliases": [
+    "truck escape",
+    "escaping the truck",
+    "truck defense"
+  ],
+  "tags": [
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:medium",
+    "family:escape",
+    "modern-no-gi",
+    "group:back_control"
+  ],
+  "keywords": [
+    "truck",
+    "escape",
+    "back control",
+    "twister",
+    "leg"
+  ],
+  "modernSystemGroup": "back_control",
+  "relatedSkills": [
+    {
+      "id": "truck-twister",
+      "type": "alternative"
+    },
+    {
+      "id": "back-survival",
+      "type": "supporting"
+    },
+    {
+      "id": "back-escape",
+      "type": "chain"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "back-control-position",
+    "turtle-bottom",
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "hooks",
+    "frames",
+    "safe-unsafe-rotation"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "defensive-counter-grappler",
+    "scramble-controller"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "back-escape"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Direction: roll with the twist, toward the side the hips are turned, not against it.",
+    "Leg: turn the trapped knee in the direction of the roll to open the grip.",
+    "Spine: straighten the body as soon as the leg is free, then recover guard."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "The Truck Escape addresses the position where the opponent twists your lower body and traps one leg while they control your back. The goal is to untwist the spine, free the trapped leg, and recover a neutral or guard position.",
+  "shortInstruction": "Turn with the twist instead of against it, free the trapped leg, then straighten your body and recover guard or come up on top.",
+  "summary": "The Truck twists the hips away from the shoulders, which puts the lower back and knee under pressure. Fighting the twist directly makes it worse. Rolling in the direction of the twist frees the leg and lets you straighten the spine, after which you work back to a neutral position.",
+  "whyItWorks": [
+    "Rolling with the twist removes the rotation on the lower back instead of adding to it",
+    "Turning the trapped knee in the direction of the roll opens the grip on the leg",
+    "Straightening the body once the leg is free takes pressure off the spine",
+    "Recovering to guard or coming on top ends the back exposure"
+  ],
+  "commonMistakes": [
+    "Twisting the torso back against the rotation, which loads the lower back",
+    "Pulling the trapped leg straight out against the grip",
+    "Staying flat while the opponent sets the position",
+    "Ignoring the neck while working the leg"
+  ],
+  "coachingCues": [
+    "Roll with the twist",
+    "Free the trapped leg, then straighten",
+    "Protect the neck while you turn",
+    "Come up on top if you can"
+  ],
+  "safetySummary": [
+    "For the person applying the Truck: do not crank the twist or attack the knee suddenly. The lower back takes the load first.",
+    "For the person escaping: tap if the lower back or knee becomes sharp, and do not fight the twist by twisting back.",
+    "Drill the roll direction slowly with a partner before live use."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Roll with the twist to unload the lower back, free the trapped leg, straighten the spine, then recover guard or come on top.",
+    "decisionTree": [
+      {
+        "condition": "They hold the twist without the leg trapped",
+        "action": "roll with the twist and straighten immediately"
+      },
+      {
+        "condition": "They trap the leg and set the Truck",
+        "action": "turn the knee into the roll to open the grip"
+      },
+      {
+        "condition": "They attack the neck as you turn",
+        "action": "keep the chin tucked and clear the choking arm first"
+      }
+    ],
+    "exitStrategies": [
+      "If the leg frees, recover to half guard or single leg x",
+      "If they abandon the Truck, continue with the Back Escape",
+      "If you come up on top, settle before attacking"
+    ]
+  },
+  "moneyDetails": [
+    "Roll with the twist, never against it.",
+    "Free the leg first, then straighten the spine."
+  ],
+  "fixItFast": [
+    "If the lower back feels loaded, stop twisting back and roll with the direction.",
+    "If the leg stays trapped, turn the knee in the direction of the roll.",
+    "If they attack the neck, tuck the chin and clear the arm before the leg."
+  ]
+}
