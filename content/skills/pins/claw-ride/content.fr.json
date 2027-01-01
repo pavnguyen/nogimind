@@ -2,13 +2,13 @@
   "id": "claw-ride",
   "locale": "fr",
   "name": "Tour de griffe",
-  "description": "Utilisez des pinces pour les bras et la poitrine autour de la ligne des hanches ou du torse de la tortue, construisez une base et sécurisez l'exposition du dos grâce aux commutateurs de hanche et aux combats à la main. Le tour en griffes est un système de contrôle de transition qui utilise des pinces pour les jambes et les bras pour briser la position de la tortue.",
-  "shortInstruction": "Depuis la tortue, serrez votre bras le plus proche autour de sa hanche (prise en griffe), enfoncez votre poitrine dans ses côtes et déplacez vos hanches sur le côté pour effondrer leur base. Basculez entre la prise en griffe et la prise arrière au fur et à mesure qu'ils réagissent.",
-  "summary": "Le tour de griffe utilise une pince de bras profonde autour de la hanche ou du bas du torse de l'adversaire pour briser la position de la tortue et exposer le dos. La prise en griffe (bras enroulé autour de la hanche, main saisissant la hanche éloignée ou la ligne de ceinture) crée un levier structurel qui vous permet de tirer l'adversaire à plat tandis que votre pression thoracique l'empêche de se redresser. Le système alterne entre la pression des griffes et les tentatives de prise en arrière, obligeant l'adversaire à défendre l'un et à exposer l'autre.",
+  "description": "Utilisez des pinces pour les bras et la poitrine autour de la Hip Line ou du torse de la tortue, construisez une base et sécurisez l'exposition du dos grâce aux commutateurs de hanche et aux combats à la main. Le tour en griffes est un système de contrôle de transition qui utilise des pinces pour les jambes et les bras pour briser la position de la tortue.",
+  "shortInstruction": "Depuis la tortue, serrez votre bras le plus proche autour de sa hanche (prise en griffe), enfoncez votre poitrine dans ses côtes et déplacez vos hanches sur le côté pour effondrer leur base. Basculez entre la prise en griffe et le Back Take au fur et à mesure qu'ils réagissent.",
+  "summary": "Le tour de griffe utilise une pince de bras profonde autour de la hanche ou du bas du torse de l'adversaire pour briser la position de la tortue et exposer le dos. La prise en griffe (bras enroulé autour de la hanche, main saisissant la hanche éloignée ou la ligne de ceinture) crée un levier structurel qui vous permet de tirer l'adversaire à plat tandis que votre pression thoracique l'empêche de se redresser. Le système alterne entre la pression des griffes et les tentatives de Back Take, obligeant l'adversaire à défendre l'un et à exposer l'autre.",
   "whyItWorks": [
     "La prise en griffe sur la hanche la plus éloignée crée un levier qui tire la base de l'adversaire hors de lui - il ne peut pas se redresser lorsque sa hanche est tirée vers vous.",
     "La pression thoracique sur leurs côtes les empêche de s'asseoir ou de se transformer en vous - les deux principales tortues s'échappent",
-    "L'alternance entre la pression des griffes et les tentatives de prise en arrière crée un dilemme : s'ils défendent la griffe, ils exposent le dos.",
+    "L'alternance entre la pression des griffes et les tentatives de Back Take crée un dilemme : s'ils défendent la griffe, ils exposent le dos.",
     "Le tour de griffe fonctionne des deux côtés : vous pouvez passer votre griffe sur la hanche opposée sans perdre de pression."
   ],
   "commonMistakes": [
@@ -20,7 +20,7 @@
   "coachingCues": [
     "Griffe sur la hanche, pas sur les côtes",
     "Poitrine sur le dos, toujours",
-    "Alternance de griffe et de prise arrière",
+    "Alternance de griffe et de Back Take",
     "Protégez la position de votre tête"
   ],
   "safetySummary": [
@@ -30,7 +30,7 @@
   ],
   "keyCorrections": [
     "S’il continue à s’asseoir : votre pression thoracique n’est pas suffisante – enfoncez votre poitrine plus profondément dans le haut de son dos.",
-    "S’ils se tournent vers vous : passez immédiatement à la prise arrière – ne restez pas dans la griffe",
+    "S’ils se tournent vers vous : passez immédiatement au Back Take – ne restez pas dans la griffe",
     "Si vous perdez la prise en griffe : rétablissez-la en allant plus profondément autour de la hanche."
   ],
   "systemLogic": {
@@ -50,7 +50,7 @@
       },
       {
         "condition": "ils résistent à l'effondrement en prenant des positions dures",
-        "action": "placez votre prise sur le poignet le plus proche et utilisez plutôt le tour en spirale pour les réduire. Le tour à griffes et le tour en spirale sont des systèmes complémentaires"
+        "action": "placez votre prise sur le poignet le plus proche et utilisez plutôt le Spiral Ride pour les réduire. Le tour à griffes et le Spiral Ride sont des systèmes complémentaires"
       }
     ]
   },

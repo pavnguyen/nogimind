@@ -3,16 +3,16 @@
   "locale": "fr",
   "name": "Promenade en tortue",
   "description": "Montez la tortue avec une pression sur la hanche, près du poignet, une balade en spirale et une menace mat return. Le tour des tortues intègre tous les systèmes de casse-tortues dans un système de contrôle de position cohérent.",
-  "shortInstruction": "À partir de la tortue, établissez la pression de la hanche et le contrôle proche du poignet. Lisez leur réaction : s'ils se tiennent en position, utilisez le trajet en spirale. S'ils restent plats, utilisez la moitié de la puissance. S'ils sont debout, utilisez le mat return.",
-  "summary": "Le tour de tortue est le système complet permettant de contrôler, de démonter et de reprendre la position de la tortue. Il intègre quatre systèmes complémentaires : (1) la pression de la hanche et le contrôle près du poignet pour le contrôle de la ligne de base, (2) le tour en spirale pour l'effondrement en rotation, (3) le demi-tour en puissance pour l'effondrement à plat et (4) le mat return pour lorsque l'adversaire se tient debout. La clé est de lire la réaction de l'adversaire et de sélectionner le système approprié.",
+  "shortInstruction": "À partir de la tortue, établissez la pression de la hanche et le contrôle proche du poignet. Lisez leur réaction : s'ils se tiennent en position, utilisez le trajet en spirale. S'ils restent plats, utilisez le Power Half Ride. S'ils sont debout, utilisez le mat return.",
+  "summary": "Le tour de tortue est le système complet permettant de contrôler, de démonter et de reprendre la position de la tortue. Il intègre quatre systèmes complémentaires : (1) la pression de la hanche et le contrôle près du poignet pour le contrôle de la ligne de base, (2) le Spiral Ride pour l'effondrement en rotation, (3) le demi-tour en puissance pour l'effondrement à plat et (4) le mat return pour lorsque l'adversaire se tient debout. La clé est de lire la réaction de l'adversaire et de sélectionner le système approprié.",
   "whyItWorks": [
     "La pression de la hanche et le contrôle du poignet empêchent l'adversaire d'exploser hors de la tortue ou de s'asseoir.",
-    "Le tour en spirale et le demi-tour puissant attaquent la tortue sous différents angles : si l'un échoue, l'autre fonctionne",
+    "Le Spiral Ride et le demi-tour puissant attaquent la tortue sous différents angles : si l'un échoue, l'autre fonctionne",
     "La menace mat return empêche l'adversaire de s'enfuir en se relevant",
     "Le système intégré permet d'enchaîner les attaques : spirale → puissance demi → mat return au fur et à mesure que l'adversaire s'ajuste"
   ],
   "commonMistakes": [
-    "S'engager trop tôt dans un système : lisez la réaction de l'adversaire avant de choisir la spirale, la moitié de puissance ou mat return",
+    "S'engager trop tôt dans un système : lisez la réaction de l'adversaire avant de choisir la spirale, le Power Half Ride ou mat return",
     "Perte de pression de la hanche – le contrôle de base doit être maintenu tout au long",
     "Laisser l'adversaire s'asseoir jusqu'à Guard - rester lourd sur les hanches et contrôler le poignet le plus proche",
     "Ne pas passer à mat return lorsqu'ils se lèvent – les adversaires debout doivent être renvoyés immédiatement"
@@ -20,7 +20,7 @@
   "coachingCues": [
     "Pression de la hanche, près du poignet en premier",
     "Lisez leur réaction, choisissez le système",
-    "Spirale, moitié de puissance ou mat return",
+    "Spirale, Power Half Ride ou mat return",
     "Restez connecté, ne les laissez jamais s'asseoir"
   ],
   "safetySummary": [
@@ -42,7 +42,7 @@
       },
       {
         "condition": "Réaction 1",
-        "action": "Ils restent bas et défensifs : utilisez le tour en spirale (pousser la cuisse, tirer l'épaule) ou le demi-tour en puissance (prise croisée, marcher les hanches). L’un ou l’autre système les effondrera"
+        "action": "Ils restent bas et défensifs : utilisez le Spiral Ride (pousser la cuisse, tirer l'épaule) ou le demi-tour en puissance (prise croisée, marcher les hanches). L’un ou l’autre système les effondrera"
       },
       {
         "condition": "Réaction 2",

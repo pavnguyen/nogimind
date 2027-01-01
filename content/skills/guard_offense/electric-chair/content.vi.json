@@ -1,0 +1,74 @@
+{
+  "id": "electric-chair",
+  "locale": "vi",
+  "name": "Electric Chair",
+  "description": "Một cú sweep kiêm đòn kết thúc từ Lockdown. Bạn khóa một chân, luồn tay tự do dưới đùi xa của họ, đặt chân đó lên vai và kéo hai chân họ về hai hướng. Nếu họ giữ, lực kéo hông và háng buộc họ tap. Nếu họ xoay, bạn ngồi lên trên.",
+  "shortInstruction": "Lockdown trước. Lấy underhook bên gần, whip lên, và luồn tay tự do dưới đùi xa. Đặt chân đó lên vai rồi duỗi Lockdown.",
+  "summary": "Electric Chair là một vị trí 10th Planet vừa là sweep vừa là đòn kết thúc. Nó bắt đầu từ Lockdown. Khi chân gần đã khóa, bạn lấy underhook bên đó và whip đầu gối về phía hông họ. Cú whip nhấc hông họ lên và buộc chân xa chống ra rộng. Lúc này tay tự do luồn dưới đùi xa và chân đó đặt lên vai bạn. Duỗi Lockdown trong khi kéo chân xa làm hai chân họ bị kéo giãn ra. Lực kéo đi vào háng và mặt trong đùi. Phần lớn đối thủ tap hoặc lăn qua, kiểu nào bạn cũng kết thúc ở trên. Đây không phải khóa một khớp. Lực ép trải ra khắp hông và cả hai chân, nên cũng cần đưa vào chậm và có kiểm soát.",
+  "whyItWorks": [
+    "Lockdown giữ một chân kéo sau điểm trụ trong khi tay bạn kiểm soát chân còn lại. Hai chân họ không khép lại để phòng thủ được.",
+    "Whip lên nhấc hông họ và buộc chân xa chống rộng ra, đó là cửa cho tay tự do của bạn.",
+    "Vai ép vào mặt trong đùi trong khi Lockdown duỗi chân kia. Hai lực kéo về hai hướng ngược nhau.",
+    "Đây là thế lưỡng nan. Nếu họ giữ và chống lực kéo, Lockdown sẽ sweep họ qua. Nếu họ xoay, vị trí thành thế trên."
+  ],
+  "commonMistakes": [
+    "Luồn tay dưới bắp chân thay vì dưới đùi. Grip tuột và không có lực ép từ vai.",
+    "Đẩy chân xa bằng tay thay vì đặt nó lên vai. Bạn cần vai để kéo giãn chân.",
+    "Thử Electric Chair trước cú whip. Nếu chân xa chưa chống rộng thì không có chỗ luồn tay.",
+    "Kéo giãn quá nhanh. Háng và mặt trong đùi rất nhạy, cú giật đột ngột là chỗ gây chấn thương."
+  ],
+  "coachingCues": [
+    "Lockdown, underhook, whip lên.",
+    "Đùi xa lên vai.",
+    "Khuỷu sau gối.",
+    "Duỗi chậm, để họ tap."
+  ],
+  "safetySummary": [
+    "Electric Chair kéo giãn háng, hông và mặt trong đùi. Hãy đưa vào chậm và dừng ngay khi thấy khó chịu.",
+    "Không thêm lực xoắn đột ngột hay dồn trọng lượng vào cú kéo. Tự bạn kiểm soát tốc độ.",
+    "Kiểm tra ruleset trước khi dùng trong thi đấu. Một số luật hạn chế đòn kéo giãn háng.",
+    "Nếu bạn tập không tap, hãy hỏi họ có ổn không. Đừng tiếp tục duỗi để xem chuyện gì xảy ra."
+  ],
+  "keyCorrections": [
+    "Nếu không với tới đùi xa: cú whip quá yếu, hãy đẩy đầu gối về hông họ trước.",
+    "Nếu họ kéo chân xa ra: giữ Lockdown và whip lại thay vì đuổi theo chân.",
+    "Nếu họ lăn qua người bạn: đi theo cú lăn và ngồi lên trên khi Lockdown vẫn còn, hoặc thả ra và lên trên.",
+    "Nếu lực kéo không ăn: vai đang quá xa hông, bước vai sát vào mặt trong đùi hơn."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Lockdown, underhook bên gần, whip lên, đùi xa lên vai, rồi kéo giãn ngược lại Lockdown.",
+    "decisionTree": [
+      {
+        "condition": "Chân xa của họ chống rộng",
+        "action": "Luồn tay tự do dưới đùi, đặt lên vai và duỗi."
+      },
+      {
+        "condition": "Họ giữ chân xa sát người",
+        "action": "Whip lên lần nữa để nhấc hông họ, hoặc chuyển sang Old School sweep."
+      },
+      {
+        "condition": "Họ lăn qua để thoát lực kéo",
+        "action": "Giữ Lockdown và đi theo họ lên trên."
+      },
+      {
+        "condition": "Họ đứng lên hoặc gỡ được Lockdown",
+        "action": "Thả cú kéo và lấy lại Half Guard hoặc wrestle up."
+      }
+    ],
+    "exitStrategies": [
+      "Nếu Lockdown vỡ, thả chân xa và lấy lại Half Guard.",
+      "Nếu sweep thành công, ổn định thế trên trước khi đuổi đòn kế tiếp."
+    ]
+  },
+  "moneyDetails": [
+    "Dùng Electric Chair khi người trên chống chân xa thật rộng. Điểm trụ hẹp là cửa vào, không phải cú kết thúc.",
+    "Lockdown làm nửa việc. Giữ nó duỗi ra trong khi vai bạn kéo chân còn lại.",
+    "Drill cú whip trước khi drill cú kết thúc. Phần lớn Electric Chair thất bại vì chưa bao giờ đưa được chân xa lên."
+  ],
+  "nextStep": "Sau Electric Chair, học tiếp Lockdown, Dogfight Knee Tap và Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Không với tới đùi? Whip mạnh hơn trước khi với.",
+    "Chân vuột khỏi vai? Kéo đùi sát lại và ép khuỷu dưới gối.",
+    "Họ xoay? Đi theo cú xoay với Lockdown và ngồi lên trên."
+  ]
+}

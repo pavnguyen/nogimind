@@ -1,61 +1,65 @@
 {
   "id": "octopus-back-take",
   "locale": "fr",
-  "name": "Prise de retour de poulpe",
-  "description": "Utilisez l'angle de hanche de la pieuvre Guard pour exposer le dos lorsque l'adversaire poste contre le balayage - en passant d'un balayage raté à Back Control.",
-  "shortInstruction": "Ils postent contre le balayage ? Tournez-vous et prenez le dos – leur défense devient votre entrée.",
-  "summary": "La prise en retour de la pieuvre est le pourcentage de suivi le plus élevé du balayage de la pieuvre Guard. Lorsque vous tentez le balayage de la pieuvre (en tirant leur hanche la plus éloignée sur votre corps), de nombreux adversaires répondront en postant une main ou en avançant pour se défendre. Cette réaction crée l’angle exact dont vous avez besoin pour tourner sous son bras, tourner derrière lui et prendre le dos. La prise en arrière de la pieuvre transforme un balayage défendu en position la plus dominante dans BJJ.",
+  "name": "Octopus Back Take",
+  "description": "Utilisez l'angle de hanche de l'Octopus Guard pour exposer le dos quand l'adversaire poste contre le sweep. Un sweep raté devient une entrée vers Back Control.",
+  "shortInstruction": "Il poste contre le sweep ? Passez dessous et prenez le dos. Sa défense devient votre entrée.",
+  "summary": "L'Octopus Back Take est la suite la plus fréquente après l'Octopus Guard Sweep. Vous lancez le sweep en tirant sa hanche éloignée sur votre corps, et beaucoup d'adversaires répondent en postant une main ou en reculant un pied. Cette réaction crée l'angle qu'il faut pour passer sous leur bras, tourner derrière eux et prendre le dos. Le sweep défendu se transforme en position dominante. La clé est de ne pas forcer le sweep : quand ils postent, la porte du Back Take s'ouvre.",
   "whyItWorks": [
-    "Lorsqu'ils placent une main pour défendre le balayage, ce bras est engagé et ne peut pas bloquer votre entrée dans le spin.",
-    "La pieuvre Guard vous place déjà dans l'angle parfait pour la prise arrière : vous êtes déjà assis à ses côtés.",
-    "L'enveloppement de la hanche la plus éloignée vous donne le point de pivotement pour la rotation : vous tournez autour de leur centre de gravité.",
-    "Principe de Danaher : le balayage et le retour prennent la forme d'un dilemme : défendre le balayage, perdre le dos ; défendre l'arrière, perdre le balayage."
+    "Quand il poste une main pour défendre le sweep, ce bras est occupé et ne peut plus bloquer votre passage.",
+    "L'Octopus Guard vous a déjà placé sur le côté, à l'angle exact pour tourner vers le dos.",
+    "La prise sur la hanche éloignée sert de point d'appui. Vous tournez autour de son centre de gravité au lieu de tirer à la force.",
+    "Le sweep et le Back Take forment un dilemme : s'il défend le sweep, il perd le dos. S'il défend le dos, le sweep passe."
   ],
   "commonMistakes": [
-    "Tournez avant qu’ils ne publient – ​​vous avez besoin de leur message pour vous frayer un chemin vers l’arrière.",
-    "Perdre l'enveloppe de la hanche la plus éloignée pendant la rotation - l'enveloppe est votre volant pour la prise arrière.",
-    "Tournez dans la mauvaise direction – vous tournez sous leur bras posté, pas autour de leur corps.",
-    "Si vous ne sécurisez pas le seatbelt assez rapidement après la rotation, ils se tourneront vers vous."
+    "Tourner avant qu'il poste. Sans le post, rien n'écarte sa main du chemin vers le dos.",
+    "Lâcher la hanche éloignée pendant la rotation. Cette prise vous guide tout au long du mouvement.",
+    "Tourner du mauvais côté. Vous passez sous le bras qui poste, pas autour du corps.",
+    "Tarder à fermer le seatbelt après la rotation. Il se retourne vers vous et la position disparaît."
   ],
   "coachingCues": [
-    "Balayer l'appât, post-réaction, tourner sous, reprendre.",
-    "Leur message est votre entrée – s’ils ne publient pas, vous balayez.",
-    "Tournez sous le bras, pas autour du corps.",
-    "seatbelt d'abord, les crochets ensuite - ne précipitez pas la séquence."
+    "Sweep en appât, il poste, passez dessous, dos pris.",
+    "Son post est votre entrée. S'il ne poste pas, le sweep passe.",
+    "Passez sous le bras, pas autour du corps.",
+    "Seatbelt d'abord, hooks ensuite."
   ],
   "safetySummary": [
-    "Gardez votre tête protégée pendant la rotation – votre tête passe sous l’aisselle et non dans le coude.",
-    "Ne faites pas tourner s’ils ont une prise sur votre col ou votre cou – enlevez d’abord la poignée.",
-    "Lorsque vous atterrissez sur le dos, protégez vos propres genoux contre un atterrissage maladroit."
+    "Protégez votre tête pendant la rotation. Elle passe sous son aisselle, pas dans son coude.",
+    "Ne tournez pas s'il a une prise sur votre cou ou votre col. Défaites la prise avant.",
+    "Quand vous atterrissez dans le dos, protégez vos genoux pour ne pas tomber maladroitement."
   ],
   "keyCorrections": [
-    "Si vous ne pouvez pas reprendre le dos, c'est que l'écharpe de votre hanche la plus éloignée est trop lâche – serrez-la avant de tourner.",
-    "S’ils vous font face pendant la pirouette, c’est que vous avez tourné trop large – gardez la pirouette serrée contre leur corps.",
-    "S'ils sprawl lors de la rotation, vous avez tourné trop tôt - attendez qu'ils valident complètement le message."
+    "Si vous n'arrivez pas à prendre le dos : la prise sur la hanche éloignée est trop lâche, resserrez-la avant de tourner.",
+    "S'il vous fait face pendant la rotation : vous avez tourné trop large, restez serré contre son corps.",
+    "S'il sprawle pendant la rotation : vous êtes parti trop tôt, attendez qu'il s'engage vraiment dans le post."
   ],
   "systemLogic": {
-    "corePrinciple": "Poulpe Guard : tentative de balayage → poteaux adverses → rotation sous le bras → prendre le dos → seatbelt → crochets → attaque.",
+    "corePrinciple": "Octopus Guard : tentative de sweep, l'adversaire poste, vous passez sous le bras, prenez le dos, fermez le seatbelt, mettez les hooks, attaquez.",
     "decisionTree": [
       {
-        "condition": "La reprise de poulpe fonctionne en un seul mouvement : poteau de balayage",
-        "action": "tourner → revenir en arrière."
+        "condition": "Il poste une main pour défendre le sweep",
+        "action": "Passez sous le bras qui poste, tournez derrière lui et fermez le seatbelt."
       },
       {
-        "condition": "ils ne publient pas (défendent le balayage en s'asseyant)",
-        "action": "continuez le balayage - la prise en arrière n'a lieu que lorsqu'ils publient."
+        "condition": "Il ne poste pas et s'assoit en arrière",
+        "action": "Continuez le sweep. Le Back Take ne s'ouvre que quand il poste."
       }
+    ],
+    "exitStrategies": [
+      "Si le Back Take échoue, reprenez Octopus Guard au lieu de rester à plat derrière lui.",
+      "S'il se retourne, remettez les hooks ou passez à Back Control."
     ]
   },
   "moneyDetails": [
-    "L’enveloppement de la hanche éloignée doit être maintenue tout au long de la pirouette – c’est votre point de contrôle.",
-    "Tournez sous son bras posté – votre tête doit passer sous son aisselle, pas autour de son corps.",
-    "Pendant que vous tournez, relâchez le contrôle des jambes et rétablissez-vous avec vos crochets derrière les cuisses.",
-    "Une fois derrière, verrouillez immédiatement le seatbelt, seatbelt avant les crochets."
+    "La prise sur la hanche éloignée reste en place pendant toute la rotation. C'est votre point de contrôle.",
+    "Passez sous le bras qui poste. Votre tête passe sous son aisselle, pas autour de son corps.",
+    "Pendant la rotation, relâchez le contrôle de jambe et replacez vos hooks derrière ses cuisses.",
+    "Une fois derrière, fermez le seatbelt tout de suite. Le seatbelt vient avant les hooks."
   ],
-  "nextStep": "Après la reprise de la pieuvre, apprenez Back Control et le système d'attaque arrière.",
+  "nextStep": "Après l'Octopus Back Take, apprenez Back Control et le Back Attack System.",
   "fixItFast": [
-    "Vous ne pouvez pas tourner en dessous ? Votre écharpe de hanche éloignée est trop lâche – serrez-la.",
-    "Ils vous font face ? Tournez-vous plus près de leur corps – votre chemin est trop large.",
-    "Ils sprawl ? Vous avez tourné trop tôt – attendez l’engagement complet du message."
+    "Impossible de passer dessous ? La prise sur la hanche éloignée est trop lâche, resserrez-la.",
+    "Il vous fait face ? Tournez plus près de son corps, votre chemin est trop large.",
+    "Il sprawle ? Vous êtes parti trop tôt, attendez le post complet."
   ]
 }

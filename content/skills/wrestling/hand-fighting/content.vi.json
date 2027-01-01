@@ -2,9 +2,9 @@
   "id": "hand-fighting",
   "locale": "vi",
   "name": "Hand Fighting",
-  "description": "Thắng hand fight để kiểm soát cổ tay, inside tie, underhook và Head Position. Hand Fighting là cuộc chiến giành quyền kiểm soát diễn ra trước mọi kỹ thuật - ai thắng hand fight sẽ quyết định giao chiến.",
+  "description": "Thắng hand fight để kiểm soát cổ tay, inside tie, underhook và Head Position. Hand Fighting là cuộc tranh giành quyền kiểm soát diễn ra trước mọi kỹ thuật - ai thắng hand fight sẽ quyết định giao chiến.",
   "shortInstruction": "Thắng inside tie, kiểm soát cổ tay an toàn, tranh giành underhook và thiết lập Head Position. Nếu bạn mất grip, hãy pummel vào trong ngay lập tức - đừng đánh từ vị trí bên ngoài.",
-  "summary": "Hand Fighting là cuộc chiến vô hình giành quyền kiểm soát grip, cổ tay và cánh tay, quyết định ai là người bắt đầu takedown, pass Guard hoặc kéo Guard. Các nguyên tắc chính là: (1) inside control thắng outside control, bàn tay bạn ở giữa cánh tay và cơ thể của họ kiểm soát trung tâm của họ, (2) two-on-one thắng one-on-one, dùng cả hai tay trên một cánh tay họ để tạo lợi thế, (3) pummel trở lại ngay khi mất Inside Position, không nắm lấy từ bên ngoài, (4) Head Position kiểm soát vị trí cơ thể, underhook cần kiểm soát đầu để có hiệu quả.",
+  "summary": "Hand Fighting là cuộc tranh vô hình giành quyền kiểm soát grip, cổ tay và cánh tay, quyết định ai là người bắt đầu takedown, pass Guard hoặc kéo Guard. Các nguyên tắc chính là: (1) inside control thắng outside control, bàn tay bạn ở giữa cánh tay và cơ thể của họ kiểm soát trung tâm của họ, (2) two-on-one thắng one-on-one, dùng cả hai tay trên một cánh tay họ để tạo lợi thế, (3) pummel trở lại ngay khi mất Inside Position, không nắm lấy từ bên ngoài, (4) Head Position kiểm soát vị trí cơ thể, underhook cần kiểm soát đầu để có hiệu quả.",
   "whyItWorks": [
     "Inside Position (tay bạn ở giữa cánh tay và cơ thể của họ) mang lại cho bạn lợi thế về mặt cơ học - bạn kiểm soát đường trung tâm của họ",
     "Two-on-one (cả hai tay đặt trên một cánh tay họ) tạo ra lợi thế về sức mạnh cục bộ giúp vô hiệu hóa cánh tay còn lại của họ",
@@ -33,7 +33,7 @@
     "decisionTree": [
       {
         "condition": "Đối thủ có inside tie (tay họ ở giữa cánh tay và cơ thể bạn)",
-        "action": "Pummel cánh tay bạn trở lại bên trong bằng cách vòng khuỷu tay bạn dưới khuỷu tay họ. Không với tay vòng ra ngoài hoặc nắm lấy từ bên ngoài - tay bên trong luôn thắng trong cuộc chiến grip."
+        "action": "Pummel cánh tay bạn trở lại bên trong bằng cách vòng khuỷu tay bạn dưới khuỷu tay họ. Không với tay vòng ra ngoài hoặc nắm lấy từ bên ngoài - tay bên trong luôn thắng trong cuộc tranh grip."
       },
       {
         "condition": "Đối thủ kiểm soát cả hai cổ tay bạn",

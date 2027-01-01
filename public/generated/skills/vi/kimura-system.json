@@ -60,12 +60,12 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Sử dụng tay cầm Kimura làm trung tâm điều khiển cho các pha sweep, pass, Back Take hoặc submission - Kimura là một vị trí chứ không chỉ là một submission đơn lẻ.",
+  "description": "Sử dụng grip Kimura làm trung tâm điều khiển cho các pha sweep, pass, Back Take hoặc submission - Kimura là một vị trí chứ không chỉ là một submission đơn lẻ.",
   "shortInstruction": "Nắm chặt cổ tay, hình bốn cánh tay, xoay vai - Kimura là control trước, submission sau.",
-  "summary": "Kimura là submission linh hoạt nhất trong No-Gi BJJ. Cách cầm Kimura (một tay giữ cổ tay cùng bên, tay kia luồn qua để nắm lấy cổ tay của chính bạn) thường được sử dụng làm tư thế kiểm soát hơn là submission. Từ tay cầm Kimura, bạn có thể: sweep, pass Guard, Back Take hoặc kết thúc khóa vai. Hệ thống này dựa trên việc cô lập một trong các cánh tay họ và sử dụng nó làm tay cầm để điều khiển toàn bộ cơ thể của họ.",
+  "summary": "Kimura là submission linh hoạt nhất trong No-Gi BJJ. Cách cầm Kimura (một tay giữ cổ tay cùng bên, tay kia luồn qua để nắm lấy cổ tay của chính bạn) thường được sử dụng làm tư thế kiểm soát hơn là submission. Từ grip Kimura, bạn có thể: sweep, pass Guard, Back Take hoặc kết thúc khóa vai. Hệ thống này dựa trên việc cô lập một trong các cánh tay họ và sử dụng nó làm grip để điều khiển toàn bộ cơ thể của họ.",
   "whyItWorks": [
     "Tay cầm Kimura tạo ra một chiếc khóa hình số bốn trên cánh tay họ mà họ không thể dễ dàng phá vỡ, một khi đã khóa, bạn sẽ điều khiển vai họ.",
-    "Sử dụng cánh tay họ làm 'tay cầm' cho phép bạn kiểm soát toàn bộ cơ thể của họ - khi bạn di chuyển cánh tay họ, cơ thể của họ cũng sẽ di chuyển theo.",
+    "Sử dụng cánh tay họ làm 'grip' cho phép bạn kiểm soát toàn bộ cơ thể của họ - khi bạn di chuyển cánh tay họ, cơ thể của họ cũng sẽ di chuyển theo.",
     "Hệ thống Kimura hoạt động ở hầu hết mọi vị trí: Guard, Side Control, Half Guard, Mount và các chuyển tiếp.",
     "Nguyên tắc Danaher: Kimura là submission linh hoạt nhất trong BJJ vì đây cũng là vị trí kiểm soát tốt nhất."
   ],
@@ -87,7 +87,7 @@
     "Nhả ngay khi họ tap - Kimura có thể gây tổn thương vai nghiêm trọng chỉ với một lực tối thiểu."
   ],
   "systemLogic": {
-    "corePrinciple": "Nắm chặt Kimura (điều khiển cổ tay + hình số bốn): sử dụng cánh tay họ làm tay cầm → chọn đòn tấn công của bạn dựa trên phản ứng của họ.",
+    "corePrinciple": "Nắm chặt Kimura (điều khiển cổ tay + hình số bốn): sử dụng cánh tay họ làm grip → chọn đòn tấn công của bạn dựa trên phản ứng của họ.",
     "decisionTree": [
       {
         "condition": "Sử dụng tùy chọn 1",

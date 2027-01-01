@@ -1,0 +1,72 @@
+{
+  "id": "kosovo-cradle",
+  "locale": "fr",
+  "name": "Kosovo Cradle",
+  "description": "Un système de cradle popularisé par Anthony Gojani. Vous emprisonnez la tête et une jambe avec les mains liées, vous serrez les deux ensemble, puis vous utilisez cette compression pour faire rouler l'adversaire ou ouvrir des attaques.",
+  "shortInstruction": "Liez vos mains autour de sa tête et de sa jambe. Serrez la tête vers le genou, puis faites-le rouler ou montez au-dessus.",
+  "summary": "Le Kosovo Cradle reprend le cradle de lutte et en fait un système complet. Un bras enroule la tête ou le cou, l'autre crochète derrière le genou, et les mains se verrouillent. Ensuite vous comprimez : la tête vient vers le genou et l'adversaire perd l'espace pour poster ou se retourner. Gojani enseigne les entrées depuis Closed Guard, K Guard, le mount, Side Control et le dos. C'est cette étendue qui compte : la même prise marche partout où vous atteignez la tête et une jambe. La fin peut être le retournement, le sweep vers le dessus, ou une attaque du bras et de l'épaule une fois les jambes piégées.",
+  "whyItWorks": [
+    "Lier la tête et le genou enlève la base. Impossible de pousser ou de tourner les hanches quand les deux bouts sont attachés.",
+    "La prise est dure à décrocher. Vos deux mains se verrouillent autour de votre propre avant-bras, pas sur une manche qui glisse.",
+    "La compression réduit l'adversaire. Quand la tête approche le genou, épaules et hanches se replient et l'espace pour le retournement s'ouvre.",
+    "La même prise fonctionne en garde, au-dessus et dans le dos. Pas besoin d'apprendre une forme différente à chaque position."
+  ],
+  "commonMistakes": [
+    "Verrouiller les mains avec un vide entre la tête et le genou. Sans serrage, rien ne retient l'adversaire.",
+    "Tenter le retournement avant de fermer la prise. Fermez le cradle d'abord, bougez ensuite.",
+    "Tirer seulement avec les bras au lieu de serrer vers l'intérieur avec les coudes et la poitrine.",
+    "Se précipiter sur l'attaque du bras avant de contrôler les jambes. Le retournement vient d'abord, la fin ensuite."
+  ],
+  "coachingCues": [
+    "Tête vers genou.",
+    "Verrouillez les mains avant de bouger.",
+    "Serrez avec les coudes.",
+    "Retournez, puis montez."
+  ],
+  "safetySummary": [
+    "La pression passe par le cou et les côtes. Appliquez lentement et laissez le partenaire taper tôt.",
+    "Ne secouez jamais la tête. Le cradle est un contrôle, pas une soumission du cou.",
+    "Attention à la compression des côtes quand vous finissez au-dessus. Relâchez dès que votre partenaire tape."
+  ],
+  "keyCorrections": [
+    "Si sa main se libère : votre verrou est lâche, re-verrouillez vos mains avant de continuer à tourner.",
+    "S'il ne veut pas rouler : vos genoux sont trop loin de sa hanche, serrez la tête plus près du genou et poussez avec la poitrine.",
+    "S'il recule : la prise était trop superficielle, attrapez la jambe plus près du genou et fermez l'espace."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Attraper la tête et une jambe, verrouiller les mains, comprimer les deux, puis retourner ou monter pour attaquer.",
+    "decisionTree": [
+      {
+        "condition": "Vous atteignez la tête et le genou éloigné",
+        "action": "Verrouillez le cradle, serrez la tête vers le genou et faites-le rouler sur la hanche."
+      },
+      {
+        "condition": "Il poste une main pour bloquer le retournement",
+        "action": "Gardez le serrage et tournez vers le bras qui poste. Le post devient votre poignée."
+      },
+      {
+        "condition": "Il roule sur la hanche et cache le bras",
+        "action": "Montez au-dessus avec le cradle verrouillé, puis posez Side Control ou finissez le retournement."
+      },
+      {
+        "condition": "Il est trop fort pour se plier",
+        "action": "Lâchez et prenez le Cradle ou le Power Half Ride sous un angle plus propre."
+      }
+    ],
+    "exitStrategies": [
+      "Si le cradle casse, reprenez le contrôle chest-to-chest ou sortez au lieu de garder une prise lâche.",
+      "Si le retournement cale, ne passez à l'attaque du bras qu'après avoir piégé les jambes."
+    ]
+  },
+  "moneyDetails": [
+    "Utilisez le cradle quand la posture est déjà cassée ou quand l'adversaire bouge lentement. La prise demande sa tête et son genou proches.",
+    "Le serrage vient des coudes, pas des mains. Si vos bras brûlent, vous tenez au lieu de comprimer.",
+    "L'entrée depuis K Guard est la route moderne la plus utile : sa jambe est déjà décollée, le genou est facile à atteindre."
+  ],
+  "nextStep": "Après le Kosovo Cradle, étudiez le Cradle, Side Control Pin et K Guard Entry.",
+  "fixItFast": [
+    "Prise lâche ? Re-verrouillez vos mains autour de votre avant-bras avant de tourner.",
+    "Il poste sans arrêt ? Gardez le serrage et tournez vers le côté du post.",
+    "Il cache le bras ? Montez au-dessus et finissez le retournement avant de chercher le bras."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "electric-chair",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Electric Chair",
+  "aliases": [
+    "electric chair sweep",
+    "electric chair submission"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "family:compression",
+    "half-guard",
+    "10th-planet",
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "electric chair",
+    "lockdown",
+    "half guard",
+    "groin stretch",
+    "sweep",
+    "10th planet"
+  ],
+  "relatedSkills": [
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    },
+    {
+      "id": "banana-split",
+      "type": "alternative"
+    },
+    {
+      "id": "calf-compression-locks",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "dilemma-attacks",
+    "levers",
+    "pressure-direction",
+    "leg-lock-safety-hierarchy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "half-Guard-wrestler",
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Si vous n'atteignez pas la cuisse éloignée : votre whip up était trop faible, poussez d'abord les genoux vers ses hanches.",
+    "S'il retire la jambe éloignée : gardez le Lockdown et whip up à nouveau au lieu de courir après la jambe.",
+    "S'il roule par-dessus vous : suivez le roulement et montez avec le Lockdown encore accroché, ou lâchez et prenez le dessus.",
+    "Si l'étirement ne mord pas : l'épaule est trop loin de la hanche, rapprochez votre épaule de l'intérieur de sa cuisse."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Un sweep et une soumission depuis le Lockdown. Vous verrouillez une jambe, passez le bras libre sous sa cuisse éloignée, posez cette jambe sur votre épaule et écartez les deux jambes. S'il reste, l'étirement de la hanche et de l'aine force le tap. S'il bouge, vous montez au-dessus.",
+  "shortInstruction": "Lockdown d'abord. Prenez l'underhook du côté proche, whip up, puis passez le bras libre sous sa cuisse éloignée. Posez cette jambe sur votre épaule et étendez le Lockdown.",
+  "summary": "L'Electric Chair est une position 10th Planet qui sert à la fois de sweep et de soumission. Elle part du Lockdown. La jambe proche verrouillée, vous prenez l'underhook de ce côté et whip vos genoux vers ses hanches. Le whip soulève ses hanches et l'oblige à poster large avec la jambe éloignée. Votre bras libre passe alors sous cette cuisse et la jambe vient sur votre épaule. Étendre le Lockdown pendant que vous tirez la jambe éloignée écarte ses jambes. L'étirement touche l'aine et l'intérieur de la cuisse. La plupart des adversaires tapent ou roulent, et dans les deux cas vous finissez au-dessus. Ce n'est pas une clé sur une seule articulation. La pression se répartit sur les hanches et les deux jambes, ce qui explique aussi pourquoi elle demande une application lente et contrôlée.",
+  "whyItWorks": [
+    "Le Lockdown tient une jambe étirée derrière sa base pendant que vos bras contrôlent l'autre. Ses jambes ne peuvent pas se fermer pour défendre.",
+    "Le whip up soulève ses hanches et force la jambe éloignée à poster large, ce qui ouvre la porte à votre bras libre.",
+    "L'épaule pousse dans l'intérieur de la cuisse pendant que le Lockdown étend l'autre jambe. Les deux forces tirent en sens opposé.",
+    "C'est un dilemme. S'il reste pour défendre l'étirement, le Lockdown le renverse. S'il roule, la position devient un contrôle du dessus."
+  ],
+  "commonMistakes": [
+    "Passer le bras sous le mollet au lieu de la cuisse. La prise glisse et l'épaule n'a plus de prise.",
+    "Pousser la jambe éloignée avec la main au lieu de la poser sur l'épaule. C'est l'épaule qui étire la jambe.",
+    "Tenter l'Electric Chair avant le whip up. Sans sa jambe éloignée postée large, il n'y a pas d'espace pour passer le bras.",
+    "Appliquer l'étirement vite. L'aine et l'intérieur de la cuisse sont sensibles, et c'est là que naissent les blessures."
+  ],
+  "coachingCues": [
+    "Lockdown, underhook, whip up.",
+    "Cuisse éloignée sur l'épaule.",
+    "Coude derrière le genou.",
+    "Étendez lentement, laissez-le taper."
+  ],
+  "safetySummary": [
+    "L'Electric Chair étire l'aine, la hanche et l'intérieur de la cuisse. Appliquez lentement et arrêtez au premier signe d'inconfort.",
+    "N'ajoutez jamais une torsion soudaine ni votre poids dans l'étirement. Vous contrôlez la vitesse.",
+    "Vérifiez le ruleset avant de l'utiliser en compétition. Certains règlements limitent les étirements de l'aine.",
+    "Si votre partenaire ne tape pas, demandez-lui si ça va. Ne continuez pas à étendre pour voir ce qui arrive."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Lockdown, underhook du côté proche, whip up, cuisse éloignée sur l'épaule, puis étirement contre le Lockdown.",
+    "decisionTree": [
+      {
+        "condition": "Sa jambe éloignée poste large",
+        "action": "Passez le bras libre sous la cuisse, posez-la sur votre épaule et étendez."
+      },
+      {
+        "condition": "Il garde la jambe éloignée près de lui",
+        "action": "Whip up encore pour soulever ses hanches, ou passez à Old School."
+      },
+      {
+        "condition": "Il roule pour échapper à l'étirement",
+        "action": "Gardez le Lockdown et suivez-le jusqu'au contrôle du dessus."
+      },
+      {
+        "condition": "Il se lève ou libère le Lockdown",
+        "action": "Relâchez l'étirement et reprenez Half Guard ou wrestlez up."
+      }
+    ],
+    "exitStrategies": [
+      "Si le Lockdown casse, lâchez la jambe éloignée et reprenez Half Guard.",
+      "Si le sweep passe, stabilisez le dessus avant de chercher une autre soumission."
+    ]
+  },
+  "moneyDetails": [
+    "Utilisez l'Electric Chair quand le joueur du dessus poste large avec la jambe éloignée. Une base étroite est l'entrée, pas la fin.",
+    "Le Lockdown fait la moitié du travail. Gardez-le étendu pendant que votre épaule étire l'autre jambe.",
+    "Drilez le whip up avant de driller la fin. La plupart des Electric Chair ratés n'ont jamais réussi à monter la jambe éloignée."
+  ],
+  "nextStep": "Après l'Electric Chair, étudiez le Lockdown, Dogfight Knee Tap et Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Cuisse hors de portée ? Whip up plus fort avant de la chercher.",
+    "Jambe qui glisse de l'épaule ? Tirez la cuisse plus près et poussez le coude sous le genou.",
+    "Il roule ? Suivez le roulement avec le Lockdown et montez au-dessus."
+  ]
+}

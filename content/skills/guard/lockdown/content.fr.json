@@ -1,0 +1,73 @@
+{
+  "id": "lockdown",
+  "locale": "fr",
+  "name": "Lockdown",
+  "description": "Une configuration de jambes en Half Guard issue du système 10th Planet d'Eddie Bravo. Votre jambe extérieure crochète par-dessus sa jambe piégée, vos pieds se croisent et se lacent sous son pied, puis vous étendez pour plaquer sa jambe et lui retirer sa base.",
+  "shortInstruction": "Depuis Half Guard, passez votre jambe extérieure par-dessus la sienne. Croisez les pieds et lacez le pied du bas sous sa cheville. Étendez les deux jambes pour verrouiller l'étirement.",
+  "summary": "Le Lockdown change le fonctionnement du Half Guard en bas. En Half Guard classique, le joueur du dessus peut libérer sa jambe et passer. Ici votre jambe extérieure croise par-dessus sa jambe piégée, vos pieds se croisent dessous et le pied du bas se lace derrière son pied. Quand vous étendez, sa jambe est tirée en arrière et plaquée derrière sa base. Il ne peut plus poser sa hanche, poster sur ce genou ni pousser vers l'avant. Cela vous donne le temps de gagner l'underhook et de lancer l'attaque. Le Lockdown est un carrefour, pas un temps mort. De là, vous pouvez whip up vers Old School, monter dans le Dogfight, ou préparer l'Electric Chair quand sa jambe éloignée s'ouvre.",
+  "whyItWorks": [
+    "Le figure-four tire sa jambe en arrière et derrière sa base. Le joueur du dessus tient en équilibre sur une seule jambe.",
+    "Lacer le pied sous sa cheville garde le verrou fermé quand il essaie de retirer le genou.",
+    "Étendre les jambes crée de l'espace et soulève son poids, ce qui rend l'underhook plus facile à atteindre.",
+    "Sa base disparaît un instant. C'est cet instant qui fait passer le sweep ou le wrestle-up."
+  ],
+  "commonMistakes": [
+    "Croiser les pieds sans les lacer sous son pied. Le verrou glisse dès qu'il tire.",
+    "N'étendre que la jambe intérieure. La jambe extérieure lance l'étirement, la jambe intérieure le verrouille.",
+    "Tenir le Lockdown sans underhook. Les jambes gagnent du temps, les bras gagnent la position.",
+    "Rester à plat sur les deux épaules. Tournez-vous sur le côté pour que le whip up ait où aller."
+  ],
+  "coachingCues": [
+    "Jambe extérieure par-dessus d'abord.",
+    "Lacez le pied, crispez les orteils.",
+    "Étendez pour tirer, pas pour pousser.",
+    "L'underhook est le moteur."
+  ],
+  "safetySummary": [
+    "L'étirement peut charger le genou et la cheville. Appliquez-le lentement et arrêtez si votre partenaire tape.",
+    "N'ajoutez jamais une torsion soudaine sur la jambe piégée. Le Lockdown est un contrôle, pas une clé de genou.",
+    "Relâchez le verrou dès que votre partenaire le demande. Ne le gardez pas à travers le tap."
+  ],
+  "keyCorrections": [
+    "Si le verrou glisse : recroisez et lacez le pied plus profond sous sa cheville, puis crispez les orteils.",
+    "S'il vous aplatit : tournez-vous sur le côté et étendez la jambe extérieure en premier.",
+    "S'il retire l'underhook : re-pumpelez avant d'étendre de nouveau les jambes.",
+    "Si le joueur du dessus se lève : relâchez le verrou, mettez-vous debout et wrestlez up au lieu de rester accroché."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Lacez le figure-four, étendez pour tuer sa base, gagnez l'underhook, puis whip up vers un sweep ou montez dans le Dogfight.",
+    "decisionTree": [
+      {
+        "condition": "Vous pouvez lacer le pied sous sa cheville",
+        "action": "Étendez les deux jambes pour tirer sa jambe piégée en arrière."
+      },
+      {
+        "condition": "Il poste large avec sa jambe éloignée",
+        "action": "Passez le bras libre sous cette cuisse et avancez vers l'Electric Chair."
+      },
+      {
+        "condition": "Il reste bas et lourd",
+        "action": "Prenez l'underhook, whip vos genoux vers ses hanches et montez pour Old School ou le Dogfight."
+      },
+      {
+        "condition": "Il libère la jambe piégée",
+        "action": "Reprenez Half Guard ou Closed Guard et reconstruisez la position."
+      }
+    ],
+    "exitStrategies": [
+      "Si le Lockdown échoue, gardez la connexion Half Guard et passez au Knee Shield.",
+      "S'il se relève, relâchez la jambe et wrestlez up depuis le bas."
+    ]
+  },
+  "moneyDetails": [
+    "Le Lockdown permet de jouer Half Guard même à plat. Il vous donne l'espace et le temps de trouver l'underhook.",
+    "La jambe extérieure lance l'extension. Étendre la jambe intérieure d'abord chasse son pied.",
+    "Utilisez le verrou pour atteindre Old School, le Dogfight et l'Electric Chair. Chacun menace le suivant, c'est pourquoi le joueur du dessus ne peut pas se relâcher."
+  ],
+  "nextStep": "Après le Lockdown, étudiez l'Electric Chair, Dogfight Knee Tap et Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Verrou qui glisse ? Recroisez, lacez plus profond sous la cheville et crispez les orteils avant d'étendre.",
+    "Il vous aplatit ? Sortez du dos et tournez-vous sur le côté d'abord.",
+    "Pas d'underhook ? Pumpelez pour l'obtenir avant de whipper, sinon le sweep ne finira pas."
+  ]
+}

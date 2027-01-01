@@ -78,7 +78,7 @@
   "locale": "fr",
   "description": "Le Power Half Ride utilise une profonde prise croisée sur le bras éloigné combinée à une pression poitrine à poitrine pour aplatir l'adversaire depuis une tortue ou quatre points et exposer le dos.",
   "shortInstruction": "Passez la main sous le bras le plus proche, saisissez le triceps ou l'épaule éloigné. Enfoncez l'épaule dans le tapis tout en marchant vos hanches vers la tête pour l'aplatir. Passez à Back Control au fur et à mesure qu'ils s'effondrent.",
-  "summary": "Le demi-tour de puissance aplatit l'adversaire de la tortue en contrôlant le bras éloigné et en exerçant la pression sur l'épaule, créant ainsi une exposition du dos. Les mécanismes clés sont : la prise transversale profonde (atteint sous le bras le plus proche pour contrôler le bras/l'épaule éloigné), la pression de poitrine à poitrine (votre poids traverse votre poitrine jusqu'au haut du dos) et la marche sur les hanches (vos hanches avancent vers leur tête lorsqu'elles s'effondrent). La moitié de puissance est l’un des systèmes de destruction de tortues avec le pourcentage le plus élevé de lutte.",
+  "summary": "Le demi-tour de puissance aplatit l'adversaire de la tortue en contrôlant le bras éloigné et en exerçant la pression sur l'épaule, créant ainsi une exposition du dos. Les mécanismes clés sont : la prise transversale profonde (atteint sous le bras le plus proche pour contrôler le bras/l'épaule éloigné), la pression de poitrine à poitrine (votre poids traverse votre poitrine jusqu'au haut du dos) et la marche sur les hanches (vos hanches avancent vers leur tête lorsqu'elles s'effondrent). Le Power Half Ride est l’un des systèmes de destruction de tortues avec le pourcentage le plus élevé de lutte.",
   "whyItWorks": [
     "La poignée croisée sur le bras éloigné vous permet de contrôler le haut de leur corps : ils ne peuvent pas se tenir debout ou s'asseoir.",
     "La pression de poitrine à poitrine les pousse vers l'avant, leur supprimant la capacité de s'appuyer sur leurs mains.",
@@ -115,23 +115,23 @@
       },
       {
         "condition": "En phase 3 (retour en arrière)",
-        "action": "une fois à plat, relâchez la poignée transversale et remplacez-la par un seatbelt (bras sur l'épaule la plus éloignée, main près de la hanche). Faites glisser votre genou le plus proche dans la ligne de hanche et fixez Back Control avec des crochets."
+        "action": "une fois à plat, relâchez la poignée transversale et remplacez-la par un seatbelt (bras sur l'épaule la plus éloignée, main près de la hanche). Faites glisser votre genou le plus proche dans la Hip Line et fixez Back Control avec des hooks."
       },
       {
-        "condition": "la moitié de la puissance tombe en panne (ils sont trop forts)",
-        "action": "passez au tour sur griffes ou au tour en spirale - chaque système attaque la tortue sous un angle différent"
+        "condition": "le Power Half Ride tombe en panne (ils sont trop forts)",
+        "action": "passez au Claw Ride ou au Spiral Ride - chaque système attaque la tortue sous un angle différent"
       }
     ],
     "exitStrategies": []
   },
   "moneyDetails": [
     "Le Power Half Ride est l’une des techniques de lutte contre les tortues les plus efficaces : il est simple, fiable et fonctionne à tous les niveaux.",
-    "Maîtriser la moitié de la puissance vous donne une pause tortue difficile à éviter qui ne nécessite pas de force ou de flexibilité exceptionnelle.",
-    "La moitié de puissance vers la prise arrière est une transition de grande valeur qui rapporte 4 points (prise arrière) en IBJJF"
+    "Maîtriser le Power Half Ride vous donne une pause tortue difficile à éviter qui ne nécessite pas de force ou de flexibilité exceptionnelle.",
+    "Le Power Half Ride vers le Back Take est une transition de grande valeur qui rapporte 4 points (Back Take) en IBJJF"
   ],
   "fixItFast": [
     "S'il s'assoit : enfoncez votre poitrine plus fort dans son dos et avancez vos genoux plus loin vers sa tête.",
     "S'ils roulent vers vous : relâchez la poignée et prenez le dos - ne combattez pas la poignée.",
-    "S'ils roulent : suivez et maintenez l'adhérence - la moitié de puissance fonctionne des deux côtés"
+    "S'ils roulent : suivez et maintenez l'adhérence - le Power Half Ride fonctionne des deux côtés"
   ]
 }

@@ -1009,6 +1009,30 @@
     "relatedSkillIds": []
   },
   {
+    "id": "lockdown",
+    "domain": "guard_retention",
+    "level": "beginner",
+    "name": "Lockdown",
+    "tags": [
+      "family:guard",
+      "half-guard",
+      "10th-planet",
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:low",
+      "modern-no-gi"
+    ],
+    "summary": "The Lockdown changes how bottom Half Guard works. In a normal Half Guard the top player can free the leg and pass. Here your outside leg crosses over their trapped leg, your feet cross underneath, and the bottom foot laces behind their foot. When you extend, their leg is stretched back and pinned behind their base. They cannot drop their hip, post that knee or drive forward. That buys you the time to fight for the underhook and start the attack. The Lockdown is a hub, not a stall. From it you can whip up into the Old School sweep, come up into the Dogfight, or set up the Electric Chair when their far leg opens.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "supine-guard-retention"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "octopus-guard-control",
     "domain": "guard_retention",
     "level": "intermediate",
@@ -1346,6 +1370,32 @@
     "relatedSkillIds": []
   },
   {
+    "id": "electric-chair",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Electric Chair",
+    "tags": [
+      "family:guard",
+      "family:leg-lock",
+      "family:compression",
+      "half-guard",
+      "10th-planet",
+      "tier:modern-expansion",
+      "meta:modern-common",
+      "risk:medium",
+      "modern-no-gi"
+    ],
+    "summary": "The Electric Chair is a 10th Planet position that works as both a sweep and a submission. It starts from the Lockdown. With the near leg locked, you take the underhook on that side and whip your knees toward their hips. That lifts them and makes them post wide with the far leg. Now your free arm threads under that far thigh and the leg comes onto your shoulder. Extending the Lockdown while you pull the far leg stretches their legs apart. The stretch hits the groin and inner thigh. Most opponents either tap or roll over, and either way you end up on top. The position is not a leg lock on one joint. The pressure is spread across the hips and both legs, which is also why it needs slow, controlled application.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "lockdown"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
     "id": "imanari-roll",
     "domain": "guard_offense",
     "level": "advanced",
@@ -1436,6 +1486,30 @@
       "modern-no-gi"
     ],
     "summary": "The Rubber Guard works by taking away the opponent's ability to posture inside your closed guard. With no gi grips available, the control comes from a high overhook on one arm plus your own leg across their back. From the base control (Mission Control) the system climbs: your shin walks higher onto their shoulder, your arm swims free when they defend the clamp, and the neck, shoulder, elbow and neck-shoulder line are attacked in sequence (Gogoplata, Omoplata, Armbar, Triangle). The positions are posture-holding tools, not flexibility tricks: once their head is below your chest and their arm is clamped, the leg control is light work.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "closed-guard-posture-control"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "williams-guard",
+    "domain": "guard_offense",
+    "level": "intermediate",
+    "name": "Williams Guard",
+    "tags": [
+      "family:guard",
+      "overhook",
+      "closed-guard",
+      "tier:modern-expansion",
+      "meta:specialized",
+      "risk:low",
+      "modern-no-gi"
+    ],
+    "summary": "The Williams Guard is named after Shawn Williams. It starts like a normal high guard: one arm wraps deep over their arm and one leg climbs onto their back. The difference is the free arm. It reaches under your own shin and grabs the overhooking arm or wrist, so the leg and the overhook lock together into one frame. That frame pins their shoulder down and keeps their head at an angle. They cannot square up, and they cannot stand without carrying your weight. The position is related to Rubber Guard but asks for less flexibility. Your knee only needs to reach your own shoulder. From there the free side attacks: the far armbar, the triangle and the omoplata all open depending on which way they push.",
     "hasVideos": true,
     "hasMicroDetails": false,
     "hasChecklist": false,
@@ -1914,6 +1988,31 @@
     "prerequisiteSkillIds": [
       "side-control-pin",
       "mount-control"
+    ],
+    "nextSkillIds": [],
+    "relatedSkillIds": []
+  },
+  {
+    "id": "kosovo-cradle",
+    "domain": "pins_rides",
+    "level": "intermediate",
+    "name": "Kosovo Cradle",
+    "tags": [
+      "family:pin",
+      "family:wrestling",
+      "family:ride",
+      "risk:medium",
+      "meta:emerging",
+      "modern-no-gi",
+      "group:wrestle_up",
+      "tier:modern-expansion"
+    ],
+    "summary": "The Kosovo Cradle takes the wrestling cradle and builds a system around it. One arm wraps the head or neck, the other hooks behind the knee, and the hands lock. From there you compress: the head comes toward the knee and the opponent loses the space to post or turn away. Gojani teaches entries from Closed Guard, K Guard, mount, Side Control and the back. That range is why the position matters. It is not one move from one position; the same grip works wherever you can reach the head and a leg. The finish can be the turn, the sweep to top, or an attack on the arm and shoulder once the legs are trapped.",
+    "hasVideos": true,
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "prerequisiteSkillIds": [
+      "cradle"
     ],
     "nextSkillIds": [],
     "relatedSkillIds": []

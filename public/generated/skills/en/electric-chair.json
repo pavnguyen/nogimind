@@ -1,0 +1,152 @@
+{
+  "id": "electric-chair",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Electric Chair",
+  "aliases": [
+    "electric chair sweep",
+    "electric chair submission"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "family:compression",
+    "half-guard",
+    "10th-planet",
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "electric chair",
+    "lockdown",
+    "half guard",
+    "groin stretch",
+    "sweep",
+    "10th planet"
+  ],
+  "relatedSkills": [
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    },
+    {
+      "id": "banana-split",
+      "type": "alternative"
+    },
+    {
+      "id": "calf-compression-locks",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "half-guard-bottom"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "dilemma-attacks",
+    "levers",
+    "pressure-direction",
+    "leg-lock-safety-hierarchy"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "half-Guard-wrestler",
+    "leg-lock-safety-first"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If you cannot reach the far thigh: your whip up was too weak, drive your knees toward their hips first.",
+    "If they pull the far leg free: keep the Lockdown and whip up again instead of chasing the leg.",
+    "If they roll over the top of you: follow the roll and come up with the Lockdown still attached, or let go and take top.",
+    "If the stretch is not landing: the shoulder is too far from the hip, walk your shoulder closer to their inner thigh."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "A sweep and submission from the Lockdown. You lock one leg, thread the free arm under their far thigh, put that leg on your shoulder and stretch the two legs apart. If they stay, the hip and groin stretch forces the tap. If they move, you come up on top.",
+  "shortInstruction": "Lockdown first. Get the near-side underhook, whip up, and thread your free arm under their far thigh. Put that leg on your shoulder and extend the Lockdown.",
+  "summary": "The Electric Chair is a 10th Planet position that works as both a sweep and a submission. It starts from the Lockdown. With the near leg locked, you take the underhook on that side and whip your knees toward their hips. That lifts them and makes them post wide with the far leg. Now your free arm threads under that far thigh and the leg comes onto your shoulder. Extending the Lockdown while you pull the far leg stretches their legs apart. The stretch hits the groin and inner thigh. Most opponents either tap or roll over, and either way you end up on top. The position is not a leg lock on one joint. The pressure is spread across the hips and both legs, which is also why it needs slow, controlled application.",
+  "whyItWorks": [
+    "The Lockdown holds one leg stretched behind their base while your arms control the other. Their legs cannot close to defend.",
+    "The whip up lifts their hips and forces the far leg to post wide, which is the opening for your free arm.",
+    "The shoulder drives into the inner thigh while the Lockdown extends the other leg. The two forces pull in opposite directions.",
+    "It is a dilemma. If they stay and defend the stretch, the Lockdown sweeps them over. If they roll, the position turns into top control."
+  ],
+  "commonMistakes": [
+    "Threading the arm under the calf instead of the thigh. The grip slips and there is no shoulder drive.",
+    "Pushing the far leg with the hand instead of putting it on the shoulder. You need the shoulder to stretch the leg.",
+    "Trying the Electric Chair before the whip up. Without their far leg posting wide there is no space to thread the arm.",
+    "Applying the stretch fast. The groin and inner thigh are sensitive, and a sudden pull is where injuries come from."
+  ],
+  "coachingCues": [
+    "Lockdown, underhook, whip up.",
+    "Far thigh on the shoulder.",
+    "Elbow behind the knee.",
+    "Extend slow, let them tap."
+  ],
+  "safetySummary": [
+    "The Electric Chair stretches the groin, hip and inner thigh. Apply it slowly and stop at the first sign of discomfort.",
+    "Never add a sudden twist or drop your weight into the stretch. Control the speed yourself.",
+    "Check the ruleset before you use it in competition. Groin stretches are restricted in some rules.",
+    "If your partner does not tap, ask if they are okay. Do not keep extending to see what happens."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Lockdown, near-side underhook, whip up, far thigh on the shoulder, then stretch against the Lockdown.",
+    "decisionTree": [
+      {
+        "condition": "Their far leg posts wide",
+        "action": "Thread the free arm under the thigh, put it on your shoulder and extend."
+      },
+      {
+        "condition": "They keep the far leg close",
+        "action": "Whip up again to lift their hips, or switch to the Old School sweep."
+      },
+      {
+        "condition": "They roll over to escape the stretch",
+        "action": "Keep the Lockdown and follow them up to top control."
+      },
+      {
+        "condition": "They stand or free the Lockdown",
+        "action": "Release the stretch and recover Half Guard or wrestle up."
+      }
+    ],
+    "exitStrategies": [
+      "If the Lockdown breaks, let go of the far leg and recover Half Guard.",
+      "If the sweep lands, settle top position before you chase another submission."
+    ]
+  },
+  "moneyDetails": [
+    "Use the Electric Chair when the top player posts wide with the far leg. A narrow base is the entry, not the finish.",
+    "The Lockdown does half the work. Keep it extended while your shoulder stretches the other leg.",
+    "Drill the whip up before you drill the finish. Most failed Electric Chairs never got the far leg up in the first place."
+  ],
+  "nextStep": "After the Electric Chair, study the Lockdown, Dogfight Knee Tap and Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Can't reach the thigh? Whip up harder before you reach.",
+    "Leg slips off the shoulder? Pull the thigh closer and drive the elbow under the knee.",
+    "They roll? Follow the roll with the Lockdown and come up on top."
+  ]
+}

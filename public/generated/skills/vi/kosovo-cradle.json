@@ -1,0 +1,151 @@
+{
+  "id": "kosovo-cradle",
+  "domain": "pins_rides",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Kosovo Cradle",
+  "aliases": [
+    "kosovo cradle system",
+    "cradle system"
+  ],
+  "tags": [
+    "family:pin",
+    "family:wrestling",
+    "family:ride",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "tier:modern-expansion"
+  ],
+  "keywords": [
+    "kosovo cradle",
+    "cradle",
+    "head and knee",
+    "compression",
+    "anthony gojani",
+    "modern no-gi"
+  ],
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-pin",
+      "type": "supporting"
+    },
+    {
+      "id": "power-half-ride",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-top",
+    "turtle-top",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "ride-vs-pin-vs-submission",
+    "head-position",
+    "pressure-direction",
+    "control-before-submission"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "cradle"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Nếu tay họ thoát ra: grip của bạn lỏng, đan lại tay mình trước khi xoay tiếp.",
+    "Nếu họ không chịu xoay: đầu gối bạn xa hông họ quá, siết đầu sát gối hơn và ép bằng ngực.",
+    "Nếu họ trượt ra phía sau: grip quá nông, nắm chân sát gối hơn và khép khoảng trống."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "vi",
+  "description": "Hệ thống cradle nổi tiếng từ Anthony Gojani. Bạn kẹp đầu và một chân đối thủ bằng hai tay đan nhau, siết chúng lại gần nhau, rồi dùng lực ép đó để xoay người ta hoặc mở tấn công.",
+  "shortInstruction": "Đan tay quanh đầu và chân họ. Siết đầu về phía gối, rồi xoay hoặc leo lên trên.",
+  "summary": "Kosovo Cradle lấy kỹ thuật cradle của đấu vật làm nền rồi xây thành cả hệ thống. Một tay vòng quanh đầu hoặc cổ, tay kia móc sau gối, hai bàn tay khóa vào nhau. Từ đó bạn ép: đầu tiến về phía gối và đối thủ mất khoảng trống để chống hoặc xoay đi. Gojani dạy vào vị trí này từ Closed Guard, K Guard, mount, Side Control và phía sau lưng. Chính sự rộng đó làm nên giá trị của nó: cùng một grip dùng được ở nhiều vị trí, không phải một đòn chỉ có ở một chỗ. Kết thúc có thể là xoay người ta, sweep lên trên, hoặc tấn công tay và vai khi chân đã bị khóa.",
+  "whyItWorks": [
+    "Khóa đầu với gối làm mất điểm trụ. Khi hai đầu bị buộc lại, họ không thể đẩy người lên hay xoay hông.",
+    "Grip đan tay rất khó gỡ. Hai tay bạn khóa quanh chính mình, không phải nắm tay áo hay cổ tay để rồi bị tuột.",
+    "Ép làm họ gọn lại. Khi đầu về gần gối, vai và hông họ gập, khoảng trống đủ để xoay mở ra.",
+    "Một grip dùng được từ guard, từ trên và từ sau lưng, nên bạn không phải học một dạng mới cho từng vị trí."
+  ],
+  "commonMistakes": [
+    "Khóa tay mà vẫn hở giữa đầu và gối. Không có lực siết thì không có gì giữ họ lại.",
+    "Cố xoay trước khi khóa xong grip. Khóa cradle trước, rồi mới di chuyển.",
+    "Chỉ kéo bằng tay thay vì siết vào trong bằng khuỷu và ngực.",
+    "Vội tấn công tay khi chưa kiểm soát chân. Xoay trước, kết thúc sau."
+  ],
+  "coachingCues": [
+    "Đầu về gối.",
+    "Khóa tay trước khi di chuyển.",
+    "Siết bằng khuỷu.",
+    "Xoay xong mới leo lên."
+  ],
+  "safetySummary": [
+    "Lực ép đi qua cổ và xương sườn. Hãy ép chậm và để bạn tập tap sớm.",
+    "Không giật hay xoay mạnh đầu. Cradle là kiểm soát, không phải đòn khóa cổ.",
+    "Cẩn thận lực ép sườn khi kết thúc từ trên. Thả ngay khi bạn tập tap."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Kẹp đầu và một chân, khóa tay, ép hai đầu lại gần nhau, rồi xoay hoặc leo lên tấn công.",
+    "decisionTree": [
+      {
+        "condition": "Bạn với được đầu và gối xa",
+        "action": "Khóa cradle, siết đầu về gối, xoay họ nghiêng lên hông."
+      },
+      {
+        "condition": "Họ chống tay để cản cú xoay",
+        "action": "Giữ lực siết và xoay về phía cánh tay đang chống. Cú chống tay thành điểm nắm cho cú xoay."
+      },
+      {
+        "condition": "Họ xoay lên hông và giấu tay",
+        "action": "Leo lên trên khi cradle vẫn còn khóa, rồi ổn định Side Control hoặc hoàn tất cú xoay."
+      },
+      {
+        "condition": "Họ quá khỏe để gập lại",
+        "action": "Thả ra và vào Cradle hoặc Power Half Ride từ góc sạch hơn."
+      }
+    ],
+    "exitStrategies": [
+      "Nếu cradle bị gỡ, lấy lại chest-to-chest hoặc tách ra thay vì giữ grip lỏng.",
+      "Nếu cú xoay chững lại, chỉ chuyển sang tấn công tay sau khi chân đã bị khóa."
+    ]
+  },
+  "moneyDetails": [
+    "Dùng cradle khi posture của họ đã bị phá hoặc họ di chuyển chậm. Grip cần đầu và gối ở gần nhau.",
+    "Lực siết đến từ khuỷu, không phải bàn tay. Nếu tay mỏi rần, bạn đang giữ chứ chưa ép.",
+    "Entry từ K Guard là đường hiện đại hữu dụng nhất: chân họ đã rời thảm nên gối rất dễ với."
+  ],
+  "nextStep": "Sau Kosovo Cradle, học tiếp Cradle, Side Control Pin và K Guard Entry.",
+  "fixItFast": [
+    "Grip lỏng? Đan lại tay quanh cẳng tay mình trước khi xoay tiếp.",
+    "Họ cứ chống tay? Giữ lực siết và xoay về phía tay đang chống.",
+    "Họ giấu tay? Leo lên trên và hoàn tất cú xoay trước khi săn tay."
+  ]
+}

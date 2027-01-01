@@ -1,61 +1,69 @@
 {
   "id": "octopus-guard-sweep",
   "locale": "fr",
-  "name": "Poulpe Guard Balayage",
-  "description": "Balayez depuis la pieuvre Guard en tirant la hanche la plus éloignée de l'adversaire sur votre angle d'assise lorsqu'il poste mal ou qu'il engage son poids vers l'avant.",
-  "shortInstruction": "Tirez la hanche la plus éloignée, bloquez la jambe la plus proche, traversez l'angle et balayez-la sur votre corps.",
-  "summary": "Le balayage de la pieuvre Guard exploite la pression vers l'avant de l'adversaire lorsqu'il tente de passer. Alors qu'ils déposent leur poids vers l'avant, vous tirez leur hanche la plus éloignée sur votre corps tout en bloquant leur jambe la plus proche avec votre corps. La combinaison du fait de tirer leur poids vers l’avant et de bloquer leur base crée un puissant balayage rotatif qui les renverse sur le dos. Ce balayage fonctionne particulièrement bien contre les adversaires qui tentent de briser votre pieuvre Guard avec pression.",
+  "name": "Octopus Guard Sweep",
+  "description": "Le sweep lancé depuis l'Octopus Guard. Vous tirez la hanche éloignée de l'adversaire sur votre angle quand il poste mal ou qu'il pousse son poids vers l'avant.",
+  "shortInstruction": "Tirez la hanche éloignée, bloquez la jambe proche, passez par l'angle et faites-le rouler par-dessus votre corps.",
+  "summary": "L'Octopus Guard Sweep utilise la pression vers l'avant de l'adversaire au moment où il essaie de passer. Pendant qu'il pose son poids devant, vous tirez sa hanche éloignée sur votre corps et vous bloquez sa jambe proche avec la vôtre. Tirer son poids d'un côté et bloquer sa base de l'autre crée une rotation qui le renverse sur le dos. Le sweep marche surtout contre les adversaires qui essaient de casser votre Octopus Guard avec de la pression. S'ils restent légers et reculent, il n'y a rien à utiliser : passez à une autre attaque.",
   "whyItWorks": [
-    "Lorsqu’ils s’engagent à passer, leur poids bouge déjà – il suffit de le rediriger avec la traction de la hanche.",
-    "Bloquer leur jambe proche avec votre cadre supprime leur capacité à sortir du balayage.",
-    "La traction au loin crée un élan de rotation auquel ils ne peuvent pas résister sans abandonner la passe.",
-    "Principe de Danaher : utilisez leur pression vers l'avant contre eux - tirez-les là où ils vont déjà."
+    "Quand il s'engage pour passer, son poids bouge déjà. Il suffit de le rediriger avec la traction sur la hanche.",
+    "Bloquer la jambe proche avec votre jambe lui enlève la possibilité de sortir du sweep.",
+    "La traction sur la hanche crée un élan de rotation. Il ne peut pas y résister sans abandonner la passe.",
+    "La pression qu'il met vers l'avant devient votre moteur. Vous tirez dans la direction où il va déjà."
   ],
   "commonMistakes": [
-    "En tirant la hanche sans bloquer la jambe la plus proche, ils sortiront simplement du balayage.",
-    "Tirer avec le bras uniquement au lieu d’utiliser la rotation complète de votre corps – le balayage vient des hanches et non du bras.",
-    "Essayer de balayer quand ils ont une bonne base (poids en arrière) – le balayage des poulpes nécessite une pression vers l’avant.",
-    "Lâcher l'enveloppement de la hanche pendant le balayage - vous avez besoin de l'enveloppement pour contrôler leur rotation."
+    "Tirer la hanche sans bloquer la jambe proche. Il sort du sweep sans effort.",
+    "Tirer seulement avec le bras au lieu de tourner tout le corps. Le sweep vient des hanches, pas du bras.",
+    "Lancer le sweep quand il a une bonne base, poids en arrière. L'Octopus Guard a besoin de sa pression vers l'avant.",
+    "Lâcher la prise sur la hanche pendant le sweep. C'est elle qui contrôle sa rotation."
   ],
   "coachingCues": [
-    "Tirez la hanche, bloquez la jambe, passez.",
-    "Sentez leur poids s'engager - c'est votre déclencheur.",
-    "Le balayage est une rotation et non une portance.",
-    "S'ils sont légers sur vous, le balayage des poulpes ne fonctionnera pas – passez à une attaque différente."
+    "Tirez la hanche, bloquez la jambe.",
+    "Sentez son poids avancer : c'est le signal.",
+    "Le sweep est une rotation, pas un soulèvement.",
+    "S'il reste léger, changez d'attaque."
   ],
   "safetySummary": [
-    "Ne faites pas tourner la hanche ou le bas du dos lorsque vous tirez sur le balai – utilisez une rotation contrôlée et non un couple.",
-    "Gardez votre tête éloignée de la chute de son corps pour éviter tout contact avec la tête.",
-    "Lorsqu’ils atterrissent, protégez vos propres jambes pour éviter qu’elles ne soient coincées sous leur poids."
+    "Ne forcez pas la rotation de votre hanche ou de votre bas du dos pendant le sweep. Tournez le corps de façon contrôlée.",
+    "Gardez la tête à l'écart de sa chute pour éviter un contact tête contre tête.",
+    "Quand il tombe, protégez vos propres jambes pour qu'elles ne restent pas coincées sous son poids."
   ],
   "keyCorrections": [
-    "S'ils ne tombent pas, vous n'avez pas bloqué leur jambe proche : recadrez la jambe avant de tirer.",
-    "S'ils s'affichent, votre angle était trop lent – ​​accélérez la traction et la rotation.",
-    "S'ils partent en arrière, passez à une prise arrière au lieu de forcer le balayage."
+    "S'il ne tombe pas : votre jambe ne bloque pas la sienne, recalez la jambe avant de tirer.",
+    "S'il poste pour rester debout : votre angle était trop lent, accélérez la traction et la rotation.",
+    "S'il recule : passez à l'Octopus Back Take au lieu de forcer le sweep."
   ],
   "systemLogic": {
-    "corePrinciple": "Octopus Guard contrôle établi → l'adversaire s'engage vers l'avant → tirez la hanche la plus éloignée sur le corps → bloquez la jambe proche avec le cadre → faites-le pivoter sur votre cadre → atterrissez en Side Control ou Mount.",
+    "corePrinciple": "Octopus Guard établi, puis l'adversaire pousse vers l'avant. Tirez sa hanche éloignée sur votre corps, bloquez la jambe proche, faites-le passer par-dessus votre cadre et finissez en Side Control ou en Mount.",
     "decisionTree": [
       {
-        "condition": "Application générale",
-        "action": "Si vous résistez, effectuez le balayage en tirant vers l'arrière, relâchez l'enveloppement de la hanche éloignée et wrestle up à la place."
+        "condition": "Il pousse vers l'avant pour passer",
+        "action": "Tirez la hanche éloignée et bloquez la jambe proche avec votre jambe supérieure."
       },
       {
-        "condition": "Le balayage du poulpe fonctionne mieux lorsque",
-        "action": "ils pensent qu'ils passent, leur élan vers l'avant est le moteur."
+        "condition": "Il donne un post pour rester debout",
+        "action": "Gardez la traction et tournez plus vite. Le post devient un point d'appui pour le sweep."
+      },
+      {
+        "condition": "Il résiste et recule",
+        "action": "Lâchez la prise sur la hanche éloignée et wrestlez up, ou passez à l'Octopus Back Take."
       }
+    ],
+    "exitStrategies": [
+      "Si le sweep échoue, reprenez Octopus Guard et attendez la prochaine poussée vers l'avant.",
+      "Après le sweep, posez Side Control ou Knee On Belly tout de suite pour ne pas le laisser revenir."
     ]
   },
   "moneyDetails": [
-    "La traction sur la hanche lointaine doit être une traction rotationnelle sur votre poitrine, et non une traction directe vers vous.",
-    "Bloquez leur genou proche avec votre jambe supérieure pendant que vous tirez – c'est le point pivot du balayage.",
-    "Enfoncez votre épaule dans la hanche pendant que vous tirez – cela ajoute une force de rotation au balayage.",
-    "Après le balayage, établissez immédiatement Side Control ou knee-on-belly, ne les laissez pas revenir en arrière."
+    "La traction sur la hanche éloignée est une traction en rotation sur votre poitrine, pas un tirage droit vers vous.",
+    "Bloquez son genou proche avec votre jambe du dessus pendant que vous tirez. C'est le point de pivot du sweep.",
+    "Enfoncez votre épaule dans sa hanche pendant la traction pour ajouter de la rotation.",
+    "Après le sweep, établissez Side Control ou Knee On Belly immédiatement. Ne le laissez pas se relever."
   ],
-  "nextStep": "Après le balayage de la pieuvre, apprenez la prise arrière de la pieuvre Guard pour attaquer les adversaires qui défendent le balayage.",
+  "nextStep": "Après l'Octopus Guard Sweep, apprenez l'Octopus Back Take pour punir les adversaires qui défendent le sweep.",
   "fixItFast": [
-    "Vous ne pouvez pas les arrêter ? Votre bloc de jambe est incorrect : assurez-vous que votre jambe repose sur le genou le plus proche et non sur la cuisse.",
-    "Ils publient ? Le balayage était trop lent – ​​tirez plus vite et avec plus de rotation.",
-    "Ils se retirent ? Relâchez le Guard et le wrestle up – ne poursuivez pas un adversaire en retraite."
+    "Il ne bascule pas ? Votre blocage de jambe est mal placé : votre jambe doit être sur son genou proche, pas sur sa cuisse.",
+    "Il poste à chaque fois ? Le sweep était trop lent : tirez plus vite et tournez davantage.",
+    "Il recule ? Lâchez et wrestlez up. Ne poursuivez pas un adversaire qui recule."
   ]
 }

@@ -1,0 +1,160 @@
+{
+  "id": "williams-guard",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Williams Guard",
+  "aliases": [
+    "williams guard",
+    "shoulder pin guard",
+    "shawn williams guard"
+  ],
+  "tags": [
+    "family:guard",
+    "overhook",
+    "closed-guard",
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "williams guard",
+    "shoulder pin",
+    "high overhook",
+    "closed guard",
+    "armbar",
+    "triangle",
+    "omoplata"
+  ],
+  "relatedSkills": [
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "triangle-system",
+      "type": "chain"
+    },
+    {
+      "id": "omoplata-system",
+      "type": "chain"
+    },
+    {
+      "id": "rubber-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "clamp-guard-control",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "control-before-submission",
+    "angle-creation",
+    "head-position",
+    "dilemma-attacks"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "submission-chain-hunter",
+    "Guard-retention-specialist"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "Si l'overhook glisse : la prise était superficielle, re-pumpelez plus profond avant de monter la jambe.",
+    "S'il se redresse : vos hanches sont à plat, sortez la hanche sur le côté et remettez le tibia sur la ligne des épaules.",
+    "S'il garde le bras libre collé au corps : passez de l'Armbar au Triangle ou à l'Omoplata.",
+    "S'il pousse vers l'avant par-dessus votre cadre : laissez la jambe passer et reprenez la garde avant de revenir."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "fr",
+  "description": "Un high Closed Guard bâti sur un overhook profond. Votre tibia du même côté monte haut sur son dos et votre bras libre passe sous ce tibia pour verrouiller l'overhook. L'épaule est plaquée, l'adversaire doit donc porter votre poids pendant que vous attaquez.",
+  "shortInstruction": "Depuis Closed Guard, prenez un overhook profond. Sortez la hanche et montez la jambe du même côté haut sur son dos. Passez le bras sous votre tibia et attrapez votre bras en overhook. Gardez l'avant-bras en travers de sa tête et attaquez.",
+  "summary": "Le Williams Guard porte le nom de Shawn Williams. Il commence comme un high guard classique : un bras s'enroule profondément autour de son bras, une jambe monte sur son dos. La différence tient au bras libre. Il passe sous votre propre tibia et attrape votre bras ou votre poignet en overhook. Jambe et overhook deviennent un seul cadre verrouillé. Ce cadre plaque son épaule et garde sa tête de travers. Il ne peut plus se remettre droit et ne peut pas se lever sans porter tout votre poids. La position est proche du Rubber Guard mais demande moins de souplesse : votre genou n'a qu'à atteindre votre épaule. Ensuite le côté libre attaque : Armbar éloigné, Triangle et Omoplata s'ouvrent selon le sens dans lequel il pousse.",
+  "whyItWorks": [
+    "Le bras libre sous votre tibia unit l'overhook et la jambe en un cadre verrouillé. Une seule prise ne suffit pas à le décrocher.",
+    "Son épaule reste plaquée, sa posture ne revient pas. Pour se lever, il devrait soulever tout votre corps.",
+    "Vos hanches restent d'un côté avec un angle. Cet angle rend l'Armbar et le Triangle disponibles sans mouvement de plus.",
+    "L'avant-bras en travers de la tête l'empêche de tourner le visage vers votre côté libre et de remettre les épaules droites."
+  ],
+  "commonMistakes": [
+    "Prendre un overhook superficiel. Votre bras doit s'enrouler profondément, sinon son épaule se libère avant que la jambe arrive.",
+    "Poser la jambe au milieu du dos. Le tibia doit rester haut, sur la ligne des épaules, sinon le cadre ne sert à rien.",
+    "Rester à plat sur les deux hanches. Sans angle, la position n'est qu'un high guard bloqué.",
+    "Lâcher la prise sous le tibia pour courir après une attaque trop tôt. Re-verrouillez le cadre d'abord."
+  ],
+  "coachingCues": [
+    "Overhook profond d'abord.",
+    "Genou vers votre épaule.",
+    "Attrapez votre bras sous le tibia.",
+    "Restez sur le côté, gardez l'angle."
+  ],
+  "safetySummary": [
+    "La prise met de la pression sur son épaule. Appliquez l'Armbar et l'Omoplata lentement et laissez votre partenaire taper tôt.",
+    "S'il vous stacke fort, lâchez la jambe et reprenez Closed Guard au lieu de tenir le cadre sous une lourde charge.",
+    "Attention à son coude libre quand vous raccourcissez l'Armbar. Ne le faites jamais tomber sur le bras."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Overhook profond, jambe haut sur le dos, bras libre sous votre tibia, épaule plaquée. Puis attaquez le bras que son côté libre laisse ouvert.",
+    "decisionTree": [
+      {
+        "condition": "Son bras libre poste au sol ou passe par-dessus votre corps",
+        "action": "Montez la jambe et prenez l'Armbar éloigné."
+      },
+      {
+        "condition": "Il colle son bras libre contre sa poitrine",
+        "action": "Passez le tibia sur la ligne du cou et fermez le Triangle."
+      },
+      {
+        "condition": "Il pousse vers l'avant pour vous stacker",
+        "action": "Laissez le cadre tourner, sortez la hanche et faites-le pencher avec l'Omoplata."
+      },
+      {
+        "condition": "L'overhook ou la jambe se libère",
+        "action": "Reprenez Closed Guard et refaites l'entrée."
+      }
+    ],
+    "exitStrategies": [
+      "Si la position est perdue, reprenez Closed Guard avant de courir après la soumission.",
+      "S'il se lève, gardez l'overhook et passez au sweep depuis Closed Guard ou ramenez-le au sol."
+    ]
+  },
+  "moneyDetails": [
+    "La garde tient parce que la jambe et le bras forment un seul bloc. Si une pièce est lâche, corrigez-la avant d'attaquer.",
+    "L'entrée part souvent d'une posture cassée ou après avoir écarté son cadre. L'overhook et la jambe arrivent au même tempo.",
+    "Utilisez votre côté libre comme côté d'attaque. L'épaule piégée n'est pas une cible.",
+    "Comparez avec le Rubber Guard au moment de choisir. Le Williams Guard échange la jambe dans le dos contre un cadre d'épaule plus serré et moins de souplesse exigée."
+  ],
+  "nextStep": "Après le Williams Guard, étudiez l'Armbar System, le Triangle System et l'Omoplata System.",
+  "fixItFast": [
+    "Overhook qui glisse ? Re-pumpelez plus profond et re-verrouillez la prise sous votre tibia.",
+    "Il redresse la posture ? Sortez la hanche pour que le tibia reste haut sur la ligne des épaules.",
+    "Bras libre collé ? Passez au Triangle ou à l'Omoplata au lieu de forcer l'Armbar."
+  ]
+}

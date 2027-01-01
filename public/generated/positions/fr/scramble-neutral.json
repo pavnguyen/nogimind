@@ -17,12 +17,12 @@
   "description": "Un moment de transition où aucun joueur n’a encore un contrôle clair ; les priorités sont la position de tête, le contrôle des hanches, la position intérieure et la sécurité.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Scramble neutre avec la position de tête, la position intérieure et une pression orientée.",
-    "Gagner la course tête-hanches et aller vers un ride, un passage ou le contrôle du dos.",
+    "Gagner la course tête-hanches et aller vers un ride, un passage ou le Back Control.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
     "Le joueur du dessous veut survivre en Scramble neutre avec des cadres, du Pummeling ou le bon angle.",
-    "Éviter d’exposer le cou, le dos ou la ligne du genou pendant la récupération de la base.",
+    "Éviter d’exposer le cou, le dos ou la Knee Line pendant la récupération de la base.",
     "Reconnaître les signaux de danger tôt au lieu d’attendre que la position se stabilise."
   ],
   "controlPoints": [
@@ -32,7 +32,7 @@
   ],
   "escapePriorities": [
     "Priorité de sortie : En cas de doute, protéger le cou, le dos et les jambes, puis réinitialiser la base.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
@@ -50,7 +50,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

@@ -61,7 +61,7 @@
   "summary": "Lối thoát Mount sử dụng cầu nối theo trình tự để tạo khoảng trống, đặt khuỷu tay để chặn crossface và lối thoát hông để khôi phục Guard hoặc vị trí tấm chắn đầu gối. Hệ thống thưởng cho thời gian hơn là sự bùng nổ.",
   "whyItWorks": [
     "Một cây cầu đúng lúc sẽ dồn trọng lượng đối phương lên tay họ, tạo cơ hội để đưa cùi chỏ vào",
-    "Sự kết nối khuỷu tay với đầu gối tạo ra một khung cấu trúc ngăn chặn đối thủ đè bẹp bạn lần nữa",
+    "Sự kết nối khuỷu tay với đầu gối tạo ra một khung cấu trúc ngăn chặn đối thủ làm phẳng bạn lần nữa",
     "Hip thoát ra sau khi cây cầu duy trì khoảng cách và từ chối khả năng thiết lập lại mức cao của họ Mount",
     "Xoay người về phía bạn trước khi thoát sẽ sử dụng sự liên kết mạnh mẽ nhất của bộ xương để chống lại áp lực tối đa của họ"
   ],
@@ -79,7 +79,7 @@
   "safetySummary": [
     "Việc thoát Mount bằng cầu nối nổ trong không gian hạn chế có thể vô tình gây ra va chạm vào đầu",
     "Đừng bắt cầu nếu bạn cảm thấy đối phương đã cô lập cánh tay bạn trong Armbar",
-    "Thư giãn và thở khi bị đè bẹp - việc bắc cầu hoảng loạn sẽ tiêu tốn oxy và khiến tư thế trở nên tồi tệ hơn"
+    "Thư giãn và thở khi bị làm phẳng - việc bắc cầu hoảng loạn sẽ tiêu tốn oxy và khiến tư thế trở nên tồi tệ hơn"
   ],
   "systemLogic": {
     "corePrinciple": "Mount thoát theo trình tự ba bước: khung + cầu → khuỷu tay → thoát hông về phía kết nối đầu gối-khuỷu tay. Mỗi bước sẽ thiết lập bước tiếp theo, bắc cầu tải trọng về phía trước, Pummeling ở khuỷu tay chặn crossface và khuỷu tay đầu gối tạo khung cho Guard.",
@@ -101,7 +101,7 @@
         "action": "Bảo vệ lưng bạn ngay lập tức bằng cách nằm nghiêng và giữ cánh tay gần ngang bụng. Đừng quay lưng lại với họ."
       },
       {
-        "condition": "Đối thủ lại đè bẹp bạn sau cây cầu",
+        "condition": "Đối thủ lại làm phẳng bạn sau cây cầu",
         "action": "Cú đánh khuỷu tay bạn quá nông - hãy tập trung vào việc đưa khuỷu tay vượt qua đường hông họ trước khi thực hiện động tác thoát hông."
       }
     ],
@@ -118,7 +118,7 @@
   ],
   "fixItFast": [
     "Nếu bạn không thể đưa khuỷu tay vào: kéo mạnh hơn về một bên, sau đó đổi hướng đột ngột để tạo khoảng trống cho phía cánh tay bị kẹt",
-    "Nếu họ lại đè bẹp bạn sau cây cầu: cú đánh khuỷu tay bạn quá nông. Tập trung vào việc đưa khuỷu tay qua đường hông họ",
+    "Nếu họ lại làm phẳng bạn sau cây cầu: cú đánh khuỷu tay bạn quá nông. Tập trung vào việc đưa khuỷu tay qua đường hông họ",
     "Nếu họ chuyển sang kỹ thuật Mount: hãy bảo vệ lưng ngay lập tức bằng cách nằm nghiêng và giữ cánh tay gần ngang bụng"
   ]
 }

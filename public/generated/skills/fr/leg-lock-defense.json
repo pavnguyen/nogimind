@@ -65,9 +65,9 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Reconnaître et échapper aux blocages de jambes : cachez le talon, dégagez la ligne du genou, tournez dans la bonne direction et tapez tôt en cas de besoin. La défense par verrouillage des jambes est l'intégration de tous les principes d'évasion de la ligne du genou dans un système défensif complet contre toutes les attaques courantes des jambes.",
-  "shortInstruction": "Talon au fessier, créez une distance entre les hanches, dégagez le crochet secondaire, tournez vers la jambe libre et tapez dès que vous ressentez un couple de rotation sur le genou.",
-  "summary": "La défense de verrouillage des jambes couvre tout le spectre des réponses défensives contre toutes les attaques majeures des jambes : Heel Hooks (intérieur et extérieur), Ankle Lock droits, barres de genoux, prises d'orteils et Calf Slicers. Le système intègre une mécanique d'évasion de la ligne du genou avec des compteurs spécifiques à la soumission. La règle universelle : si votre genou est isolé et votre talon contrôlé, privilégiez la fuite. Si votre genou est isolé et que le talon est déjà exposé, privilégiez le tap.",
+  "description": "Reconnaître et échapper aux blocages de jambes : cachez le talon, dégagez la Knee Line, tournez dans la bonne direction et tapez tôt en cas de besoin. La défense par verrouillage des jambes est l'intégration de tous les principes d'évasion de la Knee Line dans un système défensif complet contre toutes les attaques courantes des jambes.",
+  "shortInstruction": "Talon au fessier, créez une distance entre les hanches, dégagez le hook secondaire, tournez vers la jambe libre et tapez dès que vous ressentez un couple de rotation sur le genou.",
+  "summary": "La défense de verrouillage des jambes couvre tout le spectre des réponses défensives contre toutes les attaques majeures des jambes : Heel Hooks (intérieur et extérieur), Ankle Lock droits, barres de genoux, prises d'orteils et Calf Slicers. Le système intègre une mécanique d'évasion de la Knee Line avec des compteurs spécifiques à la soumission. La règle universelle : si votre genou est isolé et votre talon contrôlé, privilégiez la fuite. Si votre genou est isolé et que le talon est déjà exposé, privilégiez le tap.",
   "whyItWorks": [
     "Le cache-talon supprime la poignée nécessaire à la finition Heel Hook, sans rotation du talon, le Heel Hook ne peut pas générer le couple nécessaire",
     "La séparation des hanches s'applique à toutes les attaques de jambes, car chaque verrouillage de jambe nécessite une proximité de hanche pour générer un effet de levier final.",
@@ -98,7 +98,7 @@
     "decisionTree": [
       {
         "condition": "Défense Heel Hook : dissimulation du talon",
-        "action": "séparation des hanches → crochet secondaire dégagé → rotation vers la jambe libre. Cette séquence fonctionne à la fois pour les Heel Hook intérieurs et extérieurs avec des ajustements de position mineurs"
+        "action": "séparation des hanches → hook secondaire dégagé → rotation vers la jambe libre. Cette séquence fonctionne à la fois pour les Heel Hook intérieurs et extérieurs avec des ajustements de position mineurs"
       },
       {
         "condition": "Défense droite Ankle Lock : pointez votre pied (flexion plantaire) pour protéger la cheville, saisissez sa manche pour l'empêcher de tirer votre pied, entourez votre pied vers sa hanche la plus éloignée tout en étendant votre jambe. Ne cachez pas le talon",

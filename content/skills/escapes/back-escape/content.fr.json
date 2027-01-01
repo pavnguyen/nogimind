@@ -3,24 +3,24 @@
   "locale": "fr",
   "name": "Retour Évasion",
   "description": "Échappez-vous du dos en remportant le combat à main levée, en glissant la ligne d'épaule et en vous tournant vers Guard ou vers le haut.",
-  "shortInstruction": "Contrôlez la main qui s'étouffe, laissez tomber l'épaule au-delà de la ligne des hanches, créez un crochet et transformez-vous en Guard ou levez-vous.",
-  "summary": "L'évasion arrière nécessite d'abord de gagner le combat à main, puis de créer de l'espace en laissant tomber l'épaule coincée sous la ligne des hanches de l'adversaire. Une branche systématique : combat à la main → glissade d'épaule → retrait d'un seul crochet → virage ou redressement.",
+  "shortInstruction": "Contrôlez la main qui s'étouffe, laissez tomber l'épaule au-delà de la Hip Line, créez un hook et transformez-vous en Guard ou levez-vous.",
+  "summary": "L'évasion arrière nécessite d'abord de gagner le combat à main, puis de créer de l'espace en laissant tomber l'épaule coincée sous la Hip Line de l'adversaire. Une branche systématique : combat à la main → glissade d'épaule → retrait d'un seul hook → virage ou redressement.",
   "whyItWorks": [
     "Contrôler la main qui s'étouffe arrête la principale menace de finition avant de travailler à l'évasion.",
-    "Abaisser l'épaule sous la ligne des hanches supprime leur contrôle structurel principal - la connexion côte-dos",
-    "Retirer un crochet à la fois est plus réalisable que d’essayer de se débarrasser des deux simultanément",
+    "Abaisser l'épaule sous la Hip Line supprime leur contrôle structurel principal - la connexion côte-dos",
+    "Retirer un hook à la fois est plus réalisable que d’essayer de se débarrasser des deux simultanément",
     "Se tourner vers eux plutôt que de s'en éloigner réduit le risque d'exposer à nouveau le dos lors de la tentative d'évasion"
   ],
   "commonMistakes": [
     "Combattre le corps Triangle au lieu de la main qui s'étouffe, vous pouvez survivre au corps Triangle mais pas à l'étouffement",
     "Se détourner de l'adversaire (donnant l'autre côté du cou) au lieu de se tourner vers sa poitrine",
-    "Utiliser les deux mains sur la main qui s'étouffe et laisser le crochet le plus proche complètement incontrôlé",
+    "Utiliser les deux mains sur la main qui s'étouffe et laisser le hook le plus proche complètement incontrôlé",
     "Attendre trop longtemps : plus ils ont le dos long, plus leur seatbelt est serré et plus la fuite est difficile"
   ],
   "coachingCues": [
     "Combattez à la main d'abord, toujours",
-    "Épaule sous la ligne des hanches",
-    "Un crochet à la fois"
+    "Épaule sous la Hip Line",
+    "Un hook à la fois"
   ],
   "safetySummary": [
     "Le rear-naked choke s'allume rapidement : si vous sentez la mâchoire s'ouvrir, tapez et réinitialisez avant de perdre connaissance.",
@@ -29,7 +29,7 @@
   ],
   "keyCorrections": [],
   "systemLogic": {
-    "corePrinciple": "L'évasion arrière suit une séquence en quatre étapes : combat de mains (contrôle de la main qui s'étouffe) → glissement de l'épaule (chute de l'épaule coincée sous la ligne des hanches) → retrait du crochet (dégagement d'un crochet à la fois) → retournement ou redressement",
+    "corePrinciple": "L'évasion arrière suit une séquence en quatre étapes : combat de mains (contrôle de la main qui s'étouffe) → glissement de l'épaule (chute de l'épaule coincée sous la Hip Line) → retrait du hook (dégagement d'un hook à la fois) → retournement ou redressement",
     "decisionTree": [
       {
         "condition": "Dans la phase de combat manuel",
@@ -56,7 +56,7 @@
   ],
   "fixItFast": [
     "Si vous ne parvenez pas à atteindre la main qui s'étouffe : coincez sa manche contre votre poitrine en cachant votre menton et en la décollant avec la main opposée.",
-    "Si vous retirez un crochet mais qu'ils le remplacent immédiatement : gardez la jambe dégagée largement affichée et ne la laissez pas se réengager.",
+    "Si vous retirez un hook mais qu'ils le remplacent immédiatement : gardez la jambe dégagée largement affichée et ne la laissez pas se réengager.",
     "S'ils vous aplatissent à plat ventre par l'arrière : protégez votre cou, mettez-vous à genoux et utilisez le stand-up mur/lutte plutôt que de rouler."
   ]
 }

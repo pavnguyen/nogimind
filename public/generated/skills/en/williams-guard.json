@@ -1,0 +1,160 @@
+{
+  "id": "williams-guard",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Williams Guard",
+  "aliases": [
+    "williams guard",
+    "shoulder pin guard",
+    "shawn williams guard"
+  ],
+  "tags": [
+    "family:guard",
+    "overhook",
+    "closed-guard",
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "williams guard",
+    "shoulder pin",
+    "high overhook",
+    "closed guard",
+    "armbar",
+    "triangle",
+    "omoplata"
+  ],
+  "relatedSkills": [
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "triangle-system",
+      "type": "chain"
+    },
+    {
+      "id": "omoplata-system",
+      "type": "chain"
+    },
+    {
+      "id": "rubber-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "clamp-guard-control",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "control-before-submission",
+    "angle-creation",
+    "head-position",
+    "dilemma-attacks"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "submission-chain-hunter",
+    "Guard-retention-specialist"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If the overhook slips: your grip was shallow, re-pummel deeper before you bring the leg over.",
+    "If they sit up: your hips are flat, hip out to the side and bring the shin back over the shoulder line.",
+    "If they keep their free arm tight to their body: switch from the armbar to the triangle or the omoplata.",
+    "If they drive forward over your frame: let the leg come through and re-guard before you re-enter."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "A high closed guard built on one deep overhook. Your same-side shin climbs high on their back and your free arm reaches under that shin to lock the overhook in place. The shoulder gets pinned, so the opponent has to carry your weight while you attack.",
+  "shortInstruction": "From Closed Guard, take a deep overhook. Hip out and bring that same-side leg high on their back. Reach under your own shin and grip your overhooking arm. Keep the forearm across their head and attack.",
+  "summary": "The Williams Guard is named after Shawn Williams. It starts like a normal high guard: one arm wraps deep over their arm and one leg climbs onto their back. The difference is the free arm. It reaches under your own shin and grabs the overhooking arm or wrist, so the leg and the overhook lock together into one frame. That frame pins their shoulder down and keeps their head at an angle. They cannot square up, and they cannot stand without carrying your weight. The position is related to Rubber Guard but asks for less flexibility. Your knee only needs to reach your own shoulder. From there the free side attacks: the far armbar, the triangle and the omoplata all open depending on which way they push.",
+  "whyItWorks": [
+    "The free arm under your shin turns the overhook and the leg into one locked frame. They cannot peel it with a single grip.",
+    "Their shoulder stays pinned, so their posture cannot come back up. To stand they would have to lift your whole body.",
+    "Your hips can stay on one side with an angle. That angle makes the armbar and triangle available without extra movement.",
+    "The forearm across the head stops them from turning their face toward your free side and squaring their shoulders."
+  ],
+  "commonMistakes": [
+    "Taking a shallow overhook. Your arm has to wrap deep or their shoulder slips free before the leg gets there.",
+    "Bringing the leg across the middle of their back. The shin has to sit high, over the shoulder line, or the frame does nothing.",
+    "Letting your hips lie flat. With no angle the position is just a stalled high guard.",
+    "Dropping the grip under the shin to chase an attack too early. Re-lock the frame first, then attack."
+  ],
+  "coachingCues": [
+    "Deep overhook first.",
+    "Knee to your own shoulder.",
+    "Grip your own arm under the shin.",
+    "Stay on your side, keep the angle."
+  ],
+  "safetySummary": [
+    "The grip puts pressure on their shoulder. Apply the armbar and omoplata slowly and let your partner tap early.",
+    "If they stack hard, release the leg and regain Closed Guard instead of holding the frame under a heavy load.",
+    "Watch their free elbow when you shorten the armbar. Never drop into the arm."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Deep overhook, leg high on the back, free arm under your shin, shoulder pinned. Then attack the arm their free side leaves open.",
+    "decisionTree": [
+      {
+        "condition": "Their free arm posts on the mat or comes across your body",
+        "action": "Climb the leg and take the far armbar."
+      },
+      {
+        "condition": "They keep the free arm pinned tight to their chest",
+        "action": "Bring the shin across the neck line and close the triangle."
+      },
+      {
+        "condition": "They drive forward to stack you",
+        "action": "Let the frame turn, walk your hips out and put them on their face with the omoplata."
+      },
+      {
+        "condition": "The overhook or the leg falls free",
+        "action": "Recover Closed Guard and start the entry again."
+      }
+    ],
+    "exitStrategies": [
+      "If the position is lost, recover Closed Guard before you chase the submission.",
+      "If they stand, keep the overhook and switch to the closed guard sweep or pull them back down."
+    ]
+  },
+  "moneyDetails": [
+    "The guard works because the leg and the arm lock into one piece. If either piece is loose, fix it before you attack.",
+    "The entry usually starts from a broken posture or after clearing their frame. The overhook and the leg come in the same beat.",
+    "Use your free side as the attack side. The trapped shoulder is not an attack target.",
+    "Compare it with Rubber Guard when you choose. Williams Guard trades the leg across the back for a tighter shoulder frame and a lower flexibility cost."
+  ],
+  "nextStep": "After the Williams Guard, study the Armbar System, Triangle System and Omoplata System.",
+  "fixItFast": [
+    "Overhook slipping? Re-pummel deeper and lock the grip under your shin again.",
+    "They posture up? Hip out to the side so your shin sits high on the shoulder line.",
+    "Free arm stays tight? Switch to the triangle or omoplata instead of forcing the armbar."
+  ]
+}

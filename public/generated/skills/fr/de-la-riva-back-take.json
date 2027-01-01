@@ -45,7 +45,7 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Si vous ne pouvez pas reprendre l'arrière, votre crochet DLR est sorti - gardez le crochet verrouillé pendant la rotation.",
+    "Si vous ne pouvez pas reprendre l'arrière, votre hook DLR est sorti - gardez le hook verrouillé pendant la rotation.",
     "S'ils vous font face pendant la pirouette, votre contrôle de la hanche opposée était faible – saisissez fermement leur hanche opposée.",
     "S'ils sprawl lors de la rotation, vous avez tourné trop tôt - attendez qu'ils s'engagent pleinement dans la publication."
   ],
@@ -61,25 +61,25 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Utilisez le crochet DLR et le contrôle de la hanche éloignée pour effectuer une prise arrière lorsque l'adversaire défend le balayage en postant ou en reculant.",
-  "shortInstruction": "Crochet DLR profond, contrôle de la hanche éloigné, rotation sous eux – la prise arrière DLR est le prix ultime du Open Guard.",
-  "summary": "Le retour du DLR est le pourcentage de récompense le plus élevé du De La Riva Guard. Lorsque vous tentez le balayage DLR (en les déséquilibrant vers l'avant), de nombreux adversaires répondront en postant une main ou en reculant pour éviter le balayage. Cette réaction crée exactement l’espace et l’angle dont vous avez besoin pour tourner sous eux et prendre le dos. La prise en arrière du DLR transforme un balayage raté en position dominante.",
+  "description": "Utilisez le hook DLR et le contrôle de la hanche éloignée pour effectuer un Back Take lorsque l'adversaire défend le sweep en postant ou en reculant.",
+  "shortInstruction": "Crochet DLR profond, contrôle de la hanche éloigné, rotation sous eux – le Back Take DLR est le prix ultime du Open Guard.",
+  "summary": "Le retour du DLR est le pourcentage de récompense le plus élevé du De La Riva Guard. Lorsque vous tentez le sweep DLR (en les déséquilibrant vers l'avant), de nombreux adversaires répondront en postant une main ou en reculant pour éviter le sweep. Cette réaction crée exactement l’espace et l’angle dont vous avez besoin pour tourner sous eux et prendre le dos. Le Back Take du DLR transforme un sweep raté en position dominante.",
   "whyItWorks": [
-    "Lorsqu'ils postent pour défendre le balayage, leur bras est engagé et ne peut pas être utilisé pour bloquer votre rotation.",
-    "Le crochet DLR maintient leur jambe sous contrôle pendant que vous tournez – ils ne peuvent pas s'éloigner de la prise arrière.",
+    "Lorsqu'ils postent pour défendre le sweep, leur bras est engagé et ne peut pas être utilisé pour bloquer votre rotation.",
+    "Le hook DLR maintient leur jambe sous contrôle pendant que vous tournez – ils ne peuvent pas s'éloigner de le Back Take.",
     "Le contrôle de la hanche éloignée vous donne le point de pivotement pour la rotation – vous tournez autour de leur centre.",
-    "Principe de Danaher : le balayage et le retour prennent la forme d'un dilemme : défendre le balayage, perdre le dos ; défendre l'arrière, perdre le balayage."
+    "Principe de Danaher : le sweep et le retour prennent la forme d'un dilemme : défendre le sweep, perdre le dos ; défendre l'arrière, perdre le sweep."
   ],
   "commonMistakes": [
     "Tourner avant qu’ils ne s’engagent dans la publication – vous avez besoin de leur réaction pour créer l’espace.",
-    "Perdre le crochet DLR pendant la rotation – le crochet les maintient proches pendant que vous tournez.",
+    "Perdre le hook DLR pendant la rotation – le hook les maintient proches pendant que vous tournez.",
     "Ne contrôlant pas leur hanche éloignée, ils se retourneront et vous feront face.",
     "Tourner dans la mauvaise direction – la rotation arrière est sous eux, pas autour d’eux."
   ],
   "coachingCues": [
-    "Balayez d'abord, revenez ensuite - l'appât de balayage crée le dos.",
+    "Balayez d'abord, revenez ensuite - l'appât de sweep crée le dos.",
     "Tournez en dessous, pas autour – votre tête passe sous son aisselle.",
-    "Le crochet DLR reste verrouillé – sans lui, la prise arrière disparaît.",
+    "Le hook DLR reste verrouillé – sans lui, le Back Take disparaît.",
     "S'ils publient, ce bras est sorti – allez vers l'arrière."
   ],
   "safetySummary": [
@@ -88,21 +88,21 @@
     "Lorsque vous atterrissez sur le dos, protégez votre propre dos contre un atterrissage maladroit sur vos jambes."
   ],
   "systemLogic": {
-    "corePrinciple": "DLR Guard établi : déséquilibre pour le balayage → l'adversaire poste la main → tourne sous son bras affiché → prend le dos → fixe seatbelt et les crochets.",
+    "corePrinciple": "DLR Guard établi : déséquilibre pour le sweep → l'adversaire poste la main → tourne sous son bras affiché → prend le dos → fixe seatbelt et les hooks.",
     "decisionTree": [
       {
-        "condition": "La prise arrière du DLR fonctionne en un seul mouvement continu : déséquilibré",
+        "condition": "Le Back Take du DLR fonctionne en un seul mouvement continu : déséquilibré",
         "action": "sentir le message → tourner."
       },
       {
-        "condition": "ils ne publient pas (défendent le balayage en prenant du recul)",
+        "condition": "ils ne publient pas (défendent le sweep en prenant du recul)",
         "action": "étendre plutôt dans X-Guard."
       }
     ],
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Gardez votre crochet DLR profond et actif tout au long de la rotation – c'est votre point d'ancrage.",
+    "Gardez votre hook DLR profond et actif tout au long de la rotation – c'est votre point d'ancrage.",
     "Saisissez leur hanche éloignée (ou la zone de la ceinture) avec votre main libre – c'est votre volant pour la rotation.",
     "La rotation doit être sous l’aisselle – votre tête passe sous le bras, pas autour du corps.",
     "Après la rotation, établissez immédiatement la prise seatbelt avant qu'ils puissent se tourner vers vous."

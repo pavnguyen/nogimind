@@ -58,7 +58,7 @@
       },
       {
         "condition": "Passer túm lấy quần hoặc mắt cá chân bạn",
-        "action": "Tước tay cầm ngay lập tức bằng cả hai tay (ngắt tay cầm C) trước khi họ có thể điều khiển được chân bạn."
+        "action": "Tước grip ngay lập tức bằng cả hai tay (ngắt grip C) trước khi họ có thể điều khiển được chân bạn."
       },
       {
         "condition": "Passer buộc underhook",
@@ -71,13 +71,13 @@
     ],
     "exitStrategies": [
       "Nếu họ vượt qua một chân, hãy khôi phục Half Guard và bắt đầu lại chu trình giữ.",
-      "Nếu họ đè bẹp bạn hoàn toàn, hãy quay sang một bên, đánh vào đầu gối gần đó và đặt lại Guard ngồi.",
+      "Nếu họ làm phẳng bạn hoàn toàn, hãy quay sang một bên, đánh vào đầu gối gần đó và đặt lại Guard ngồi.",
       "Nếu quá trình giữ không thành công nhiều lần, hãy chuyển sang Supine Guard với Half Guard sâu làm lớp dự phòng."
     ]
   },
   "moneyDetails": [
     "Luôn giữ một chân trên hông để duy trì khoảng cách; chân lủng lẳng là chân chết.",
-    "Tay nắm chữ C trên cổ tay là người bạn tốt nhất của bạn - nó giết chết tay cầm quần của họ trước khi bắt đầu.",
+    "Tay nắm chữ C trên cổ tay là người bạn tốt nhất của bạn - nó giết chết grip quần của họ trước khi bắt đầu.",
     "Xoay người trên ghế chứ không phải trên lưng; ngồi yên giữ cho hông bạn di động."
   ],
   "nextStep": "Sau khi giữ lại Guard, hãy chuyển sang wrestle up (Technical Stand-Up), chuyển sang Supine Guard hoặc tấn công bằng các mục nhập từ ống chân tới ống chân.",

@@ -16,25 +16,25 @@
   ],
   "locale": "fr",
   "title": "Single Leg X",
-  "description": "Le joueur en garde contrôle une jambe et la ligne des hanches pour sweeper, se relever ou entrer en ashi.",
+  "description": "Le joueur en garde contrôle une jambe et la Hip Line pour sweeper, se relever ou entrer en ashi.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Single Leg X avec la position de tête, la position intérieure et une pression orientée.",
-    "Libérer la ligne du pied et la ligne du genou tout en gardant la base.",
+    "Libérer la ligne du pied et la Knee Line tout en gardant la base.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
     "Le joueur du dessous veut survivre en Single Leg X avec des cadres, du Pummeling ou le bon angle.",
-    "Créer un déséquilibre, protéger la ligne du genou et sweeper avant de chercher une soumission.",
+    "Créer un déséquilibre, protéger la Knee Line et sweeper avant de chercher une soumission.",
     "Reconnaître les signaux de danger tôt au lieu d’attendre que la position se stabilise."
   ],
   "controlPoints": [
-    "Point de contrôle principal : Ligne du genou, placement du pied et élévation des hanches.",
+    "Point de contrôle principal : Knee Line, placement du pied et élévation des hanches.",
     "La tête, les mains, les hanches et les genoux doivent suivre la même direction de force.",
     "La connexion coude-genou ou la ligne hanches-épaules détermine si la position reste vivante ou verrouillée."
   ],
   "escapePriorities": [
     "Priorité de sortie : Ne pas exposer le talon pendant les transitions d’entanglement de jambes.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
@@ -52,7 +52,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

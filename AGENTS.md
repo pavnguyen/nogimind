@@ -235,7 +235,13 @@ title from the id.
   `khung hình` becomes `khung`, `lưu giữ` becomes `giữ`, `đòn đánh` becomes
   `pummeling`, `nêm` becomes `wedge`, `băng ghế` becomes `bench press`, and the
   dehumanising `chúng` (for the opponent) becomes `họ`.
-- Never translate a technique name (section 2).
+- Never translate a technique name (section 2). This applies to French too: keep
+  `Back Take`, `Rubber Guard`, `Octopus Guard`, `Hooks`, `Knee Line`, `Shoulder Line`,
+  `Power Half Ride`, `Claw Ride`, `Spiral Ride`, `Closed Guard`, `Butterfly Guard`,
+  `Knee On Belly` in English. Do not reintroduce `prise arrière`, `caoutchouc Guard`,
+  `crochets`, `ligne du genou`, `moitié de puissance` or `Garde fermée`.
+- Recent additions (2027-01): `lockdown`, `electric-chair`, `williams-guard` and
+  `kosovo-cradle`, wired into positions, concepts and archetypes.
 
 ## 8. Search and filters
 

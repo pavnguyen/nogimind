@@ -58,9 +58,9 @@
   "locale": "fr",
   "description": "Transformez les montures en évasion de hanche, underhook ou en tortue au lieu d'exposer votre dos au hasard.",
   "shortInstruction": "Cadrez sur les hanches, insérez le genou le plus proche, la hanche s'échappe pour créer de l'espace et récupérez Guard ou prenez le dos via underhook.",
-  "summary": "Side Control Escape utilise un cadre rigide au niveau des hanches pour créer un coin, puis une évasion de hanche pour récupérer la position intérieure. Le système comporte deux branches principales : la récupération underhook (prise arrière ou Guard) et la récupération genou-coude (Guard).",
+  "summary": "Side Control Escape utilise un cadre rigide au niveau des hanches pour créer un coin, puis une évasion de hanche pour récupérer la position intérieure. Le système comporte deux branches principales : la récupération underhook (Back Take ou Guard) et la récupération genou-coude (Guard).",
   "whyItWorks": [
-    "Un cadre d'avant-bras sur la ligne des hanches utilise la structure osseuse contre les muscles, empêchant l'adversaire d'écraser votre torse.",
+    "Un cadre d'avant-bras sur la Hip Line utilise la structure osseuse contre les muscles, empêchant l'adversaire d'écraser votre torse.",
     "La hanche s'échappe avant que le underhook crée l'angle nécessaire pour entrer dans l'espace intérieur",
     "Se tourner sur le côté réaligne votre squelette de sorte que vous soyez écrasé sur votre ceinture de hanche, pas sur vos côtes.",
     "La branche underhook vous offre la récompense la plus élevée (potentiel de reprise) mais nécessite plus d'espace que la branche genou-coude."
@@ -98,7 +98,7 @@
       },
       {
         "condition": "L'adversaire vous empile en enfonçant vos épaules dans le tapis",
-        "action": "Faites passer le bras le plus proche sous la jambe et prenez le dos. Leur élan vers l’avant vous donne l’entrée vers la prise arrière."
+        "action": "Faites passer le bras le plus proche sous la jambe et prenez le dos. Leur élan vers l’avant vous donne l’entrée vers le Back Take."
       },
       {
         "condition": "Ni underhook ni genou-coude ne sont disponibles",
@@ -106,7 +106,7 @@
       }
     ],
     "exitStrategies": [
-      "Si l'adversaire bloque le underhook, cadrez-vous sur la hanche, insérez votre genou le plus proche sur sa ligne de hanche et granby roulez pour récupérer Guard.",
+      "Si l'adversaire bloque le underhook, cadrez-vous sur la hanche, insérez votre genou le plus proche sur sa Hip Line et granby roulez pour récupérer Guard.",
       "Si vous récupérez Half Guard, établissez immédiatement un Knee Shield pour éviter qu'ils ne vous aplatissent.",
       "Si la fuite échoue, rétablissez les couches de survie et attendez la prochaine ouverture – ne forcez pas une deuxième tentative depuis une position compromise."
     ]

@@ -1,0 +1,155 @@
+{
+  "id": "lockdown",
+  "domain": "guard_retention",
+  "level": "beginner",
+  "status": "draft",
+  "name": "Lockdown",
+  "aliases": [
+    "lockdown half guard",
+    "10th planet lockdown",
+    "eddie bravo lockdown"
+  ],
+  "tags": [
+    "family:guard",
+    "half-guard",
+    "10th-planet",
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "lockdown",
+    "half guard",
+    "whip up",
+    "electric chair",
+    "old school sweep",
+    "eddie bravo"
+  ],
+  "relatedSkills": [
+    {
+      "id": "half-guard-knee-shield",
+      "type": "alternative"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    },
+    {
+      "id": "electric-chair",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-bottom-escape",
+      "type": "supporting"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "dogfight"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "wedges",
+    "hooks",
+    "pressure-direction",
+    "base-balance"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "half-Guard-wrestler",
+    "Guard-retention-specialist"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "supine-guard-retention"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If the lock slips: re-cross and lace the foot deeper under their ankle, then flex your toes.",
+    "If they flatten you: get onto your side and extend the outside leg first.",
+    "If they strip the underhook: re-pummel before you extend the legs again.",
+    "If the top player stands: release the lock, come to your feet and wrestle up instead of hanging on."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "A Half Guard leg configuration from Eddie Bravo's 10th Planet system. Your outside leg hooks over their trapped leg, your feet triangle and lace under their foot, and you extend to pin their leg and take away their base.",
+  "shortInstruction": "From Half Guard, switch your outside leg over theirs. Triangle your feet and lace your bottom foot under their ankle. Extend both legs to lock the stretch.",
+  "summary": "The Lockdown changes how bottom Half Guard works. In a normal Half Guard the top player can free the leg and pass. Here your outside leg crosses over their trapped leg, your feet cross underneath, and the bottom foot laces behind their foot. When you extend, their leg is stretched back and pinned behind their base. They cannot drop their hip, post that knee or drive forward. That buys you the time to fight for the underhook and start the attack. The Lockdown is a hub, not a stall. From it you can whip up into the Old School sweep, come up into the Dogfight, or set up the Electric Chair when their far leg opens.",
+  "whyItWorks": [
+    "The figure-four stretches their leg back and behind their base, so the top player is balancing on one leg.",
+    "Lacing the foot under their ankle keeps the lock closed when they try to pull the knee free.",
+    "Extending the legs gives you space and lifts their weight, which makes the underhook easier to reach.",
+    "Their base is gone for a moment. That moment is when the sweep or the wrestle-up lands."
+  ],
+  "commonMistakes": [
+    "Crossing the feet without lacing under the foot. The lock slides off as soon as they pull.",
+    "Extending only the inside leg. The outside leg starts the stretch and the inside leg locks it in place.",
+    "Holding the lockdown without an underhook. The legs buy time; the arms win the position.",
+    "Staying flat on both shoulders. Get on your side so the whip up has somewhere to go."
+  ],
+  "coachingCues": [
+    "Outside leg over first.",
+    "Lace the foot, flex the toes.",
+    "Extend to stretch, not to push.",
+    "Underhook is the engine."
+  ],
+  "safetySummary": [
+    "The stretch can load the knee and ankle. Apply it slowly and stop if your partner taps.",
+    "Never add a sudden twist on the trapped leg. The Lockdown is a control, not a knee lock.",
+    "Release the lock as soon as your partner asks. Do not hold it through the tap."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Lace the figure-four, extend to kill their base, win the underhook, then whip up into a sweep or come up into the Dogfight.",
+    "decisionTree": [
+      {
+        "condition": "You can lace the foot under their ankle",
+        "action": "Extend both legs to stretch their trapped leg back."
+      },
+      {
+        "condition": "They post wide with their far leg",
+        "action": "Thread your free arm under that thigh and move toward the Electric Chair."
+      },
+      {
+        "condition": "They stay low and heavy",
+        "action": "Take the underhook, whip your knees toward their hips, and come up for the Old School sweep or Dogfight."
+      },
+      {
+        "condition": "They free the trapped leg",
+        "action": "Recover to Half Guard or Closed Guard and rebuild the position."
+      }
+    ],
+    "exitStrategies": [
+      "If the Lockdown fails, keep your Half Guard connection and move to the Knee Shield instead.",
+      "If they stand up, release the leg and wrestle up from the bottom."
+    ]
+  },
+  "moneyDetails": [
+    "The Lockdown is a way to make Half Guard work from a flat position. It gives you space and time to find the underhook.",
+    "The outside leg leads the extension. Extending the inside leg first pushes their foot off.",
+    "Use the lock to reach the Old School sweep, the Dogfight and the Electric Chair. Each one threatens the next, which is why the top player cannot relax."
+  ],
+  "nextStep": "After the Lockdown, study the Electric Chair, Dogfight Knee Tap and the Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Lock slipping? Re-cross, lace deeper under the ankle, and flex your toes before you extend.",
+    "They flatten you? Get off your back and onto your side first.",
+    "No underhook? Pummel for it before you whip up, or the sweep will not finish."
+  ]
+}

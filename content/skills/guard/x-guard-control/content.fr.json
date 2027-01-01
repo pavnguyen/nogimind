@@ -3,19 +3,19 @@
   "locale": "fr",
   "name": "X Guard Contrôle",
   "description": "Utilisez X-Guard (les deux jambes contrôlant l'une de leurs jambes par le bas) pour déséquilibrer et balayer l'adversaire vers la première position.",
-  "shortInstruction": "Les deux jambes sur une jambe, le pied sur la hanche, déséquilibré et balayé – X-Guard est le roi des balayages.",
-  "summary": "X-Guard est la position de balayage la plus puissante de No-Gi. Vos deux jambes contrôlent leur jambe proche (une accrochée derrière le genou, une sur la hanche), tandis que vous êtes assis sous leur centre de masse. À partir de là, vous avez un 2 contre 1 sur leur jambe et le contrôle de leur base. Tout transfert de poids qu’ils effectuent peut être exploité en un balayage. X-Guard est la destination des transitions DLR-vers-X et SLX-to-X.",
+  "shortInstruction": "Les deux jambes sur une jambe, le pied sur la hanche, déséquilibré et balayé – X-Guard est le roi des sweeps.",
+  "summary": "X-Guard est la position de sweep la plus puissante de No-Gi. Vos deux jambes contrôlent leur jambe proche (une accrochée derrière le genou, une sur la hanche), tandis que vous êtes assis sous leur centre de masse. À partir de là, vous avez un 2 contre 1 sur leur jambe et le contrôle de leur base. Tout transfert de poids qu’ils effectuent peut être exploité en un sweep. X-Guard est la destination des transitions DLR-vers-X et SLX-to-X.",
   "whyItWorks": [
     "Deux jambes sur une jambe vous offrent un avantage mécanique considérable : elles ne peuvent pas simplement se libérer.",
     "Votre position sous leur centre de masse signifie qu’ils n’ont pas de base directement au-dessus de vous – ils sont toujours déséquilibrés.",
     "Le pied sur leur hanche la plus éloignée contrôle leur rotation et les empêche de s'éloigner.",
-    "Principe de Danaher : X-Guard est un « balayage avec certitude », la position est si dominante que le balayage est presque inévitable."
+    "Principe de Danaher : X-Guard est un « sweep avec certitude », la position est si dominante que le sweep est presque inévitable."
   ],
   "commonMistakes": [
     "Laisser les deux jambes tomber du même côté de leur jambe – une jambe doit s’accrocher derrière, un pied sur la hanche.",
     "Assis trop loin de leur base, vos hanches doivent être directement sous leurs hanches.",
-    "En tirant le balayage sans contrôler leur bras éloigné, ils posteront et récupéreront.",
-    "Rester trop longtemps dans X-Guard, c'est une position de transition ; balayage ou transition immédiatement."
+    "En tirant le sweep sans contrôler leur bras éloigné, ils posteront et récupéreront.",
+    "Rester trop longtemps dans X-Guard, c'est une position de transition ; sweep ou transition immédiatement."
   ],
   "coachingCues": [
     "Un derrière, un sur le dessus : c'est X-Guard.",
@@ -34,10 +34,10 @@
     "S’ils vous attrapent la tête, vous avez perdu le combat – nagez votre main à l’intérieur et pummelez."
   ],
   "systemLogic": {
-    "corePrinciple": "Entrez X-Guard (une jambe derrière le genou, un pied sur la hanche la plus éloignée) → hanches sous les hanches → déséquilibre → balayage ou transition.",
+    "corePrinciple": "Entrez X-Guard (une jambe derrière le genou, un pied sur la hanche la plus éloignée) → hanches sous les hanches → déséquilibre → sweep ou transition.",
     "decisionTree": [
       {
-        "condition": "Option 1 : Ils résistent au balayage",
+        "condition": "Option 1 : Ils résistent au sweep",
         "action": "continuez à tirer jusqu'à ce qu'ils postent → balayez dans la direction opposée."
       },
       {
@@ -51,12 +51,12 @@
     ]
   },
   "moneyDetails": [
-    "Votre crochet derrière le genou doit être profond – le pied doit accrocher l’intérieur de la cuisse, pas seulement derrière le genou.",
+    "Votre hook derrière le genou doit être profond – le pied doit accrocher l’intérieur de la cuisse, pas seulement derrière le genou.",
     "Le pied sur la hanche la plus éloignée doit être sur l'os de la hanche, en appuyant activement pour contrôler la distance.",
     "Saisissez leur cheville ou leur manche éloignée avec votre main du même côté pour les empêcher de reculer.",
-    "Le balayage X-Guard fonctionne en tirant leur jambe crochue vers votre poitrine tout en poussant avec le pied de la hanche – un mouvement de ciseaux."
+    "Le sweep X-Guard fonctionne en tirant leur jambe crochue vers votre poitrine tout en poussant avec le pied de la hanche – un mouvement de ciseaux."
   ],
-  "nextStep": "Après le contrôle X-Guard, apprenez la transition X-Guard à SLX et les variations de balayage X-Guard.",
+  "nextStep": "Après le contrôle X-Guard, apprenez la transition X-Guard à SLX et les variations de sweep X-Guard.",
   "fixItFast": [
     "Vous ne pouvez pas balayer ? Vos hanches ne sont pas sous les leurs – rapprochez-vous.",
     "Ils sortent ? Votre pied de hanche a besoin d’une pression plus active – enfoncez-le dans l’os de la hanche.",

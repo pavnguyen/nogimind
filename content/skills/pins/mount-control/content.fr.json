@@ -4,7 +4,7 @@
   "name": "Mount Contrôle",
   "description": "Stabilisez Mount avec de la vigne, un pincement du genou, un Mount élevé et des combats de mains pour ouvrir les soumissions. Mount est le pin avec le pourcentage le plus élevé dans BJJ, à partir de là, les soumissions sont abondantes et les options d'évasion de l'adversaire sont limitées.",
   "shortInstruction": "Gardez la poitrine contre la poitrine, pincez les genoux pour contrôler les hanches et luttez pour isoler les bras au-dessus de la tête. Transition vers le Mount haut (genoux aux aisselles) pour terminer.",
-  "summary": "Le contrôle de Mount est maintenu grâce à des couches progressives : Mount faible (hanches lourdes sur les hanches, pression poitrine contre poitrine) → Mount élevé (les genoux glissent jusqu'aux aisselles, emprisonnant leurs épaules) → soumission ou prise en arrière. La clé est d'empêcher la fuite du pont et du roulis en contrôlant leurs hanches avec votre pincement du genou et en suivant leurs mouvements avec votre poids.",
+  "summary": "Le contrôle de Mount est maintenu grâce à des couches progressives : Mount faible (hanches lourdes sur les hanches, pression poitrine contre poitrine) → Mount élevé (les genoux glissent jusqu'aux aisselles, emprisonnant leurs épaules) → soumission ou Back Take. La clé est d'empêcher la fuite du pont et du roulis en contrôlant leurs hanches avec votre pincement du genou et en suivant leurs mouvements avec votre poids.",
   "whyItWorks": [
     "La faible pression Mount poitrine contre poitrine empêche l'adversaire de s'asseoir ou de créer un espace pour s'échapper.",
     "Le pincement du genou (en serrant vos genoux contre leurs hanches) empêche la fuite du pont et du roulis en reliant vos hanches aux leurs.",
@@ -30,7 +30,7 @@
   ],
   "keyCorrections": [
     "S'ils continuent de vous combler : vos genoux sont trop lâches – pincez vos genoux contre leurs hanches et faites avancer votre poids vers leur poitrine.",
-    "S'ils continuent de shrimp jusqu'à Half Guard : vous êtes assis trop haut – abaissez vos hanches jusqu'à leur ligne de hanches et élargissez votre base.",
+    "S'ils continuent de shrimp jusqu'à Half Guard : vous êtes assis trop haut – abaissez vos hanches jusqu'à leur Hip Lines et élargissez votre base.",
     "S'ils vous coincent la jambe pour vous échapper : renvoyez immédiatement votre pied vers l'intérieur - ne les laissez pas bloquer votre jambe entre les leurs."
   ],
   "systemLogic": {
@@ -50,7 +50,7 @@
       },
       {
         "condition": "Prévention des fuites",
-        "action": "S'ils essaient le pont et le roulis, placez vos pieds dans leurs jambes et enfoncez votre poids dans leur poitrine. S'ils tentent de s'échapper du coude, envoyez votre genou vers la ligne des hanches pour rétablir le Mount bas."
+        "action": "S'ils essaient le pont et le roulis, placez vos pieds dans leurs jambes et enfoncez votre poids dans leur poitrine. S'ils tentent de s'échapper du coude, envoyez votre genou vers la Hip Line pour rétablir le Mount bas."
       },
       {
         "condition": "Application générale",

@@ -1,0 +1,74 @@
+{
+  "id": "electric-chair",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Electric Chair",
+  "aliases": [
+    "electric chair sweep",
+    "electric chair submission"
+  ],
+  "tags": [
+    "family:guard",
+    "family:leg-lock",
+    "family:compression",
+    "half-guard",
+    "10th-planet",
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:medium",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "electric chair",
+    "lockdown",
+    "half guard",
+    "groin stretch",
+    "sweep",
+    "10th planet"
+  ],
+  "relatedSkills": [
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    },
+    {
+      "id": "banana-split",
+      "type": "alternative"
+    },
+    {
+      "id": "calf-compression-locks",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "lockdown"
+  ],
+  "relatedPositions": [
+    "half-guard-bottom"
+  ],
+  "relatedConcepts": [
+    "dilemma-attacks",
+    "levers",
+    "pressure-direction",
+    "leg-lock-safety-hierarchy"
+  ],
+  "archetypeIds": [
+    "half-Guard-wrestler",
+    "leg-lock-safety-first"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

@@ -5,7 +5,7 @@
   "description": "Le joueur du dessus ride la turtle en cherchant le contrôle du poignet, la pression de hanche, le retour au sol ou l’exposition du dos.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Turtle dessus avec la position de tête, la position intérieure et une pression orientée.",
-    "Empêcher le stand-up ou la reprise de garde et passer au contrôle du dos.",
+    "Empêcher le stand-up ou la reprise de garde et passer au Back Control.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
@@ -20,7 +20,7 @@
   ],
   "escapePriorities": [
     "Priorité de sortie : Garder les coudes à l’intérieur et les genoux sous les hanches.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
@@ -38,7 +38,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

@@ -340,7 +340,7 @@ const seeds: PositionSeed[] = [
     ),
     nextPositionId: 'dogfight',
     action: lt('Thắng underhook và lên Dogfight', 'Win the underhook and come up to Dogfight', 'Gagner l’underhook et monter en Dogfight'),
-    relatedSkillIds: ['half-guard-knee-shield', 'half-guard-wrestle-up', 'side-control-escape'],
+    relatedSkillIds: ['half-guard-knee-shield', 'half-guard-wrestle-up', 'side-control-escape', 'lockdown', 'electric-chair'],
     relatedConceptIds: ['head-position', 'elbow-knee-connection', 'wrestle-up-philosophy'],
   },
   {
@@ -690,7 +690,7 @@ const seeds: PositionSeed[] = [
     ),
     nextPositionId: 'mount-top',
     action: lt('Tiến lên Mount hoặc submission threat', 'Advance to Mount or a submission threat', 'Avancer vers la Mount ou une menace de soumission'),
-    relatedSkillIds: ['side-control-pin', 'side-control-escape', 'arm-triangle-mount'],
+    relatedSkillIds: ['side-control-pin', 'side-control-escape', 'arm-triangle-mount', 'kosovo-cradle'],
     relatedConceptIds: ['pressure-direction', 'elbow-knee-connection', 'control-before-submission'],
   },
   {
@@ -1110,7 +1110,7 @@ const seeds: PositionSeed[] = [
     ),
     nextPositionId: 'knee-cut-position',
     action: lt('Mở Guard và chuyển sang pass', 'Open the Guard and transition to pass', 'Ouvrir la garde et passer en pass'),
-    relatedSkillIds: ['closed-guard-posture-control', 'closed-guard-sweeps', 'clamp-guard-control', 'armbar-system', 'triangle-system', 'kimura-system'],
+    relatedSkillIds: ['closed-guard-posture-control', 'closed-guard-sweeps', 'clamp-guard-control', 'armbar-system', 'triangle-system', 'kimura-system', 'williams-guard'],
     relatedConceptIds: ['control-before-submission', 'levers', 'angle-creation'],
   },
   {

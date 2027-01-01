@@ -35,8 +35,22 @@ npm run preview   # preview the production build
 | `npm run preview` | Preview the production build locally |
 | `npm run build:content` | Regenerate content payloads from `content/` |
 | `npm run validate:content` | Validate content JSON against Zod schemas |
+| `npm run validate:relations` | Validate the relation graph across content and `src/data` |
 | `npm run validate:videos` | Validate YouTube video references |
+| `npm run validate:contrast` | Validate text and surface contrast in both themes |
+| `npm run audit:vi` | Audit Vietnamese UI copy coverage |
 | `npm run create-skill` | Scaffold a new skill |
+
+## Content
+
+174 skills, 43 positions and 28 concepts in English, Vietnamese and French,
+built from `content/` into `public/generated/`.
+
+- Copy in all three locales follows the `humanize-skills` ruleset.
+- Canonical BJJ technique names stay in English in every locale (`Back Take`,
+  `Rubber Guard`, `Knee Line`, `Power Half Ride`, `Hooks`, ...).
+- Recent additions: Lockdown, Electric Chair, Williams Guard and Kosovo Cradle.
+- Every skill has at least one verified no-gi video reference.
 
 ## Architecture
 

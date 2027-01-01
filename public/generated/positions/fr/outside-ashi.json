@@ -17,30 +17,30 @@
   ],
   "locale": "fr",
   "title": "Outside Ashi",
-  "description": "Un entanglement de jambe avec la jambe à l’extérieur de la ligne des hanches, lié au Straight Ankle Lock et à l’exposition du talon.",
+  "description": "Un entanglement de jambe avec la jambe à l’extérieur de la Hip Line, lié au Straight Ankle Lock et à l’exposition du talon.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Outside Ashi avec la position de tête, la position intérieure et une pression orientée.",
-    "L’attaquant veut garder la ligne du genou et contrôler le pied.",
+    "L’attaquant veut garder la Knee Line et contrôler le pied.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
     "Le joueur du dessous veut survivre en Outside Ashi avec des cadres, du Pummeling ou le bon angle.",
-    "Le défenseur veut cacher le talon, libérer la ligne du genou et dégager la jambe secondaire.",
+    "Le défenseur veut cacher le talon, libérer la Knee Line et dégager la jambe secondaire.",
     "Reconnaître les signaux de danger tôt au lieu d’attendre que la position se stabilise."
   ],
   "controlPoints": [
-    "Point de contrôle principal : Ligne du genou, ligne du talon et jambe secondaire.",
+    "Point de contrôle principal : Knee Line, ligne du talon et jambe secondaire.",
     "La tête, les mains, les hanches et les genoux doivent suivre la même direction de force.",
     "La connexion coude-genou ou la ligne hanches-épaules détermine si la position reste vivante ou verrouillée."
   ],
   "escapePriorities": [
     "Priorité de sortie : Cacher le talon avant de tourner.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
     {
-      "action": "Libérer la ligne du genou et réinitialiser en sécurité",
+      "action": "Libérer la Knee Line et réinitialiser en sécurité",
       "nextPositionId": "scramble-neutral",
       "relatedSkillIds": [
         "straight-ankle-lock-safety",
@@ -53,7 +53,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

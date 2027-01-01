@@ -1,0 +1,151 @@
+{
+  "id": "kosovo-cradle",
+  "domain": "pins_rides",
+  "level": "intermediate",
+  "status": "draft",
+  "name": "Kosovo Cradle",
+  "aliases": [
+    "kosovo cradle system",
+    "cradle system"
+  ],
+  "tags": [
+    "family:pin",
+    "family:wrestling",
+    "family:ride",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "tier:modern-expansion"
+  ],
+  "keywords": [
+    "kosovo cradle",
+    "cradle",
+    "head and knee",
+    "compression",
+    "anthony gojani",
+    "modern no-gi"
+  ],
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-pin",
+      "type": "supporting"
+    },
+    {
+      "id": "power-half-ride",
+      "type": "alternative"
+    }
+  ],
+  "relatedSkillIds": [],
+  "relatedPositions": [
+    "side-control-top",
+    "turtle-top",
+    "closed-guard"
+  ],
+  "relatedPositionIds": [],
+  "relatedConcepts": [
+    "ride-vs-pin-vs-submission",
+    "head-position",
+    "pressure-direction",
+    "control-before-submission"
+  ],
+  "relatedConceptIds": [],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "relatedArchetypeIds": [],
+  "prerequisiteSkillIds": [
+    "cradle"
+  ],
+  "trainingMethodIds": [],
+  "nextSkillIds": [],
+  "searchBoost": 1,
+  "keyCorrections": [
+    "If their hand gets free: your clasp is loose, re-lock your own hands before you keep turning.",
+    "If they won't turn: your knees are too far from their hip, squeeze the head closer to the knee and drive with your chest.",
+    "If they escape backward: the lock was too shallow, catch the leg closer to the knee and close the gap."
+  ],
+  "version": 1,
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "locale": "en",
+  "description": "A cradle system popularized by Anthony Gojani. You trap the head and one leg with linked hands, squeeze them together, and use that compression to turn the opponent or set up attacks.",
+  "shortInstruction": "Link your hands around their head and leg. Squeeze the head toward the knee, then turn them or climb to top.",
+  "summary": "The Kosovo Cradle takes the wrestling cradle and builds a system around it. One arm wraps the head or neck, the other hooks behind the knee, and the hands lock. From there you compress: the head comes toward the knee and the opponent loses the space to post or turn away. Gojani teaches entries from Closed Guard, K Guard, mount, Side Control and the back. That range is why the position matters. It is not one move from one position; the same grip works wherever you can reach the head and a leg. The finish can be the turn, the sweep to top, or an attack on the arm and shoulder once the legs are trapped.",
+  "whyItWorks": [
+    "Linking the head and knee removes the opponent's base. They cannot push up or roll their hips while the two ends are tied together.",
+    "The clasp is hard to peel. Both of your hands are locked around your own grip, not grabbing a sleeve or wrist that can slip away.",
+    "Compression makes them smaller. As the head comes toward the knee, their shoulders and hips fold and the space you need to turn them opens up.",
+    "The same grip works from guard, top and the back, so you do not have to learn a new shape for each position."
+  ],
+  "commonMistakes": [
+    "Locking the hands with space between the head and the knee. Without the squeeze there is nothing holding the opponent in place.",
+    "Trying to roll before the grip is closed. Close the cradle first, then move.",
+    "Pulling with the arms only instead of squeezing inward with the elbows and chest.",
+    "Rushing to the arm attack before the legs are controlled. The turn comes first, then the finish."
+  ],
+  "coachingCues": [
+    "Head to knee.",
+    "Lock the hands before you move.",
+    "Squeeze with the elbows.",
+    "Turn them, then climb."
+  ],
+  "safetySummary": [
+    "The pressure goes through the neck and ribs. Apply it slowly and let your partner tap early.",
+    "Never jerk or crank the head. The cradle is a control, not a neck submission.",
+    "Watch the rib compression when you finish from top. Release as soon as your partner taps."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Catch the head and a leg, lock your hands, compress the two together, then turn or climb to the attack.",
+    "decisionTree": [
+      {
+        "condition": "You can reach the head and the far knee",
+        "action": "Lock the cradle, squeeze the head toward the knee, and turn them onto their hip."
+      },
+      {
+        "condition": "They post a hand to stop the turn",
+        "action": "Keep the squeeze and circle toward the posted arm. The post gives you a handle for the turn."
+      },
+      {
+        "condition": "They turn onto their hip and hide the arm",
+        "action": "Climb to top with the cradle still locked, then settle Side Control or finish the turn."
+      },
+      {
+        "condition": "They are too strong to fold",
+        "action": "Let go and take the Cradle or the Power Half Ride from a cleaner angle."
+      }
+    ],
+    "exitStrategies": [
+      "If the cradle breaks, recover chest-to-chest control or disengage rather than holding a loose grip.",
+      "If the turn stalls, switch to the arm attack only after the legs are trapped."
+    ]
+  },
+  "moneyDetails": [
+    "Use the cradle when the opponent's posture is already broken or their movement is slow. The grip needs their head and knee close together.",
+    "The squeeze comes from the elbows, not from the hands. If your arms burn, you are holding instead of compressing.",
+    "The K Guard entry is the most useful modern route: their leg is already off the mat, so the knee is easy to reach."
+  ],
+  "nextStep": "After the Kosovo Cradle, study the Cradle, Side Control Pin and the K Guard Entry.",
+  "fixItFast": [
+    "Loose clasp? Re-lock your hands around your own forearm before you keep turning.",
+    "They keep posting? Keep the squeeze and turn toward the posted side.",
+    "They hide the arm? Climb to top and finish the turn before you hunt the arm."
+  ]
+}

@@ -16,10 +16,10 @@
   ],
   "locale": "fr",
   "title": "Position de Body Lock passing",
-  "description": "Le joueur du dessus verrouille bas autour des hanches du joueur en garde avec une connexion poitrine-hanche pour passer la ligne du genou.",
+  "description": "Le joueur du dessus verrouille bas autour des hanches du joueur en garde avec une connexion poitrine-hanche pour passer la Knee Line.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Position de Body Lock passing avec la position de tête, la position intérieure et une pression orientée.",
-    "Verrouiller les hanches, neutraliser le hook et passer la ligne du genou couche par couche.",
+    "Verrouiller les hanches, neutraliser le hook et passer la Knee Line couche par couche.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
@@ -34,12 +34,12 @@
   ],
   "escapePriorities": [
     "Priorité de sortie : Créer un wedge avec le tibia ou le genou entre la poitrine et les hanches.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
     {
-      "action": "Passer la ligne du genou et stabiliser le Side Control",
+      "action": "Passer la Knee Line et stabiliser le Side Control",
       "nextPositionId": "side-control-top",
       "relatedSkillIds": [
         "bodylock-pass",
@@ -52,7 +52,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

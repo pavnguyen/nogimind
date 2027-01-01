@@ -4,7 +4,7 @@
   "name": "Sprawl et Go Behind",
   "description": "Utilisez le sprawl pour briser le tir de l'adversaire, puis tournez derrière lui avant de reconstruire sa base. Le sprawl et le go-behind forment la défense anti-mise au sol la plus efficace du no-gi : ils transforment le sprawl défensif en Back Control offensif.",
   "shortInstruction": "sprawl en abaissant vos hanches sur leur dos, placez vos mains sur leurs épaules, puis faites un cercle d'un côté et prenez le dos. Ne les laissez pas reconstruire leur base.",
-  "summary": "La séquence sprawl et Go-derrière est la suivante : (1) sprawl – enfoncez vos hanches sur le bas de leur dos pendant qu'ils tirent, (2) contrôle – placez vos mains sur leurs épaules ou leur tête pour les empêcher de se tenir debout, (3) cercle – faites un pas d'un côté et faites un cercle derrière eux, (4) sécurisez – prenez le dos avec des crochets ou un seatbelt. Le timing doit être immédiat : si vous attendez qu’ils rétablissent leur base, la fenêtre de reprise se ferme.",
+  "summary": "La séquence sprawl et Go-derrière est la suivante : (1) sprawl – enfoncez vos hanches sur le bas de leur dos pendant qu'ils tirent, (2) contrôle – placez vos mains sur leurs épaules ou leur tête pour les empêcher de se tenir debout, (3) cercle – faites un pas d'un côté et faites un cercle derrière eux, (4) sécurisez – prenez le dos avec des hooks ou un seatbelt. Le timing doit être immédiat : si vous attendez qu’ils rétablissent leur base, la fenêtre de reprise se ferme.",
   "whyItWorks": [
     "Le sprawl transfère votre poids sur le bas du dos, supprimant ainsi leur capacité à soulever ou à avancer.",
     "L'élan de l'adversaire suite au tir le transporte au-delà de sa base - il ne peut pas inverser rapidement la direction.",
@@ -26,15 +26,15 @@
   "safetySummary": [
     "Le sprawl peut provoquer une hyperextension du bas du dos si vous baissez les hanches de manière trop agressive – contrôlez la descente",
     "Lorsque vous tournez derrière vous, gardez votre poids sur son dos pour l'empêcher de s'asseoir sur vous.",
-    "Si l'adversaire roule pour échapper à la prise arrière, protégez votre tête et maintenez la position arrière."
+    "Si l'adversaire roule pour échapper au Back Take, protégez votre tête et maintenez la position arrière."
   ],
   "keyCorrections": [
     "S'ils finissent la mise au sol malgré votre sprawl : vos hanches étaient trop hautes, abaissez-les vers le tapis.",
     "S'ils se lèvent avant que vous entouriez : vous avez attendu trop longtemps, encerclez au moment où le sprawl atterrit",
-    "S'ils se tournent vers vous : passez à un Front Headlock – ne forcez pas la prise arrière"
+    "S'ils se tournent vers vous : passez à un Front Headlock – ne forcez pas le Back Take"
   ],
   "systemLogic": {
-    "corePrinciple": "Le sprawl et le go-behind comportent quatre phases : sprawl → Contrôle → Cercle → Prise en arrière",
+    "corePrinciple": "Le sprawl et le go-behind comportent quatre phases : sprawl → Contrôle → Cercle → Back Take",
     "decisionTree": [
       {
         "condition": "En phase 1 (sprawl)",
@@ -50,7 +50,7 @@
       },
       {
         "condition": "En phase 4 (retour en arrière)",
-        "action": "une fois derrière, fixez le seatbelt (un bras sur l'épaule la plus éloignée, main sur la hanche la plus proche) et faites glisser vos crochets. S'ils résistent, passez au corps Triangle"
+        "action": "une fois derrière, fixez le seatbelt (un bras sur l'épaule la plus éloignée, main sur la hanche la plus proche) et faites glisser vos hooks. S'ils résistent, passez au corps Triangle"
       },
       {
         "condition": "le go-derrière échoue",
@@ -61,7 +61,7 @@
   "moneyDetails": [
     "Le sprawl et le go-behind forment la défense anti-mise au sol la plus importante du grappling : tout le monde affronte des tirs et doit savoir les contrer.",
     "Maîtriser le sprawl et le go-behind neutralise tout son jeu de mise au sol : il hésitera à tirer",
-    "Le sprawl vers la prise arrière est la transition défensive de la plus haute valeur (points et position)"
+    "Le sprawl vers le Back Take est la transition défensive de la plus haute valeur (points et position)"
   ],
   "fixItFast": [
     "S'ils tirent à nouveau pendant le sprawl : sprawl encore une fois, plus profondément – leur deuxième tir est plus faible",

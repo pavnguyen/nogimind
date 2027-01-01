@@ -1,0 +1,73 @@
+{
+  "id": "lockdown",
+  "locale": "vi",
+  "name": "Lockdown",
+  "description": "Cách khóa chân từ Half Guard trong hệ thống 10th Planet của Eddie Bravo. Chân ngoài của bạn móc qua chân họ đang bị kẹp, bàn chân bạn tam giác và luồn dưới bàn chân họ, rồi bạn duỗi ra để ghim chân họ và lấy mất điểm trụ.",
+  "shortInstruction": "Từ Half Guard, đổi chân ngoài của bạn vòng qua chân họ. Tam giác bàn chân, luồn bàn chân dưới dưới mắt cá chân họ. Duỗi cả hai chân để khóa độ kéo.",
+  "summary": "Lockdown thay đổi cách Half Guard ở dưới vận hành. Ở Half Guard bình thường, người trên có thể gỡ chân ra và pass. Ở đây chân ngoài của bạn vòng qua chân bị kẹp, bàn chân bạn bắt chéo bên dưới, và bàn chân dưới luồn sau bàn chân họ. Khi duỗi ra, chân họ bị kéo ngược và ghim sau điểm trụ. Họ không thể hạ hông, chống gối đó hay đẩy tới. Điều đó cho bạn thời gian để giành underhook và bắt đầu tấn công. Lockdown là điểm rẽ, không phải thế câu giờ. Từ đây bạn có thể whip lên Old School sweep, đứng dậy vào Dogfight, hoặc chuẩn bị Electric Chair khi chân xa của họ hở ra.",
+  "whyItWorks": [
+    "Tư thế hình số bốn kéo chân họ ra sau và về phía sau điểm trụ, nên người trên chỉ còn trụ trên một chân.",
+    "Luồn bàn chân dưới mắt cá chân giữ khóa kín khi họ cố kéo gối ra.",
+    "Duỗi chân tạo khoảng trống và nhấc bớt trọng lượng của họ, làm underhook dễ với tới hơn.",
+    "Điểm trụ của họ mất đi trong một nhịp. Chính nhịp đó là lúc sweep hoặc cú wrestle-up ăn."
+  ],
+  "commonMistakes": [
+    "Bắt chéo bàn chân mà không luồn dưới bàn chân họ. Khóa sẽ tuột ngay khi họ kéo.",
+    "Chỉ duỗi chân trong. Chân ngoài mở cú kéo trước, chân trong mới khóa nó lại.",
+    "Giữ Lockdown mà không có underhook. Chân cho bạn thời gian, cánh tay mới thắng vị trí.",
+    "Nằm bẹp cả hai vai. Hãy nghiêng sang một bên để cú whip có chỗ đi."
+  ],
+  "coachingCues": [
+    "Chân ngoài vòng qua trước.",
+    "Luồn bàn chân, gồng mũi chân.",
+    "Duỗi để kéo, không phải để đẩy.",
+    "Underhook là động cơ."
+  ],
+  "safetySummary": [
+    "Cú kéo có thể tạo tải lên gối và cổ chân. Hãy kéo chậm và dừng khi bạn tập tap.",
+    "Không thêm lực xoắn đột ngột lên chân bị kẹp. Lockdown là kiểm soát, không phải khóa gối.",
+    "Thả khóa ngay khi bạn tập yêu cầu. Không giữ qua lúc họ tap."
+  ],
+  "keyCorrections": [
+    "Nếu khóa tuột: bắt chéo lại và luồn bàn chân sâu hơn dưới mắt cá chân, rồi gồng mũi chân.",
+    "Nếu họ làm bạn bẹp: nghiêng sang một bên trước và duỗi chân ngoài trước.",
+    "Nếu họ gỡ underhook: pummel lại trước khi duỗi chân lần nữa.",
+    "Nếu người trên đứng lên: thả khóa, đứng dậy và wrestle up thay vì bám lại."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Luồn hình số bốn, duỗi để phá điểm trụ, thắng underhook, rồi whip lên thành sweep hoặc đứng dậy vào Dogfight.",
+    "decisionTree": [
+      {
+        "condition": "Bạn luồn được bàn chân dưới mắt cá chân họ",
+        "action": "Duỗi cả hai chân để kéo chân bị kẹp về sau."
+      },
+      {
+        "condition": "Họ chống chân xa ra thật rộng",
+        "action": "Luồn tay tự do dưới đùi đó và tiến về Electric Chair."
+      },
+      {
+        "condition": "Họ giữ thấp và nặng",
+        "action": "Lấy underhook, whip đầu gối về hông họ, và đứng lên cho Old School sweep hoặc Dogfight."
+      },
+      {
+        "condition": "Họ gỡ được chân bị kẹp",
+        "action": "Lấy lại Half Guard hoặc Closed Guard và dựng lại vị trí."
+      }
+    ],
+    "exitStrategies": [
+      "Nếu Lockdown thất bại, giữ kết nối Half Guard và chuyển sang Knee Shield.",
+      "Nếu họ đứng lên, thả chân và wrestle up từ dưới."
+    ]
+  },
+  "moneyDetails": [
+    "Lockdown giúp Half Guard hoạt động ngay cả khi bạn đang nằm bẹp. Nó cho bạn khoảng trống và thời gian để tìm underhook.",
+    "Chân ngoài dẫn cú duỗi. Duỗi chân trong trước sẽ hất chân họ ra.",
+    "Dùng khóa để tới Old School sweep, Dogfight và Electric Chair. Mỗi đòn đe dọa đòn kế tiếp, nên người trên không được lơ là."
+  ],
+  "nextStep": "Sau Lockdown, học tiếp Electric Chair, Dogfight Knee Tap và Half Guard Wrestle-Up.",
+  "fixItFast": [
+    "Khóa tuột? Bắt chéo lại, luồn sâu dưới mắt cá chân và gồng mũi chân trước khi duỗi.",
+    "Họ làm bạn bẹp? Rời lưng ra và nghiêng sang một bên trước.",
+    "Chưa có underhook? Pummel lấy nó trước khi whip, nếu không sweep sẽ không hoàn tất."
+  ]
+}

@@ -2,13 +2,13 @@
   "id": "half-guard-knee-shield",
   "locale": "fr",
   "name": "Half Guard Knee Shield",
-  "description": "Utilisez le Knee Shield (Z-Guard) pour créer de la distance, gagner la bataille underhook et passer aux balayages, aux luttes ou aux soumissions.",
+  "description": "Utilisez le Knee Shield (Z-Guard) pour créer de la distance, gagner la bataille underhook et passer aux sweeps, aux luttes ou aux soumissions.",
   "shortInstruction": "Genou dans la hanche, cadre sur la tête, gagnez le underhook, Knee Shield est la position de contrôle du bas Half Guard.",
-  "summary": "Le Knee Shield (également appelé Z-Guard) est la position la plus stable dans le bas Half Guard. Votre genou latéral est inséré entre votre poitrine et sa hanche, créant un cadre qui l'empêche d'appliquer une pression thoracique. À partir de là, vous pouvez vous battre pour le underhook, créer de la distance et attaquer avec des balayages (moitié profonde, serveur), des soumissions (Kimura) ou des luttes. Si vous perdez le Knee Shield, vous êtes aplati – le protéger est donc votre priorité numéro un.",
+  "summary": "Le Knee Shield (également appelé Z-Guard) est la position la plus stable dans le bas Half Guard. Votre genou latéral est inséré entre votre poitrine et sa hanche, créant un cadre qui l'empêche d'appliquer une pression thoracique. À partir de là, vous pouvez vous battre pour le underhook, créer de la distance et attaquer avec des sweeps (moitié profonde, serveur), des soumissions (Kimura) ou des luttes. Si vous perdez le Knee Shield, vous êtes aplati – le protéger est donc votre priorité numéro un.",
   "whyItWorks": [
     "Le Knee Shield crée un cadre structurel qui empêche la pression de poitrine à poitrine – sans pression, ils ne peuvent pas passer.",
     "Il vous permet de vous battre pour le underhook à distance de sécurité, plutôt que de vous faire aplatir et écraser.",
-    "Le Knee Shield peut être étendu pour créer de l'espace ou rétracté à courte distance pour les balayages.",
+    "Le Knee Shield peut être étendu pour créer de l'espace ou rétracté à courte distance pour les sweeps.",
     "Principe Danaher : la distance est la sécurité en bas Half Guard, le Knee Shield est votre outil de distance."
   ],
   "commonMistakes": [
@@ -29,11 +29,11 @@
     "Lorsqu’ils avancent, ne vous tenez pas avec un bras tendu – pliez votre coude pour protéger l’articulation."
   ],
   "systemLogic": {
-    "corePrinciple": "Le Knee Shield (Z-Guard) est un cadre structurel qui empêche la pression de poitrine à poitrine dans le bas Half Guard. Il s'agit d'une position de contrôle de transition : vous devez attaquer (balayage, lutte ou soumission) plutôt que de la maintenir passivement.",
+    "corePrinciple": "Le Knee Shield (Z-Guard) est un cadre structurel qui empêche la pression de poitrine à poitrine dans le bas Half Guard. Il s'agit d'une position de contrôle de transition : vous devez attaquer (sweep, lutte ou soumission) plutôt que de la maintenir passivement.",
     "decisionTree": [
       {
         "condition": "L'adversaire avance avec une pression sur la poitrine",
-        "action": "Acceptez la pression et entrez en profondeur Half Guard → balayage du serveur. Leur élan vers l’avant alimente directement le balayage. Ne résistez pas à la pression – redirigez-la."
+        "action": "Acceptez la pression et entrez en profondeur Half Guard → sweep du serveur. Leur élan vers l’avant alimente directement le sweep. Ne résistez pas à la pression – redirigez-la."
       },
       {
         "condition": "L'adversaire se redresse et lève son poids",
@@ -41,7 +41,7 @@
       },
       {
         "condition": "L’adversaire traverse votre corps",
-        "action": "Kimura piège → balayage ou soumission. La portée expose leur bras : capturez le poignet et passez la poignée Kimura sur leur dos."
+        "action": "Kimura piège → sweep ou soumission. La portée expose leur bras : capturez le poignet et passez la poignée Kimura sur leur dos."
       },
       {
         "condition": "L'adversaire pousse votre Knee Shield sur le côté",
@@ -64,7 +64,7 @@
     "Lorsqu'ils tentent d'aplatir votre bouclier, étendez votre jambe pour les repousser, puis attaquez avant qu'ils ne récupèrent.",
     "Le Kimura de Knee Shield est l'un des pourcentages de soumissions les plus élevés dans No-Gi Half Guard - incitez le crossface à y entrer."
   ],
-  "nextStep": "Après le contrôle de Knee Shield, apprenez le demi-balayage profond et Kimura de Half Guard pour enchaîner vos attaques.",
+  "nextStep": "Après le contrôle de Knee Shield, apprenez le demi-sweep profond et Kimura de Half Guard pour enchaîner vos attaques.",
   "fixItFast": [
     "Knee Shield s'aplatit ? Étendez votre jambe pour les repousser et recadrer.",
     "Vous ne parvenez pas à obtenir le underhook ? Utilisez plutôt une cravate ou une poignée de poignet pour contrôler leur posture.",

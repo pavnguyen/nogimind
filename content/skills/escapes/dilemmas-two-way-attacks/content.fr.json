@@ -3,8 +3,8 @@
   "locale": "fr",
   "name": "Dilemmes et attaques bidirectionnelles",
   "description": "Deux menaces qui ne peuvent pas être défendues ensemble. Une attaque force une réaction, et cette réaction ouvre la seconde.",
-  "shortInstruction": "Reliez deux attaques complémentaires pour que défendre l’une ouvre l’autre. S'ils bloquent le balayage, acceptez la soumission. S'ils bloquent la soumission, terminez le balayage.",
-  "summary": "Un dilemme est une position où la réponse à la première attaque place l'adversaire dans la seconde. Les paires classiques sont un balayage et une soumission, ou un passage et une prise de dos. Le but n'est pas d'envoyer plus de techniques. Il est de faire payer chaque défense. Bien construits, les choix laissent l'adversaire dans une position pire, quel qu'il soit.",
+  "shortInstruction": "Reliez deux attaques complémentaires pour que défendre l’une ouvre l’autre. S'ils bloquent le sweep, acceptez la soumission. S'ils bloquent la soumission, terminez le sweep.",
+  "summary": "Un dilemme est une position où la réponse à la première attaque place l'adversaire dans la seconde. Les paires classiques sont un sweep et une soumission, ou un passage et une prise de dos. Le but n'est pas d'envoyer plus de techniques. Il est de faire payer chaque défense. Bien construits, les choix laissent l'adversaire dans une position pire, quel qu'il soit.",
   "whyItWorks": [
     "Un défenseur ne résout qu'un problème à la fois, donc deux menaces réelles en retardent forcément une",
     "Enchaîner les attaques cumule la pression : même une défense correcte le laisse plus mal qu'avant",
@@ -19,7 +19,7 @@
   ],
   "coachingCues": [
     "Deux menaces, un choix pour eux",
-    "Balayage → soumission, soumission → balayage",
+    "Sweep → soumission, soumission → sweep",
     "S'ils arrêtent A, donnez-leur B",
     "Chaque attaque prépare la suivante"
   ],
@@ -42,7 +42,7 @@
       },
       {
         "condition": "Composant 1 : Paire connectée",
-        "action": "les deux attaques doivent cibler des parties différentes du corps de l'adversaire ou des réponses défensives différentes. Exemples : balayage + soumission, choke + Armbar, passe + reprise"
+        "action": "les deux attaques doivent cibler des parties différentes du corps de l'adversaire ou des réponses défensives différentes. Exemples : sweep + soumission, choke + Armbar, passe + reprise"
       },
       {
         "condition": "Composante 2 : Mécanique partagée",
@@ -54,7 +54,7 @@
       },
       {
         "condition": "Exemples de dilemmes courants",
-        "action": "Closed Guard : balayage en ciseaux (ils affichent la main → Kimura) ou Armbar (ils postent → Triangle). Mount : Armbar (ils défendent le bras → étranglement croisé) ou étranglement croisé (ils défendent le cou → Armbar). Dos : rear-naked choke (ils défendent le cou → arc et flèches) ou arc et flèches (ils défendent la hanche → RNC). Blocages de jambes : Heel Hook (ils défendent à l'intérieur → à l'extérieur de l'ashi) ou directement Ankle Lock (ils défendent Heel Hook → Ankle Lock)"
+        "action": "Closed Guard : sweep en ciseaux (ils affichent la main → Kimura) ou Armbar (ils postent → Triangle). Mount : Armbar (ils défendent le bras → étranglement croisé) ou étranglement croisé (ils défendent le cou → Armbar). Dos : rear-naked choke (ils défendent le cou → arc et flèches) ou arc et flèches (ils défendent la hanche → RNC). Blocages de jambes : Heel Hook (ils défendent à l'intérieur → à l'extérieur de l'ashi) ou directement Ankle Lock (ils défendent Heel Hook → Ankle Lock)"
       }
     ]
   },

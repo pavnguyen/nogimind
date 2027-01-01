@@ -32,7 +32,7 @@
     "corePrinciple": "Sự sống sót ở phía sau tuân theo một hệ thống phân cấp nghiêm ngặt: bảo vệ cổ trước, sau đó kiểm soát cánh tay bị nghẹn, kiểm soát hơi thở và chỉ sau đó mới thiết lập lối thoát. Mỗi lớp chuẩn bị cho lớp tiếp theo - việc bỏ qua các lớp sẽ giúp bạn hoàn thiện ngay lập tức.",
     "decisionTree": [
       {
-        "condition": "Đối thủ có tay cầm seatbelt nhưng chưa bị choke",
+        "condition": "Đối thủ có grip seatbelt nhưng chưa bị choke",
         "action": "Giữ cằm, cả hai tay đặt trên cẳng tay đang bị nghẹn và sống sót để ngăn họ siết chặt cơn nghẹn."
       },
       {
@@ -45,7 +45,7 @@
       },
       {
         "condition": "Đối thủ lăn bạn úp bụng từ phía sau",
-        "action": "Bảo vệ cổ bạn ngay lập tức bằng cả hai tay, dang rộng phần đế và chuẩn bị cho tư thế đấu vật."
+        "action": "Bảo vệ cổ bạn ngay lập tức bằng cả hai tay, dang rộng điểm trụ và chuẩn bị cho tư thế đấu vật."
       }
     ],
     "exitStrategies": [

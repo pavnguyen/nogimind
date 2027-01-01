@@ -2,30 +2,30 @@
   "id": "saddle-inside-sankaku",
   "locale": "fr",
   "title": "Saddle / Inside Sankaku",
-  "description": "Un entanglement de jambe puissant autour de la ligne des hanches et de la ligne du genou, souvent dangereux pour le Heel Hook si le talon est exposé.",
+  "description": "Un entanglement de jambe puissant autour de la Hip Line et de la Knee Line, souvent dangereux pour le Heel Hook si le talon est exposé.",
   "topPlayerGoals": [
     "Le joueur du dessus veut contrôler Saddle / Inside Sankaku avec la position de tête, la position intérieure et une pression orientée.",
-    "L’attaquant veut isoler la ligne du genou, la jambe secondaire et exposer le talon.",
+    "L’attaquant veut isoler la Knee Line, la jambe secondaire et exposer le talon.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
     "Le joueur du dessous veut survivre en Saddle / Inside Sankaku avec des cadres, du Pummeling ou le bon angle.",
-    "Le défenseur veut cacher le talon, dégager la jambe secondaire et libérer la ligne du genou.",
+    "Le défenseur veut cacher le talon, dégager la jambe secondaire et libérer la Knee Line.",
     "Reconnaître les signaux de danger tôt au lieu d’attendre que la position se stabilise."
   ],
   "controlPoints": [
-    "Point de contrôle principal : Ligne du genou piégée, exposition du talon et rotation des hanches.",
+    "Point de contrôle principal : Knee Line piégée, exposition du talon et rotation des hanches.",
     "La tête, les mains, les hanches et les genoux doivent suivre la même direction de force.",
     "La connexion coude-genou ou la ligne hanches-épaules détermine si la position reste vivante ou verrouillée."
   ],
   "escapePriorities": [
     "Priorité de sortie : Ne pas tourner à l’aveugle dans une pression rotationnelle.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
     {
-      "action": "Libérer la ligne du genou avant de tourner",
+      "action": "Libérer la Knee Line avant de tourner",
       "nextPositionId": "scramble-neutral",
       "relatedSkillIds": [
         "heel-hook-safety",
@@ -38,7 +38,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

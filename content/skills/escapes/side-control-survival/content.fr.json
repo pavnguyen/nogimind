@@ -7,13 +7,13 @@
   "summary": "Side Control la survie est l'art d'absorber la pression sans panique tout en maintenant l'intégrité structurelle nécessaire à une évasion. L'ordre de priorité est le suivant : protéger le bras le plus proche (du coude aux côtes), protéger le cou (menton rentré, tête tournée vers le tapis sous crossface) et gérer la respiration. Un joueur du bas survivant est calme, cadre correctement et attend le bon moment pour lancer la séquence d'évasion.",
   "whyItWorks": [
     "Garder votre coude proche épinglé contre vos côtes empêche l'adversaire d'isoler votre bras pour une attaque Americana ou Kimura",
-    "Un cadre d'avant-bras traversant la ligne des hanches utilise la structure osseuse (et non les muscles) pour retenir le poids de l'adversaire sur votre torse - les os ne se fatiguent pas comme les muscles.",
+    "Un cadre d'avant-bras traversant la Hip Line utilise la structure osseuse (et non les muscles) pour retenir le poids de l'adversaire sur votre torse - les os ne se fatiguent pas comme les muscles.",
     "Tourner la tête vers le tapis lorsque crossfaced protège le cou et empêche l'adversaire de forcer votre tête dans un alignement dangereux",
     "La respiration contrôlée par le nez évite l'hyperventilation de panique et préserve l'oxygène nécessaire à la séquence d'évacuation."
   ],
   "commonMistakes": [
     "Laisser le coude le plus proche s'éloigner des côtes - cela donne à l'adversaire une attaque de bras et ouvre la voie underhook",
-    "Cadre sur la poitrine au lieu de la ligne des hanches : un cadre de poitrine s'effondre facilement lorsque l'adversaire pousse son poids vers l'avant.",
+    "Cadre sur la poitrine au lieu de la Hip Line : un cadre de poitrine s'effondre facilement lorsque l'adversaire pousse son poids vers l'avant.",
     "Tourner la tête loin du crossface (exposant le cou) au lieu de la diriger vers le tapis",
     "Respiration de panique ou retenir sa respiration - cela brûle de l'oxygène et conduit à des fuites de panique qui exposent le dos"
   ],
@@ -46,7 +46,7 @@
       },
       {
         "condition": "Vous ne pouvez pas respirer sous leur poids",
-        "action": "Votre silhouette est trop haute : déposez-la sur la ligne des hanches et échappez-la à 3 à 4 pouces pour créer une poche respiratoire. La respiration nasale contrôlée préserve l'oxygène pour la fuite."
+        "action": "Votre silhouette est trop haute : déposez-la sur la Hip Line et échappez-la à 3 à 4 pouces pour créer une poche respiratoire. La respiration nasale contrôlée préserve l'oxygène pour la fuite."
       },
       {
         "condition": "L'adversaire passe à North-South",
@@ -66,7 +66,7 @@
     "La capacité de survivre sous une forte pression distingue les grapplers intermédiaires des grapplers avancés."
   ],
   "fixItFast": [
-    "Si vous ne pouvez pas respirer : le cadre est trop haut – laissez-le tomber jusqu'à la ligne des hanches et les hanches s'échappent à 3 à 4 pouces d'elles.",
+    "Si vous ne pouvez pas respirer : le cadre est trop haut – laissez-le tomber jusqu'à la Hip Line et les hanches s'échappent à 3 à 4 pouces d'elles.",
     "S'ils isolent votre bras le plus proche : tournez-vous légèrement vers eux et serrez fermement le coude - ne le laissez pas se soulever ne serait-ce qu'un pouce.",
     "S'ils passent à North-South : gardez votre bras le plus proche sur votre poitrine et placez-vous sur leurs hanches immédiatement avant qu'ils ne règlent leur poids."
   ]

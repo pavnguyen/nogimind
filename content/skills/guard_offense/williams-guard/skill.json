@@ -1,0 +1,82 @@
+{
+  "id": "williams-guard",
+  "domain": "guard_offense",
+  "level": "intermediate",
+  "name": "Williams Guard",
+  "aliases": [
+    "williams guard",
+    "shoulder pin guard",
+    "shawn williams guard"
+  ],
+  "tags": [
+    "family:guard",
+    "overhook",
+    "closed-guard",
+    "tier:modern-expansion",
+    "meta:specialized",
+    "risk:low",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "williams guard",
+    "shoulder pin",
+    "high overhook",
+    "closed guard",
+    "armbar",
+    "triangle",
+    "omoplata"
+  ],
+  "relatedSkills": [
+    {
+      "id": "closed-guard-posture-control",
+      "type": "supporting"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "triangle-system",
+      "type": "chain"
+    },
+    {
+      "id": "omoplata-system",
+      "type": "chain"
+    },
+    {
+      "id": "rubber-guard",
+      "type": "alternative"
+    },
+    {
+      "id": "clamp-guard-control",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "closed-guard-posture-control"
+  ],
+  "relatedPositions": [
+    "closed-guard"
+  ],
+  "relatedConcepts": [
+    "control-before-submission",
+    "angle-creation",
+    "head-position",
+    "dilemma-attacks"
+  ],
+  "archetypeIds": [
+    "submission-chain-hunter",
+    "Guard-retention-specialist"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

@@ -32,7 +32,7 @@
   "keyCorrections": [
     "Nếu họ tiếp tục nhảy bằng một chân: bạn chưa nâng đủ cao - hãy nhấc chân bị mắc kẹt lên cao hơn",
     "Nếu bạn hạ cánh tại Guard của họ: hướng lái xe của bạn sai - hãy lái xe lùi chứ không phải đi ngang",
-    "Nếu họ thoát khỏi chân: tay cầm của bạn quá nông - hãy bắn lại và cố định chân cao hơn (ở đầu gối hoặc đùi)"
+    "Nếu họ thoát khỏi chân: grip của bạn quá nông - hãy bắn lại và cố định chân cao hơn (ở đầu gối hoặc đùi)"
   ],
   "systemLogic": {
     "corePrinciple": "Mat Return có ba giai đoạn: nắm chặt → nâng cao → lái xuống thảm",
@@ -47,7 +47,7 @@
       },
       {
         "condition": "Trong Giai đoạn 3 (Lái xe tới Mat)",
-        "action": "đẩy vai bạn vào hông họ và lùi một bước lớn bằng chân ngoài của bạn. Điều này kéo phần đế của họ ra và đặt họ trên hông. Duy trì độ bám khi họ hạ cánh"
+        "action": "đẩy vai bạn vào hông họ và lùi một bước lớn bằng chân ngoài của bạn. Điều này kéo điểm trụ của họ ra và đặt họ trên hông. Duy trì độ bám khi họ hạ cánh"
       },
       {
         "condition": "Vị trí hạ cánh: nhắm tới Side Control hoặc North-South. Nếu họ đáp xuống bằng lưng, bạn đang ở trong Guard của họ",

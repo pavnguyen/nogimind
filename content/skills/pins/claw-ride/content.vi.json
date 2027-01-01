@@ -3,10 +3,10 @@
   "locale": "vi",
   "name": "Claw Ride",
   "description": "Sử dụng kẹp cánh tay và ngực xung quanh đường hông hoặc thân của Turtle để xây đế và giữ tiếp xúc lưng qua các công tắc hông và hand fighting. Claw Ride là một hệ thống điều khiển chuyển tiếp, dùng kẹp chân và tay để phá vỡ thế Turtle.",
-  "shortInstruction": "Từ Turtle, kẹp cánh tay gần của bạn quanh hông họ (nắm móng vuốt), ấn ngực vào xương sườn họ và đưa hông sang một bên để làm sập phần đế của họ. Chuyển đổi giữa claw và Back Take khi họ phản ứng.",
+  "shortInstruction": "Từ Turtle, kẹp cánh tay gần của bạn quanh hông họ (nắm móng vuốt), ấn ngực vào xương sườn họ và đưa hông sang một bên để làm sập điểm trụ của họ. Chuyển đổi giữa claw và Back Take khi họ phản ứng.",
   "summary": "Claw Ride dùng một đòn kẹp tay sâu quanh hông hoặc phần thân dưới của đối phương để phá vỡ thế Turtle và để lộ phần lưng. Kiểu nắm móng vuốt (cánh tay quấn quanh hông, tay nắm lấy phần hông xa hoặc đường thắt lưng) tạo ra một đòn bẩy cấu trúc cho phép bạn kéo đối thủ xuống trong khi áp lực ngực bạn ngăn cản họ đứng lên. Hệ thống xen kẽ giữa áp lực claw và các nỗ lực Back Take, buộc đối thủ phải phòng thủ một bên và vạch trần bên kia.",
   "whyItWorks": [
-    "Tay nắm dạng vuốt ở hông xa tạo ra một đòn bẩy kéo phần đế của đối phương ra khỏi phía dưới họ - họ không thể đứng dậy khi hông bị kéo về phía bạn",
+    "Tay nắm dạng vuốt ở hông xa tạo ra một đòn bẩy kéo điểm trụ của đối phương ra khỏi phía dưới họ - họ không thể đứng dậy khi hông bị kéo về phía bạn",
     "Áp lực của ngực lên xương sườn khiến họ không thể ngồi dậy hoặc quay sang bạn - hai lối thoát Turtle chính",
     "Việc xen kẽ giữa áp lực claw và nỗ lực Back Take sẽ tạo ra một tình huống khó xử - nếu họ bảo vệ móng vuốt, họ sẽ làm lộ phần lưng",
     "Việc di chuyển bằng móng vuốt hoạt động từ cả hai phía - bạn có thể chuyển móng vuốt của mình sang hông đối diện mà không bị mất áp lực"
@@ -50,7 +50,7 @@
       },
       {
         "condition": "họ chống lại cú sụp bằng cách tỏ ra cứng rắn",
-        "action": "thay vào đó hãy chuyển tay cầm của bạn sang cổ tay gần và sử dụng chuyển động xoắn ốc để thu gọn họ. Claw Ride và Spiral Ride là những hệ thống bổ sung"
+        "action": "thay vào đó hãy chuyển grip của bạn sang cổ tay gần và sử dụng chuyển động xoắn ốc để thu gọn họ. Claw Ride và Spiral Ride là những hệ thống bổ sung"
       }
     ],
     "exitStrategies": []

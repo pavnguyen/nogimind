@@ -1,15 +1,15 @@
 {
   "id": "back-control-position",
   "locale": "fr",
-  "title": "Contrôle du dos",
+  "title": "Back Control",
   "description": "L’attaquant garde la connexion poitrine-dos, le seatbelt et les hooks ou le Body Triangle pour créer des dilemmes d’étranglement.",
   "topPlayerGoals": [
-    "Le joueur du dessus veut contrôler Contrôle du dos avec la position de tête, la position intérieure et une pression orientée.",
+    "Le joueur du dessus veut contrôler Back Control avec la position de tête, la position intérieure et une pression orientée.",
     "Maintenir la connexion poitrine-dos, gagner le hand fight et créer un arm trap ou un étranglement.",
     "Garder une base stable pour éviter d’être déséquilibré ou contré."
   ],
   "bottomPlayerGoals": [
-    "Le joueur du dessous veut survivre en Contrôle du dos avec des cadres, du Pummeling ou le bon angle.",
+    "Le joueur du dessous veut survivre en Back Control avec des cadres, du Pummeling ou le bon angle.",
     "Gagner le two-on-one, mettre l’épaule au tapis et enlever le hook.",
     "Reconnaître les signaux de danger tôt au lieu d’attendre que la position se stabilise."
   ],
@@ -20,7 +20,7 @@
   ],
   "escapePriorities": [
     "Priorité de sortie : Faire le hand fight avant de tourner vers la garde.",
-    "Protéger le cou, le dos, la ligne du genou ou la ligne du bras avant de contrer.",
+    "Protéger le cou, le dos, la Knee Line ou la ligne du bras avant de contrer.",
     "Si la position intérieure est perdue, rétablir d’abord une couche défensive."
   ],
   "advancementOptions": [
@@ -38,7 +38,7 @@
   "dangerSignals": [
     "Le menton ou le cou sort de la ligne sûre.",
     "Le coude se sépare des côtes ou du genou.",
-    "La ligne des hanches est verrouillée pendant que la ligne des épaules est encore tirée.",
+    "La Hip Line est verrouillée pendant que la Shoulder Line est encore tirée.",
     "Vous devez poser une main loin pour éviter de tomber."
   ]
 }

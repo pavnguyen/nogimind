@@ -1,0 +1,74 @@
+{
+  "id": "williams-guard",
+  "locale": "vi",
+  "name": "Williams Guard",
+  "description": "High Closed Guard xây trên một overhook sâu. Cẳng chân cùng bên trèo cao lên lưng họ, tay còn lại luồn dưới chính cẳng chân đó để khóa overhook lại. Vai đối thủ bị ghim, nên họ phải mang sức nặng của bạn trong lúc bạn tấn công.",
+  "shortInstruction": "Từ Closed Guard, lấy overhook sâu. Nhấc hông sang bên và đưa chân cùng bên trèo cao lên lưng họ. Luồn tay dưới cẳng chân mình, nắm lấy cánh tay đang overhook. Giữ cẳng tay ngang đầu họ rồi tấn công.",
+  "summary": "Williams Guard được đặt theo tên Shawn Williams. Nó bắt đầu như một high guard bình thường: một tay vòng sâu qua tay họ, một chân trèo lên lưng họ. Khác biệt nằm ở tay còn lại. Tay đó luồn dưới cẳng chân của bạn và nắm lấy cánh tay hoặc cổ tay đang overhook, biến chân và overhook thành một khung khóa chung. Khung này ghim vai họ xuống và giữ đầu họ nghiêng một góc. Họ không thể vuông người lại, cũng không đứng lên được nếu không mang cả trọng lượng của bạn. Vị trí này họ hàng với Rubber Guard nhưng đòi hỏi độ dẻo ít hơn: đầu gối bạn chỉ cần chạm tới vai mình. Từ đó bên tay tự do mở đòn: Armbar xa, Triangle và Omoplata, tùy họ ép về hướng nào.",
+  "whyItWorks": [
+    "Tay tự do luồn dưới cẳng chân làm overhook và chân thành một khung khóa chung. Họ không gỡ được bằng một grip.",
+    "Vai họ bị ghim nên posture không dựng lại được. Muốn đứng lên, họ phải nhấc cả người bạn.",
+    "Hông bạn giữ được một bên và có góc. Chính góc đó mở Armbar và Triangle mà không cần thêm động tác.",
+    "Cẳng tay ngang đầu ngăn họ quay mặt về phía bên tự do của bạn và làm vai vuông lại."
+  ],
+  "commonMistakes": [
+    "Lấy overhook nông. Tay phải vòng thật sâu, nếu không vai họ sẽ tuột ra trước khi chân tới.",
+    "Đưa chân ngang giữa lưng. Cẳng chân phải nằm cao, trên đường vai, nếu không khung không có tác dụng.",
+    "Để hông nằm bẹp. Không có góc thì đây chỉ là high guard bị đứng khựng.",
+    "Thả grip dưới cẳng chân để đuổi đòn quá sớm. Khóa lại khung trước, rồi mới tấn công."
+  ],
+  "coachingCues": [
+    "Overhook sâu trước.",
+    "Đầu gối chạm vai mình.",
+    "Nắm cánh tay mình dưới cẳng chân.",
+    "Nằm nghiêng, giữ góc."
+  ],
+  "safetySummary": [
+    "Grip tạo áp lực lên vai họ. Thực hiện Armbar và Omoplata chậm và để bạn tập tap sớm.",
+    "Nếu họ đè nặng, thả chân và lấy lại Closed Guard thay vì giữ khung dưới tải nặng.",
+    "Cẩn thận khuỷu tay tự do của họ khi khép Armbar. Không bao giờ ép người đổ xuống cánh tay."
+  ],
+  "keyCorrections": [
+    "Nếu overhook tuột: grip của bạn quá nông, pummel sâu lại rồi mới đưa chân lên.",
+    "Nếu họ ngồi dậy: hông bạn đang bẹp, nhấc hông sang bên và đưa cẳng chân về lại trên đường vai.",
+    "Nếu họ giữ tay tự do sát người: đổi từ Armbar sang Triangle hoặc Omoplata.",
+    "Nếu họ ép người qua khung: để chân luồn qua và giữ lại guard trước khi vào lại."
+  ],
+  "systemLogic": {
+    "corePrinciple": "Overhook sâu, chân cao trên lưng, tay tự do luồn dưới cẳng chân, vai bị ghim. Rồi tấn công cánh tay mà bên tự do họ để hở.",
+    "decisionTree": [
+      {
+        "condition": "Tay tự do của họ chống thảm hoặc đưa qua người bạn",
+        "action": "Đưa chân lên và lấy Armbar xa."
+      },
+      {
+        "condition": "Họ giữ tay tự do ép sát ngực",
+        "action": "Đưa cẳng chân ngang đường cổ và khép Triangle."
+      },
+      {
+        "condition": "Họ lao tới đè bạn",
+        "action": "Để khung xoay, nhấc hông ra ngoài và ép họ úp xuống bằng Omoplata."
+      },
+      {
+        "condition": "Overhook hoặc chân bị tuột",
+        "action": "Lấy lại Closed Guard và vào lại từ đầu."
+      }
+    ],
+    "exitStrategies": [
+      "Nếu mất vị trí, lấy lại Closed Guard trước khi đuổi đòn kết thúc.",
+      "Nếu họ đứng lên, giữ overhook và chuyển sang sweep từ Closed Guard hoặc kéo họ xuống lại."
+    ]
+  },
+  "moneyDetails": [
+    "Guard này hiệu quả vì chân và tay khóa thành một khối. Nếu một phần lỏng, sửa trước khi tấn công.",
+    "Entry thường bắt đầu khi posture đã bị phá hoặc sau khi gỡ frame của họ. Overhook và chân vào cùng một nhịp.",
+    "Dùng bên tự do làm bên tấn công. Vai đã bị kẹp không phải mục tiêu tấn công.",
+    "So sánh với Rubber Guard khi chọn: Williams Guard đổi chân vòng qua lưng lấy khung vai chặt hơn và yêu cầu dẻo thấp hơn."
+  ],
+  "nextStep": "Sau Williams Guard, học tiếp Armbar System, Triangle System và Omoplata System.",
+  "fixItFast": [
+    "Overhook tuột? Pummel sâu lại và khóa grip dưới cẳng chân lần nữa.",
+    "Họ dựng posture? Nhấc hông sang bên để cẳng chân nằm cao trên đường vai.",
+    "Tay tự do cứ ép sát? Đổi sang Triangle hoặc Omoplata thay vì ép Armbar."
+  ]
+}

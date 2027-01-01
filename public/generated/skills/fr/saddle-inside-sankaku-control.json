@@ -69,9 +69,9 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Le Saddle (Inside Sankaku) est l'une des positions d'enchevêtrement des jambes les plus fortes : il contrôle la ligne des hanches et des genoux de l'adversaire, mais nécessite un combat clair avec les mains et une conscience de la sécurité pour le maintenir et le terminer.",
+  "description": "Le Saddle (Inside Sankaku) est l'une des positions d'enchevêtrement des jambes les plus fortes : il contrôle la Hip Line et des genoux de l'adversaire, mais nécessite un combat clair avec les mains et une conscience de la sécurité pour le maintenir et le terminer.",
   "shortInstruction": "Jambes croisées sur le corps, pied sur la hanche, combats de mains clairs – le Saddle est le roi des enchevêtrements de jambes.",
-  "summary": "Le Saddle (Inside Sankaku) est la position d'enchevêtrement des jambes la plus dominante dans No-Gi. Vos jambes sont croisées sur le corps de l'adversaire (une jambe sur son ventre, l'autre accrochant sa jambe arrière), avec votre pied posé sur sa hanche. Depuis le Saddle, vous contrôlez à la fois la rotation de leurs hanches et leur ligne de genoux, ce qui rend leur évasion extrêmement difficile. L'attaque principale est le Heel Hook intérieur, mais le Saddle vous donne également accès aux prises arrière et aux balayages.",
+  "summary": "Le Saddle (Inside Sankaku) est la position d'enchevêtrement des jambes la plus dominante dans No-Gi. Vos jambes sont croisées sur le corps de l'adversaire (une jambe sur son ventre, l'autre accrochant sa jambe arrière), avec votre pied posé sur sa hanche. Depuis le Saddle, vous contrôlez à la fois la rotation de leurs hanches et leur ligne de genoux, ce qui rend leur évasion extrêmement difficile. L'attaque principale est le Heel Hook intérieur, mais le Saddle vous donne également accès aux prises arrière et aux sweeps.",
   "whyItWorks": [
     "La position des jambes crée une cage autour de leur corps : ils ne peuvent pas rouler ou tourner sans porter votre poids.",
     "Le pied sur leur hanche contrôle leur distance et les empêche de se positionner.",
@@ -101,7 +101,7 @@
     "decisionTree": [
       {
         "condition": "ils se tournent pour échapper au Heel Hook",
-        "action": "transition vers la prise en arrière."
+        "action": "transition vers le Back Take."
       },
       {
         "condition": "ils empilent",

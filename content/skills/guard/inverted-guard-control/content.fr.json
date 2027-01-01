@@ -2,7 +2,7 @@
   "id": "inverted-guard-control",
   "locale": "fr",
   "name": "Guard inversé et transitions",
-  "description": "Utilisez des angles d'inversion pour placer vos pieds sur la ligne des hanches ou de l'épaule de l'adversaire, puis passez aux entrées K-Guard, matrice ou enchevêtrement des jambes.",
+  "description": "Utilisez des angles d'inversion pour placer vos pieds sur la Hip Line ou de l'épaule de l'adversaire, puis passez aux entrées K-Guard, matrice ou enchevêtrement des jambes.",
   "shortInstruction": "Inversez-vous, placez les pieds sur les hanches ou les épaules, créez un angle – l’inversion est l’entrée dans l’ensemble du système d’attaque du bas du corps.",
   "summary": "Le Guard inversé n'est pas une position dans laquelle vous restez - c'est un outil de transition pour faire passer le bas de votre corps au-delà du haut de votre corps. En vous inversant (en posant vos épaules sur le tapis et en élevant vos hanches), vous pouvez placer vos pieds sur leurs hanches, leurs épaules ou leurs côtes. À partir de là, vous pouvez créer les angles pour les entrées K-Guard (pied sur hanche), matrice (pied sur épaule) ou jambe. L’inversion doit être rapide et ciblée : rester inversé trop longtemps expose votre dos aux attaques.",
   "whyItWorks": [
@@ -35,7 +35,7 @@
     "S'ils sprawl et vous aplatissent, sautez immédiatement vers un Guard assis."
   ],
   "systemLogic": {
-    "corePrinciple": "Inverser : placez les pieds sur la ligne des hanches ou des épaules → contrôlez près du bras → transition vers K-Guard, la matrice ou l'enchevêtrement des jambes.",
+    "corePrinciple": "Inverser : placez les pieds sur la Hip Line ou des épaules → contrôlez près du bras → transition vers K-Guard, la matrice ou l'enchevêtrement des jambes.",
     "decisionTree": [
       {
         "condition": "Pied sur la hanche = entrée K-Guard",
@@ -43,7 +43,7 @@
       },
       {
         "condition": "Pied sur l'épaule = entrée dans la matrice",
-        "action": "prise arrière ou traînée de jambe."
+        "action": "Back Take ou traînée de jambe."
       },
       {
         "condition": "Application générale",

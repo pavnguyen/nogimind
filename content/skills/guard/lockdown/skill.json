@@ -1,0 +1,78 @@
+{
+  "id": "lockdown",
+  "domain": "guard_retention",
+  "level": "beginner",
+  "name": "Lockdown",
+  "aliases": [
+    "lockdown half guard",
+    "10th planet lockdown",
+    "eddie bravo lockdown"
+  ],
+  "tags": [
+    "family:guard",
+    "half-guard",
+    "10th-planet",
+    "tier:modern-expansion",
+    "meta:modern-common",
+    "risk:low",
+    "modern-no-gi"
+  ],
+  "keywords": [
+    "lockdown",
+    "half guard",
+    "whip up",
+    "electric chair",
+    "old school sweep",
+    "eddie bravo"
+  ],
+  "relatedSkills": [
+    {
+      "id": "half-guard-knee-shield",
+      "type": "alternative"
+    },
+    {
+      "id": "half-guard-wrestle-up",
+      "type": "supporting"
+    },
+    {
+      "id": "electric-chair",
+      "type": "chain"
+    },
+    {
+      "id": "dogfight-knee-tap",
+      "type": "chain"
+    },
+    {
+      "id": "half-guard-bottom-escape",
+      "type": "supporting"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "supine-guard-retention"
+  ],
+  "relatedPositions": [
+    "half-guard-bottom",
+    "dogfight"
+  ],
+  "relatedConcepts": [
+    "wedges",
+    "hooks",
+    "pressure-direction",
+    "base-balance"
+  ],
+  "archetypeIds": [
+    "half-Guard-wrestler",
+    "Guard-retention-specialist"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

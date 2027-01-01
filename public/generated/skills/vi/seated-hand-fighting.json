@@ -84,7 +84,7 @@
   ],
   "safetySummary": [
     "Giữ cằm và ngẩng cao đầu để ngăn chặn Guillotine trong hand fight.",
-    "Không mở rộng cánh tay bạn hoàn toàn khi chiến đấu với các tay cầm, điều này khiến khuỷu tay bạn lộ ra Kimuras.",
+    "Không mở rộng cánh tay bạn hoàn toàn khi chiến đấu với các grip, điều này khiến khuỷu tay bạn lộ ra Kimuras.",
     "Khi họ nắm collar tie của bạn, hãy gỡ grip bằng cách xoay cổ tay bạn và đẩy ngón tay cái của họ ra."
   ],
   "systemLogic": {
@@ -92,7 +92,7 @@
     "decisionTree": [
       {
         "condition": "Đối thủ thiết lập thế kẹp quần",
-        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước tay cầm bằng cách bẻ tay cầm C trước khi họ đảm bảo quyền kiểm soát chân."
+        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước grip bằng cách bẻ grip C trước khi họ đảm bảo quyền kiểm soát chân."
       },
       {
         "condition": "Collar tie của đối phương trói buộc bạn",
@@ -114,12 +114,12 @@
     "exitStrategies": [
       "Nếu họ nắm chặt quần, bạn sẽ thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước nó trước khi họ kiểm soát được chân.",
       "Nếu họ chiếm ưu thế trong hand fight, hãy thả người xuống Guard hoặc Turtle để thiết lập lại.",
-      "Sử dụng tay cầm hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn ngừa việc hình thành tay cầm."
+      "Sử dụng grip hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn ngừa việc hình thành grip."
     ]
   },
   "moneyDetails": [
     "Luôn giữ khuỷu tay bạn thật chặt với xương sườn - khuỷu tay loe ra giúp họ có thể tiếp cận bên trong.",
-    "Sử dụng tay cầm hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn chặn việc hình thành tay cầm.",
+    "Sử dụng grip hình chữ C trên cổ tay họ để kiểm soát vị trí bàn tay và ngăn chặn việc hình thành grip.",
     "Khi họ với tới chân bạn, hãy bơi tay bạn qua tay họ và ghim cổ tay họ vào tấm thảm.",
     "Đầu bạn phải ở trong ngực họ chứ không phải trong tay họ - vị trí đầu sẽ kiểm soát các lựa chọn collar tie của họ."
   ],

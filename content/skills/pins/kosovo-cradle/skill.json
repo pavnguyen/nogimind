@@ -1,0 +1,75 @@
+{
+  "id": "kosovo-cradle",
+  "domain": "pins_rides",
+  "level": "intermediate",
+  "name": "Kosovo Cradle",
+  "aliases": [
+    "kosovo cradle system",
+    "cradle system"
+  ],
+  "tags": [
+    "family:pin",
+    "family:wrestling",
+    "family:ride",
+    "risk:medium",
+    "meta:emerging",
+    "modern-no-gi",
+    "group:wrestle_up",
+    "tier:modern-expansion"
+  ],
+  "keywords": [
+    "kosovo cradle",
+    "cradle",
+    "head and knee",
+    "compression",
+    "anthony gojani",
+    "modern no-gi"
+  ],
+  "relatedSkills": [
+    {
+      "id": "k-guard-entry",
+      "type": "chain"
+    },
+    {
+      "id": "armbar-system",
+      "type": "chain"
+    },
+    {
+      "id": "side-control-pin",
+      "type": "supporting"
+    },
+    {
+      "id": "power-half-ride",
+      "type": "alternative"
+    }
+  ],
+  "prerequisiteSkillIds": [
+    "cradle"
+  ],
+  "relatedPositions": [
+    "side-control-top",
+    "turtle-top",
+    "closed-guard"
+  ],
+  "relatedConcepts": [
+    "ride-vs-pin-vs-submission",
+    "head-position",
+    "pressure-direction",
+    "control-before-submission"
+  ],
+  "archetypeIds": [
+    "pressure-passer",
+    "submission-chain-hunter"
+  ],
+  "trainingMethodIds": [],
+  "featureFlags": {
+    "hasMicroDetails": false,
+    "hasChecklist": false,
+    "hasVideos": true,
+    "hasStateMachine": false
+  },
+  "contentRefs": {
+    "videos": "videos.json"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
