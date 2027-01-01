@@ -2,14 +2,14 @@
   "id": "spiral-ride",
   "locale": "vi",
   "name": "Spiral Ride",
-  "description": "Spiral Ride sử dụng áp lực quay lên đùi và vai để làm sập điểm trụ của Turtle. Spiral Ride là một hệ thống phá Turtle có nguồn gốc từ đấu vật, sử dụng chuyển động xoay xoắn ốc để làm mất ổn định căn cứ của đối thủ.",
+  "description": "Spiral Ride dùng áp lực quay lên đùi và vai để làm sập điểm trụ của Turtle. Spiral Ride là một hệ thống phá Turtle có nguồn gốc từ đấu vật, dùng chuyển động xoay xoắn ốc để làm mất ổn định căn cứ của đối thủ.",
   "shortInstruction": "Từ phía bên của Turtle, đặt tay gần của bạn lên đùi xa và tay xa của bạn lên vai gần của Turtle. Xoay hai tay theo hướng ngược nhau (đẩy đùi, kéo vai) để xoắn họ phẳng.",
-  "summary": "Spiral Ride làm gián đoạn Turtle bằng cách tác dụng các lực quay ngược chiều nhau: một tay đẩy đùi xa ra trong khi tay kia kéo vai gần về phía bạn. Vòng quay này sẽ loại bỏ điểm trụ của đối thủ và buộc họ nằm ngửa hoặc nằm nghiêng. Spiral Ride đặc biệt hiệu quả trước những đối thủ quá mạnh hoặc quá linh hoạt để dùng Power Half Ride.",
+  "summary": "Spiral Ride làm gián đoạn Turtle qua việc tác dụng các lực quay ngược chiều nhau: một tay đẩy đùi xa ra trong khi tay kia kéo vai gần về phía bạn. Vòng quay này sẽ loại bỏ điểm trụ của đối thủ và buộc họ nằm ngửa hoặc nằm nghiêng. Spiral Ride đặc biệt hiệu quả trước những đối thủ quá mạnh hoặc quá linh hoạt để dùng Power Half Ride.",
   "whyItWorks": [
     "Lực quay đối phương (đẩy đùi, kéo vai) tạo thành hình xoắn ốc khiến đối phương không thể chống đỡ",
     "Vòng xoắn ốc loại bỏ đế hình tam giác của đối phương - chân máy của cả hai tay và đầu gối trở nên không ổn định",
-    "Vòng xoắn ốc có tác dụng ngay cả khi chống lại những đối thủ mạnh hơn vì nó sử dụng đòn bẩy quay thay vì lực trực tiếp",
-    "Quá trình chuyển đổi xoắn ốc sang Back Control diễn ra suôn sẻ vì thao tác xoay để lộ lưng một cách tự nhiên"
+    "Vòng xoắn ốc có tác dụng ngay cả khi chống lại những đối thủ mạnh hơn vì nó dùng đòn bẩy quay thay vì lực trực tiếp",
+    "Quá trình chuyển đổi xoắn ốc sang Back Control diễn ra suôn sẻ vì thao tác xoay để lộ lưng tự nhiên"
   ],
   "commonMistakes": [
     "Đẩy đùi cùng hướng với kéo vai - họ phải ngược chiều nhau",
@@ -26,7 +26,7 @@
   "safetySummary": [
     "Không tác dụng lực xoay quá mạnh vào khớp hông - lực đẩy vào đùi là một sự kiểm soát chứ không phải một submission",
     "Nếu đối thủ ngã lúng túng, hãy giải phóng áp lực ngay lập tức và kiểm tra vị trí của họ",
-    "Việc di chuyển theo hình xoắn ốc phải được thực hiện với áp suất ổn định, có kiểm soát - không gây xoắn"
+    "Việc di chuyển theo hình xoắn ốc phải được làm với áp suất ổn định, có kiểm soát - không gây xoắn"
   ],
   "keyCorrections": [
     "Nếu họ không xẹp xuống: tăng lực quay - đẩy đùi mạnh hơn và kéo vai mạnh hơn",
@@ -42,7 +42,7 @@
       },
       {
         "condition": "Trong Giai đoạn 2 (Áp dụng Xoay vòng)",
-        "action": "đẩy đùi xa ra khỏi bạn đồng thời kéo vai gần về phía bạn. Các lực lượng đối lập này tạo ra một vòng xoáy làm sụp đổ căn cứ của họ. Duy trì sự tiếp xúc giữa ngực với lưng họ trong suốt quá trình"
+        "action": "đẩy đùi xa ra khỏi bạn đồng thời kéo vai gần về phía bạn. Các lực lượng đối lập này tạo một vòng xoáy làm sụp đổ căn cứ của họ. Duy trì sự tiếp xúc giữa ngực với lưng họ trong suốt quá trình"
       },
       {
         "condition": "Ở Giai đoạn 3 (Back Take)",

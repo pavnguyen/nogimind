@@ -2,7 +2,7 @@
   "id": "turtle-escape-standup",
   "locale": "vi",
   "name": "Turtle Escape to Stand Up",
-  "description": "Thoát khỏi Turtle bằng cách không để lộ lưng, tạo điểm trụ rồi đứng lên về tư thế trung lập.",
+  "description": "Thoát khỏi Turtle qua việc không để lộ lưng, tạo điểm trụ rồi đứng lên về tư thế trung lập.",
   "shortInstruction": "Giữ cổ, chống một tay, đặt đầu gối xuống dưới rồi technical stand-up để đối mặt với đối thủ.",
   "summary": "Turtle Escape to Stand Up dùng trình tự Technical Stand-Up để chuyển từ Turtle phòng thủ sang dáng đứng trung lập hoặc vị trí giao tranh mà không để mất lưng. Hệ này ưu tiên vị trí đặt tay và thời điểm chèn đầu gối hơn là lăn thật mạnh.",
   "whyItWorks": [
@@ -29,7 +29,7 @@
   ],
   "keyCorrections": [],
   "systemLogic": {
-    "corePrinciple": "Thoát Turtle bằng cách đứng lên theo năm bước: bảo vệ cổ, chống một tay, chèn đầu gối, Technical Stand-Up, vào thế.",
+    "corePrinciple": "Thoát Turtle qua việc đứng lên theo năm bước: bảo vệ cổ, chống một tay, chèn đầu gối, Technical Stand-Up, vào thế.",
     "decisionTree": [
       {
         "condition": "Bước 1, nhận biết",
@@ -53,7 +53,7 @@
       }
     ],
     "exitStrategies": [
-      "Nếu họ khóa Body Triangle khi bạn đang Turtle, bảo vệ cổ, lên quỳ và gỡ chân trên bằng cách ngả nhẹ ra sau.",
+      "Nếu họ khóa Body Triangle khi bạn đang Turtle, bảo vệ cổ, lên quỳ và gỡ chân trên qua việc ngả nhẹ ra sau.",
       "Nếu chống tay bị kéo bẹp mỗi lần, đổi sang chống bằng đầu ngón tay thay vì cả lòng bàn tay và nâng hông cao hơn trước khi đứng."
     ]
   },
@@ -63,7 +63,7 @@
     "Một cú đứng lên nhanh từ Turtle mở ngay cơ hội takedown (Single Leg, Double Leg)."
   ],
   "fixItFast": [
-    "Nếu họ khóa Body Triangle khi bạn đang Turtle: bình tĩnh, bảo vệ cổ, lên quỳ và lột chân trên ra bằng cách ngả nhẹ người ra sau.",
+    "Nếu họ khóa Body Triangle khi bạn đang Turtle: bình tĩnh, bảo vệ cổ, lên quỳ và lột chân trên ra qua việc ngả nhẹ người ra sau.",
     "Nếu họ kéo bạn bẹp mỗi lần chống tay: chống bằng đầu ngón tay thay vì lòng bàn tay phẳng, và nâng hông cao hơn trước khi đứng.",
     "Nếu họ chạy ra sau lưng khi bạn đứng lên: hạ hông gần xuống, quay mặt thẳng về phía họ và vòng ra khỏi cánh tay đang choke."
   ]

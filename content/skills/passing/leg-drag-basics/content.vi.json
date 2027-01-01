@@ -2,9 +2,9 @@
   "id": "leg-drag-basics",
   "locale": "vi",
   "name": "Leg Drag Basics",
-  "description": "Kéo chân đối phương ngang qua đường giữa để xoay hông họ và mở ra thế pin hoặc Back Control. Leg Drag là vị trí Guard pass chiếm ưu thế nhất, nó cho phép bạn kiểm soát hoàn toàn phần thân dưới của họ.",
+  "description": "Kéo chân đối phương ngang qua đường giữa để xoay hông họ và mở ra thế pin hoặc Back Control. Leg Drag là vị trí Guard pass chiếm ưu thế nhất, nó giúp bạn kiểm soát hoàn toàn phần thân dưới của họ.",
   "shortInstruction": "Từ headquarters, bước ra bên ngoài, với lấy chân gần của họ, kéo ngang qua cơ thể bạn và ghim xuống thảm. Vòng sang phía đối diện và vào Side Control hoặc Back Control.",
-  "summary": "Leg Drag tấn công base của đối thủ bằng cách điều khiển một chân và kéo nó ngang qua cơ thể bạn, làm hông họ xoay ra khỏi bạn. Sau khi hông đã xoay, họ không thể chơi lại Guard hiệu quả. Leg Drag là vị trí pass ưu thế nhất vì nó vô hiệu hóa hoàn toàn Guard của đối thủ: họ không thể sweep, không thể kết liễu và không thể hồi phục Guard từ thế Leg Drag.",
+  "summary": "Leg Drag tấn công base của đối thủ qua việc điều khiển một chân và kéo nó ngang qua cơ thể bạn, làm hông họ xoay ra khỏi bạn. Sau khi hông đã xoay, họ không thể chơi lại Guard hiệu quả. Leg Drag là vị trí pass ưu thế nhất vì nó vô hiệu hóa hoàn toàn Guard của đối thủ: họ không thể sweep, không thể kết liễu và không thể hồi phục Guard từ thế Leg Drag.",
   "whyItWorks": [
     "Kéo chân qua đường giữa làm hông đối phương xoay ra xa bạn, điều kiện tiên quyết để họ giữ được Guard",
     "Leg Drag buộc đối thủ phải chống cả hai tay để giữ thăng bằng, nên họ không thể dựng frame hoặc bám chặt từ vị trí này",
@@ -38,7 +38,7 @@
     "decisionTree": [
       {
         "condition": "Trong Giai đoạn 1 (Bước ngoài)",
-        "action": "từ headquarters, bước chân dẫn đầu bạn ra bên ngoài chân gần của họ. Điều này tạo ra góc cho cú kéo"
+        "action": "từ headquarters, bước chân dẫn đầu bạn ra bên ngoài chân gần của họ. Việc này tạo góc cho cú kéo"
       },
       {
         "condition": "Ở Giai đoạn 2 (Nắm chân)",
@@ -46,7 +46,7 @@
       },
       {
         "condition": "Ở Giai đoạn 3 (Kéo)",
-        "action": "kéo chân họ ngang qua cơ thể bạn về phía hông xa của bạn. Điều này làm hông họ rời xa bạn. Khi hông xoay, họ phải chống cả hai tay để giữ thăng bằng"
+        "action": "kéo chân họ ngang qua cơ thể bạn về phía hông xa của bạn. Việc này làm hông họ rời xa bạn. Khi hông xoay, họ phải chống cả hai tay để giữ thăng bằng"
       },
       {
         "condition": "Ở Giai đoạn 4 (Ghim)",
@@ -61,7 +61,7 @@
   },
   "moneyDetails": [
     "Leg Drag là vị trí pass ưu thế nhất trong BJJ, không đường pass nào khác cho bạn quyền kiểm soát hoàn toàn như vậy",
-    "Thành thạo Leg Drag cho phép bạn vô hiệu hóa Guard của cả những đối thủ linh hoạt nhất",
+    "Thành thạo Leg Drag giúp bạn vô hiệu hóa Guard của cả những đối thủ linh hoạt nhất",
     "Leg Drag là thành phần cốt lõi trong hệ thống passing của Gordon Ryan"
   ],
   "fixItFast": [

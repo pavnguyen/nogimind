@@ -7,7 +7,7 @@
   "summary": "Hệ thống Front Headlock là chuỗi tấn công liên tục từ vị trí Front Headlock (một tay ôm đầu, tay còn lại điều khiển cánh tay xa hoặc hông). Từ vị trí này, bạn xoay vòng qua các submission và tiến bộ về vị trí: snapdown phá vỡ tư thế của họ, Guillotine đe dọa cổ, D'arce tấn công cổ từ bên cạnh, Anaconda tấn công từ phía trước và go-behind lấy lưng. Điều quan trọng là không bao giờ từ bỏ Front Headlock, nếu một cuộc tấn công thất bại, ngay lập tức chuyển sang cuộc tấn công tiếp theo.",
   "whyItWorks": [
     "Vị trí Front Headlock điều khiển đầu và một cánh tay đối phương, hai công cụ chính để giữ thăng bằng và phòng thủ",
-    "Xâu chuỗi năm đòn tấn công từ một vị trí tạo ra một tình thế tiến thoái lưỡng nan không thể giải quyết được - họ không thể phòng thủ được cả năm đòn tấn công.",
+    "Xâu chuỗi năm đòn tấn công từ một vị trí tạo một tình thế tiến thoái lưỡng nan không thể giải quyết được - họ không thể phòng thủ được cả năm đòn tấn công.",
     "Front Headlock có sẵn từ sprawl, snapdown và các takedown không thành công, đây là vị trí tranh giành phổ biến nhất",
     "Mỗi cuộc tấn công trong chuỗi sẽ thiết lập cuộc tấn công tiếp theo: mối đe dọa Guillotine mở ra D'arce, D'arce mở ra phía sau"
   ],
@@ -46,7 +46,7 @@
       },
       {
         "condition": "Đòn tấn công 3 (D'arce)",
-        "action": "khi họ bảo vệ Guillotine bằng cách kéo đầu ra sau, hãy đưa cánh tay choke của bạn sâu hơn vào nách xa của họ và khóa D'arce bằng cách nối hai bàn tay bạn lại. D'arce tấn công vào cổ từ bên cạnh"
+        "action": "khi họ bảo vệ Guillotine qua việc kéo đầu ra sau, hãy đưa cánh tay choke của bạn sâu hơn vào nách xa của họ và khóa D'arce qua việc nối hai bàn tay bạn lại. D'arce tấn công vào cổ từ bên cạnh"
       },
       {
         "condition": "Đòn tấn công 4 (Anaconda)",
@@ -60,13 +60,13 @@
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Hệ thống Front Headlock là hệ thống tấn công phần trên cơ thể quan trọng nhất trong No-Gi, hệ thống này được sử dụng ở mọi cấp độ vật",
+    "Hệ thống Front Headlock là hệ thống tấn công phần trên cơ thể quan trọng nhất trong No-Gi, hệ thống này được dùng ở mọi cấp độ vật",
     "Việc thành thạo chuỗi Front Headlock mang lại cho bạn năm đòn tấn công từ một vị trí, bạn hầu như luôn kết thúc",
     "Front Headlock là vị trí ghi điểm chính từ sprawls và snapdowns, đây là cuộc trao đổi vật phổ biến nhất"
   ],
   "fixItFast": [
     "Nếu bạn không thể khóa bất kỳ choke nào: hãy đi thẳng về phía sau - Front Headlock luôn có Back Take",
-    "Nếu đối phương thả tay ra: đặt lại Front Headlock bằng cách kẹp đầu chặt hơn",
+    "Nếu đối phương thả tay ra: đặt lại Front Headlock qua việc kẹp đầu chặt hơn",
     "Nếu họ ngồi dậy: đẩy họ xuống bằng snapdown trước khi bắt đầu chuỗi"
   ]
 }

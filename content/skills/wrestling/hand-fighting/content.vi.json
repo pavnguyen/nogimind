@@ -7,7 +7,7 @@
   "summary": "Hand Fighting là cuộc tranh vô hình giành quyền kiểm soát grip, cổ tay và cánh tay, quyết định ai là người bắt đầu takedown, pass Guard hoặc kéo Guard. Các nguyên tắc chính là: (1) inside control thắng outside control, bàn tay bạn ở giữa cánh tay và cơ thể của họ kiểm soát trung tâm của họ, (2) two-on-one thắng one-on-one, dùng cả hai tay trên một cánh tay họ để tạo lợi thế, (3) pummel trở lại ngay khi mất Inside Position, không nắm lấy từ bên ngoài, (4) Head Position kiểm soát vị trí cơ thể, underhook cần kiểm soát đầu để có hiệu quả.",
   "whyItWorks": [
     "Inside Position (tay bạn ở giữa cánh tay và cơ thể của họ) mang lại cho bạn lợi thế về mặt cơ học - bạn kiểm soát đường trung tâm của họ",
-    "Two-on-one (cả hai tay đặt trên một cánh tay họ) tạo ra lợi thế về sức mạnh cục bộ giúp vô hiệu hóa cánh tay còn lại của họ",
+    "Two-on-one (cả hai tay đặt trên một cánh tay họ) tạo lợi thế về sức mạnh cục bộ giúp vô hiệu hóa cánh tay còn lại của họ",
     "underhook là thắng lợi hand fight giá trị nhất vì nó giúp bạn kiểm soát phần thân trên của họ",
     "Head Position (trán sát hàm của họ) khiến họ không thể tựa lên đầu bạn và phá vỡ tư thế của họ"
   ],
@@ -24,7 +24,7 @@
     "Tay và đầu cùng nhau"
   ],
   "safetySummary": [
-    "Hand Fighting có thể dẫn đến chấn thương ngón tay nếu bạn nắm quá mạnh - giữ an toàn cho các ngón tay bằng cách nắm bằng lòng bàn tay chứ không phải bằng đầu ngón tay",
+    "Hand Fighting có thể dẫn đến chấn thương ngón tay nếu bạn nắm quá mạnh - giữ an toàn cho các ngón tay qua việc nắm bằng lòng bàn tay chứ không phải bằng đầu ngón tay",
     "Không khóa ngón tay hoặc nắm chặt đến mức bạn không thể nhả nhanh - grip bị khóa khi đứng có thể gây chấn thương vai khi đối thủ di chuyển đột ngột",
     "Tránh chọc vào mắt - giữ cho bàn tay bạn được nhìn thấy và kiểm soát trong các pha Hand Fighting"
   ],
@@ -33,11 +33,11 @@
     "decisionTree": [
       {
         "condition": "Đối thủ có inside tie (tay họ ở giữa cánh tay và cơ thể bạn)",
-        "action": "Pummel cánh tay bạn trở lại bên trong bằng cách vòng khuỷu tay bạn dưới khuỷu tay họ. Không với tay vòng ra ngoài hoặc nắm lấy từ bên ngoài - tay bên trong luôn thắng trong cuộc tranh grip."
+        "action": "Pummel cánh tay bạn trở lại bên trong qua việc vòng khuỷu tay bạn dưới khuỷu tay họ. Không với tay vòng ra ngoài hoặc nắm lấy từ bên ngoài - tay bên trong luôn thắng trong cuộc tranh grip."
       },
       {
         "condition": "Đối thủ kiểm soát cả hai cổ tay bạn",
-        "action": "Giải phóng một tay bằng cách xoay cổ tay, sau đó thiết lập two-on-one trên cánh tay dẫn đầu họ. Two-on-one tạo ra lợi thế sức mạnh cục bộ giúp vô hiệu hóa cánh tay còn lại của họ."
+        "action": "Giải phóng một tay qua việc xoay cổ tay, sau đó thiết lập two-on-one trên cánh tay dẫn đầu họ. Two-on-one tạo lợi thế sức mạnh cục bộ giúp vô hiệu hóa cánh tay còn lại của họ."
       },
       {
         "condition": "Đối thủ đập đầu bạn xuống",
@@ -59,7 +59,7 @@
     ]
   },
   "moneyDetails": [
-    "Hand Fighting xác định kết quả của hầu hết các trận đấu vật trước khi thực hiện bất kỳ kỹ thuật nào",
+    "Hand Fighting xác định kết quả của hầu hết các trận đấu vật trước khi làm bất kỳ kỹ thuật nào",
     "Thắng hand fight trước đối thủ mạnh hơn đòi hỏi kỹ thuật (pummeling, two-on-one) chứ không phải sức mạnh",
     "Hand Fighting là kỹ năng ít được đào tạo nhất trong BJJ, việc thành thạo kỹ năng này mang lại cho bạn lợi thế ngay lập tức trước hầu hết các đối thủ"
   ],

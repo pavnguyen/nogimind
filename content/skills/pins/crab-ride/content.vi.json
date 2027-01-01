@@ -4,7 +4,7 @@
   "name": "Crab Ride",
   "description": "Crab Ride kiểm soát hông từ bên dưới hoặc phía sau bằng móc sau đầu gối để lộ lưng. Đây là một thế kiểm soát động, dùng khi đối thủ đang đứng, quỳ hoặc đang ở Turtle.",
   "shortInstruction": "Từ phía sau hoặc bên dưới, móc cả hai chân ra sau đầu gối đối phương, ép gót chân về phía mông họ và kéo hông họ về phía ngực bạn. Đưa tay lên lưng họ để lộ phần lưng.",
-  "summary": "Crab Ride dùng móc sau đầu gối đối phương để khống chế hông từ xa, sau đó bước tay lên lưng để thu gọn tư thế và lộ lưng. Nó được sử dụng phổ biến nhất từ Truck, từ Turtle hoặc từ Back Control khi đối thủ đứng dậy. Hệ thống này dựa trên nguyên tắc kiểm soát hông từ phía sau bằng móc đầu gối giúp bạn có đòn bẩy để dồn đối thủ về phía trước.",
+  "summary": "Crab Ride dùng móc sau đầu gối đối phương để khống chế hông từ xa, sau đó bước tay lên lưng để thu gọn tư thế và lộ lưng. Nó được dùng phổ biến nhất từ Truck, từ Turtle hoặc từ Back Control khi đối thủ đứng dậy. Hệ thống này dựa trên nguyên tắc kiểm soát hông từ phía sau bằng móc đầu gối giúp bạn có đòn bẩy để dồn đối thủ về phía trước.",
   "whyItWorks": [
     "Móc đầu gối (bàn chân phía sau đầu gối họ) giúp bạn kiểm soát phần thân dưới của họ từ một khoảng cách an toàn - họ không thể đá hoặc đứng ra",
     "Kéo hông họ về phía ngực bạn trong khi siết chặt móc đầu gối sẽ gập cơ thể họ về phía trước, khiến họ sụp xuống tư thế",
@@ -29,7 +29,7 @@
     "Khi đưa tay lên phía sau, cẩn thận không tạo áp lực lên cột sống"
   ],
   "keyCorrections": [
-    "Nếu đối phương đứng dậy và làm gãy móc: lập tức móc lại bằng cách bước vào trong thế đứng của họ và đặt móc câu trở lại",
+    "Nếu đối phương đứng dậy và làm gãy móc: lập tức móc lại qua việc bước vào trong thế đứng của họ và đặt móc câu trở lại",
     "Nếu họ quá khỏe để gập lại: xen kẽ giữa kéo hông và dùng tay đẩy đầu họ",
     "Nếu mất một móc: giữ lại móc còn lại và gắn lại móc thứ hai trước khi tiến lên"
   ],
@@ -49,8 +49,8 @@
         "action": "sau khi họ được gập về phía trước, hãy nhả một móc và thay thế bằng Body Triangle hoặc seatbelt truyền thống. Trượt đầu gối bạn vào đường hông họ và cố định đầy đủ Back Control"
       },
       {
-        "condition": "họ chống cự bằng cách ngả người ra sau",
-        "action": "thả một móc câu ra, đặt chân lên cơ mông họ và đẩy họ về phía trước. Điều này tạo ra nếp gấp về phía trước mà bạn cần"
+        "condition": "họ chống cự qua việc ngả người ra sau",
+        "action": "thả một móc câu ra, đặt chân lên cơ mông họ và đẩy họ về phía trước. Việc này tạo nếp gấp về phía trước mà bạn cần"
       }
     ],
     "exitStrategies": []
@@ -58,7 +58,7 @@
   "moneyDetails": [
     "Crab Ride là cách hiệu quả nhất để thoát khỏi Truck hoặc Turtle - một bước chuyển đổi giá trị cao trong cả đấu vật và BJJ",
     "Thành thạo Crab Ride mang lại cho bạn khả năng lấy lưng đáng tin cậy từ những vị trí mà cách lấy lưng truyền thống không thành công",
-    "Crab Ride đặc biệt hiệu quả trước những đối thủ to lớn hơn vì nó sử dụng đòn bẩy (móc đầu gối) thay vì sức mạnh phần thân trên"
+    "Crab Ride đặc biệt hiệu quả trước những đối thủ to lớn hơn vì nó dùng đòn bẩy (móc đầu gối) thay vì sức mạnh phần thân trên"
   ],
   "fixItFast": [
     "Nếu họ đứng dậy bỏ chạy: thả móc, đuổi theo và móc lại.",
