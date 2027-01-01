@@ -62,8 +62,8 @@
   },
   "locale": "fr",
   "description": "Utilisez la coupe du genou avec crossface et underhook ou un pas long pour battre le Knee Shield. La coupe du genou est le pourcentage de réussite de Guard le plus élevé en No-Gi BJJ.",
-  "shortInstruction": "Depuis le quartier général, déposez votre genou posté sur le tapis, entourez-le devant leur Knee Shield, épinglez-leur la tête avec un crossface et conduisez jusqu'à Side Control.",
-  "summary": "La passe coupée au genou attaque l'espace entre la hanche de l'adversaire et sa jambe proche alors qu'il se défend avec un Knee Shield ou Half Guard. La passe fonctionne en : (1) épinglant leur tête avec un crossface pour les empêcher de se transformer en vous, (2) en poussant votre genou le plus proche au-delà de leur Knee Shield dans l'espace au niveau de leur hanche, (3) en étendant votre jambe pour épingler leur hanche la plus proche et (4) en vous installant dans Side Control. La coupe du genou est la solution idéale pour la plupart des situations No-Gi, car elle maintient une pression maximale tout au long et nécessite un minimum d'espace.",
+  "shortInstruction": "Depuis le quartier général, déposez votre genou posté sur le tapis, entourez-le devant leur Knee Shield, pinz-leur la tête avec un crossface et conduisez jusqu'à Side Control.",
+  "summary": "La passe coupée au genou attaque l'espace entre la hanche de l'adversaire et sa jambe proche alors qu'il se défend avec un Knee Shield ou Half Guard. La passe fonctionne en : (1) épinglant leur tête avec un crossface pour les empêcher de se transformer en vous, (2) en poussant votre genou le plus proche au-delà de leur Knee Shield dans l'espace au niveau de leur hanche, (3) en étendant votre jambe pour pinr leur hanche la plus proche et (4) en vous installant dans Side Control. La coupe du genou est la solution idéale pour la plupart des situations No-Gi, car elle maintient une pression maximale tout au long et nécessite un minimum d'espace.",
   "whyItWorks": [
     "Le crossface empêche l'adversaire de détourner le regard - là où va la tête, le corps suit",
     "Faire passer le genou au-delà du Knee Shield attaque le point structurel le plus faible de leur Guard : la hanche",
@@ -92,7 +92,7 @@
     "decisionTree": [
       {
         "condition": "En phase 1 (crossface)",
-        "action": "depuis le quartier général, passez votre bras le plus proche sur son visage (mâchoire/joue) et épinglez sa tête contre le tapis. Cela les empêche de se transformer en vous ou de détourner le regard"
+        "action": "depuis le quartier général, passez votre bras le plus proche sur son visage (mâchoire/joue) et pinz sa tête contre le tapis. Cela les empêche de se transformer en vous ou de détourner le regard"
       },
       {
         "condition": "En phase 2 (entrée au genou)",
@@ -100,7 +100,7 @@
       },
       {
         "condition": "En phase 3 (prolongation)",
-        "action": "Une fois que le genou a dépassé la hanche, étendez votre jambe pour épingler la hanche la plus proche au tapis. Cela les empêche de récupérer Guard"
+        "action": "Une fois que le genou a dépassé la hanche, étendez votre jambe pour pinr la hanche la plus proche au tapis. Cela les empêche de récupérer Guard"
       },
       {
         "condition": "En phase 4 (Side Control)",

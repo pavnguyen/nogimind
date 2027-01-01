@@ -12,7 +12,7 @@
     "Principe de Danaher : le sweep et le retour prennent la forme d'un dilemme : défendre le sweep, perdre le dos ; défendre l'arrière, perdre le sweep."
   ],
   "commonMistakes": [
-    "Tourner avant qu’ils ne s’engagent dans la publication – vous avez besoin de leur réaction pour créer l’espace.",
+    "Tourner avant qu’ils ne s’engagent dans la post – vous avez besoin de leur réaction pour créer l’espace.",
     "Perdre le hook DLR pendant la rotation – le hook les maintient proches pendant que vous tournez.",
     "Ne contrôlant pas leur hanche éloignée, ils se retourneront et vous feront face.",
     "Tourner dans la mauvaise direction – la rotation arrière est sous eux, pas autour d’eux."
@@ -21,7 +21,7 @@
     "Balayez d'abord, revenez ensuite - l'appât de sweep crée le dos.",
     "Tournez en dessous, pas autour – votre tête passe sous son aisselle.",
     "Le hook DLR reste verrouillé – sans lui, le Back Take disparaît.",
-    "S'ils publient, ce bras est sorti – allez vers l'arrière."
+    "S'ils postent, ce bras est sorti – allez vers l'arrière."
   ],
   "safetySummary": [
     "Gardez votre tête protégée pendant la rotation – votre tête doit être sous l’aisselle et non dans la hanche.",
@@ -31,17 +31,17 @@
   "keyCorrections": [
     "Si vous ne pouvez pas reprendre l'arrière, votre hook DLR est sorti - gardez le hook verrouillé pendant la rotation.",
     "S'ils vous font face pendant la pirouette, votre contrôle de la hanche opposée était faible – saisissez fermement leur hanche opposée.",
-    "S'ils sprawl lors de la rotation, vous avez tourné trop tôt - attendez qu'ils s'engagent pleinement dans la publication."
+    "S'ils sprawl lors de la rotation, vous avez tourné trop tôt - attendez qu'ils s'engagent pleinement dans la post."
   ],
   "systemLogic": {
     "corePrinciple": "DLR Guard établi : déséquilibre pour le sweep → l'adversaire poste la main → tourne sous son bras affiché → prend le dos → fixe seatbelt et les hooks.",
     "decisionTree": [
       {
         "condition": "Le Back Take du DLR fonctionne en un seul mouvement continu : déséquilibré",
-        "action": "sentir le message → tourner."
+        "action": "sentir le post → tourner."
       },
       {
-        "condition": "ils ne publient pas (défendent le sweep en prenant du recul)",
+        "condition": "ils ne postent pas (défendent le sweep en prenant du recul)",
         "action": "étendre plutôt dans X-Guard."
       }
     ]
@@ -54,8 +54,8 @@
   ],
   "nextStep": "Après la reprise du DLR, apprenez Back Control et le système d'attaque arrière.",
   "fixItFast": [
-    "Vous ne pouvez pas tourner en dessous ? Votre hameçon DLR est trop lâche – raccrochez-le plus profondément.",
+    "Vous ne pouvez pas tourner en dessous ? Votre hook DLR est trop lâche – raccrochez-le plus profondément.",
     "Ils arrêtent la rotation ? Votre emprise sur la hanche éloignée est faible – serrez sa hanche plus fort.",
-    "Ils sprawl ? Vous avez tourné trop tôt – attendez le message la prochaine fois et tournez plus vite."
+    "Ils sprawl ? Vous avez tourné trop tôt – attendez le post la prochaine fois et tournez plus vite."
   ]
 }

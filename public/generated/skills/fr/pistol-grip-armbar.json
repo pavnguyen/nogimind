@@ -60,7 +60,7 @@
   "searchBoost": 1,
   "keyCorrections": [
     "Si vous perdez toujours le poignet, vous tenez d'une seule main, fermez la boucle sur votre propre poignet et tirez-la contre votre poitrine.",
-    "S'ils se tournent toujours vers vous, leur coude est libre, ré-épinglez-le sur votre ligne médiane avant d'étendre.",
+    "S'ils se tournent toujours vers vous, leur coude est libre, ré-pinz-le sur votre ligne médiane avant d'étendre.",
     "Si la finition semble faible, vous serrez au lieu de soulever, arrêtez de serrer et étendez les hanches lentement."
   ],
   "version": 1,
@@ -104,7 +104,7 @@
     "Convenez du protocole de tap avant de driller les finitions d'armbar, et relâchez dès que le partenaire tape ou saisit son propre bras."
   ],
   "systemLogic": {
-    "corePrinciple": "Fermer le pistol grip sur leur poignet → tirer le poignet contre votre poitrine et épingler le coude sur votre ligne médiane → garder leur pouce vers le haut → finir avec les hanches, pas avec les mains.",
+    "corePrinciple": "Fermer le pistol grip sur leur poignet → tirer le poignet contre votre poitrine et pinr le coude sur votre ligne médiane → garder leur pouce vers le haut → finir avec les hanches, pas avec les mains.",
     "decisionTree": [
       {
         "condition": "Ils gardent le coude plié et la main cachée",
@@ -137,7 +137,7 @@
   "nextStep": "Après le pistol grip armbar, enchaînez sur le triangle, l'omoplata et la prise de dos depuis le même contrôle de poignet.",
   "fixItFast": [
     "Vous perdez le poignet ? Fermez la boucle, main sur votre propre poignet, et tirez-la contre votre poitrine.",
-    "Ils se tournent sans arrêt vers vous ? Leur coude est libre, ré-épinglez-le sur votre ligne médiane avant d'étendre.",
+    "Ils se tournent sans arrêt vers vous ? Leur coude est libre, ré-pinz-le sur votre ligne médiane avant d'étendre.",
     "La finition semble faible ? Arrêtez de serrer, soulevez les hanches et étendez lentement."
   ]
 }

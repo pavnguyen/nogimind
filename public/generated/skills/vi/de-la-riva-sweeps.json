@@ -46,9 +46,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ lột móc của bạn thì góc của bạn đã sai - hãy lắp lại móc từ một góc nhọn hơn.",
-    "Nếu bạn không thể làm mất thăng bằng thì tay nắm tay áo của bạn quá xa hông - hãy kéo nó lại gần hơn.",
-    "Nếu họ lùi lại và tránh sweep, hãy kéo móc của bạn và chuyển sang mục Heel Hook hoặc vướng chân."
+    "Nếu họ gỡ móc: góc của bạn sai. Cắm lại móc từ góc nhọn hơn.",
+    "Nếu bạn không làm được họ mất thăng bằng: grip tay quá xa hông, kéo lại gần hơn.",
+    "Nếu họ lùi lại tránh sweep: duỗi móc ra và chuyển sang Heel Hook hoặc vào thế khóa chân."
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.747Z",
@@ -62,61 +62,61 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Sử dụng móc De La Riva bên trong và grip để làm mất thăng bằng passer, nhập X-Guard hoặc X một chân hoặc sweep thẳng lên vị trí trên cùng.",
-  "shortInstruction": "Móc bên trong, grip, góc lệch hông - DLR là cửa ngõ vào toàn bộ hệ thống Open Guard.",
-  "summary": "De La Riva (DLR) Guard là Open Guard phổ biến nhất trong No-Gi hiện đại. Móc bên trong ở chân gần của đối phương, kết hợp với tay áo hoặc tay nắm mắt cá chân, giúp bạn kiểm soát điểm trụ của họ. Bằng cách kéo tay áo của họ ngang qua cơ thể bạn và đồng thời móc chân họ, bạn sẽ tạo ra một góc khiến họ mất thăng bằng về phía trước và sang một bên. Thao tác này sẽ mở các mục nhập vào X-Guard, single-leg X hoặc trực tiếp sweeps.",
+  "description": "Dùng móc De La Riva bên trong và grip tay để làm mất thăng bằng passer, vào X-Guard hoặc Single Leg X, hay sweep thẳng lên trên.",
+  "shortInstruction": "Móc bên trong, grip tay, nhấc hông lệch góc. De La Riva là cửa vào cả hệ Open Guard.",
+  "summary": "Không loại Open Guard nào xuất hiện nhiều trong no-gi hiện đại bằng De La Riva. Móc bên trong chân gần của đối thủ, kết hợp với grip tay hoặc mắt cá chân, cho bạn kiểm soát điểm trụ của họ. Bạn kéo tay họ ngang qua người và móc chân cùng lúc, tạo ra một góc làm họ mất thăng bằng về phía trước và lệch sang một bên. Từ đó bạn vào được X-Guard, Single Leg X, hoặc sweep trực tiếp.",
   "whyItWorks": [
-    "Móc DLR ở bên trong chân chặn pass về phía trước của họ đồng thời tạo cho bạn một đòn bẩy để mất thăng bằng.",
-    "Tay nắm tay áo nối với hông xa của bạn tạo ra lực căng chéo làm gãy điểm trụ của họ.",
-    "Các mục DLR dẫn đến các vị trí sweep mạnh nhất trong No-Gi: X-Guard và Single Leg X.",
-    "Nguyên tắc Danaher: DLR loại bỏ một trong các chân passing của họ, giảm 50% tùy chọn passing của họ.",
-    "Nó hoạt động xuất sắc trước một passer đang đứng, khi họ đứng ở pass, DLR sẽ là quầy của bạn."
+    "Móc DLR ở mặt trong chân họ chặn đường tiến của passer và cho bạn một đòn bẩy để làm mất thăng bằng.",
+    "Grip tay kéo về hông xa của bạn tạo lực căng chéo, làm vỡ điểm trụ của họ.",
+    "Từ DLR, bạn vào được những vị trí sweep mạnh nhất trong no-gi: X-Guard và Single Leg X.",
+    "Nguyên tắc Danaher: DLR lấy đi một chân passing của họ, giảm một nửa lựa chọn passing.",
+    "DLR rất hợp với passer đang đứng. Khi họ đứng lên để pass, DLR là câu trả lời."
   ],
   "commonMistakes": [
-    "Để móc DLR nông hoặc bị tuột, móc sâu là điều cần thiết để kiểm soát.",
-    "Giữ tay áo ở hông thay vì kéo ngang cơ thể - lực căng của cơ thể tạo ra sự mất cân bằng.",
-    "Đấu tranh giành DLR khi passer đã quỳ gối - DLR dành cho passer đang đứng.",
-    "Nằm ngửa - DLR yêu cầu bạn phải nằm nghiêng để tạo ra năng lượng."
+    "Để móc DLR nông hoặc bị gỡ. Móc sâu là điều kiện để kiểm soát.",
+    "Giữ grip tay ở sát hông mình. Lực căng ngang người mới tạo ra mất thăng bằng.",
+    "Cố vào DLR khi passer đã quỳ gối. DLR dành cho passer đang đứng.",
+    "Nằm ngửa. DLR cần bạn nằm nghiêng mới có lực."
   ],
   "coachingCues": [
-    "Móc sâu, tay áo chéo, bên hông.",
-    "Kéo tay áo, móc chân - góc tạo nên đường sweep.",
-    "DLR tới X-Guard là một chuyển động, không phải hai.",
-    "Nếu họ quỳ gối thì DLR sai Guard, chuyển sang Half Guard hoặc Knee Shield."
+    "Móc sâu, tay kéo ngang người, nằm nghiêng.",
+    "Kéo tay, móc chân, góc tạo ra sweep.",
+    "DLR lên X-Guard là một chuyển động, không phải hai.",
+    "Họ quỳ gối thì DLR sai Guard. Đổi sang Half Guard hoặc Knee Shield."
   ],
   "safetySummary": [
-    "Đừng để họ tóm lấy chân móc DLR của bạn và vặn - bảo vệ đầu gối bạn bằng cách giữ cho móc hoạt động và di động.",
-    "Khi mất thăng bằng, hãy giữ đầu bạn khỏi thảm để tránh Guillotine lọt vào.",
-    "Nếu họ bước qua móc DLR của bạn, hãy ngay lập tức chuyển sang đảo ngược DLR hoặc khôi phục Guard."
+    "Đừng để họ nắm chân đang móc và vặn. Bảo vệ đầu gối bằng cách giữ móc luôn hoạt động và di chuyển.",
+    "Khi làm mất thăng bằng, giữ đầu khỏi thảm để tránh bị bắt Guillotine.",
+    "Nếu họ bước qua móc DLR, chuyển ngay sang Reverse De La Riva hoặc lấy lại Guard."
   ],
   "systemLogic": {
-    "corePrinciple": "DLR móc + grip → mất thăng bằng về phía trước → trụ của đối thủ → nhập X-Guard hoặc SLX → sweep hoặc tấn công bằng chân.",
+    "corePrinciple": "Móc DLR và grip tay, làm họ mất thăng bằng về phía trước, khi họ chống thì vào X-Guard hoặc SLX, rồi sweep hay tấn công chân.",
     "decisionTree": [
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu họ bước về phía trước (vượt quá giới hạn), hãy chuyển sang DLR sâu hoặc waiter sweep."
+        "condition": "Họ bước tới qua móc",
+        "action": "Vào DLR sâu hoặc waiter sweep."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu họ lùi lại, hãy kéo dài vào X-Guard và sweep về phía trước."
+        "condition": "Họ lùi lại",
+        "action": "Duỗi móc vào X-Guard và sweep về phía trước."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "DLR là mục nhập; X-Guard và SLX là đích đến."
+        "condition": "Bạn đã có móc và grip nhưng họ đứng yên",
+        "action": "DLR là cửa vào. Đích đến là X-Guard và SLX, rồi tấn công chân."
       }
     ],
     "exitStrategies": []
   },
   "moneyDetails": [
-    "Cú móc DLR của bạn phải sâu, bóng của bàn chân bạn móc vào trong đùi họ chứ không phải bắp chân họ.",
-    "Kéo tay áo của họ đến hông xa của bạn, không kéo thẳng xuống - lực căng chéo sẽ phá vỡ điểm trụ của họ hiệu quả hơn.",
-    "Ở bên cạnh bạn chứ không phải nằm ngửa - nằm nghiêng giúp móc của bạn có phạm vi và lực mạnh hơn.",
-    "Khi họ chống lại mất thăng bằng bằng cách lùi lại, đó là mục nhập X-Guard của bạn, mở rộng móc và trượt chân kia của bạn sang hông họ."
+    "Móc DLR phải sâu. Phần trước lòng bàn chân móc vào mặt trong đùi họ, không phải bắp chân.",
+    "Kéo tay họ về hông xa của bạn, không kéo thẳng xuống. Lực căng chéo phá điểm trụ tốt hơn.",
+    "Nằm nghiêng thay vì nằm ngửa. Nằm nghiêng cho móc thêm tầm với và lực.",
+    "Khi họ lùi lại để chống mất thăng bằng, đó là cửa vào X-Guard. Duỗi móc và trượt chân kia lên hông họ."
   ],
-  "nextStep": "Sau khi sweep từ DLR, hãy tìm hiểu các chuyển tiếp X-Guard và Single Leg X để hoàn thiện hệ thống Open Guard.",
+  "nextStep": "Sau các sweep từ DLR, học chuyển tiếp X-Guard và Single Leg X để hoàn thiện hệ Open Guard.",
   "fixItFast": [
-    "Móc cứ trượt? Đào sâu hơn - bàn chân phải móc vào trong đùi, không phải phía sau đầu gối.",
-    "Không thể mất cân bằng? Kéo tay áo ngang cơ thể chứ không kéo về phía bạn - độ căng của cơ thể là điều quan trọng.",
-    "Họ tiếp tục passing? Móc DLR của bạn quá nông hoặc bạn nằm ngửa quá thẳng, hãy ngồi nghiêng người."
+    "Móc cứ tuột? Cắm sâu hơn. Bàn chân phải móc vào mặt trong đùi, không phải sau gối.",
+    "Không làm mất thăng bằng được? Kéo tay họ ngang qua người thay vì kéo về phía bạn. Lực căng chéo mới quan trọng.",
+    "Họ cứ passing? Móc DLR của bạn quá nông, hoặc bạn nằm ngửa quá thẳng. Nghiêng người lên một bên."
   ]
 }

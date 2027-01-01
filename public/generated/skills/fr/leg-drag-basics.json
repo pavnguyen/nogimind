@@ -61,8 +61,8 @@
     "hasStateMachine": false
   },
   "locale": "fr",
-  "description": "Faites glisser la jambe de l'adversaire sur la ligne médiane pour tourner ses hanches et entrer dans une exposition de broche ou de dos. La traînée des jambes est la position Guard pass la plus dominante - elle vous donne un contrôle total sur le bas de leur corps.",
-  "shortInstruction": "Depuis le quartier général, sortez vers l'extérieur, attrapez leur jambe la plus proche, faites-la glisser sur votre corps et épinglez-la au tapis. Faites un tour du côté opposé et prenez Side Control ou l'arrière.",
+  "description": "Faites glisser la jambe de l'adversaire sur la ligne médiane pour tourner ses hanches et entrer dans une exposition de pin ou de dos. La traînée des jambes est la position Guard pass la plus dominante - elle vous donne un contrôle total sur le bas de leur corps.",
+  "shortInstruction": "Depuis le quartier général, sortez vers l'extérieur, attrapez leur jambe la plus proche, faites-la glisser sur votre corps et pinz-la au tapis. Faites un tour du côté opposé et prenez Side Control ou l'arrière.",
   "summary": "La traînée de jambe attaque la base de l'adversaire en contrôlant une jambe et en la faisant glisser sur votre corps, détournant ainsi ses hanches de vous. Une fois leurs hanches tournées, ils ne peuvent pas re-Guard efficacement. La traînée de jambe est la position de pass la plus dominante car elle neutralise complètement le Guard de l'adversaire, il ne peut pas sweep, se soumettre ou récupérer Guard de la position de traînée de jambe.",
   "whyItWorks": [
     "Faire glisser la jambe sur la ligne médiane éloigne les hanches de l'adversaire de vous - la condition préalable à toute rétention Guard",
@@ -103,8 +103,8 @@
         "action": "tirez leur jambe sur votre corps vers votre hanche la plus éloignée. Cela détourne leurs hanches de vous. Lorsque les hanches tournent, elles doivent déployer les deux mains pour maintenir l'équilibre."
       },
       {
-        "condition": "En phase 4 (broche)",
-        "action": "Une fois que leurs hanches sont tournées et leurs mains postées, épinglez leur jambe au tapis et faites un cercle du côté opposé. Entrez Side Control ou reprenez le retour"
+        "condition": "En phase 4 (pin)",
+        "action": "Une fois que leurs hanches sont tournées et leurs mains postées, pinz leur jambe au tapis et faites un cercle du côté opposé. Entrez Side Control ou reprenez le retour"
       },
       {
         "condition": "le glissement de jambe échoue (ils re-Guard)",

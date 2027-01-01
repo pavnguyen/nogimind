@@ -1,61 +1,61 @@
 {
   "id": "closed-guard-sweeps",
   "locale": "fr",
-  "name": "Closed Guard sweeps",
-  "description": "Brisez la posture de l'adversaire, créez un élan et balayez-le de Closed Guard à l'aide de la mécanique du hip bump, des ciseaux, de la fleur ou du pendule.",
-  "shortInstruction": "Briser la posture, déséquilibrer, tirer l'angle et balayer – chaque sweep commence avec un adversaire brisé.",
-  "summary": "Closed Guard Sweeps transforme votre Guard d'une position neutre en position de score. Le principe clé est que vous ne pouvez pas sweep un adversaire bien basé – vous devez d'abord briser son posture, le déséquilibrer et attaquer lorsqu'il réagit. Les quatre grands sweeps sont la bosse de la hanche (vers l'avant), les ciseaux (sur le côté), la fleur (en diagonale) et le pendule (circulaire). Chacun exploite une réaction différente à votre contrôle posture.",
+  "name": "Closed Guard Sweeps",
+  "description": "Cassez la posture de l'adversaire, créez l'élan et sweep depuis Closed Guard avec le hip bump, le scissor sweep, le flower sweep ou le pendulum sweep.",
+  "shortInstruction": "Casser la posture, déséquilibrer, prendre l'angle et sweep. Chaque sweep part d'un adversaire dont la posture est cassée.",
+  "summary": "Les sweeps depuis Closed Guard font passer votre garde d'une position neutre à une position qui compte. Le principe est simple : on ne sweep pas un adversaire bien campé sur sa base. Il faut d'abord casser sa posture, le déséquilibrer, puis attaquer pendant qu'il réagit. Les quatre grands sweeps sont le hip bump (vers l'avant), le scissor sweep (sur le côté), le flower sweep (en diagonale) et le pendulum sweep (en cercle). Chacun utilise une réaction différente à votre contrôle de posture.",
   "whyItWorks": [
-    "Un adversaire à la posture brisée a son poids chargé vers l'avant, ce qui le rend vulnérable à la redirection.",
-    "Les sweeps fonctionnent comme un dilemme : défendre le bosse de la hanche, se faire ciseaux ; défendre les ciseaux, se faire cogner la hanche.",
-    "Les jambes sont plus fortes que les bras : utiliser vos jambes pour balayer vos muscles les plus forts contre leur base.",
-    "Principe Danaher : le sweep est le produit final de la rupture de posture + angle + élan."
+    "Un adversaire dont la posture est cassée a le poids vers l'avant. Il est plus facile à rediriger.",
+    "Les sweeps forment un dilemme : s'il défend le hip bump, le scissor sweep passe. S'il défend le scissor sweep, le hip bump passe.",
+    "Les jambes sont plus fortes que les bras. Sweeper avec les jambes met vos muscles les plus forts contre sa base.",
+    "Le sweep est le résultat de trois choses : posture cassée, angle, élan."
   ],
   "commonMistakes": [
-    "Balayer sans rompre sa posture au préalable – un adversaire en posture peut simplement sortir du sweep.",
-    "Laisser l'adversaire poster sur votre tête pendant le sweep – cadrez immédiatement pour éviter cela.",
-    "Abandonner le Closed Guard après un sweep raté – ayez toujours un plan re-Guard.",
-    "Utiliser uniquement les bras pour balayer au lieu d’engager les hanches et les jambes."
+    "Sweeper sans casser la posture. Un adversaire droit sort simplement du sweep.",
+    "Le laisser poster sur votre tête pendant le sweep. Dressez un frame tout de suite.",
+    "Abandonner Closed Guard après un sweep raté. Gardez toujours un plan pour revenir en garde.",
+    "Sweeper uniquement avec les bras."
   ],
   "coachingCues": [
-    "Brisez la posture avant chaque sweep – sans exception.",
-    "Sweep des jambes, guidage des bras – vos bras contrôlent la direction, vos jambes fournissent la puissance.",
-    "Engagez-vous pleinement ou non sweep - à mi-chemin sweeps donnez-leur le pass.",
-    "Balayez vers une épingle, pas seulement pour vous échapper – terminez en haut avec le contrôle."
+    "Cassez la posture avant chaque sweep, sans exception.",
+    "Les jambes sweepent, les bras guident.",
+    "Allez au bout ou ne sweep pas. Un sweep à moitié donne le pass.",
+    "Sweepez vers un pin, pas seulement pour sortir."
   ],
   "safetySummary": [
-    "Ne tournez pas le cou de votre partenaire lorsque vous le tirez dans le sweep : contrôlez le corps, pas la tête.",
-    "Lorsque vous atterrissez au sommet après un sweep, protégez votre tête pour éviter de heurter le tapis.",
-    "S'ils atterrissent sur vos jambes lors d'un sweep raté, récupérez immédiatement Guard pour éviter la pression sur les genoux."
+    "Ne tournez pas le cou de votre partenaire quand vous le tirez dans le sweep. Contrôlez le corps, pas la tête.",
+    "Quand vous atterrissez au-dessus après un sweep, protégez votre tête pour ne pas heurter le tapis.",
+    "S'il atterrit sur vos jambes pendant un sweep raté, reprenez la garde tout de suite pour éviter une pression sur les genoux."
   ],
   "keyCorrections": [
-    "Le hip bump a échoué ? Ils ont posté leur bras – passez à un sweep en ciseaux du même côté.",
-    "Le sweep aux ciseaux a échoué ? Ils ont enjambé votre jambe – transition vers un Triangle ou un sweep pendulaire.",
-    "Tous les sweeps échouent ? Votre pause de posture est faible – revenez d’abord au contrôle de votre posture."
+    "Le hip bump échoue ? Il a posté son bras. Passez au scissor sweep du même côté.",
+    "Le scissor sweep échoue ? Il a passé sa jambe par-dessus la vôtre. Enchaînez avec le Triangle ou le pendulum sweep.",
+    "Tous les sweeps échouent ? La posture n'est pas assez cassée. Revenez d'abord au contrôle de posture."
   ],
   "systemLogic": {
-    "corePrinciple": "Briser la posture → déséquilibrer → choisir le sweep en fonction de sa réaction → atterrir sur une quille dominante.",
+    "corePrinciple": "Casser la posture, déséquilibrer, choisir le sweep selon sa réaction, puis atterrir dans un pin dominant.",
     "decisionTree": [
       {
-        "condition": "Dilemme : vers l’avant (hanche bump) ou latéralement (ciseaux)",
-        "action": "ils ne peuvent pas défendre les deux simultanément."
+        "condition": "Dilemme : vers l'avant (hip bump) ou sur le côté (scissor sweep)",
+        "action": "Il ne peut pas défendre les deux en même temps."
       },
       {
-        "condition": "ils défendent le sweep en prenant des postures, attaquent le Triangle ou le Armbar à la place",
-        "action": "le Guard est un système, pas des mouvements isolés."
+        "condition": "Il défend le sweep en remontant en posture",
+        "action": "Attaquez le Triangle ou l'Armbar à la place. La garde est un système, pas une suite de mouvements isolés."
       }
     ]
   },
   "moneyDetails": [
-    "Pour le coup de hanche, tirez la tête vers votre poitrine et percutez-le avec vos hanches – ne vous contentez pas de pousser avec vos bras.",
-    "Pour les ciseaux, coupez votre jambe inférieure sur le ventre pendant que votre jambe supérieure bloque son épaule – il s'agit d'une coupe au niveau du genou, pas d'une poussée de jambe.",
-    "Pour le sweep des fleurs, donnez un coup de pied depuis la hanche jusqu'à la ligne médiane : l'élan vient de la hanche et non du pied.",
-    "Terminez toujours le sweep par une broche dominante (Mount, Side Control ou knee-on-belly) - ne vous contentez pas de les supprimer et de les réinitialiser."
+    "Pour le hip bump, tirez sa tête vers votre poitrine et poussez avec les hanches. Ne poussez pas seulement avec les bras.",
+    "Pour le scissor sweep, coupez la jambe du bas en travers de son ventre pendant que la jambe du haut bloque son épaule. C'est une coupe sur la Knee Line, pas une poussée de jambe.",
+    "Pour le flower sweep, le pied part de sa hanche et balaie en travers de sa ligne médiane. L'élan vient de la hanche, pas du pied.",
+    "Terminez toujours le sweep dans un pin dominant (Mount, Side Control ou Knee On Belly). Ne le laissez pas se replacer."
   ],
-  "nextStep": "Après avoir maîtrisé les sweeps Closed Guard, apprenez les soumissions de Closed Guard (Triangle, Armbar) à enchaîner avec vos sweeps.",
+  "nextStep": "Après les sweeps depuis Closed Guard, apprenez les soumissions de Closed Guard (Triangle, Armbar) pour les enchaîner.",
   "fixItFast": [
-    "Le hip bump ne fonctionne pas ? Vous poussez, pas de cognement des hanches – faites monter vos hanches, pas vos bras.",
-    "Le sweep aux ciseaux vous semble faible ? Votre jambe inférieure ne coupe pas assez profondément – ​​amenez-la plus haut sur son ventre.",
-    "Ils continuent de poster ? Utilisez leur message comme entrée à Armbar ou Kimura."
+    "Le hip bump ne marche pas ? Vous poussez avec les bras au lieu de pousser avec les hanches.",
+    "Le scissor sweep semble faible ? La jambe du bas ne coupe pas assez profond. Montez-la plus haut sur son ventre.",
+    "Il poste à chaque fois ? Utilisez son post comme entrée pour l'Armbar ou le Kimura."
   ]
 }

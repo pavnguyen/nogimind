@@ -65,7 +65,7 @@
   },
   "locale": "fr",
   "description": "Une variation plus forte du Ankle Lock droit à partir du Saddle ou 50/50 : croisez les jambes de l'adversaire et utilisez la rotation des hanches et la pression de la poitrine pour terminer.",
-  "shortInstruction": "Croisez les jambes, épinglez le pied contre votre poitrine, faites pivoter vos hanches – le fusil de chasse Ankle Lock ajoute du poids au Ankle Lock droit.",
+  "shortInstruction": "Croisez les jambes, pinz le pied contre votre poitrine, faites pivoter vos hanches – le fusil de chasse Ankle Lock ajoute du poids au Ankle Lock droit.",
   "summary": "Le fusil de chasse Ankle Lock est une variante plus puissante du Ankle Lock droit. En croisant les jambes de l'adversaire et en plaquant son pied contre votre poitrine, vous ajoutez le poids du corps et la rotation des hanches à la finition standard Ankle Lock. Le nom « fusil de chasse » vient de la façon dont vous utilisez votre poitrine et vos hanches comme un mécanisme de tir, combinant pression vers l'avant et rotation. Il est généralement saisi à partir des positions Saddle ou 50/50.",
   "whyItWorks": [
     "Croiser les jambes crée un avantage mécanique : le poids de votre corps ajoute de la force au Ankle Lock.",
@@ -80,7 +80,7 @@
     "Relâcher l'enchevêtrement des jambes trop tôt - le fusil de chasse nécessite que l'enchevêtrement reste serré."
   ],
   "coachingCues": [
-    "Traversez profondément, épinglez le pied, conduisez avec la poitrine.",
+    "Traversez profondément, pinz le pied, conduisez avec la poitrine.",
     "Votre poitrine est le marteau, leur cheville est le clou.",
     "Si la cheville n’est pas pincée, vous perdez l’effet de levier.",
     "Faites pivoter vos hanches, ne vous contentez pas de tirer."
@@ -91,7 +91,7 @@
     "Soyez prudent lorsque vous croisez les jambes de l'adversaire – assurez-vous que son genou n'est pas soumis à une tension excessive."
   ],
   "systemLogic": {
-    "corePrinciple": "Saddle ou 50/50 : croisez les jambes de l'adversaire (l'une sur l'autre) → épinglez son pied contre votre poitrine → penchez-vous en avant avec une pression thoracique → faites pivoter les hanches → terminez.",
+    "corePrinciple": "Saddle ou 50/50 : croisez les jambes de l'adversaire (l'une sur l'autre) → pinz son pied contre votre poitrine → penchez-vous en avant avec une pression thoracique → faites pivoter les hanches → terminez.",
     "decisionTree": [
       {
         "condition": "Application générale",
