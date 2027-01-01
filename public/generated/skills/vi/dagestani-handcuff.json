@@ -62,7 +62,7 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu bạn chỉ có một cổ tay: hãy kiểm soát cổ tay đó và thay vào đó hãy sử dụng tay còn lại để giữ Cross-Wrist Ride hoặc Claw Ride",
+    "Nếu bạn chỉ có một cổ tay: hãy kiểm soát cổ tay đó và thay vào đó hãy dùng tay còn lại để giữ Cross-Wrist Ride hoặc Claw Ride",
     "Nếu họ lăn ra: thả Dagestani Handcuff ra và lấy Back Control sau khi họ lăn ra",
     "Nếu họ tách tay ra: bạn đã mất vị trí khuỷu tay bị kẹp - hãy kẹp lại và lái mạnh hơn về phía trước"
   ],
@@ -78,9 +78,9 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Kiểm soát cả hai cổ tay từ phía sau hoặc Turtle bằng cách kéo cổ tay gần về phía hông bạn trong khi giữ cổ tay ở xa, tạo ra tư thế giống như còng tay để lộ phần lưng để thực hiện động tác quay lưng sạch sẽ.",
+  "description": "Kiểm soát cả hai cổ tay từ phía sau hoặc Turtle qua việc kéo cổ tay gần về phía hông bạn trong khi giữ cổ tay ở xa, tạo tư thế giống như còng tay để lộ phần lưng để làm động tác quay lưng sạch sẽ.",
   "shortInstruction": "Từ Turtle hoặc Back Control, cố định cổ tay gần đó và kéo nó về phía hông bạn. Đưa tay xuống và nắm lấy cổ tay ở xa. Siết chặt khuỷu tay bạn và đẩy về phía trước để thu gọn tư thế và để lộ phần lưng.",
-  "summary": "Dagestani Handcuff bẫy cả hai cổ tay để làm đối thủ bất động và buộc phải lộ ra sau, được phổ biến bởi Khabib Nurmagomedov và phong cách đấu vật Dagestani. Bằng cách kiểm soát cả hai cổ tay với nhau, bạn ngăn chặn đối thủ đăng, trụ hoặc đóng khung - lối thoát duy nhất là lăn, bạn có thể phản công bằng cách lăn theo và lấy lại.",
+  "summary": "Dagestani Handcuff bẫy cả hai cổ tay để làm đối thủ bất động và buộc phải lộ ra sau, được phổ biến bởi Khabib Nurmagomedov và phong cách đấu vật Dagestani. Bằng cách kiểm soát cả hai cổ tay với nhau, bạn ngăn chặn đối thủ đăng, trụ hoặc đóng khung - lối thoát duy nhất là lăn, bạn có thể phản công qua việc lăn theo và lấy lại.",
   "whyItWorks": [
     "Bẫy cả hai cổ tay sẽ loại bỏ khả năng trụ hoặc trụ của đối phương - nếu không có tay, họ không thể tự đẩy mình lên",
     "Lái xe về phía trước với khuỷu tay bị kẹp sẽ làm họ mất tư thế và dồn trọng lượng lên đầu",
@@ -117,14 +117,14 @@
       },
       {
         "condition": "Ở Bước 3 (Kéo khuỷu tay)",
-        "action": "ép khuỷu tay bạn vào lưng họ. Điều này khóa cả hai cổ tay tại chỗ và ngăn họ tách ra"
+        "action": "ép khuỷu tay bạn vào lưng họ. Việc này khóa cả hai cổ tay tại chỗ và ngăn họ tách ra"
       },
       {
         "condition": "Ở Bước 4 (Lái xe về phía trước)",
         "action": "đưa đầu gối bạn về phía trước và dồn áp lực của ngực vào lưng họ. Áp lực về phía trước làm sụp đổ tư thế của họ và buộc họ phải nằm phẳng (lộ ra phía sau) hoặc lăn (bạn phản công vào Back Control)"
       },
       {
-        "condition": "họ chống cự bằng cách làm ra vẻ",
+        "condition": "họ chống cự qua việc làm ra vẻ",
         "action": "nhấc cổ tay lên một chút (như thể đang còng tay) để phá vỡ tư thế"
       }
     ],

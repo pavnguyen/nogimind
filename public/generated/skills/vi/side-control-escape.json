@@ -56,69 +56,69 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Biến khung thành lối thoát hông, underhook hoặc Turtle thay vì để lộ lưng một cách ngẫu nhiên.",
-  "shortInstruction": "Khung ngang hông, đưa đầu gối gần vào, thoát hông để tạo khoảng trống và thu hồi Guard hoặc thu lưng qua underhook.",
-  "summary": "Side Control lối thoát sử dụng khung cứng ở hông để tạo thành hình wedge, sau đó thoát hông để phục hồi vị trí trong. Hệ thống có hai nhánh chính: phục hồi underhook (đưa lưng hoặc Guard) và phục hồi khuỷu tay đầu gối (Guard).",
+  "description": "Biến frame thành hip escape, underhook hoặc Turtle.",
+  "shortInstruction": "Frame ngang hông, chèn đầu gối gần, hip escape để tạo khoảng trống rồi lấy lại Guard hoặc lấy lưng qua underhook.",
+  "summary": "Side Control Escape dùng một frame cứng ở hông để tạo wedge, rồi hip escape để lấy lại Inside Position. Hệ thống có hai nhánh chính: nhánh underhook (Back Take hoặc Guard) và nhánh knee-elbow (Guard).",
   "whyItWorks": [
-    "Khung cẳng tay ngang hông sử dụng cấu trúc xương chống lại cơ, ngăn đối thủ làm phẳng thân mình",
-    "Hông thoát ra trước underhook tạo ra góc cần thiết để đi vào không gian bên trong",
-    "Xoay sang một bên sẽ sắp xếp lại bộ xương của bạn để bạn bị đè lên hông chứ không phải xương sườn",
-    "Nhánh underhook mang lại cho bạn phần thưởng cao nhất (tiềm năng Back Take) nhưng cần nhiều không gian hơn nhánh khuỷu tay đầu gối"
+    "Frame cẳng tay ngang đường hông dùng xương chống lại cơ, ngăn họ đè bẹp thân bạn",
+    "Hip escape trước khi lấy underhook tạo đúng góc để vào khoảng trống bên trong",
+    "Quay người sang một bên xếp lại khung xương để lực đè lên đai hông, không lên xương sườn",
+    "Nhánh underhook cho lợi ích cao nhất (có thể lấy lưng) nhưng cần nhiều khoảng trống hơn nhánh knee-elbow"
   ],
   "commonMistakes": [
-    "Đóng khung trên ngực thay vì hông - điều này khiến đối thủ làm phẳng bạn vì khung quá cao",
-    "Quay lưng lại với đối thủ (để lộ lưng) thay vì lao vào họ bằng underhook",
-    "Đang cố gắng shrimp mà không tạo khung đầu tiên, bạn chỉ trượt mà không tạo khoảng trống",
-    "Từ bỏ cuộc tranh underhook quá sớm và chấp nhận thế trận ngang bằng"
+    "Frame trên ngực, frame cao quá nên họ dễ làm bẹp bạn",
+    "Quay lưng về phía họ (để lộ lưng)",
+    "Cố shrimp mà chưa frame, bạn chỉ trượt mà không tạo được khoảng trống",
+    "Bỏ cuộc tranh underhook quá sớm và nhận nằm bẹp"
   ],
   "coachingCues": [
-    "Khung ở hông, không phải ở ngực",
-    "Giành được underhook hoặc chết vì cố gắng",
-    "Hông thoát trước rồi hãy suy nghĩ"
+    "Frame ở hông, không ở ngực",
+    "Thắng underhook, thua là hết",
+    "Hip escape trước, nghĩ sau"
   ],
   "safetySummary": [
-    "Side Control là một trong những tư thế ngột ngạt nhất trong BJJ, hoảng loạn là điều bình thường nhưng phải được kiểm soát bằng cách kiểm soát hơi thở",
-    "Lộ lưng trong một cuộc tranh giành có thể dẫn đến Rear Naked Choke; giữ cánh tay gần ngang bụng bạn",
-    "Nếu bạn cảm thấy đau xương sườn do áp lực, hãy lập tức giữ khung và thoát hông thay vì cố gắng đè đối thủ xuống."
+    "Side Control là một trong những vị trí ngột ngạt nhất trong BJJ. Hoảng là bình thường, nhưng phải kiểm soát bằng hơi thở",
+    "Để lộ lưng khi scramble có thể dẫn tới Rear Naked Choke. Giữ tay gần ngang bụng",
+    "Nếu thấy đau sườn do áp lực, frame ngay và hip escape"
   ],
   "systemLogic": {
-    "corePrinciple": "Side Control lối thoát có hai nhánh vào dựa trên những gì đối thủ mang lại cho bạn: nhánh underhook (lấy lại hoặc granby) để có phần thưởng cao hơn hoặc nhánh khuỷu tay đầu gối (Half Guard hồi phục) để có độ an toàn cao hơn.",
+    "corePrinciple": "Side Control Escape có hai nhánh tùy theo cái họ cho bạn: nhánh underhook (Back Take hoặc granby) lợi ích cao hơn, hoặc nhánh knee-elbow (lấy lại Half Guard) an toàn hơn.",
     "decisionTree": [
       {
-        "condition": "Đối thủ cho bạn khoảng trống để chèn underhook",
-        "action": "Hông thoát ra → nhét underhook → đưa đầu gối bên ngoài của bạn vào → chuyển sang thế wrestling hoặc Single Leg. Chi nhánh này mang lại tiềm năng."
+        "condition": "Họ để khoảng trống cho bạn chèn underhook",
+        "action": "Hip escape ra xa, chèn underhook, đưa đầu gối ngoài vào, đẩy lên Dogfight hoặc Single Leg. Nhánh này có thể lấy lưng."
       },
       {
-        "condition": "Đối thủ chặn underhook và tiến về phía trước",
-        "action": "Chuyển sang nhánh đầu gối-khuỷu tay: khung trên hông → thoát hông → chèn gần đầu gối → nối đầu gối với khuỷu tay cùng một bên → phục hồi Half Guard."
+        "condition": "Họ chặn underhook và ấn tới",
+        "action": "Chuyển sang nhánh knee-elbow: frame ở hông, hip escape, chèn đầu gối gần, nối đầu gối với khuỷu cùng bên, lấy lại Half Guard."
       },
       {
-        "condition": "Đối thủ crossface tấn công bạn trong lúc chạy trốn",
-        "action": "Đặt cả hai cẳng tay lên bắp tay, quay đầu về phía thảm và hông thoát ra ngay lập tức. Đừng chống lại crossface, hãy thoát khỏi nó."
+        "condition": "Họ crossface mạnh trong lúc bạn thoát",
+        "action": "Frame cả hai cẳng tay lên bắp tay họ, quay đầu về phía thảm và hip escape ngay. Đừng chống crossface, thoát ra khỏi hướng đó."
       },
       {
-        "condition": "Đối thủ dồn bạn bằng cách đẩy vai bạn vào thảm",
-        "action": "Pummel cánh tay gần dưới chân họ và lấy lưng. Động lực tiến về phía trước của họ giúp bạn có cơ hội tiến về phía sau."
+        "condition": "Họ stack bạn qua việc ấn vai bạn xuống thảm",
+        "action": "Luồn tay gần xuống dưới chân họ và lấy lưng. Đà ra trước của họ cho bạn cửa vào Back Take."
       },
       {
-        "condition": "Không có underhook và khuỷu tay đầu gối",
-        "action": "Chấp nhận Turtle và sử dụng trình tự thoát Turtle thay vì nằm im và hấp thụ sát thương. Turtle là một thế chuyển tiếp chứ không phải là một tư thế nghỉ ngơi."
+        "condition": "Không có underhook, cũng không có knee-elbow",
+        "action": "Nhận vị trí Turtle và dùng chuỗi thoát Turtle. Turtle là vị trí chuyển tiếp, không phải chỗ nghỉ."
       }
     ],
     "exitStrategies": [
-      "Nếu đối thủ chặn underhook, hãy đứng trên hông, chèn đầu gối gần của bạn ngang qua đường hông họ và lăn tròn để phục hồi Guard.",
-      "Nếu bạn khôi phục Half Guard, hãy thiết lập ngay Knee Shield để ngăn họ làm phẳng lại bạn.",
-      "Nếu việc thoát thất bại, hãy thiết lập lại các lớp sinh tồn và đợi lần mở cửa tiếp theo - đừng ép thực hiện lần thứ hai từ vị trí bị xâm phạm."
+      "Nếu họ chặn underhook, frame ở hông, chèn đầu gối gần ngang đường hông họ và granby roll để lấy lại Guard.",
+      "Nếu lấy lại được Half Guard, dựng Knee Shield ngay để họ không ép bẹp lại.",
+      "Nếu thoát không được, dựng lại các lớp phòng thủ và đợi cửa mở tiếp theo. Đừng cố lần nữa từ vị trí đã yếu."
     ]
   },
   "moneyDetails": [
-    "Lối thoát Side Control là lối thoát có tần suất cao nhất trong BJJ, bạn sẽ sử dụng nó trong mỗi lần cuộn",
-    "Nắm vững nhánh underhook mở lại sẽ giành được 4 điểm trong cuộc thi",
-    "Một chuỗi thoát Side Control tốt sẽ tiết kiệm năng lượng của bạn để bạn có thể tấn công thay vì sống sót cả hiệp"
+    "Side Control Escape là cú thoát xuất hiện nhiều nhất trong BJJ. Bạn sẽ dùng nó trong mọi lượt roll",
+    "Nhánh underhook mở ra Back Take, thường được tính điểm cao trong thi đấu",
+    "Một chuỗi Side Control Escape tốt tiết kiệm sức để bạn còn tấn công"
   ],
   "fixItFast": [
-    "Nếu họ crossface bạn cứng: đặt cả hai cẳng tay lên bắp tay họ, quay đầu về phía thảm và hông thoát ra ngay lập tức",
-    "Nếu họ dồn bạn bằng cách ấn vai bạn vào thảm: hãy pummel cánh tay gần dưới chân họ và lấy lưng",
-    "Nếu bạn không thể có được khung underhook: ở hông, hãy chèn đầu gối gần của bạn ngang qua đường hông họ và lăn tròn để phục hồi Guard"
+    "Họ crossface mạnh? Frame cả hai cẳng tay lên bắp tay họ, quay đầu về phía thảm và hip escape ngay",
+    "Họ stack bạn qua việc ấn vai xuống thảm? Luồn tay gần dưới chân họ và lấy lưng",
+    "Không lấy được underhook? Frame ở hông, chèn đầu gối gần ngang đường hông họ và granby roll để lấy lại Guard"
   ]
 }

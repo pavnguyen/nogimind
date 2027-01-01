@@ -61,9 +61,9 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Giành chiến thắng trong cuộc trao đổi đánh tay từ người Seated Guard bằng cách sử dụng collar tie, đánh vào vị trí trong, chặn grip và tạo góc trước khi passer áp sát ngực vào ngực.",
+  "description": "Giành chiến thắng trong cuộc trao đổi đánh tay từ người Seated Guard qua việc dùng collar tie, đánh vào vị trí trong, chặn grip và tạo góc trước khi passer áp sát ngực vào ngực.",
   "shortInstruction": "Vị trí trong thắng, pummel vào underhook thứ hai, chặn grip, tạo góc.",
-  "summary": "Seated Guard retention là tuyến phòng thủ đầu tiên trong Open Guard. Trước khi có thể giữ Guard hoặc sweep, bạn phải thắng hand fight. Điều này có nghĩa là kiểm soát bàn tay và cổ tay đối phương để họ không thể nắm chặt chân hoặc quần của bạn. Các nguyên tắc chính là: ở trong cánh tay họ (khuỷu tay sát cơ thể bạn, bàn tay ở giữa hai cánh tay họ), loại bỏ bất kỳ lực bám nào tiếp đất và sử dụng vị trí đầu bạn để chặn collar tie của họ.",
+  "summary": "Seated Guard retention là tuyến phòng thủ đầu tiên trong Open Guard. Trước khi có thể giữ Guard hoặc sweep, bạn phải thắng hand fight. Việc này có nghĩa là kiểm soát bàn tay và cổ tay đối phương để họ không thể nắm chặt chân hoặc quần của bạn. Các nguyên tắc chính là: ở trong cánh tay họ (khuỷu tay sát cơ thể bạn, bàn tay ở giữa hai cánh tay họ), loại bỏ bất kỳ lực bám nào tiếp đất và dùng vị trí đầu bạn để chặn collar tie của họ.",
   "whyItWorks": [
     "Thắng hand fight ngăn họ thiết lập các grip họ cần để pass (grip quần, collar tie, grip chân).",
     "Vị trí trong (tay bạn ở giữa hai cánh tay họ) mang lại cho bạn lợi thế về mặt cơ học trong mọi cuộc hand fight.",
@@ -85,14 +85,14 @@
   "safetySummary": [
     "Giữ cằm và ngẩng cao đầu để ngăn chặn Guillotine trong hand fight.",
     "Không mở rộng cánh tay bạn hoàn toàn khi chiến đấu với các grip, điều này khiến khuỷu tay bạn lộ ra Kimuras.",
-    "Khi họ nắm collar tie của bạn, hãy gỡ grip bằng cách xoay cổ tay bạn và đẩy ngón tay cái của họ ra."
+    "Khi họ nắm collar tie của bạn, hãy gỡ grip qua việc xoay cổ tay bạn và đẩy ngón tay cái của họ ra."
   ],
   "systemLogic": {
     "corePrinciple": "Guard bắt đầu bằng hand fight, thắng hand fight từ Seated Guard là tuyến phòng thủ đầu tiên trước khi giữ Guard. Vị trí trong (tay đặt giữa hai cánh tay) mang lại lợi thế về mặt cơ học; mỗi grip bạn tháo ra là một nhịp bạn kiểm soát.",
     "decisionTree": [
       {
         "condition": "Đối thủ thiết lập thế kẹp quần",
-        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước grip bằng cách bẻ grip C trước khi họ đảm bảo quyền kiểm soát chân."
+        "action": "Bạn đã thua hand fight ở bên đó - ngay lập tức đưa tay bạn vào trong và tước grip qua việc bẻ grip C trước khi họ đảm bảo quyền kiểm soát chân."
       },
       {
         "condition": "Collar tie của đối phương trói buộc bạn",
@@ -127,6 +127,6 @@
   "fixItFast": [
     "Họ cứ túm lấy chân bạn à? Bơi tay bạn vào bên trong khuỷu tay họ và đẩy cánh tay họ ra ngoài.",
     "Họ trói cổ bạn à? Kẹp tay họ vào giữa đầu và vai bạn, sau đó lột nó bằng cả hai tay.",
-    "Cánh tay bạn đang mỏi dần? Bạn đang đẩy quá nhiều - hãy sử dụng khung và góc chứ không phải sức mạnh."
+    "Cánh tay bạn đang mỏi dần? Bạn đang đẩy quá nhiều - hãy dùng khung và góc chứ không phải sức mạnh."
   ]
 }

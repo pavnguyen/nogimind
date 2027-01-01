@@ -101,7 +101,7 @@
     ]
   },
   "systemLogic": {
-    "corePrinciple": "Seated Guard retention là một trò chơi quản lý khoảng cách, bàn chân và khung của bạn là tuyến phòng thủ đầu tiên. Phản ứng với hướng pass trước khi thực hiện một cuộc chạy trốn hoặc phản công.",
+    "corePrinciple": "Seated Guard retention là một trò chơi quản lý khoảng cách, bàn chân và khung của bạn là tuyến phòng thủ đầu tiên. Phản ứng với hướng pass trước khi làm một cuộc chạy trốn hoặc phản công.",
     "decisionTree": [
       {
         "condition": "Passer đang đứng và đi vòng quanh",
@@ -158,11 +158,11 @@
   },
   "locale": "vi",
   "shortName": "Seated Retention",
-  "description": "Một hệ thống phòng thủ chủ động khi ngồi, sử dụng khung xương, trụ chân và khả năng di chuyển của chân để chặn pass của đối phương và duy trì các lớp Guard.",
-  "shortInstruction": "Giữ chân trên hông, duy trì kết nối đầu gối-khuỷu tay, sử dụng tay nắm chữ C trên cổ tay và khung để phục hồi hoặc wrestle up.",
-  "summary": "Hoạt động Guard giữ nguyên tư thế ngồi bằng cách sử dụng khung, trụ chân và vị trí trong.",
+  "description": "Một hệ thống phòng thủ chủ động khi ngồi, dùng khung xương, trụ chân và khả năng di chuyển của chân để chặn pass của đối phương và duy trì các lớp Guard.",
+  "shortInstruction": "Giữ chân trên hông, duy trì kết nối đầu gối-khuỷu tay, dùng tay nắm chữ C trên cổ tay và khung để phục hồi hoặc wrestle up.",
+  "summary": "Hoạt động Guard giữ nguyên tư thế ngồi qua việc dùng khung, trụ chân và vị trí trong.",
   "whyItWorks": [
-    "Giữ khoảng cách bằng cách sử dụng đòn bẩy dài nhất (bàn chân, ống chân) trước khi passer có thể áp ngực vào ngực.",
+    "Giữ khoảng cách qua việc dùng đòn bẩy dài nhất (bàn chân, ống chân) trước khi passer có thể áp ngực vào ngực.",
     "Giữ nguyên vị trí trong thông qua kết nối đầu gối-khuỷu tay và chủ động chiến đấu bằng tay.",
     "Biến khung thành chuyển động của hông thay vì đẩy bằng tay.",
     "Tạo cơ hội wrestle up hoặc tấn công lại khi passer vượt quá giới hạn."
@@ -192,7 +192,7 @@
   },
   "safetySummary": [
     "Đừng để đầu bạn bị ép xuống thảm.",
-    "Bảo vệ cổ bạn bằng cách giữ cằm gọn gàng khi dựng frame.",
+    "Bảo vệ cổ bạn qua việc giữ cằm gọn gàng khi dựng frame.",
     "Tránh post với cánh tay thẳng để tránh hiện tượng khóa khớp."
   ],
   "nextStep": "Sau khi giữ lại Guard, hãy chuyển sang wrestle up (Technical Stand-Up), chuyển sang Supine Guard hoặc tấn công bằng các mục nhập từ ống chân tới ống chân."

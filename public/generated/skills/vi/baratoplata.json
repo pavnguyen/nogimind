@@ -44,7 +44,7 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ thả lỏng cánh tay, khả năng kiểm soát cổ tay bạn yếu - hãy giữ chặt lại bằng cách giữ hai chọi một mạnh hơn.",
+    "Nếu họ thả lỏng cánh tay, khả năng kiểm soát cổ tay bạn yếu - hãy giữ chặt lại qua việc giữ hai chọi một mạnh hơn.",
     "Nếu bạn không thể hoàn thành thì khả năng xoay hông bạn là chưa đủ - hãy xoay hông ra xa họ hơn.",
     "Nếu họ stack, hãy thả Baratoplata ra và đặt lại - đừng chống lại stack."
   ],
@@ -60,9 +60,9 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Một đòn khóa vai của Guard sử dụng chân và góc hông để cô lập vai đối phương, về kết quả tương tự như Kimura nhưng tấn công từ một góc khác với sự tham gia của chân.",
+  "description": "Một đòn khóa vai của Guard dùng chân và góc hông để cô lập vai đối phương, về kết quả tương tự như Kimura nhưng tấn công từ một góc khác với sự tham gia của chân.",
   "shortInstruction": "Kiểm soát cổ tay, giữ cánh tay bằng chân, xoay hông - Baratoplata là một Kimura được hỗ trợ bằng chân từ một góc độ khác.",
-  "summary": "Baratoplata là một khóa vai mạnh mẽ kết hợp các yếu tố của Omoplata và Kimura. Không giống như Kimura (sử dụng cả hai tay trên cánh tay), Baratoplata sử dụng một trong hai chân bạn để ghim cánh tay họ vào cơ thể bạn trong khi bạn xoay hông để áp dụng khóa vai. Điều này tạo ra những góc độc đáo mà Kimura không thể tiếp cận và có thể bắt được những đối thủ đang tập trung bảo vệ các Kimura tiêu chuẩn.",
+  "summary": "Baratoplata là một khóa vai mạnh mẽ kết hợp các yếu tố của Omoplata và Kimura. Không giống như Kimura (dùng cả hai tay trên cánh tay), Baratoplata dùng một trong hai chân bạn để ghim cánh tay họ vào cơ thể bạn trong khi bạn xoay hông để áp dụng khóa vai. Việc này tạo những góc độc đáo mà Kimura không thể tiếp cận và có thể bắt được những đối thủ đang tập trung bảo vệ các Kimura tiêu chuẩn.",
   "whyItWorks": [
     "Sử dụng chân bạn để bẫy cánh tay họ sẽ giải phóng một tay bạn để giữ thăng bằng hoặc chiến đấu cầm nắm.",
     "Baratoplata tấn công vai từ một góc mà tiêu chuẩn Kimura không che được.",
@@ -70,7 +70,7 @@
     "Nguyên tắc Danaher: mọi khớp phải bị tấn công từ nhiều góc độ - Baratoplata bao phủ góc mà Kimura trượt."
   ],
   "commonMistakes": [
-    "Không kiểm soát cổ tay trước khi thực hiện bẫy chân - họ sẽ rút cánh tay của mình ra.",
+    "Không kiểm soát cổ tay trước khi làm bẫy chân - họ sẽ rút cánh tay của mình ra.",
     "Để cánh tay bị mắc kẹt trượt ra khỏi dưới chân bạn - chân phải ghim cánh tay vào cơ thể bạn.",
     "Dựa vào sức mạnh của cánh tay để kết thúc thay vì xoay hông - kết thúc đến từ việc xoay hông bạn.",
     "Quên kiểm soát tư thế của họ - nếu họ ngồi thẳng dậy, Baratoplata sẽ mất góc."
@@ -94,7 +94,7 @@
         "action": "giữ cánh tay bằng chân → xoay."
       },
       {
-        "condition": "họ bảo vệ Baratoplata bằng cách kéo cánh tay họ",
+        "condition": "họ bảo vệ Baratoplata qua việc kéo cánh tay họ",
         "action": "chuyển về Kimura."
       }
     ],
@@ -103,7 +103,7 @@
   "moneyDetails": [
     "Nắm chặt cổ tay họ bằng bốn ngón tay chắc chắn (ngón cái ở phía lòng bàn tay) để điều khiển chuyển động xoay.",
     "Đưa chân trên của bạn qua cánh tay bị mắc kẹt của họ và ghim nó vào ngực bạn - đây là bẫy chân bạn.",
-    "Xoay hông ra xa họ khi bạn kéo cổ tay họ về phía mình - chuyển động xoay sẽ tạo ra khóa vai.",
+    "Xoay hông ra xa họ khi bạn kéo cổ tay họ về phía mình - chuyển động xoay sẽ tạo khóa vai.",
     "Giữ chân còn lại của bạn trên hông họ để kiểm soát khoảng cách của họ - điều này ngăn cản họ tạo tư thế."
   ],
   "nextStep": "Sau Baratoplata, hãy tìm hiểu hệ thống Kimura và Omoplata để xây dựng hệ thống tấn công vai hoàn chỉnh.",

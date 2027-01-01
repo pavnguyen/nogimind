@@ -48,9 +48,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ tiếp tục ngồi dậy: áp lực ở ngực bạn không đủ - hãy đẩy ngực bạn sâu hơn vào lưng trên của họ",
-    "Nếu họ quay vào bạn: chuyển sang lấy lưng ngay lập tức - đừng ở trong móng vuốt",
-    "Nếu bạn mất khả năng bám móng vuốt: hãy thiết lập lại nó bằng cách đưa tay vào sâu hơn xung quanh hông họ"
+    "Nếu họ cứ ngồi lên: áp lực ngực chưa đủ. Ép ngực sâu hơn vào lưng trên của họ",
+    "Nếu họ quay vào bạn: chuyển sang Back Take ngay. Đừng nán lại ở claw",
+    "Nếu mất claw grip: lấy lại qua việc với tay sâu hơn quanh hông họ"
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.768Z",
@@ -64,62 +64,66 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Sử dụng kẹp cánh tay và ngực xung quanh đường hông hoặc thân của Turtle để xây đế và giữ tiếp xúc lưng qua các công tắc hông và hand fighting. Claw Ride là một hệ thống điều khiển chuyển tiếp, dùng kẹp chân và tay để phá vỡ thế Turtle.",
-  "shortInstruction": "Từ Turtle, kẹp cánh tay gần của bạn quanh hông họ (nắm móng vuốt), ấn ngực vào xương sườn họ và đưa hông sang một bên để làm sập điểm trụ của họ. Chuyển đổi giữa claw và Back Take khi họ phản ứng.",
-  "summary": "Claw Ride dùng một đòn kẹp tay sâu quanh hông hoặc phần thân dưới của đối phương để phá vỡ thế Turtle và để lộ phần lưng. Kiểu nắm móng vuốt (cánh tay quấn quanh hông, tay nắm lấy phần hông xa hoặc đường thắt lưng) tạo ra một đòn bẩy cấu trúc cho phép bạn kéo đối thủ xuống trong khi áp lực ngực bạn ngăn cản họ đứng lên. Hệ thống xen kẽ giữa áp lực claw và các nỗ lực Back Take, buộc đối thủ phải phòng thủ một bên và vạch trần bên kia.",
+  "description": "Dùng tay và ngực kẹp quanh đường hông hoặc thân từ Turtle, dựng điểm trụ và lộ lưng qua hip switch cùng hand fighting. Claw Ride là hệ thống kiểm soát chuyển tiếp, dùng chân và tay kẹp để phá Turtle.",
+  "shortInstruction": "Từ Turtle, kẹp tay gần quanh hông họ (claw grip), ép ngực vào sườn họ và bước hông sang bên để làm sập điểm trụ. Đổi giữa claw và Back Take tùy phản ứng của họ.",
+  "summary": "Claw Ride dùng một vòng tay kẹp sâu quanh hông hoặc thân dưới của đối thủ để phá Turtle và lộ lưng. Claw grip (tay vòng quanh hông, bàn tay nắm hông xa hoặc đường đai) tạo đòn bẩy kéo họ nằm sấp, trong khi áp lực ngực ngăn họ dựng lên. Hệ thống xoay vòng giữa áp lực claw và các lần thử Back Take, buộc họ chống một cái thì hở cái kia.",
   "whyItWorks": [
-    "Tay nắm dạng vuốt ở hông xa tạo ra một đòn bẩy kéo điểm trụ của đối phương ra khỏi phía dưới họ - họ không thể đứng dậy khi hông bị kéo về phía bạn",
-    "Áp lực của ngực lên xương sườn khiến họ không thể ngồi dậy hoặc quay sang bạn - hai lối thoát Turtle chính",
-    "Việc xen kẽ giữa áp lực claw và nỗ lực Back Take sẽ tạo ra một tình huống khó xử - nếu họ bảo vệ móng vuốt, họ sẽ làm lộ phần lưng",
-    "Việc di chuyển bằng móng vuốt hoạt động từ cả hai phía - bạn có thể chuyển móng vuốt của mình sang hông đối diện mà không bị mất áp lực"
+    "Claw grip ở hông xa tạo đòn bẩy kéo điểm trụ khỏi chân họ. Hông bị kéo về phía bạn thì họ không dựng lên được",
+    "Áp lực ngực lên sườn ngăn họ ngồi lên hay quay vào bạn, hai cách thoát Turtle chính",
+    "Xoay vòng giữa claw và Back Take tạo thế lưỡng nan. Chống claw thì hở lưng",
+    "Claw Ride chạy được cả hai bên. Đổi claw sang hông đối diện mà không mất áp lực"
   ],
   "commonMistakes": [
-    "Kẹp thân quá cao thay vì hông - có thể thoát khỏi kẹp thân bằng cách ngồi qua",
-    "Để ngực bạn tách khỏi lưng họ - kết nối ngực là nguyên nhân khiến họ không thể đứng lên",
-    "Ở trong chế độ vuốt quá lâu mà không chuyển đổi - Claw Ride là điều khiển chuyển tiếp, không phải là thế ghim",
-    "Không bảo vệ đầu của chính bạn - đối thủ có thể ngồi qua và lấy lưng bạn nếu đầu bạn ở phía xa mà không kiểm soát được"
+    "Kẹp quá cao trên thân. Kẹp thân có thể bị thoát qua việc sit through",
+    "Để ngực tách khỏi lưng họ. Kết nối ngực là thứ ngăn họ dựng lên",
+    "Nằm quá lâu ở Claw Ride mà không chuyển. Claw Ride là kiểm soát chuyển tiếp, không phải thế khóa",
+    "Không bảo vệ đầu. Họ có thể sit through và lấy lưng bạn nếu đầu bạn ở phía xa mà không kiểm soát"
   ],
   "coachingCues": [
-    "Vuốt vào hông, không phải xương sườn",
-    "Luôn luôn đặt ngực trên lưng",
-    "Claw và Back Take xen kẽ",
-    "Bảo vệ vị trí đầu bạn"
+    "Claw ở hông, không ở sườn",
+    "Ngực trên lưng họ, luôn luôn",
+    "Xoay vòng claw và Back Take",
+    "Bảo vệ Head Position"
   ],
   "safetySummary": [
-    "Không tạo áp lực xoay đột ngột lên cột sống đối phương khi phá Turtle - hãy sử dụng áp lực chậm, có kiểm soát",
-    "Nếu đối thủ bất ngờ lăn ra khỏi Claw Ride, hãy bảo vệ đầu và cổ bạn",
-    "Hãy chú ý đến ngón tay bạn khi vuốt - ngón tay bị kẹt giữa thảm và cơ thể đối phương có thể bị thương"
+    "Đừng xoay cột sống họ đột ngột khi làm sập Turtle. Dùng áp lực chậm, có kiểm soát",
+    "Nếu họ lăn ra khỏi Claw Ride đột ngột, bảo vệ đầu và cổ",
+    "Cẩn thận ngón tay khi claw. Ngón tay kẹt giữa thảm và người họ có thể bị chấn thương"
   ],
   "systemLogic": {
-    "corePrinciple": "Claw Ride là một hệ thống ba giai đoạn: thiết lập móng vuốt → thu gọn Turtle → lấy lưng",
+    "corePrinciple": "Claw Ride là hệ thống ba pha: Dựng Claw, Làm sập Turtle, Back Take.",
     "decisionTree": [
       {
-        "condition": "Ở Giai đoạn 1 (Thiết lập móng vuốt)",
-        "action": "từ phía sau Turtle, đưa cánh tay gần của bạn quanh hông họ và nắm lấy nếp gấp hoặc thắt lưng ở hông xa của họ. Ngực bạn phải được kết nối với lưng trên hoặc xương bả vai họ"
+        "condition": "Pha 1: dựng Claw",
+        "action": "Từ sau Turtle, vòng tay gần quanh hông họ và nắm nếp hông xa hoặc đai. Ngực bạn phải chạm lưng trên hoặc bả vai họ."
       },
       {
-        "condition": "Ở Giai đoạn 2 (Thu gọn Turtle)",
-        "action": "đẩy ngực bạn xuống lưng họ đồng thời kéo hông họ về phía bạn bằng tay nắm. Đưa đầu gối bạn về phía đầu họ để làm phẳng họ. Họ nên lăn trên hông hoặc bên hông"
+        "condition": "Pha 2: làm sập Turtle",
+        "action": "Ép ngực xuống lưng họ trong khi kéo hông họ về phía bạn bằng claw. Bước đầu gối về phía đầu họ để làm họ nằm sấp. Họ sẽ lăn lên hông hoặc sang một bên."
       },
       {
-        "condition": "Ở Giai đoạn 3 (Back Take)",
-        "action": "khi họ sụp xuống, hãy thả tay nắm có móng vuốt ra và thay thế bằng seatbelt (tay qua vai phía xa, tay ở hông gần). Trượt đầu gối gần của bạn vào đường hông họ và cố định Back Control"
+        "condition": "Pha 3: Back Take",
+        "action": "Khi họ sập xuống, thả claw và thay bằng seatbelt (tay vòng qua vai xa, bàn tay ở hông gần). Trượt đầu gối gần vào đường hông họ và khóa Back Control."
       },
       {
-        "condition": "họ chống lại cú sụp bằng cách tỏ ra cứng rắn",
-        "action": "thay vào đó hãy chuyển grip của bạn sang cổ tay gần và sử dụng chuyển động xoắn ốc để thu gọn họ. Claw Ride và Spiral Ride là những hệ thống bổ sung"
+        "condition": "Họ chống lại qua việc dựng người mạnh",
+        "action": "Đổi grip sang cổ tay gần và dùng Spiral Ride để làm sập họ. Claw Ride và Spiral Ride bổ trợ nhau."
       }
     ],
-    "exitStrategies": []
+    "exitStrategies": [
+      "Nếu họ ngồi lên dù bạn claw, đổi sang collar tie và ép đầu họ xuống thảm. Kiểm soát đầu thắng posture.",
+      "Nếu họ lăn về phía bạn, thả claw và lấy lưng.",
+      "Nếu họ lăn ra xa, đi theo, giữ claw và ép ngực vào lưng họ."
+    ]
   },
   "moneyDetails": [
-    "Claw Ride là hệ thống phá Turtle chính trong đấu vật hiện đại và BJJ, mọi võ sĩ được huấn luyện để phá Turtle đều dùng hệ thống này",
-    "Thành thạo Claw Ride mang lại cho bạn con đường đáng tin cậy từ Turtle đến Back Control, vị trí thuận lợi nhất trong môn vật",
-    "Claw Ride có tác dụng chống lại những đối thủ lớn hơn vì nó sử dụng đòn bẩy (kéo hông) thay vì sức mạnh"
+    "Claw Ride là hệ thống phá Turtle chính trong wrestling và BJJ hiện đại. Người tập phá Turtle đều dùng hệ thống này",
+    "Claw Ride biến Turtle thành Back Control, vị trí thống trị nhất trong vật",
+    "Claw Ride hiệu quả với người to hơn vì dùng đòn bẩy: kéo hông"
   ],
   "fixItFast": [
-    "Nếu họ ngồi dậy bất chấp móng vuốt của bạn: hãy chuyển sang buộc cổ và ấn đầu họ xuống thảm - điều khiển đầu luôn luôn đúng tư thế",
-    "Nếu họ lăn về phía bạn: thả móng vuốt ra và lấy lưng",
-    "Nếu họ lăn đi khỏi bạn: hãy đuổi theo họ, giữ móng vuốt và ấn ngực bạn vào lưng họ"
+    "Họ ngồi lên dù bạn claw? Đổi sang collar tie và ép đầu họ xuống thảm. Kiểm soát đầu thắng posture.",
+    "Họ lăn về phía bạn? Thả claw và lấy lưng.",
+    "Họ lăn ra xa? Đi theo, giữ claw và ép ngực vào lưng họ."
   ]
 }

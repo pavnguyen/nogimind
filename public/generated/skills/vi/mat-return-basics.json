@@ -44,9 +44,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ tiếp tục nhảy bằng một chân: bạn chưa nâng đủ cao - hãy nhấc chân bị mắc kẹt lên cao hơn",
-    "Nếu bạn hạ cánh tại Guard của họ: hướng lái xe của bạn sai - hãy lái xe lùi chứ không phải đi ngang",
-    "Nếu họ thoát khỏi chân: grip của bạn quá nông - hãy bắn lại và cố định chân cao hơn (ở đầu gối hoặc đùi)"
+    "Nếu họ cứ nhảy một chân: bạn chưa nhấc đủ cao. Nhấc chân bị kẹp lên cao hơn",
+    "Nếu bạn tiếp đất vào Guard của họ: hướng đẩy sai. Đẩy ra sau, không đẩy ngang",
+    "Nếu họ tuột chân: grip quá nông. Bắt lại và giữ chân cao hơn, ở đầu gối hoặc đùi"
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.752Z",
@@ -61,63 +61,67 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Đưa đối thủ trở lại thảm một cách an toàn khi họ đứng bằng một chân, Body Lock hoặc Turtle. Mat Return là một kỹ năng đấu vật quan trọng giúp ngăn chặn đối thủ thoát bằng cách đứng dậy.",
-  "shortInstruction": "Giữ chặt chân (single leg hoặc Body Lock), đẩy vai bạn vào hông họ, nâng chân bị mắc kẹt lên và đẩy họ lên tấm thảm ở hông hoặc lưng họ. Bảo vệ vị trí đầu bạn trong suốt.",
-  "summary": "Mat Return là quá trình đưa đối thủ đang đứng trở lại thảm sau khi bạn đã giữ chặt một chân, hai chân hoặc Body Lock. Nó đòi hỏi ba yếu tố: một tay nắm an toàn để ngăn họ thoát, nâng cao chân bị mắc kẹt để tháo đế của họ và chuyển động lái khiến họ nằm trên hông hoặc lưng. Mat Return là công cụ cần thiết để ngăn việc Turtle đứng lên và Half Guard thoát bằng tư thế đứng.",
+  "description": "Đưa đối thủ về thảm an toàn khi họ đứng lên từ Single Leg, Bodylock hoặc Turtle. Mat return là kỹ năng vật quan trọng, ngăn họ thoát qua việc đứng dậy.",
+  "shortInstruction": "Giữ grip chân (single hoặc Bodylock), ép vai vào hông họ, nhấc chân bị kẹp lên và đưa họ xuống thảm bằng hông hoặc lưng. Bảo vệ Head Position suốt quá trình.",
+  "summary": "Bạn đã có chân hoặc Body Lock mà họ vẫn đứng. Mat return là cách kết thúc. Nó cần ba yếu tố: grip chắc để họ không thoát, nhấc chân bị kẹp để bỏ điểm trụ, và động tác đẩy đưa họ tiếp đất bằng hông hoặc lưng. Mat return thiết yếu để ngăn các cú thoát qua việc đứng lên từ Turtle và Half Guard.",
   "whyItWorks": [
-    "Việc nâng chân bị mắc kẹt lên sẽ loại bỏ một điểm trên đế của họ, khiến họ không thể duy trì tư thế đứng",
-    "Đẩy vai bạn vào hông họ sẽ tạo ra một đòn bẩy đẩy trọng tâm của họ về phía sau",
-    "Đặt họ trên hông (không phải lưng) giúp bạn kiểm soát vị trí ngay lập tức cho giai đoạn tiếp theo (pin hoặc pass)",
-    "Mat Return thực hiện tốt đưa bạn đến vị trí kiểm soát hàng đầu chứ không chỉ là trung lập"
+    "Nhấc chân bị kẹp lên bỏ một điểm trụ, họ không giữ được tư thế đứng",
+    "Ép vai vào hông họ tạo đòn bẩy làm trọng tâm họ đổ ra sau",
+    "Đưa họ tiếp đất bằng hông (không phải lưng) cho bạn kiểm soát vị trí ngay cho pha tiếp theo: khóa hoặc pass",
+    "Một cú mat return tốt đưa bạn vào vị trí trên thống trị, không chỉ trung lập"
   ],
   "commonMistakes": [
-    "Buông chân trong lúc Mat Return - phải duy trì độ bám cho đến khi họ nằm hoàn toàn trên thảm",
-    "Lái xe sang một bên thay vì lùi lại, việc quay đầu sang một bên có thể đưa bạn vào Guard của họ",
-    "Mất vị trí đầu - đầu bạn phải ở bên trong (ngực đến hông) chứ không phải bên ngoài",
-    "Đánh rơi căn cứ của chính mình trong lúc Mat Return - bạn phải giữ thăng bằng để hạ cánh trên đỉnh"
+    "Thả chân trong lúc đưa về. Phải giữ grip cho đến khi họ nằm hẳn trên thảm",
+    "Đẩy ngang. Đẩy ngang có thể đưa bạn vào Guard của họ",
+    "Mất Head Position. Đầu bạn phải ở phía trong (ngực vào hông), không ở phía ngoài",
+    "Đánh mất điểm trụ của mình khi đưa về. Bạn phải giữ thăng bằng để tiếp đất ở trên"
   ],
   "coachingCues": [
-    "Nâng chân, tháo chân đế",
-    "Vai sát hông, lái xe qua",
-    "Tiếp đất ở hông chứ không phải ở lưng",
-    "Luôn kết nối thông qua sự trở lại"
+    "Nhấc chân, bỏ điểm trụ",
+    "Vai vào hông, đẩy qua",
+    "Tiếp đất bằng hông, không bằng lưng",
+    "Giữ kết nối suốt cú đưa về"
   ],
   "safetySummary": [
-    "Không nâng đối thủ lên quá cao trước khi Mat Return - Mat Return có kiểm soát an toàn hơn cú có biên độ cao",
-    "Lưu ý các quy tắc cạnh tranh - một số tổ chức hạn chế các cú slam mạnh (IBJJF, ADCC có quy tắc riêng)",
-    "Nếu đối thủ nặng hơn đáng kể, hãy chọn một Mat Return nhẹ hơn thay vì nâng hoàn toàn",
-    "Bảo vệ cổ bạn - giữ đầu bạn ở bên trong cơ thể họ khi Mat Return"
+    "Đừng nhấc họ quá cao trước khi quật. Đưa về có kiểm soát an toàn hơn quật cao",
+    "Nắm luật thi đấu. Một số tổ chức giới hạn cú quật (IBJJF, ADCC có luật riêng)",
+    "Nếu họ nặng hơn nhiều, đổi sang cú sweep lực thấp hơn",
+    "Bảo vệ cổ. Giữ đầu ở phía trong thân họ trong lúc đưa về"
   ],
   "systemLogic": {
-    "corePrinciple": "Mat Return có ba giai đoạn: nắm chặt → nâng cao → lái xuống thảm",
+    "corePrinciple": "Mat return có ba pha: Giữ Grip, Nhấc Lên, Đưa Xuống Thảm.",
     "decisionTree": [
       {
-        "condition": "Trong Giai đoạn 1 (Secure Grip)",
-        "action": "nếu có Single Leg, hãy nắm lấy đầu gối và đưa chân vào giữa hai chân. Nếu có Body Lock, hãy khóa tay bạn ra sau lưng ở ngang hông. Nếu Turtle, hãy cố định phần thắt lưng"
+        "condition": "Pha 1: giữ grip",
+        "action": "Single leg thì nắm ở đầu gối và đưa chân vào giữa hai chân bạn. Body Lock thì khóa tay sau lưng họ ngang hông. Turtle thì giữ grip quanh eo."
       },
       {
-        "condition": "Trong Giai đoạn 2 (Tăng cao)",
-        "action": "nâng chân bị kẹt bằng cách duỗi hông và đứng thẳng. Chân càng cao thì chân đế càng ít. Sự thăng bằng của họ phải hoàn toàn đứng trên một chân"
+        "condition": "Pha 2: nhấc lên",
+        "action": "Nhấc chân bị kẹp qua việc duỗi hông và đứng thẳng. Chân càng cao, họ càng ít điểm trụ. Thăng bằng họ dồn hết lên một chân."
       },
       {
-        "condition": "Trong Giai đoạn 3 (Lái xe tới Mat)",
-        "action": "đẩy vai bạn vào hông họ và lùi một bước lớn bằng chân ngoài của bạn. Điều này kéo điểm trụ của họ ra và đặt họ trên hông. Duy trì độ bám khi họ hạ cánh"
+        "condition": "Pha 3: đưa xuống thảm",
+        "action": "Ép vai vào hông họ và bước lùi một bước lớn bằng chân ngoài. Động tác này kéo điểm trụ khỏi chân họ và đưa họ tiếp đất bằng hông. Giữ grip khi họ tiếp đất."
       },
       {
-        "condition": "Vị trí hạ cánh: nhắm tới Side Control hoặc North-South. Nếu họ đáp xuống bằng lưng, bạn đang ở trong Guard của họ",
-        "action": "điều này không lý tưởng nhưng có thể chấp nhận được. Nếu họ tiếp đất ngang hông, hãy lái xe ngay vào Side Control"
+        "condition": "Vị trí tiếp đất: hướng tới Side Control hoặc North-South",
+        "action": "Nếu họ tiếp đất bằng lưng, bạn đang ở trong Guard của họ. Không lý tưởng nhưng chấp nhận được. Nếu họ tiếp đất bằng hông, ép vào Side Control ngay."
       }
     ],
-    "exitStrategies": []
+    "exitStrategies": [
+      "Nếu họ nhảy ra xa bằng một chân, đổi sang Ankle Pick qua việc bắt cổ chân đang trụ.",
+      "Nếu họ sprawl lên bạn, vòng ra sau và lấy lưng trước khi họ hoàn tất cú sprawl.",
+      "Nếu không nhấc được chân, đổi sang Low Single hoặc Ankle Pick."
+    ]
   },
   "moneyDetails": [
-    "Mat Return rất cần thiết để ngăn việc đứng lên thoát khỏi Half Guard, Turtle và Single Leg, nếu không có nó, đối thủ có thể đứng và đặt lại theo ý muốn",
-    "Thành thạo Mat Return mang lại cho bạn sự tự tin kiểm soát cao nhất, bạn biết rằng bạn có thể giữ họ trên thảm",
-    "Mat Return tốt ghi 2 điểm takedown trong IBJJF"
+    "Mat return thiết yếu để ngăn thoát qua việc đứng lên từ Half Guard, Turtle và Single Leg. Không có nó, họ đứng lên và làm lại tùy ý",
+    "Một mat return bạn tin được nghĩa là bạn biết cách giữ họ ở dưới",
+    "Một mat return tốt được tính điểm takedown theo luật IBJJF"
   ],
   "fixItFast": [
-    "Nếu họ nhảy đi bằng một chân: chuyển sang bắt mắt cá chân bằng cách nắm mắt cá chân đang đứng",
-    "Nếu họ sprawl đối với bạn: vòng ra phía sau và lấy lưng trước khi họ hoàn thành sprawl",
-    "Nếu bạn không thể nhấc chân lên: hãy chuyển sang nhấc đơn hoặc mắt cá chân thấp thay vì buộc phải nâng"
+    "Họ nhảy ra xa bằng một chân? Đổi sang Ankle Pick qua việc bắt cổ chân đang trụ.",
+    "Họ sprawl lên bạn? Vòng ra sau và lấy lưng trước khi họ hoàn tất cú sprawl.",
+    "Không nhấc được chân? Đổi sang Low Single hoặc Ankle Pick."
   ]
 }

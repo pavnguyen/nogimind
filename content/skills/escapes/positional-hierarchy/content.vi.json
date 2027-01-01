@@ -2,71 +2,71 @@
   "id": "positional-hierarchy",
   "locale": "vi",
   "name": "Positional Hierarchy",
-  "description": "Bản đồ ưu tiên cho grappling. Nó nói bạn nên làm gì ở từng vị trí: sống sót, thoát, sweep, pass, pin hay kết thúc. Người dùng được nó thôi coi một hiệp là chuỗi scramble rời rạc.",
-  "shortInstruction": "Xếp hạng từ tệ nhất đến tốt nhất: chụp lưng → mounted → Side Control → đầu gối lên bụng → Guard dưới → Half Guard trên cùng → Side Control trên cùng → Mount → Back Control (bạn ở trên cùng). Luôn biết bạn đang ở đâu trên hệ thống phân cấp và mục tiêu của bạn là gì.",
-  "summary": "Positional Hierarchy xếp các vị trí từ dễ bị tổn thương nhất đến áp đảo nhất, và gán cho mỗi vị trí một nhiệm vụ. Ở dưới thì thoát trước. Ở trên thì tiến hoặc kết thúc. Quy tắc dễ nói mà khó theo: đừng săn submission từ vị trí mình chưa kiểm soát. Một bộ lọc đó đã bỏ khỏi hiệp phần lớn những đòn có tỷ lệ thấp.",
+  "description": "Bản đồ ưu tiên cho vật. Nó cho biết phải làm gì ở mỗi vị trí: sống sót, thoát, sweep, pass, khóa hay kết thúc. Người dùng bản đồ này thôi coi một hiệp đấu là chuỗi scramble rời rạc.",
+  "shortInstruction": "Xếp từ tệ nhất đến tốt nhất: bị lấy lưng, bị Mount, Side Control, Knee On Belly, Guard dưới, Half Guard trên, Side Control trên, Mount, lưng (bạn ở trên). Luôn biết mình đang ở đâu trên bản đồ và mục tiêu là gì.",
+  "summary": "Bản đồ này xếp các vị trí từ dễ bị tổn thương nhất đến thống trị nhất và giao cho mỗi vị trí một nhiệm vụ. Ở dưới thì thoát trước. Ở trên thì tiến lên hoặc kết thúc. Nguyên tắc dễ nói nhưng khó làm: đừng đuổi theo đòn khóa từ vị trí bạn không kiểm soát. Một bộ lọc đó bỏ được phần lớn thời gian lãng phí trong hiệp đấu.",
   "whyItWorks": [
-    "Lúc nào cũng có một mục tiêu kế tiếp, nên không phải vừa chống pass vừa nghĩ nên làm gì",
-    "Submission từ vị trí xấu thường hỏng trước đối thủ đã tập. Hierarchy cho bạn biết lúc nào kết thúc là thật, lúc nào phải thoát trước",
-    "Nó giữ lại phần sức lẽ ra đổ vào những đòn mà từ vị trí đó vốn không vào được",
-    "Cùng một thứ tự đó đúng trong BJJ, wrestling, judo và MMA, nên nó dùng được qua nhiều luật thi đấu"
+    "Lúc nào cũng chỉ có một mục tiêu kế tiếp, nên không phải vừa bị pass vừa nghĩ xem làm gì",
+    "Đòn khóa từ vị trí xấu hay hỏng trước người có tập. Bản đồ cho biết khi nào kết thúc là thực tế và khi nào phải thoát trước",
+    "Tiết kiệm sức vốn sẽ đổ vào những đòn không bao giờ ăn từ vị trí đó",
+    "Thứ hạng này đúng trong BJJ, vật tự do, judo và MMA, nên chuyển được giữa các luật khác nhau"
   ],
   "commonMistakes": [
-    "Cố gắng kết liễu từ Guard dưới cùng khi bạn nên sweep hoặc thoát trước",
-    "Cố gắng vượt qua Guard khi bạn ở vị trí cuối cùng Half Guard, mục tiêu của bạn ở vị trí cuối cùng Half Guard là thoát về vị trí trung lập hoặc Guard chứ không phải để vượt qua",
-    "Chấp nhận vị trí kém hơn vì bạn đang thử một submission tỷ lệ thấp (ví dụ: từ bỏ Mount để thử Kimura từ dưới lên)",
-    "Không nhận ra khi nào hệ thống phân cấp thay đổi - một quá trình chuyển đổi đưa bạn lên một cấp có giá trị hơn một nỗ lực submission có thể sẽ thất bại"
+    "Thử khóa từ Guard dưới khi đáng ra phải sweep hoặc thoát trước",
+    "Cố pass khi đang ở Half Guard dưới. Mục tiêu ở đó là thoát lên trung lập hoặc Guard, không phải pass",
+    "Nhận vị trí xấu hơn chỉ để thử một đòn khóa tỷ lệ thấp, ví dụ bỏ Mount để thử Kimura từ dưới",
+    "Không nhận ra lúc bản đồ dịch chuyển. Một bước chuyển đưa bạn lên một bậc giá trị hơn một đòn khóa nhiều khả năng hỏng"
   ],
   "coachingCues": [
-    "Biết vị trí của bạn, biết mục tiêu của bạn",
-    "Dưới = thoát, Trên = tiến",
-    "Đừng đuổi theo submission từ những vị trí xấu",
-    "Tăng một cấp luôn là một chiến thắng"
+    "Biết vị trí, biết mục tiêu",
+    "Dưới thì thoát, trên thì tiến",
+    "Đừng đuổi khóa từ vị trí xấu",
+    "Lên một bậc là thắng"
   ],
   "safetySummary": [
-    "Đừng hy sinh vị trí để có tỷ lệ submission thấp - việc đảo ngược vị trí có thể gây thương tích khi cả hai người vật để giành quyền kiểm soát",
-    "Chấp nhận một vị trí tồi tệ hơn (ví dụ: từ bỏ Side Control) để cố gắng submission sẽ có nguy cơ bị thương cao hơn so với giá trị trong quá trình luyện tập",
-    "Khi bạn đang ở một vị trí yếu kém rõ ràng, hãy ưu tiên thở và sống sót trước khi cố gắng thoát - những cử động hoảng loạn sẽ làm tăng nguy cơ chấn thương"
+    "Đừng đánh đổi vị trí để thử đòn khóa tỷ lệ thấp. Đảo vị trí có thể gây chấn thương khi cả hai đang scramble tranh kiểm soát",
+    "Nhận vị trí xấu hơn, ví dụ bỏ Side Control, để thử khóa có rủi ro chấn thương cao hơn giá trị nó mang lại trong tập",
+    "Khi đang ở vị trí kém rõ ràng, ưu tiên thở và sống sót trước khi thoát. Động tác hoảng làm tăng rủi ro chấn thương"
   ],
   "systemLogic": {
-    "corePrinciple": "Hệ thống phân cấp vị trí xếp hạng các vị trí vật từ dễ bị tổn thương nhất (bị lấy lại) đến chiếm ưu thế nhất (submission). Mục tiêu chiến thuật của bạn ở mọi vị trí được xác định bởi vị trí của bạn trong hệ thống phân cấp: dưới đối thủ = thoát lên, trên đối thủ = tiến về phía trước.",
+    "corePrinciple": "Positional Hierarchy xếp các vị trí vật từ dễ tổn thương nhất (bị lấy lưng) đến thống trị nhất (khóa). Mục tiêu chiến thuật ở mỗi vị trí do vị trí của bạn trên bản đồ quyết định: dưới đối thủ thì thoát lên, trên đối thủ thì tiến tới.",
     "decisionTree": [
       {
-        "condition": "Bạn đang ở dưới cùng Side Control, Mount hoặc bị quay lại",
-        "action": "Mục tiêu của bạn là THOÁT lên hệ thống phân cấp. Đừng cố gắng kết liễu từ các vị trí này, hãy tập trung vào việc lấy lại Guard hoặc đảo ngược vị trí."
+        "condition": "Bạn ở Side Control dưới, Mount hoặc bị lấy lưng",
+        "action": "Mục tiêu là THOÁT lên. Đừng thử khóa từ các vị trí này. Tập trung lấy lại Guard hoặc đảo vị trí."
       },
       {
-        "condition": "Bạn đang ở cuối Guard hoặc Half Guard",
-        "action": "Mục tiêu chính của bạn là sweep hoặc thoát đến vị trí trung lập/trên cùng. Tỷ lệ submission thấp hơn từ đây - ưu tiên thăng tiến vị trí trước."
+        "condition": "Bạn ở Guard dưới hoặc Half Guard",
+        "action": "Mục tiêu chính là sweep hoặc thoát lên trung lập hay lên trên. Khóa từ đây tỷ lệ thấp hơn, ưu tiên tiến vị trí trước."
       },
       {
-        "condition": "Bạn có vị trí hàng đầu (Side Control, Mount, trở lại)",
-        "action": "Mục tiêu của bạn là TIẾN LÊN lên vị trí thống trị hơn hoặc submission. Ổn định vị trí trước khi tấn công - đừng vội submission."
+        "condition": "Bạn ở vị trí trên (Side Control, Mount, lưng)",
+        "action": "Mục tiêu là TIẾN tới vị trí thống trị hơn hoặc khóa. Ổn định vị trí trước khi tấn công. Đừng vội thử khóa."
       },
       {
-        "condition": "Bạn tiếp tục mất vị trí trong khi cố gắng kết liễu",
-        "action": "Bạn đang bỏ qua các cấp độ trên hệ thống phân cấp. Quay trở lại việc đảm bảo vị trí thống trị trước khi tấn công. Lên một cấp luôn là một chiến thắng."
+        "condition": "Bạn cứ mất vị trí khi thử khóa",
+        "action": "Bạn đang nhảy bậc trên bản đồ. Quay lại giữ vị trí thống trị trước khi tấn công. Lên một bậc là thắng."
       },
       {
-        "condition": "Bạn tiếp tục bị mắc kẹt ở một cấp độ phân cấp",
-        "action": "Bạn đang thiếu các kỹ thuật thoát hoặc chuyển tiếp cho cấp độ cụ thể đó. Thực hiện 1-2 lần chuyển đổi có tỷ lệ phần trăm cao từ vị trí bị mắc kẹt phổ biến nhất của bạn."
+        "condition": "Bạn cứ kẹt ở một bậc",
+        "action": "Bạn thiếu đòn thoát hoặc chuyển tiếp cho bậc đó. Tập 1-2 bước chuyển tỷ lệ cao từ vị trí bạn hay kẹt nhất."
       }
     ],
     "exitStrategies": [
-      "Thăng tiến một cấp độ (ví dụ: Side Control Dưới cùng → Half Guard Dưới cùng) là một chiến thắng về mặt chiến thuật ngay cả khi không ghi được điểm, nhiều tiến bộ nhỏ sẽ gộp lại thành các vị trí ghi điểm.",
-      "Nếu đối thủ hoạt động bên ngoài hệ thống phân cấp truyền thống (chuyên gia khóa chân, người kéo Guard), hãy nhận ra họ đang chơi một trò chơi khác và điều chỉnh chiến lược của bạn cho phù hợp.",
-      "Sau khi thăng cấp, hãy dành 2-3 giây để ổn định trước khi chuyển sang cấp độ tiếp theo để tránh bị đảo ngược."
+      "Tiến một bậc, ví dụ Side Control dưới lên Half Guard dưới, là thắng về chiến thuật dù không có điểm. Nhiều bước nhỏ cộng dồn thành vị trí ghi điểm.",
+      "Nếu họ chơi ngoài bản đồ truyền thống (chuyên Leg Lock, kéo Guard), nhận ra họ đang chơi trò khác và chỉnh chiến thuật theo.",
+      "Sau khi lên một bậc, ổn định 2-3 giây trước khi lên bậc kế tiếp để tránh bị đảo lại."
     ]
   },
   "moneyDetails": [
-    "Hệ thống phân cấp vị trí là khung khái niệm quan trọng nhất trong BJJ, nó cho bạn biết phải làm gì vào mọi thời điểm của trận đấu",
-    "Cuộc thi BJJ giành chiến thắng qua việc thăng cấp nhanh hơn và nhất quán hơn đối thủ",
-    "Việc hiểu hệ thống phân cấp sẽ tránh được lỗi phổ biến nhất trong BJJ: cố gắng kết liễu trước khi thiết lập quyền kiểm soát vị trí",
-    "Hệ thống phân cấp là lý do tại sao Gracie jiu-jitsu nhấn mạnh đến ưu thế về vị trí trước khi submission - nó đã được thử nghiệm trong một thế kỷ"
+    "Positional Hierarchy là khung khái niệm quan trọng nhất trong BJJ. Nó cho biết phải làm gì ở mọi thời điểm của trận",
+    "Thi đấu BJJ thắng bằng cách lên bậc nhanh hơn và đều hơn đối thủ",
+    "Hiểu bản đồ ngăn lỗi phổ biến nhất trong BJJ: thử khóa trước khi giữ được kiểm soát vị trí",
+    "Bản đồ là lý do jiu-jitsu Gracie nhấn mạnh thống trị vị trí trước khi khóa. Điều đó đã được kiểm chứng cả thế kỷ"
   ],
   "fixItFast": [
-    "Nếu bạn đang ở tình thế tồi tệ và không biết phải làm gì: hãy kiểm tra thứ bậc. Bạn đang ở vị trí cuối cùng Side Control, mục tiêu của bạn là Side Control thoát chứ không phải submission",
-    "Nếu bạn có vị trí cao nhất và không thể kết liễu: hãy thăng cấp theo cấp bậc. Side Control → Mount → trở lại Mount tạo xác suất kết liễu cao hơn theo cấp số nhân",
-    "Nếu bạn tiếp tục bị đảo ngược: bạn đang bỏ qua bước 'vị trí an toàn'. Sau khi thăng cấp, hãy dành 2-3 giây để ổn định trước khi chuyển sang cấp độ tiếp theo"
+    "Đang ở vị trí xấu mà không biết làm gì? Xem bản đồ. Bạn ở Side Control dưới thì mục tiêu là Side Control Escape, không phải khóa",
+    "Đang ở trên mà không khóa được? Tiến lên bậc kế tiếp. Side Control, Mount, lưng tạo xác suất khóa cao hơn nhiều lần",
+    "Cứ bị đảo lại? Bạn đang bỏ bước 'ổn định vị trí'. Sau khi lên một bậc, ổn định 2-3 giây trước khi đi tiếp"
   ]
 }

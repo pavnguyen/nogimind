@@ -56,9 +56,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu họ có thể thở bằng ống chân bạn trên cổ họ thì góc của bạn đã sai - hãy xoay hông để cắt sâu hơn.",
-    "Nếu họ tap vì áp lực neck crank (không phải choke), hãy điều chỉnh vị trí ống chân bạn ngay lập tức.",
-    "Nếu họ tóm lấy chân bạn và đẩy ra xa thì khả năng kiểm soát chân bạn yếu - hãy kẹp chân bạn chặt hơn."
+    "Nếu họ vẫn thở được với ống chân trên cổ, góc sai. Xoay hông để cắt sâu hơn.",
+    "Nếu họ tap vì vặn cổ chứ không vì siết, chỉnh vị trí ống chân ngay.",
+    "Nếu họ nắm bàn chân bạn và đẩy ra, kiểm soát chân yếu. Kẹp chân chặt hơn."
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.776Z",
@@ -72,57 +72,61 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Choke sử dụng xương ống chân ngang cổ họng của đối phương - phải được phân biệt với neck crank bằng cách đảm bảo ống chân nằm ngang cổ họng chứ không phải qua hàm hoặc cột sống cổ.",
-  "shortInstruction": "Shin qua cổ họng, kéo đầu xuống, bóp - Gogoplata là một choke bằng chân, không phải neck crank.",
-  "summary": "Gogoplata là một choke No-Gi nâng cao, trong đó bạn sử dụng xương ống chân của chính mình để nén cổ họng đối phương trong khi dùng tay kéo đầu họ xuống. Nó thường được thiết lập từ Rubber Guard hoặc high Guard. Sự khác biệt quan trọng về an toàn là giữa blood choke (ống chân ngang cổ họng, nén khí quản và động mạch cảnh) và neck crank (ống ngang cằm hoặc cột sống cổ). Gogoplata là một choke hợp pháp khi áp dụng đúng cách, nhưng rất dễ vô tình biến thành một neck crank.",
+  "description": "Đòn siết dùng xương ống chân đặt ngang cổ họng đối thủ. Phải phân biệt với vặn cổ: ống chân phải nằm ngang cổ họng, không phải xương hàm hay cột sống cổ.",
+  "shortInstruction": "Ống chân ngang cổ họng, kéo đầu xuống, siết. Gogoplata là đòn siết bằng ống chân, không phải vặn cổ.",
+  "summary": "Chính ống chân bạn thành bề mặt siết, ép vào cổ họng trong khi hai tay kéo đầu họ xuống. Đòn thường vào từ rubber Guard hoặc high Guard. Khác biệt an toàn quan trọng là giữa siết mạch (ống chân ngang cổ họng, ép khí quản và động mạch cổ) và vặn cổ (ống chân ngang cằm hoặc cột sống cổ). Gogoplata là đòn siết hợp lệ khi làm đúng, nhưng rất dễ vô tình biến thành vặn cổ.",
   "whyItWorks": [
-    "Xương ống chân là một đòn bẩy chắc chắn và cứng cáp - nó tạo ra nhiều áp lực trực tiếp hơn so với một cú bóp cổ tay.",
-    "Đó là một cuộc tấn công bất ngờ từ Guard - hầu hết các đối thủ đều không lường trước được một cú đâm vào cổ họng của họ.",
-    "Gogoplata tạo ra một tình huống khó xử: bảo vệ ống chân trên cổ họng của bạn hoặc bảo vệ Armbar trên cánh tay đã trụ của bạn.",
-    "Nguyên tắc Danaher: choke bằng chân rất mạnh vì họ sử dụng những xương khỏe nhất trong cơ thể (ống chân) để chống lại vùng dễ bị tổn thương nhất (cổ)."
+    "Xương ống chân là đòn bẩy cứng và chắc, tạo áp lực trực tiếp hơn siết bằng cẳng tay.",
+    "Đây là đòn bất ngờ từ Guard. Phần lớn đối thủ không nghĩ tới ống chân trên cổ họng.",
+    "Gogoplata tạo thế lưỡng nan: chống ống chân trên cổ họng hay chống Armbar trên cánh tay đang chống.",
+    "Nguyên tắc Danaher: đòn siết bằng chân mạnh vì dùng xương chắc nhất cơ thể (ống chân) đánh vào vùng dễ tổn thương nhất (cổ)."
   ],
   "commonMistakes": [
-    "Để ống chân trượt lên mặt hoặc cằm - điều này biến choke thành neck crank.",
-    "Không kéo đầu đối phương xuống - động tác kéo đầu nối ống chân với cổ họng.",
-    "Sử dụng Rubber Guard quá nhiều - Gogoplata có thể được thiết lập từ high Guard thông thường.",
-    "Ép choke khi không có góc - Gogoplata yêu cầu vị trí cụ thể."
+    "Để ống chân trượt lên mặt hoặc cằm. Việc này biến đòn siết thành vặn cổ.",
+    "Không kéo đầu họ xuống. Cú kéo đầu tạo kết nối giữa ống chân và cổ họng.",
+    "Dùng rubber Guard quá mức. Gogoplata vào được từ high Guard bình thường.",
+    "Cố siết khi không có góc. Gogoplata cần vị trí cụ thể."
   ],
   "coachingCues": [
-    "Shin trên cổ họng, không phải cằm.",
-    "Kéo đầu xuống, không đẩy ống chân lên.",
-    "Nếu cằm họ chạm vào ống chân bạn, bạn đang vặn vẹo - hãy điều chỉnh.",
-    "Gogoplata là choke, nếu cảm giác không giống vậy thì đã sai."
+    "Ống chân trên cổ họng, không trên cằm.",
+    "Kéo đầu họ xuống, đừng đẩy ống chân lên.",
+    "Cằm họ trên ống chân bạn là bạn đang vặn cổ. Chỉnh lại.",
+    "Gogoplata là đòn siết. Nếu không giống đòn siết thì làm sai."
   ],
   "safetySummary": [
-    "Hãy chắc chắn rằng ống chân bạn nằm ngang qua HỌNG, không phải mặt hoặc cột sống cổ.",
-    "Một cú đánh ngang qua cằm hoặc quai hàm có thể gây chấn thương cổ nghiêm trọng - đây là neck crank chứ không phải choke.",
-    "Nhả ngay khi họ tap - Gogoplata có thể cực kỳ khó chịu ngay cả khi ở áp suất thấp.",
-    "Hãy thận trọng khi sử dụng - Gogoplata bị cấm trong một số bộ quy tắc cạnh tranh."
+    "Chắc chắn tuyệt đối ống chân nằm ngang CỔ HỌNG, không ngang mặt hay cột sống cổ.",
+    "Ống chân ngang cằm hay xương hàm có thể gây chấn thương cổ nghiêm trọng. Đó là vặn cổ, không phải siết.",
+    "Thả ngay khi họ tap. Gogoplata có thể rất khó chịu dù áp lực nhẹ.",
+    "Dùng cẩn thận. Gogoplata bị cấm trong một số bộ luật thi đấu."
   ],
   "systemLogic": {
-    "corePrinciple": "Rubber Guard hoặc high Guard: đưa chân lên vai đối diện → cẳng chân qua cổ họng họ → kéo đầu họ xuống → bóp.",
+    "corePrinciple": "Từ rubber Guard hoặc high Guard: đưa bàn chân tới vai đối diện, ống chân ngang cổ họng họ, kéo đầu họ xuống, siết.",
     "decisionTree": [
       {
-        "condition": "Ứng dụng chung",
-        "action": "Gogoplata hoạt động như một sợi dây xích từ Rubber Guard: nếu họ bảo vệ sweep, hãy tấn công Gogoplata."
+        "condition": "Chuỗi đòn từ rubber Guard",
+        "action": "Họ chống sweep thì đánh Gogoplata."
       },
       {
-        "condition": "họ bảo vệ bằng tư thế",
-        "action": "chuyển sang Triangle hoặc Armbar."
+        "condition": "Họ chống qua việc dựng người",
+        "action": "Chuyển sang Triangle hoặc Armbar."
       }
     ],
-    "exitStrategies": []
+    "exitStrategies": [
+      "Nếu đòn siết không ăn, chỉnh hông để đổi góc ống chân.",
+      "Nếu họ dựng người, chuyển sang Triangle hoặc Armbar.",
+      "Nếu ống chân trượt lên cằm, kéo đầu họ xuống hơn nữa hoặc chỉnh lại vị trí."
+    ]
   },
   "moneyDetails": [
-    "Đặt ống chân bạn sao cho phần xương phẳng, phẳng ép vào khí quản của họ - không phải bên ống chân bạn.",
-    "Kéo đầu họ xuống bằng cách nắm lấy phía sau đầu họ và kéo về phía ngực bạn.",
-    "Bàn chân tự do của bạn phải móc qua mắt cá chân của chính bạn để khóa vị trí chân.",
-    "Giữ hông bạn di động - điều chỉnh góc cho đến khi choke sạch."
+    "Đặt ống chân sao cho phần xương phẳng ép vào khí quản họ, không phải cạnh ống chân.",
+    "Kéo đầu họ xuống qua việc nắm sau đầu và kéo về phía ngực bạn.",
+    "Bàn chân tự do của bạn nên móc qua cổ chân mình để khóa vị trí chân.",
+    "Giữ hông linh hoạt. Chỉnh góc đến khi đòn siết sạch."
   ],
-  "nextStep": "Sau Gogoplata, hãy tìm hiểu hệ thống Rubber Guard và Triangle.",
+  "nextStep": "Sau Gogoplata, học hệ thống rubber Guard và Triangle Choke.",
   "fixItFast": [
-    "Shin cứ trượt tới cằm à? Kéo đầu họ xuống mạnh hơn - sự thay đổi góc làm ống chân rơi xuống cổ họng.",
-    "Họ nắm lấy chân bạn? Bơi chân bạn sang phía bên kia cổ họ.",
-    "Choke không hoạt động? Xoay hông bạn - một sự điều chỉnh nhỏ ở hông sẽ làm thay đổi góc ống chân một cách đáng kể."
+    "Ống chân cứ trượt lên cằm họ? Kéo đầu họ xuống mạnh hơn. Đổi góc sẽ đưa ống chân về cổ họng.",
+    "Họ nắm bàn chân bạn? Luồn bàn chân sang bên kia cổ họ.",
+    "Đòn siết không ăn? Xoay hông. Một chỉnh nhỏ ở hông đổi góc ống chân rất nhiều."
   ]
 }

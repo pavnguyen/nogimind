@@ -3,7 +3,7 @@
   "domain": "survival_defense",
   "level": "intermediate",
   "status": "draft",
-  "name": "Thoát khỏi đường đầu gối / Ẩn gót chân",
+  "name": "Knee Line Escape / Heel Hide",
   "aliases": [],
   "tags": [
     "knee-line",
@@ -49,9 +49,9 @@
   "nextSkillIds": [],
   "searchBoost": 1,
   "keyCorrections": [
-    "Nếu bạn cảm thấy áp lực xoay mặc dù đã giấu gót chân: hông bạn quá gần - hãy tách hông ra ngay trước khi mô-men xoắn chạm tới đầu gối",
-    "Nếu bạn không thể xóa móc phụ: hãy thay đổi góc của bạn - xoay nhẹ hông về phía tấm thảm và đẩy chân còn lại của bạn qua khoảng trống",
-    "Nếu họ chuyển từ Heel Hook sang thanh đầu gối: giấu gót chân và duỗi chân ra một chút để giảm áp lực duỗi quá mức trong khi vẫn giữ nguyên gót chân"
+    "Nếu vẫn thấy lực xoay dù đã giấu gót: hông quá gần. Tách hông ngay trước khi lực xoắn tới đầu gối",
+    "Nếu không gỡ được móc phụ: đổi góc, xoay hông nhẹ về phía thảm và luồn chân tự do qua khe hở",
+    "Nếu họ đổi từ Heel Hook sang Kneebar: giữ gót ẩn và duỗi chân nhẹ để giảm áp lực duỗi ngược, trong khi vẫn giữ Heel Hide"
   ],
   "version": 1,
   "updatedAt": "2026-05-21T00:24:30.766Z",
@@ -65,67 +65,71 @@
     "hasStateMachine": false
   },
   "locale": "vi",
-  "description": "Thoát khỏi đường đầu gối khỏi vướng víu ở chân: giấu gót chân, tách hông, tách chân phụ và xoay chính xác trước khi lực quay chạm đến đầu gối. Phòng thủ đường đầu gối là kỹ năng an toàn quan trọng nhất trong môn vật khóa chân hiện đại.",
-  "shortInstruction": "Giấu gót chân sau đùi, tách hông bạn ra khỏi hông họ, bỏ móc chân thứ hai và xoay về phía chân tự do - không bao giờ rời xa chân bị mắc kẹt.",
-  "summary": "Thoát khỏi đường đầu gối là một quá trình có hệ thống để loại bỏ đầu gối bạn khỏi sự kiểm soát của đối phương trong tình huống vướng chân. Trình tự bốn bước là: (1) ẩn gót chân, đưa gót chân về phía cơ mông để ngăn họ kiểm soát bàn chân, (2) tách hông, tạo khoảng cách giữa hông bạn và hông họ để giảm lực xoay, (3) bỏ chân phụ, tháo móc chân bên ngoài đang bẫy chân bạn, (4) xoay đúng, xoay về phía chân tự do của bạn (không bao giờ rời khỏi chân bị mắc kẹt).",
+  "description": "Thoát Knee Line khỏi leg entanglement: giấu heel, tách hông, gỡ chân phụ và xoay đúng hướng trước khi lực xoay tới đầu gối. Phòng thủ Knee Line là kỹ năng an toàn quan trọng nhất trong Leg Lock hiện đại.",
+  "shortInstruction": "Giấu heel sau đùi, tách hông khỏi hông họ, gỡ móc chân phụ và xoay VỀ PHÍA chân tự do, không bao giờ xoay ra xa chân bị kẹp.",
+  "summary": "Trong leg entanglement, việc chính là đưa đầu gối ra khỏi sự kiểm soát của họ, và có cả một hệ thống cho việc đó. Trình tự bốn bước: (1) Heel Hide, đưa gót về phía cơ mông để họ không kiểm soát được bàn chân, (2) tách hông, tạo khoảng cách giữa hông bạn và hông họ để giảm đòn bẩy xoay, (3) gỡ chân phụ, tháo móc chân ngoài của họ đang giữ chân bạn, (4) xoay đúng hướng, xoay về phía chân tự do (không bao giờ xa chân bị kẹp). Hệ thống này dựa trên triết lý thoát Leg Lock của Danaher và là nền tảng của mọi Leg Lock Defense.",
   "whyItWorks": [
-    "Việc giấu gót chân sau đùi bạn sẽ loại bỏ điểm kiểm soát chính của họ, nếu không có khả năng kiểm soát gót chân, họ không thể tạo ra mô-men quay cần thiết để hoàn thành",
-    "Việc tách hông bạn khỏi hông họ sẽ loại bỏ điểm tựa của khóa chân - tất cả các khóa chân đều yêu cầu ở gần hông để tạo ra lực bẻ gãy",
-    "Việc tháo móc chân phụ giúp họ không bị vướng khi bạn cố gắng thoát",
-    "Xoay về phía chân tự do tạo ra áp lực tò mò chống lại sự bám chặt của họ - quay ra xa (chuyển động bản năng) sẽ siết chặt sự vướng víu"
+    "Giấu gót sau đùi bỏ điểm kiểm soát chính của họ. Không kiểm soát được gót thì không tạo được lực xoay để khóa",
+    "Tách hông khỏi hông họ bỏ điểm tựa của Leg Lock. Mọi Leg Lock cần hông ở gần để tạo lực bẻ",
+    "Gỡ móc chân phụ ngăn họ duy trì thế kẹp khi bạn thoát",
+    "Xoay về phía chân tự do tạo áp lực bẩy lên grip họ. Xoay ra xa (phản xạ tự nhiên) làm thế kẹp siết thêm"
   ],
   "commonMistakes": [
-    "Hoảng sợ và xoay người khỏi chân bị kẹt, thao tác này sẽ siết chặt Heel Hook hoặc thanh đầu gối",
-    "Cố gắng kéo thẳng chân ra thay vì giấu gót chân và dọn sạch chân phụ trước",
-    "Để hông bạn ở gần hông họ - điều này mang lại cho họ lực đẩy xoay hoàn toàn vào đầu gối bạn",
-    "Bỏ qua móc chân phụ - ngay cả khi bạn giải quyết được vướng víu chính, móc phụ vẫn khiến bạn bị mắc kẹt"
+    "Hoảng và xoay ra xa chân bị kẹp. Việc này siết Heel Hook hoặc Kneebar thêm",
+    "Cố giật chân thẳng ra",
+    "Để hông sát hông họ. Như vậy họ có đủ đòn bẩy xoay chống lại đầu gối bạn",
+    "Bỏ qua móc chân phụ. Gỡ được thế kẹp chính thì móc phụ vẫn giữ bạn lại"
   ],
   "coachingCues": [
-    "Gót chân để mông, luôn luôn",
-    "Hông đi, không hướng tới",
-    "Xóa móc bên ngoài trước",
+    "Gót về cơ mông, luôn luôn",
+    "Hông ra xa, không về phía họ",
+    "Gỡ móc ngoài trước",
     "Xoay về phía chân tự do"
   ],
   "safetySummary": [
-    "Leg Lock rất nguy hiểm - Heel Hooks có thể làm hỏng đầu gối trong một phần nghìn giây trước khi bạn cảm thấy đau. Tap để định vị, không phải để chịu đau",
-    "Nếu bạn cảm thấy bất kỳ áp lực xoay nào lên đầu gối của mình, hãy tap ngay - tái tạo đầu gối là thời gian phục hồi trong nhiều tháng, một lần tap là thiết lập lại vài giây",
-    "Không bao giờ tập khóa chân mà không hiểu trình tự thoát hiểm - huấn luyện phòng thủ cũng quan trọng không kém huấn luyện tấn công",
-    "Trao đổi với các đối tác đào tạo về mức độ kinh nghiệm khóa chân trước khi lăn"
+    "Leg Lock nguy hiểm. Heel Hook có thể làm hỏng đầu gối trong vài phần nghìn giây trước khi bạn thấy đau. Tap theo vị trí, không đợi tới áp lực",
+    "Nếu thấy lực xoay lên đầu gối, tap ngay. Phẫu thuật đầu gối mất nhiều tháng, còn tap chỉ mất vài giây",
+    "Không tập Leg Lock nếu chưa hiểu trình tự thoát. Tập phòng thủ quan trọng ngang tập tấn công",
+    "Trao đổi với bạn tập về kinh nghiệm Leg Lock trước khi roll"
   ],
   "systemLogic": {
-    "corePrinciple": "Việc thoát khỏi đường đầu gối tuân theo trình tự bốn bước: Ẩn gót chân → Tách hông → Xóa chân phụ → Xoay đúng",
+    "corePrinciple": "Knee Line Escape theo trình tự bốn bước: Heel Hide, Tách Hông, Gỡ Chân Phụ, Xoay Đúng Hướng.",
     "decisionTree": [
       {
-        "condition": "Bước 1, Giấu gót chân: thời điểm",
-        "action": "bạn cảm thấy chân mình bị cô lập, hãy đưa gót chân càng gần mông càng tốt. Việc này sẽ loại bỏ 'grip' mà họ cần để xoay bàn chân bạn. Nếu không kiểm soát được gót chân, họ không thể hoàn thành Heel Hook"
+        "condition": "Bước 1, Heel Hide: vừa thấy chân bị tách",
+        "action": "Đưa gót sát cơ mông nhất có thể. Việc này bỏ tay nắm họ cần để xoay bàn chân bạn. Không kiểm soát được gót thì không khóa Heel Hook được."
       },
       {
-        "condition": "Bước 2, Tách hông: bước đi hoặc đưa hông bạn ra xa hông họ. Khoảng cách gần hông là điều kiện tiên quyết cho tất cả các cơ chế hoàn thiện khóa chân. Bằng cách tách hông",
-        "action": "bạn loại bỏ điểm đòn bẩy của họ. Khoảng cách 6-8 inch giữa hông bạn là đủ để vô hiệu hóa hầu hết các đòn khóa chân"
+        "condition": "Bước 2, tách hông: bước hoặc trượt hông ra xa hông họ",
+        "action": "Hông ở gần là điều kiện tiên quyết của mọi cơ chế khóa Leg Lock. Tách hông là bỏ điểm đòn bẩy của họ. Khoảng cách 6-8 inch giữa hai hông đủ vô hiệu hóa phần lớn Leg Lock."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu Bước 3, Xóa chân phụ: chân ngoài của đối phương (chân không tấn công) đang móc hoặc bẫy chân còn lại của bạn. Đập chân còn lại của bạn ra khỏi dưới móc của họ bằng cách vòng nó ra khỏi chỗ vướng víu"
+        "condition": "Bước 3, gỡ chân phụ",
+        "action": "Chân ngoài của họ (chân không tấn công) đang móc hoặc giữ chân tự do của bạn. Luồn chân tự do ra khỏi móc qua việc xoay vòng chân ra xa thế kẹp."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Nếu Bước 4, Xoay đúng: sau khi hoàn thành ba bước đầu tiên, hãy xoay cơ thể về phía chân còn lại (chân không bị kẹt). Điều này tạo ra áp lực tò mò chống lại sự bám chặt của họ và cho phép đầu gối bị mắc kẹt của bạn trượt ra khỏi chỗ vướng víu."
+        "condition": "Bước 4, xoay đúng hướng",
+        "action": "Khi ba bước đầu xong, xoay người về phía chân tự do (chân không bị kẹp). Việc này tạo áp lực bẩy lên grip họ và cho đầu gối bị kẹp trượt ra khỏi thế kẹp."
       },
       {
-        "condition": "tất cả bốn bước đều được thực hiện thành công",
-        "action": "bạn sẽ thoát ra hoàn toàn hoặc đến vị trí 50/50 mà cả người vật đều không kiểm soát được đường đầu gối"
+        "condition": "Cả bốn bước làm thành công",
+        "action": "Bạn thoát hẳn hoặc vào vị trí 50/50, nơi không bên nào kiểm soát được Knee Line."
       }
     ],
-    "exitStrategies": []
+    "exitStrategies": [
+      "Nếu thấy lực xoay dù đã giấu gót, tách hông ngay trước khi lực xoắn tới đầu gối.",
+      "Nếu không gỡ được móc phụ, đổi góc và luồn chân tự do qua khe hở.",
+      "Nếu họ đổi sang Straight Ankle Lock, duỗi chân chống áp lực, nắm tay áo họ và xoay bàn chân về phía hông xa của họ."
+    ]
   },
   "moneyDetails": [
-    "Thoát khỏi đường đầu gối là kỹ năng an toàn quan trọng nhất trong BJJ hiện đại, sự gia tăng của khóa chân có nghĩa là mọi võ sĩ đều phải biết trình tự này",
-    "Đường thoát hiểm bằng đầu gối đáng tin cậy giúp loại bỏ nỗi sợ bị vướng vào chân, bạn có thể tham gia mà không có nguy cơ chấn thương thường xuyên",
-    "Việc thành thạo phòng thủ đường đầu gối khiến bạn trở thành kẻ tấn công khóa chân nguy hiểm hơn - bạn hiểu chính xác đối thủ cần gì để thoát và có thể chống lại nó"
+    "Knee Line Escape là kỹ năng an toàn quan trọng nhất trong BJJ hiện đại. Leg Lock phổ biến nên người tập nào cũng phải biết trình tự này",
+    "Knee Line Escape đáng tin giúp bạn hết sợ vào leg entanglement, có thể tham gia mà không lo chấn thương liên tục",
+    "Nắm phòng thủ Knee Line làm bạn tấn công Leg Lock nguy hiểm hơn. Bạn hiểu chính xác họ cần gì để thoát và biết cách chặn"
   ],
   "fixItFast": [
-    "Nếu Heel Hook đã sâu và bạn cảm thấy đầu gối đang xoay: chạm ngay lập tức, việc phòng thủ phải xảy ra trước khi áp dụng mô-men xoắn",
-    "Nếu bạn đang ở trong Inside Sankaku (Saddle/keo) và không thể giấu được gót chân: hãy dùng cả hai tay nắm lấy gót chân và kéo về phía mông",
-    "Nếu họ chuyển sang tư thế Straight Ankle Lock: duỗi chân bạn để chống lại áp lực, nắm lấy tay áo của họ để ngăn họ kéo chân bạn và vòng chân bạn về phía hông xa của họ"
+    "Heel Hook đã sâu và bạn thấy đầu gối bị xoay: tap ngay. Phòng thủ phải xảy ra trước khi lực xoắn được áp vào",
+    "Đang ở Inside Sankaku (Saddle/glue) mà không giấu được gót: dùng cả hai tay nắm gót kéo về cơ mông",
+    "Họ đổi sang Straight Ankle Lock: duỗi chân chống áp lực, nắm tay áo họ để họ không kéo được bàn chân, và xoay bàn chân về phía hông xa của họ"
   ]
 }

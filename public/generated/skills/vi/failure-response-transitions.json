@@ -82,10 +82,10 @@
   "safetySummary": [
     "Đừng ép buộc một kỹ thuật thất bại - lặp lại nỗ lực submission được bảo vệ tốt sẽ làm tăng nguy cơ chấn thương cho cả hai đối tác",
     "Khi rút lui sau một đòn tấn công thất bại, hãy bảo vệ cổ và tay chân bạn - đối thủ sẽ phản công khi bạn rút lui",
-    "Nếu bạn cảm thấy áp lực ở khớp khi thực hiện thất bại, hãy thả ra ngay lập tức và đặt lại thay vì chiến đấu sai góc độ"
+    "Nếu bạn cảm thấy áp lực ở khớp khi làm thất bại, hãy thả ra ngay lập tức và đặt lại thay vì chiến đấu sai góc độ"
   ],
   "systemLogic": {
-    "corePrinciple": "Hệ thống ứng phó sự cố có bốn cấp độ: Góc → Tay nắm → Vị trí → Rút lui. Mỗi cấp độ phải được sử dụng hết trước khi chuyển sang cấp độ tiếp theo",
+    "corePrinciple": "Hệ thống ứng phó sự cố có bốn cấp độ: Góc → Tay nắm → Vị trí → Rút lui. Mỗi cấp độ phải được dùng hết trước khi chuyển sang cấp độ tiếp theo",
     "decisionTree": [
       {
         "condition": "Ở cấp độ 1 (Góc)",
