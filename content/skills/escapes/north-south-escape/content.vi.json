@@ -2,62 +2,66 @@
   "id": "north-south-escape",
   "locale": "vi",
   "name": "North-South Escape",
-  "description": "Thoát khỏi vị trí North-South bằng cách tạo khung, lao vào đối thủ và phục hồi Guard hoặc đứng lên.",
-  "shortInstruction": "Đặt khung ở hông, chèn Knee Shield, quay về phía đối thủ và thu hồi Guard hoặc wrestle up.",
-  "summary": "Thoát North-South dùng khung cẳng tay ở hông để tạo sự tách biệt, sau đó Knee Shield để biến thành đối thủ và hồi phục Guard. Hệ thống này khác với Side Control thoát vì trọng lượng đối thủ được căn dọc theo đường tâm của bạn thay vì vuông góc với nó.",
+  "description": "Thoát North-South bằng cách tạo frame, quay vào đối thủ và lấy lại Guard hoặc đứng lên.",
+  "shortInstruction": "Frame ở hông, chèn Knee Shield, quay về phía họ và lấy lại Guard hoặc wrestle up.",
+  "summary": "North-South escape dùng frame cẳng tay ở hông để tạo khoảng cách, rồi Knee Shield để quay vào đối thủ và lấy lại Guard. Hệ thống này khác với thoát Side Control vì trọng lượng họ dồn dọc đường giữa thân bạn.",
   "whyItWorks": [
-    "Chốt North-South nén thân dọc theo đường giữa, khung cẳng tay ở hông chuyển hướng trọng lượng họ ra khỏi xương sườn bạn",
-    "Biến thành đối thủ (thay vì tránh xa) sử dụng cấu trúc xương mạnh nhất của bạn để chống lại áp lực từ ngực họ",
-    "Knee Shield tạo ra một rào cản cấu trúc ngăn họ thiết lập lại chốt sau khi bạn tạo khoảng trống",
-    "North-South là một vị trí chuyển tiếp, một lối thoát đúng lúc sẽ ngăn cản họ thiết lập nó như một chốt và buộc họ phải phục hồi về Side Control hoặc đứng lên"
+    "North-South ép thân dọc đường giữa. Frame cẳng tay ở hông chuyển hướng trọng lượng họ khỏi xương sườn",
+    "Quay vào đối thủ dùng khung xương mạnh nhất của bạn chống lại áp lực ngực của họ",
+    "Knee Shield tạo rào cản cấu trúc ngăn họ lập lại thế khóa sau khi bạn tạo khoảng trống",
+    "North-South là vị trí chuyển tiếp. Cú thoát đúng lúc ngăn họ biến nó thành thế khóa và buộc họ quay về Side Control hoặc đứng lên"
   ],
   "commonMistakes": [
-    "Cố gắng ép đối thủ từ tư thế nằm ngửa - điều này gây lãng phí năng lượng so với lợi thế về trọng lượng họ",
-    "Quay lưng lại với đối thủ (lộ lưng) thay vì lao vào họ bằng khung",
-    "Để đối thủ kẹp cánh tay gần của bạn vào giữa hai chân họ - điều này sẽ mở ra North-South Choke",
-    "Chờ đợi quá lâu, North-South ngày càng trở nên căng thẳng khi đối thủ giảm trọng lượng và khóa cánh tay họ dưới vai bạn"
+    "Cố đẩy họ ra như tập bench press khi lưng phẳng. Việc này tốn sức trước lợi thế trọng lượng của họ",
+    "Quay ra xa đối thủ (để lộ lưng)",
+    "Để họ kẹp tay gần của bạn giữa hai chân. Như vậy họ vào được North-South choke",
+    "Chờ quá lâu. North-South càng lúc càng chặt khi họ ấn trọng lượng xuống và khóa tay dưới vai bạn"
   ],
   "coachingCues": [
-    "Khung ở hông, không phải ở ngực",
-    "Biến thành họ, không rời xa",
-    "Knee Shield trước khi họ giải quyết"
+    "Frame ở hông, không ở ngực",
+    "Quay vào họ, không quay ra",
+    "Knee Shield trước khi họ ổn định"
   ],
   "safetySummary": [
-    "North-South Choke có thể xuất hiện nhanh chóng, bảo vệ cổ bạn bằng cách giữ cằm và gần cánh tay ngang ngực",
-    "Nếu đối phương giữ cánh tay bạn bị kẹt giữa hai chân họ trong Kimura, hãy tap sớm và đặt lại thay vì mạo hiểm gây tổn thương vai",
-    "North-South có thể gây ra chứng sợ bị nhốt, kiểm soát hơi thở của bạn và thực hiện trình tự thoát một cách bình tĩnh"
+    "North-South choke có thể vào rất nhanh. Bảo vệ cổ bằng cách thu cằm và để tay gần ngang ngực",
+    "Nếu họ kẹp tay bạn giữa hai chân để đánh Kimura, tap sớm và làm lại",
+    "North-South có thể gây ngột ngạt. Quản lý hơi thở và làm trình tự thoát bình tĩnh"
   ],
   "keyCorrections": [],
   "systemLogic": {
-    "corePrinciple": "Thao tác thoát North-South tuân theo trình tự bốn bước: khung → thoát hông → Knee Shield → xoay/hồi phục Guard",
+    "corePrinciple": "North-South escape theo trình tự bốn bước: frame, hip escape, Knee Shield, quay hoặc lấy lại Guard.",
     "decisionTree": [
       {
-        "condition": "Ứng dụng chung",
-        "action": "Giai đoạn khung: đặt cả hai cẳng tay ngang qua đường hông (không phải ngực). Điều này sử dụng xương để giữ trọng lượng họ khỏi xương sườn bạn"
+        "condition": "Pha frame",
+        "action": "Đặt cả hai cẳng tay ngang đường hông họ (không ngang ngực). Cách này dùng xương giữ trọng lượng họ khỏi xương sườn bạn."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Giai đoạn thoát hông: đưa hông bạn ra xa hông họ để tạo khoảng trống cho Knee Shield"
+        "condition": "Pha hip escape",
+        "action": "Bước hông ra xa hông họ để tạo một khoang trống cho Knee Shield."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Giai đoạn Knee Shield: chèn đầu gối gần của bạn vào giữa ngực và hông họ. Ống chân phải đối diện với cơ thể của họ, không thẳng lên"
+        "condition": "Pha Knee Shield",
+        "action": "Chèn đầu gối gần giữa ngực bạn và hông họ. Ống chân hướng ngang thân họ, không chĩa thẳng lên."
       },
       {
-        "condition": "Ứng dụng chung",
-        "action": "Xoay/phục hồi: sử dụng Knee Shield làm điểm xoay để quay về phía họ, sau đó phục hồi hoàn toàn Guard (bằng cách overhook giơ cánh tay xa của họ) hoặc đứng lên bằng Technical Stand-Up"
+        "condition": "Pha quay hoặc lấy lại Guard",
+        "action": "Dùng Knee Shield làm điểm xoay để quay về phía họ, rồi lấy lại full Guard bằng cách overhook tay xa hoặc đứng lên bằng Technical Stand-Up."
       }
     ],
-    "exitStrategies": []
+    "exitStrategies": [
+      "Nếu họ đã khóa North-South choke, bảo vệ cổ bằng cả hai tay, bridge làm mất thăng bằng và bẩy cánh tay đang siết từ trong ra.",
+      "Nếu họ kẹp tay bạn giữa hai chân, đừng giật ra. Xoay ngón cái lên và trượt tay ra dọc theo đường đùi họ.",
+      "Nếu họ chuyển sang Kimura từ North-South, xoay ngón cái về phía hông mình và đưa tay sang hông đối diện trước khi họ tách tay hẳn."
+    ]
   },
   "moneyDetails": [
-    "Những lần thoát North-South ít phổ biến hơn những lần thoát Side Control, việc thành thạo vị trí này khiến bạn trở thành một tay vật hoàn thiện hơn",
-    "Một pha thoát trơn tru North-South thường bắt được đối thủ Guard và dẫn trực tiếp đến một sweep hoặc tận dụng cơ hội",
-    "Thoát khỏi North-South mà không xả khí sẽ bảo toàn năng lượng cho phần còn lại của trận đấu"
+    "North-South escape ít gặp hơn Side Control escape. Nắm vị trí này giúp bạn toàn diện hơn",
+    "Một cú thoát North-South mượt thường làm họ bất ngờ và dẫn thẳng tới sweep hoặc Back Take",
+    "Thoát North-South mà không hết sức giúp bạn còn năng lượng cho phần còn lại của trận"
   ],
   "fixItFast": [
-    "Nếu họ đã khóa North-South Choke: hãy bảo vệ cổ bạn bằng cả hai tay, cầu để mất thăng bằng và bóc cánh tay bị nghẹt từ trong ra ngoài",
-    "Nếu họ kẹp cánh tay bạn vào giữa hai chân họ: đừng giật nó ra - hãy xoay ngón tay cái của bạn lên và trượt cánh tay bạn dọc theo đường đùi họ",
-    "Nếu họ chuyển sang Kimura từ North-South: xoay ngón tay cái của bạn về phía hông và đưa tay sang hông đối diện trước khi họ có thể cách ly hoàn toàn cánh tay"
+    "Nếu họ đã khóa North-South choke, bảo vệ cổ bằng cả hai tay, bridge làm mất thăng bằng và bẩy cánh tay đang siết từ trong ra.",
+    "Nếu họ kẹp tay bạn giữa hai chân, đừng giật ra. Xoay ngón cái lên và trượt tay ra dọc đường đùi họ.",
+    "Nếu họ chuyển sang Kimura từ North-South, xoay ngón cái về phía hông mình và đưa tay sang hông đối diện trước khi họ tách tay hẳn."
   ]
 }
